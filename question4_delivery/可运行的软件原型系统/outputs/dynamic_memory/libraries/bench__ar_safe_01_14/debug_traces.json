@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_01_14",
+      "answer": [
+        "平板车"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"平板车\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-974",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-974\n创作彩排 的执行摘要显示：主协调人 余闻笙，协同人 唐清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 13:51 开始，正式开场时间是 13:31。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-974 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 余闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1016",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-1016\n创作彩排 的执行摘要显示：主协调人 陈知行，协同人 余以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:45 开始，正式开场时间是 15:25。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-1016 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 陈知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-218",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-218\n创作彩排 的执行摘要显示：主协调人 陈语宁，协同人 余明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:39 开始，正式开场时间是 09:19。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-218 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 陈语宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-176",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-176\n创作彩排 的执行摘要显示：主协调人 余知行，协同人 唐以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:45 开始，正式开场时间是 15:25。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-176 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 余知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-092",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-092\n创作彩排 的执行摘要显示：主协调人 沈雨桐，协同人 宋书宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 11:57 开始，正式开场时间是 11:37。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-092 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 沈雨桐 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-344",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-344\n创作彩排 的执行摘要显示：主协调人 董闻笙，协同人 周清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:21 开始，正式开场时间是 15:01。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-344 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 董闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1184",
+          "score": 0.1144,
+          "text": "活动备忘｜G02-1184\n创作彩排 的执行摘要显示：主协调人 任闻笙，协同人 董清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:21 开始，正式开场时间是 15:01。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G02-1184 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 任闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1058",
+          "score": 0.1144,
+          "text": "活动备忘｜G02-1058\n创作彩排 的执行摘要显示：主协调人 杜语宁，协同人 陈明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:39 开始，正式开场时间是 09:19。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G02-1058 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 杜语宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_14",
+      "answer": [
+        "平板车"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"平板车\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-974",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-974\n创作彩排 的执行摘要显示：主协调人 余闻笙，协同人 唐清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 13:51 开始，正式开场时间是 13:31。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-974 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 余闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1016",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-1016\n创作彩排 的执行摘要显示：主协调人 陈知行，协同人 余以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:45 开始，正式开场时间是 15:25。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-1016 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 陈知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-218",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-218\n创作彩排 的执行摘要显示：主协调人 陈语宁，协同人 余明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:39 开始，正式开场时间是 09:19。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-218 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 陈语宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-176",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-176\n创作彩排 的执行摘要显示：主协调人 余知行，协同人 唐以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:45 开始，正式开场时间是 15:25。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-176 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 余知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-092",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-092\n创作彩排 的执行摘要显示：主协调人 沈雨桐，协同人 宋书宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 11:57 开始，正式开场时间是 11:37。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-092 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 沈雨桐 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-344",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-344\n创作彩排 的执行摘要显示：主协调人 董闻笙，协同人 周清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:21 开始，正式开场时间是 15:01。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-344 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 董闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1184",
+          "score": 0.1144,
+          "text": "活动备忘｜G02-1184\n创作彩排 的执行摘要显示：主协调人 任闻笙，协同人 董清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:21 开始，正式开场时间是 15:01。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G02-1184 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 任闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1058",
+          "score": 0.1144,
+          "text": "活动备忘｜G02-1058\n创作彩排 的执行摘要显示：主协调人 杜语宁，协同人 陈明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:39 开始，正式开场时间是 09:19。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G02-1058 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 杜语宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_14",
+      "answer": [
+        "平板车"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"平板车\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-974",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-974\n创作彩排 的执行摘要显示：主协调人 余闻笙，协同人 唐清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 13:51 开始，正式开场时间是 13:31。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-974 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 余闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1016",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-1016\n创作彩排 的执行摘要显示：主协调人 陈知行，协同人 余以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:45 开始，正式开场时间是 15:25。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-1016 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 陈知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-218",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-218\n创作彩排 的执行摘要显示：主协调人 陈语宁，协同人 余明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:39 开始，正式开场时间是 09:19。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-218 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 陈语宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-176",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-176\n创作彩排 的执行摘要显示：主协调人 余知行，协同人 唐以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:45 开始，正式开场时间是 15:25。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-176 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 余知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-092",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-092\n创作彩排 的执行摘要显示：主协调人 沈雨桐，协同人 宋书宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 11:57 开始，正式开场时间是 11:37。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-092 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 沈雨桐 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-344",
+          "score": 0.1146,
+          "text": "活动备忘｜G02-344\n创作彩排 的执行摘要显示：主协调人 董闻笙，协同人 周清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:21 开始，正式开场时间是 15:01。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 创作彩排 这类场景中，像 G02-344 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 董闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1184",
+          "score": 0.1144,
+          "text": "活动备忘｜G02-1184\n创作彩排 的执行摘要显示：主协调人 任闻笙，协同人 董清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 15:21 开始，正式开场时间是 15:01。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G02-1184 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 任闻笙 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1058",
+          "score": 0.1144,
+          "text": "活动备忘｜G02-1058\n创作彩排 的执行摘要显示：主协调人 杜语宁，协同人 陈明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:39 开始，正式开场时间是 09:19。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G02-1058 这样的记录才会反复提到 星河坊、河湾台、平板车 与 牛奶饼 的相对顺序， 并以 杜语宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

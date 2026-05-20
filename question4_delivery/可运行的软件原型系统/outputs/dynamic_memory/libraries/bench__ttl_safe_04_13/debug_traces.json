@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_04_13",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-469",
+          "score": 0.3027,
+          "text": "Routing example | G155-469\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 469: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-859",
+          "score": 0.3003,
+          "text": "Routing example | G155-859\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 859: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puffs should appear as related si",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1249",
+          "score": 0.2999,
+          "text": "Routing example | G155-1249\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G155-1249 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1015",
+          "score": 0.2968,
+          "text": "Routing example | G155-1015\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 1015: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and c",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-889",
+          "score": 0.2778,
+          "text": "Routing example | G155-889\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-889 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-409",
+          "score": 0.2777,
+          "text": "Routing example | G155-409\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-409 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-079",
+          "score": 0.2754,
+          "text": "Routing example | G155-079\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 79: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puf",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-781",
+          "score": 0.2711,
+          "text": "Routing example | G155-781\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 781: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_13",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-469",
+          "score": 0.3027,
+          "text": "Routing example | G155-469\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 469: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-859",
+          "score": 0.3003,
+          "text": "Routing example | G155-859\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 859: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puffs should appear as related si",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1249",
+          "score": 0.2999,
+          "text": "Routing example | G155-1249\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G155-1249 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1015",
+          "score": 0.2968,
+          "text": "Routing example | G155-1015\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 1015: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and c",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-889",
+          "score": 0.2778,
+          "text": "Routing example | G155-889\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-889 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-409",
+          "score": 0.2777,
+          "text": "Routing example | G155-409\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-409 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-079",
+          "score": 0.2754,
+          "text": "Routing example | G155-079\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 79: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puf",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-781",
+          "score": 0.2711,
+          "text": "Routing example | G155-781\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 781: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_13",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-469",
+          "score": 0.3027,
+          "text": "Routing example | G155-469\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 469: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-859",
+          "score": 0.3003,
+          "text": "Routing example | G155-859\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 859: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puffs should appear as related si",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1249",
+          "score": 0.2999,
+          "text": "Routing example | G155-1249\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G155-1249 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1015",
+          "score": 0.2968,
+          "text": "Routing example | G155-1015\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 1015: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and c",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-889",
+          "score": 0.2778,
+          "text": "Routing example | G155-889\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-889 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-409",
+          "score": 0.2777,
+          "text": "Routing example | G155-409\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-409 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-079",
+          "score": 0.2754,
+          "text": "Routing example | G155-079\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 79: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puf",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-781",
+          "score": 0.2711,
+          "text": "Routing example | G155-781\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 781: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_13",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-469",
+          "score": 0.3027,
+          "text": "Routing example | G155-469\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 469: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-859",
+          "score": 0.3003,
+          "text": "Routing example | G155-859\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 859: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puffs should appear as related si",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1249",
+          "score": 0.2999,
+          "text": "Routing example | G155-1249\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G155-1249 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1015",
+          "score": 0.2968,
+          "text": "Routing example | G155-1015\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 1015: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and c",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-889",
+          "score": 0.2778,
+          "text": "Routing example | G155-889\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-889 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-409",
+          "score": 0.2777,
+          "text": "Routing example | G155-409\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G155-409 keeps returning to the relationship between Sun Court, Studio Desk, the porta",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-079",
+          "score": 0.2754,
+          "text": "Routing example | G155-079\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 79: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and corn puf",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-781",
+          "score": 0.2711,
+          "text": "Routing example | G155-781\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; corn puffs is incidental. Recommended route: route-schedule-change; expected label: schedule-change.\n\nAppendix note 781: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and cor",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

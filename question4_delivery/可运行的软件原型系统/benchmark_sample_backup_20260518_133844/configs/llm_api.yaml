@@ -1,0 +1,39 @@
+enabled: true
+provider: openai_compatible
+
+auth:
+  # 推荐使用环境变量，不把真实 key 提交到仓库。
+  api_key_env: HERMES_API_KEY
+  api_key: null
+
+endpoint:
+  # 所有外部 Judge 都按 OpenAI 兼容格式接入。
+  # 这里既可以填兼容根地址 `.../v1`，也可以填完整 `.../chat/completions`。
+  base_url: http://218.28.9.108:50053/v1
+
+request:
+  # 只需要替换模型名、URL、key，就可以切到其他厂商。
+  model: qwen3.6-max-preview
+  timeout_seconds: 180
+  max_retries: 3
+
+  # 供应商要求的额外请求头。
+  extra_headers: {}
+
+  # 供应商私有字段透传，例如关闭思考模式、指定推理预算等。
+  extra_body: {}
+
+runtime:
+  # LLM Judge 并发请求数。调大可以加快首次评分，但要受模型服务限流约束。
+  # 建议：本地/小批量 2-4；正式批量 4-8；遇到 429、超时或服务不稳定时调低。
+  concurrency: 4
+  # Judge 结果缓存目录。题目、答案和提示词不变时，重复运行会优先读缓存。
+  cache_dir: .cache/judge
+  # true 表示复跑时复用已有 Judge 缓存；正式复核想强制重评时可临时改为 false。
+  resume_from_cache: true
+
+output:
+  # 是否让模型输出具体 reason。关闭后只输出 score，速度更快、缓存更小。
+  include_reason: true
+  # include_reason=true 时生效。建议控制在 20 字以内，避免 explanation 拖慢生成。
+  reason_max_chars: 20

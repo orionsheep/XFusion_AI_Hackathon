@@ -1,0 +1,512 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "answer": [
+        "罗星然",
+        "周景川",
+        "程言舟",
+        "唐星然",
+        "季之恒",
+        "方星阑"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"罗星然\", \"周景川\", \"程言舟\", \"唐星然\", \"季之恒\", \"方星阑\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1209",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1209\n发件人：罗星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:16，开场时间 08:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-285",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-285\n发件人：周景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:28，开场时间 12:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-921",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-921\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:40，开场时间 08:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 珊瑚 色，零散说明统一贴 青绿 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1119",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1119\n发件人：唐星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:46，开场时间 14:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-987",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-987\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:22，开场时间 10:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-153",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-153\n发件人：方星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-087",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-087\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:22，开场时间 14:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 银灰 色，零散说明统一贴 琥珀 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-021",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-021\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "answer": [
+        "罗星然",
+        "周景川",
+        "程言舟",
+        "唐星然",
+        "季之恒",
+        "方星阑"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"罗星然\", \"周景川\", \"程言舟\", \"唐星然\", \"季之恒\", \"方星阑\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1209",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1209\n发件人：罗星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:16，开场时间 08:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-285",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-285\n发件人：周景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:28，开场时间 12:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-921",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-921\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:40，开场时间 08:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 珊瑚 色，零散说明统一贴 青绿 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1119",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1119\n发件人：唐星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:46，开场时间 14:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-987",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-987\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:22，开场时间 10:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-153",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-153\n发件人：方星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-087",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-087\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:22，开场时间 14:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 银灰 色，零散说明统一贴 琥珀 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-021",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-021\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "answer": [
+        "罗星然",
+        "周景川",
+        "程言舟",
+        "唐星然",
+        "季之恒",
+        "方星阑"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"罗星然\", \"周景川\", \"程言舟\", \"唐星然\", \"季之恒\", \"方星阑\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1209",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1209\n发件人：罗星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:16，开场时间 08:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-285",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-285\n发件人：周景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:28，开场时间 12:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-921",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-921\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:40，开场时间 08:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 珊瑚 色，零散说明统一贴 青绿 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1119",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1119\n发件人：唐星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:46，开场时间 14:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-987",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-987\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:22，开场时间 10:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-153",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-153\n发件人：方星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-087",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-087\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:22，开场时间 14:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 银灰 色，零散说明统一贴 琥珀 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-021",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-021\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "answer": [
+        "罗星然",
+        "周景川",
+        "程言舟",
+        "唐星然",
+        "季之恒",
+        "方星阑"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"罗星然\", \"周景川\", \"程言舟\", \"唐星然\", \"季之恒\", \"方星阑\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1209",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1209\n发件人：罗星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:16，开场时间 08:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-285",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-285\n发件人：周景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:28，开场时间 12:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 湖青 色，零散说明统一贴 海蓝 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-921",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-921\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:40，开场时间 08:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 珊瑚 色，零散说明统一贴 青绿 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1119",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-1119\n发件人：唐星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:46，开场时间 14:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-987",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-987\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:22，开场时间 10:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-153",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-153\n发件人：方星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 暖金 色，零散说明统一贴 银灰 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-087",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-087\n发件人：季之恒\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:22，开场时间 14:02。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 银灰 色，零散说明统一贴 琥珀 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-021",
+          "score": 0.0548,
+          "text": "邮件摘录｜G02-021\n发件人：程言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 琥珀 色，零散说明统一贴 珊瑚 标识。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

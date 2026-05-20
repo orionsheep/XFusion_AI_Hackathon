@@ -1,0 +1,16 @@
+[
+  {
+    "host_id": "vm-web-1",
+    "event_type": "cpu_usage",
+    "severity": "Info",
+    "timestamp": 1779019932,
+    "message": "CPU usage is 0.20%"
+  },
+  {
+    "host_id": "vm-web-1",
+    "event_type": "cpu_usage",
+    "severity": "Info",
+    "timestamp": 1779019927,
+    "message": "CPU usage is 0.10%"
+  }
+]

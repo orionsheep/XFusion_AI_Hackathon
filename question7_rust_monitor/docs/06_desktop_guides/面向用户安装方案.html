@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rust SysMonitor AI 面向用户安装方案</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --paper: #fff;
+      --ink: #17202a;
+      --muted: #5d6978;
+      --line: #d9dee8;
+      --blue: #1457d9;
+      --green: #047857;
+      --amber: #b45309;
+      --red: #b91c1c;
+      --code-bg: #101827;
+      --code-fg: #eef4fb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.66;
+    }
+
+    .page {
+      width: min(1180px, calc(100vw - 40px));
+      margin: 0 auto;
+      padding: 32px 0 60px;
+    }
+
+    header {
+      background: #111827;
+      color: #fff;
+      border: 1px solid #0b1220;
+      border-radius: 8px;
+      padding: 34px 38px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 23px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    p { margin: 8px 0; }
+
+    .subtitle {
+      max-width: 960px;
+      margin: 0;
+      color: #dbe4f0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .metric {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+
+    .metric strong {
+      display: block;
+      color: #aebbd0;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .metric span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    section {
+      margin-top: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 26px 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef2f8;
+      font-weight: 700;
+    }
+
+    code, .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    .note {
+      border-left: 4px solid var(--blue);
+      background: #f1f6ff;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .success {
+      border-left: 4px solid var(--green);
+      background: #eefaf7;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .warning {
+      border-left: 4px solid var(--amber);
+      background: #fff7ed;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .danger {
+      border-left: 4px solid var(--red);
+      background: #fff1f2;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .ok { color: var(--green); font-weight: 700; }
+    .warn { color: var(--amber); font-weight: 700; }
+
+    .steps {
+      counter-reset: step;
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .step {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fbfcfe;
+      padding: 14px 16px 14px 52px;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 16px;
+      top: 15px;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .code-block {
+      position: relative;
+      margin: 14px 0 18px;
+    }
+
+    pre {
+      margin: 0;
+      background: var(--code-bg);
+      color: var(--code-fg);
+      border: 1px solid #263247;
+      border-radius: 8px;
+      padding: 18px;
+      overflow-x: auto;
+      white-space: pre;
+      line-height: 1.48;
+      font-size: 13px;
+    }
+
+    .copy {
+      position: absolute;
+      top: 9px;
+      right: 9px;
+      border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      border-radius: 5px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    ul {
+      margin: 10px 0 0 22px;
+      padding: 0;
+    }
+
+    li { margin: 6px 0; }
+
+    footer {
+      margin-top: 22px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 840px) {
+      .page {
+        width: min(100vw - 24px, 1180px);
+        padding-top: 16px;
+      }
+      header, section { padding: 20px; }
+      h1 { font-size: 27px; }
+      .grid { grid-template-columns: 1fr; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Rust SysMonitor AI 面向用户安装方案</h1>
+      <p class="subtitle">
+        这份方案给普通使用者看的：只需要会 SSH 登录服务器、复制命令、刷新前端页面。目标是把一台新的 Linux 服务器安装为监控 Agent，并接入总控制中心。
+      </p>
+      <div class="grid">
+        <div class="metric">
+          <strong>前端总控制中心</strong>
+          <span>http://39.107.221.247:18080/control-center</span>
+        </div>
+        <div class="metric">
+          <strong>Agent 接入地址</strong>
+          <span>http://39.107.221.247:18080/agent-proxy</span>
+        </div>
+        <div class="metric">
+          <strong>支持架构</strong>
+          <span>x86_64 / aarch64</span>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>一、安装前先确认</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>检查项</th>
+            <th>要求</th>
+            <th>怎么确认</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>服务器类型</td>
+            <td>Linux 服务器，CPU 架构是 <code>x86_64</code> 或 <code>aarch64/arm64</code></td>
+            <td>登录服务器后执行 <code>uname -m</code></td>
+          </tr>
+          <tr>
+            <td>权限</td>
+            <td>需要 root，或当前用户可以执行 <code>sudo</code></td>
+            <td>执行 <code>sudo -i</code>，能进入 <code>root@...</code> 就可以</td>
+          </tr>
+          <tr>
+            <td>网络</td>
+            <td>服务器能访问 <code>39.107.221.247:18080</code></td>
+            <td>执行 <code>curl -I http://39.107.221.247:18080/control-center</code></td>
+          </tr>
+          <tr>
+            <td>是否是新机器</td>
+            <td>如果要看到主机数增加，必须使用新的 <code>host_id</code></td>
+            <td>安装前先看前端当前主机数量，记为 <code>N</code></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="warning">
+        如果你登录后看到提示符是 <code>xfusion@vm-web-1</code>、<code>xfusion@vm-app-1</code>、<code>xfusion@vm-db-1</code> 这类内部 VM，它们通常已经接入过，不属于“新服务器安装”。重复启动只会更新心跳，不会让主机数量增加。
+      </div>
+    </section>
+
+    <section>
+      <h2>二、安装流程</h2>
+      <div class="steps">
+        <div class="step">
+          <strong>打开前端并记下数量</strong>
+          浏览器访问 <code>http://39.107.221.247:18080/control-center</code>，记下当前主机数量，例如 <code>N=17</code>。
+        </div>
+        <div class="step">
+          <strong>SSH 登录目标服务器</strong>
+          用 FinalShell 或普通 SSH 登录要安装 Agent 的服务器。
+        </div>
+        <div class="step">
+          <strong>获得 root 权限</strong>
+          普通用户先执行 <code>sudo -i</code>。成功后提示符应变成 <code>root@主机名:~#</code>。
+        </div>
+        <div class="step">
+          <strong>执行一键安装命令</strong>
+          复制第三部分命令。命令会自动下载 Agent、生成配置、创建 systemd 服务、启动上报。
+        </div>
+        <div class="step">
+          <strong>刷新前端验证</strong>
+          第一次安装新的 <code>host_id</code> 时，主机数量应从 <code>N</code> 变成 <code>N+1</code>；重复安装同一台机器时数量不变，但心跳和事件会更新。
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>三、推荐安装命令</h2>
+      <p>已经是 root 用户时，直接复制下面整段执行。普通用户请先执行 <code>sudo -i</code>，进入 root 后再复制下面整段。</p>
+      <div class="note">
+        默认主机名规则：优先使用公网 IP 生成 <code>public-vps-公网IP</code>。如果想自定义前端显示名，先执行 <code>export HOST_ID=public-vps-demo-1</code>，再执行安装命令。
+      </div>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>set -euo pipefail
+
+echo "== 0. 安装参数 =="
+FRONTEND_URL="http://39.107.221.247:18080/control-center"
+CONTROLLER_URL="${CONTROLLER_URL:-http://39.107.221.247:18080/agent-proxy}"
+DOWNLOAD_BASE="${DOWNLOAD_BASE:-http://39.107.221.247/sysmonitor}"
+INSTALL_DIR="${INSTALL_DIR:-/opt/rust-sysmonitor}"
+LOG_DIR="${LOG_DIR:-/var/log/rust-sysmonitor}"
+SERVICE_NAME="${SERVICE_NAME:-rust-sysmonitor-agent}"
+ROLE="${ROLE:-other}"
+
+if [ "$(id -u)" -ne 0 ]; then
+  echo "当前不是 root。请先执行：sudo -i"
+  exit 1
+fi
+
+echo "== 1. 安装 curl/file 依赖 =="
+if ! command -v curl &gt;/dev/null 2&gt;&amp;1 || ! command -v file &gt;/dev/null 2&gt;&amp;1; then
+  if command -v apt-get &gt;/dev/null 2&gt;&amp;1; then
+    apt-get update
+    apt-get install -y curl ca-certificates file
+  elif command -v dnf &gt;/dev/null 2&gt;&amp;1; then
+    dnf install -y curl ca-certificates file
+  elif command -v yum &gt;/dev/null 2&gt;&amp;1; then
+    yum install -y curl ca-certificates file
+  else
+    echo "找不到 apt-get/dnf/yum，请先手动安装 curl 和 file。"
+    exit 1
+  fi
+fi
+
+echo "== 2. 生成 host_id =="
+PUBLIC_IP="$(
+  curl -fsS --max-time 5 https://api.ipify.org 2&gt;/dev/null ||
+  curl -fsS --max-time 5 https://ifconfig.me 2&gt;/dev/null ||
+  hostname -I 2&gt;/dev/null | awk '{print $1}' ||
+  hostname -s
+)"
+SAFE_IP="$(printf '%s' "$PUBLIC_IP" | tr -cs 'A-Za-z0-9_.-' '-' | sed 's/^-//; s/-$//; s/[.]/-/g')"
+HOST_ID="${HOST_ID:-public-vps-$SAFE_IP}"
+echo "HOST_ID=$HOST_ID"
+echo "ROLE=$ROLE"
+echo "CONTROLLER_URL=$CONTROLLER_URL"
+
+echo "== 3. 下载匹配架构的 Agent =="
+ARCH="$(uname -m)"
+case "$ARCH" in
+  x86_64|amd64)
+    BIN_NAME="rust-sysmonitor-x86_64"
+    EXPECTED_SHA="95c5ec948067c602cfc09d11a46e41de6843f13eade95f1d874877a1eedefc42"
+    ;;
+  aarch64|arm64)
+    BIN_NAME="rust-sysmonitor-aarch64"
+    EXPECTED_SHA="db506c2f8738013e3a932e6f0a8338810f52cb7b30e017bb1d34b83cf3f26530"
+    ;;
+  *)
+    echo "暂不支持架构：$ARCH。只支持 x86_64 和 aarch64/arm64。"
+    exit 1
+    ;;
+esac
+
+install -d "$INSTALL_DIR" "$LOG_DIR"
+curl -fL "$DOWNLOAD_BASE/$BIN_NAME" -o "$INSTALL_DIR/rust-sysmonitor"
+chmod +x "$INSTALL_DIR/rust-sysmonitor"
+if command -v sha256sum &gt;/dev/null 2&gt;&amp;1; then
+  echo "$EXPECTED_SHA  $INSTALL_DIR/rust-sysmonitor" | sha256sum -c -
+fi
+file "$INSTALL_DIR/rust-sysmonitor"
+
+echo "== 4. 检查控制中心接入口 =="
+curl -fsS "$CONTROLLER_URL/api/agents/proxy-check/tasks/next"
+echo
+
+echo "== 5. 写入 Agent 配置 =="
+cat &gt; "$INSTALL_DIR/agent.toml" &lt;&lt;EOF
+[agent]
+host_id = "$HOST_ID"
+role = "$ROLE"
+controller_url = "$CONTROLLER_URL"
+agent_port = 9100
+heartbeat_secs = 5
+upload_events = true
+upload_ai_reports = true
+offline_queue_limit = 1000
+
+[runtime]
+pid_file = "/run/rust-sysmonitor-agent.pid"
+log_file = "$LOG_DIR/agent.log"
+tick_secs = 5
+
+[collectors]
+enabled = true
+
+[security]
+allow_remote_execute = false
+dry_run_only = true
+EOF
+cat "$INSTALL_DIR/agent.toml"
+
+echo "== 6. 创建 systemd 服务 =="
+cat &gt; "/etc/systemd/system/$SERVICE_NAME.service" &lt;&lt;EOF
+[Unit]
+Description=Rust SysMonitor Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=$INSTALL_DIR/rust-sysmonitor agent run --config $INSTALL_DIR/agent.toml
+Restart=always
+RestartSec=3
+WorkingDirectory=$INSTALL_DIR
+StandardOutput=append:$LOG_DIR/agent.stdout.log
+StandardError=append:$LOG_DIR/agent.stderr.log
+
+[Install]
+WantedBy=multi-user.target
+EOF
+
+systemctl daemon-reload
+systemctl enable "$SERVICE_NAME.service"
+systemctl restart "$SERVICE_NAME.service"
+
+echo "== 7. 等待 Agent 上报 =="
+sleep 15
+systemctl --no-pager --full status "$SERVICE_NAME.service" | sed -n '1,18p'
+echo "---- stdout log ----"
+tail -n 60 "$LOG_DIR/agent.stdout.log" 2&gt;/dev/null || true
+echo "---- stderr log ----"
+tail -n 60 "$LOG_DIR/agent.stderr.log" 2&gt;/dev/null || true
+
+echo "== 8. 查询前端 live 状态 =="
+HOSTS_JSON="$(curl -fsS 'http://39.107.221.247:18080/api/control-center/live/hosts')"
+COUNT="$(printf '%s' "$HOSTS_JSON" | grep -o '"host_id"' | wc -l)"
+echo "当前前端主机数量：$COUNT"
+echo "当前安装主机：$HOST_ID"
+if command -v jq &gt;/dev/null 2&gt;&amp;1; then
+  printf '%s' "$HOSTS_JSON" | jq --arg h "$HOST_ID" '.[] | select(.host_id==$h) | {host_id, role, normalized_role, status, last_heartbeat_at, last_event_at, event_count}'
+else
+  printf '%s' "$HOSTS_JSON" | grep -o "\"host_id\":\"$HOST_ID\"[^}]*" || true
+fi
+
+echo "== 9. 安装完成 =="
+echo "请打开并刷新前端：$FRONTEND_URL"
+echo "在主机列表里查找：$HOST_ID"</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>四、没有 root 怎么办</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>情况</th>
+            <th>处理方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>知道当前用户密码，并且有 sudo 权限</td>
+            <td>执行 <code>sudo -i</code>，输入当前用户密码。成功后提示符变成 <code>root@...</code>。</td>
+          </tr>
+          <tr>
+            <td>知道 root 密码</td>
+            <td>执行 <code>su -</code>，输入 root 密码。</td>
+          </tr>
+          <tr>
+            <td>提示 <code>not in the sudoers file</code></td>
+            <td>当前用户没有 sudo 权限，不能自行安装 systemd 服务。需要让管理员用 root 登录，或把当前用户加入 sudo 组。</td>
+          </tr>
+          <tr>
+            <td>只是已有内部 VM 的演示</td>
+            <td>不要走新增安装。已有 VM 上用 <code>/home/xfusion/rust-sysmonitor agent run --config /home/xfusion/agent.toml</code> 启动即可。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>五、安装成功怎么看</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>位置</th>
+            <th>成功标志</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>服务器终端</td>
+            <td><code>systemctl status rust-sysmonitor-agent</code> 显示 <code>active (running)</code></td>
+          </tr>
+          <tr>
+            <td>安装命令第 8 步</td>
+            <td>能看到 <code>当前前端主机数量</code>，并能查到当前 <code>HOST_ID</code></td>
+          </tr>
+          <tr>
+            <td>前端总控制中心</td>
+            <td>刷新后主机列表出现当前 <code>HOST_ID</code>，状态为 <code>Online</code></td>
+          </tr>
+          <tr>
+            <td>事件列表</td>
+            <td>能看到 <code>cpu_usage</code>、<code>memory_usage</code>、<code>disk_usage</code>、<code>network_interface_summary</code>、<code>custom_monitor_ok</code> 等事件</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="success">
+        判断主机数量时，用“安装前数量 N，安装后 N+1”。不要死记 15、16 或 17，因为环境里每新增一台机器，基准数量都会变化。
+      </div>
+    </section>
+
+    <section>
+      <h2>六、常见问题</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>问题</th>
+            <th>原因</th>
+            <th>处理</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>执行后 SSH 断开</td>
+            <td>通常是之前的命令里执行了 <code>exit</code>，或者粘贴中断导致 shell 退出</td>
+            <td>重新连接，先确认是否是 root，再重新整段复制命令</td>
+          </tr>
+          <tr>
+            <td>前端数量没有增加</td>
+            <td>重复安装了同一个 <code>host_id</code>，或者这台机器原本已经接入</td>
+            <td>看前端是否有当前 <code>HOST_ID</code>；如果有，说明是更新，不是新增</td>
+          </tr>
+          <tr>
+            <td>下载 Agent 失败</td>
+            <td>服务器访问不到 <code>39.107.221.247</code>，或网络代理限制</td>
+            <td>执行 <code>curl -I http://39.107.221.247/sysmonitor/SHA256SUMS</code> 检查网络</td>
+          </tr>
+          <tr>
+            <td>提示架构不支持</td>
+            <td>当前只提供 <code>x86_64</code> 和 <code>aarch64/arm64</code> 二进制</td>
+            <td>执行 <code>uname -m</code> 确认架构，需要额外编译对应版本</td>
+          </tr>
+          <tr>
+            <td>服务没有运行</td>
+            <td>配置写错、二进制不匹配、或 systemd 启动失败</td>
+            <td>执行 <code>journalctl -u rust-sysmonitor-agent -n 120 --no-pager</code> 查看错误</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>七、卸载或停止</h2>
+      <p>比赛演示通常不需要卸载。如果确实要停止 Agent，可以执行：</p>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>sudo systemctl stop rust-sysmonitor-agent
+sudo systemctl disable rust-sysmonitor-agent</code></pre>
+      </div>
+      <div class="warning">
+        停止 Agent 后，前端里已有主机记录通常不会立即消失，只是心跳不再更新，后续可能显示 Offline。
+      </div>
+    </section>
+
+    <section>
+      <h2>八、给用户的口头说明</h2>
+      <p>
+        “安装 Agent 前先记录前端当前主机数量，然后登录目标服务器并获取 root 权限。复制安装命令后，系统会自动下载匹配架构的 Rust 监控 Agent，写入连接总控制中心的配置，并创建 systemd 服务。服务启动后会持续上传心跳和 CPU、内存、磁盘、inode、进程、线程、FD、僵尸进程、文件事件、网络、I/O 延迟和自定义监控事件。最后回到总控制中心刷新，如果是新的主机，数量会从 N 变成 N+1；如果是重复安装同一台主机，数量不变但心跳和事件会更新。”
+      </p>
+    </section>
+
+    <footer>
+      生成位置：/home/xfusion/Desktop/面向用户安装方案.html
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll(".code-block").forEach((block) => {
+      const button = block.querySelector(".copy");
+      const code = block.querySelector("code");
+      if (!button || !code) return;
+      button.addEventListener("click", async () => {
+        const text = code.textContent.trimEnd();
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.style.position = "fixed";
+            textarea.style.left = "-9999px";
+            textarea.style.top = "0";
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            document.execCommand("copy");
+            textarea.remove();
+          }
+          const old = button.textContent;
+          button.textContent = "已复制";
+          setTimeout(() => { button.textContent = old; }, 1200);
+        } catch (error) {
+          button.textContent = "复制失败";
+          setTimeout(() => { button.textContent = "复制"; }, 1200);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

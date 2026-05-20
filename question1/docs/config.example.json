@@ -1,0 +1,28 @@
+{
+  "output_dir": "outputs",
+  "database": "data/state.db",
+  "max_results_per_source": 10,
+  "request_timeout": 20,
+  "polite_delay_seconds": 0.8,
+  "llm": {
+    "enabled": false,
+    "base_url": "http://218.28.9.108:50053/v1",
+    "model": "kimi-k2.6",
+    "api_key_env": "HACKATHON_API_KEY",
+    "api_key": "",
+    "api_key_file": "",
+    "timeout": 45,
+    "stream": true,
+    "max_tokens": 600,
+    "json_mode": true,
+    "intent_models": ["kimi-k2.6", "qwen3.6-plus", "deepseek-v4-pro"],
+    "intent_timeout": 12,
+    "intent_max_tokens": 900,
+    "max_records": 8
+  },
+  "login_cookies": {
+    "jianyu360": "",
+    "bidcenter": "",
+    "chinabidding": ""
+  }
+}

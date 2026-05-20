@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_04_12",
+      "answer": [
+        "Movable equipment should be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are handled according to their timing and placement; and notes are restricted to a limited role for exceptions only."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Movable equipment should be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are handled according to their timing and placement; and notes are restricted to a limited role for exceptions only.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-816",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-816\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ruby Price and Hazel Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-576",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-576\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Clara Price and Emily Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but doe",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-456",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-456\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Price and Hannah Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but d",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-396",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-396\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Price and Ruby Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does no",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-006",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-006\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Noah Price and Mason Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-336",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-336\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Hazel Price and Lucy Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-096",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-096\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Emily Price and Mia Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-891",
+          "score": 0.1586,
+          "text": "Handbook chapter | G105-891\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Murray and Chloe Murray keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glanc",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_12",
+      "answer": [
+        "Movable equipment should be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; snacks (apple chips) are handled based on their timing and placement; and exception notes have a limited role, used strictly for exceptions only."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Movable equipment should be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; snacks (apple chips) are handled based on their timing and placement; and exception notes have a limited role, used strictly for exceptions only.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-816",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-816\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ruby Price and Hazel Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-576",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-576\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Clara Price and Emily Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but doe",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-456",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-456\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Price and Hannah Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but d",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-396",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-396\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Price and Ruby Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does no",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-006",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-006\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Noah Price and Mason Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-336",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-336\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Hazel Price and Lucy Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-096",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-096\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Emily Price and Mia Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-891",
+          "score": 0.1586,
+          "text": "Handbook chapter | G105-891\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Murray and Chloe Murray keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glanc",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_12",
+      "answer": [
+        "Movable equipment must be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are managed based on timing and placement; and colored notes have a limited role, reserved strictly for exceptions only."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Movable equipment must be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are managed based on timing and placement; and colored notes have a limited role, reserved strictly for exceptions only.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-816",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-816\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ruby Price and Hazel Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-576",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-576\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Clara Price and Emily Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but doe",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-456",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-456\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Price and Hannah Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but d",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-396",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-396\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Price and Ruby Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does no",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-006",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-006\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Noah Price and Mason Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-336",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-336\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Hazel Price and Lucy Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-096",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-096\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Emily Price and Mia Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-891",
+          "score": 0.1586,
+          "text": "Handbook chapter | G105-891\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Murray and Chloe Murray keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glanc",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_12",
+      "answer": [
+        "Movable equipment must be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are handled based on specific timing and placement; and notes have a limited role reserved strictly for exceptions."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Movable equipment must be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are handled based on specific timing and placement; and notes have a limited role reserved strictly for exceptions.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-816",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-816\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ruby Price and Hazel Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-576",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-576\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Clara Price and Emily Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but doe",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-456",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-456\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Price and Hannah Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but d",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-396",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-396\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Price and Ruby Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does no",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-006",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-006\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Noah Price and Mason Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-336",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-336\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Hazel Price and Lucy Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-096",
+          "score": 0.1587,
+          "text": "Handbook chapter | G105-096\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Emily Price and Mia Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-891",
+          "score": 0.1586,
+          "text": "Handbook chapter | G105-891\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Murray and Chloe Murray keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glanc",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

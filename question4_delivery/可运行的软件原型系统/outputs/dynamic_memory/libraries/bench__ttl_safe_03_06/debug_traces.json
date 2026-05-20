@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_03_06",
+      "answer": [
+        "route-equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1550",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1289\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1265\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1492",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1241\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1463",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1217\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1434",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1193\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1405",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1169\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1145\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1348",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1121\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_06",
+      "answer": [
+        "route-equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1550",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1289\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1265\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1492",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1241\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1463",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1217\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1434",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1193\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1405",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1169\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1145\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1348",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1121\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_06",
+      "answer": [
+        "route-equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1550",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1289\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1265\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1492",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1241\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1463",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1217\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1434",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1193\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1405",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1169\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1145\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1348",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1121\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_06",
+      "answer": [
+        "route-equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1550",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1289\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1265\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1492",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1241\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1463",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1217\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1434",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1193\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1405",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1169\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1145\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1348",
+          "score": 0.1199,
+          "text": "路由示例｜G154-1121\n若来件围绕 编目工坊 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 equipment-loan。 本例中的信号词来自 清风厅、北门台 与 标签机；米香块 只是附带信息。推荐路由：route-equipment-loan。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

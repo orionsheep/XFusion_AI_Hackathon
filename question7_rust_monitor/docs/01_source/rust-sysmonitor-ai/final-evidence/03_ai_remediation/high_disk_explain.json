@@ -1,0 +1,90 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor explain --event ./tests/fixtures/high_disk_event.json`
+{
+  "event_id": "fixture-disk-high",
+  "event_type": "disk_usage_high",
+  "source": "disk",
+  "risk_level": "Critical",
+  "confidence": 0.9,
+  "diagnosis": "Disk capacity alarm classified as Critical risk",
+  "root_cause": "基于事件证据的本地规则判断。挂载点空间不足，路径显示可能是 `/mnt/sysmonitor-disk-test` 的测试 fill.bin 场景。",
+  "trend": {
+    "metric_name": "disk.usage",
+    "direction": "Rising",
+    "slope": 0.0,
+    "confidence": 0.55,
+    "prediction": "Disk usage is high; write failures may occur if no cleanup is performed.",
+    "evidence": [
+      "not enough history is available; trend inferred from current event type",
+      "current metric disk.usage=86.20"
+    ]
+  },
+  "findings": [
+    {
+      "finding_type": "anomaly_classification",
+      "severity": "Critical",
+      "title": "Disk usage threshold exceeded",
+      "description": "Disk usage for /mnt/sysmonitor-disk-test is 86.20%",
+      "evidence": [
+        "statvfs sampled",
+        "mount path: /mnt/sysmonitor-disk-test",
+        "test fill file: /mnt/sysmonitor-disk-test/fill.bin",
+        "alarm threshold: 60.00%"
+      ],
+      "confidence": 0.9
+    }
+  ],
+  "evidence": [
+    "statvfs sampled",
+    "mount path: /mnt/sysmonitor-disk-test",
+    "test fill file: /mnt/sysmonitor-disk-test/fill.bin",
+    "alarm threshold: 60.00%",
+    "statvfs sampled",
+    "mount path: /mnt/sysmonitor-disk-test",
+    "test fill file: /mnt/sysmonitor-disk-test/fill.bin",
+    "alarm threshold: 60.00%",
+    "metric disk.usage=86.2 % labels={\"mount\": \"/mnt/sysmonitor-disk-test\"}"
+  ],
+  "suggested_actions": [
+    "检查目标挂载点的大文件和目录增长。",
+    "检查日志增长和日志轮转是否正常。",
+    "只有命中 allowlist 的测试文件清理才允许 dry-run；未知路径不自动删除。"
+  ],
+  "remediation_plan": {
+    "plan_id": "plan-disk_usage_high-1779000002",
+    "event_type": "disk_usage_high",
+    "mode": "Suggest",
+    "allowed": true,
+    "actions": [
+      {
+        "name": "cleanup_test_disk_fill",
+        "command": "rm",
+        "args": [
+          "-f",
+          "/mnt/sysmonitor-disk-test/fill.bin"
+        ],
+        "risk": "Medium",
+        "requires_root": false,
+        "dry_run": true,
+        "allowed_by_policy": true
+      }
+    ],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+      "dry-run is the default execution mode",
+      "command and args are executed directly without shell",
+      "command and args must not contain shell control characters",
+      "action must exactly match remediation allowlist before execution",
+      "event_type must match allowlist entry: disk_usage_high",
+      "action 'cleanup_test_disk_fill' allowed_by_policy=true"
+    ],
+    "expected_result": "Would run allowlisted action(s): rm -f /mnt/sysmonitor-disk-test/fill.bin",
+    "rollback_hint": "No rollback for file deletion; only allowed for test fill.bin",
+    "reason": "planned action matches allowlist; mode=suggest prevents real execution"
+  },
+  "explanation": "系统检测到 Disk capacity alarm classified as Critical risk，风险等级为 Critical。关键证据包括：statvfs sampled；mount path: /mnt/sysmonitor-disk-test；test fill file: /mnt/sysmonitor-disk-test/fill.bin；alarm threshold: 60.00%。 基于事件证据的本地规则判断。挂载点空间不足，路径显示可能是 `/mnt/sysmonitor-disk-test` 的测试 fill.bin 场景。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：检查目标挂载点的大文件和目录增长。 处置计划命中 allowlist，但默认仍以 dry-run/suggest 为主；plan_id=plan-disk_usage_high-1779000002。",
+  "generated_at": 1779027963
+}

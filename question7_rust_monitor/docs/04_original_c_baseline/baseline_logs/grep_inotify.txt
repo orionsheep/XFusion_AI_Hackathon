@@ -1,0 +1,31 @@
+./sysmonitor-1.3.2/src/filemonitor.h:22:#include <sys/inotify.h>
+./sysmonitor-1.3.2/src/filemonitor.h:45:typedef struct _inotify_event_process_info {
+./sysmonitor-1.3.2/src/filemonitor.h:50:} inotify_event_process_info;
+./sysmonitor-1.3.2/src/filemonitor.h:54:    inotify_event_process_info info;
+./sysmonitor-1.3.2/src/filemonitor.h:55:    struct inotify_event inot_ev;
+./sysmonitor-1.3.2/src/filemonitor.c:377:static int open_inotify_fd(void)
+./sysmonitor-1.3.2/src/filemonitor.c:384:    fd = inotify_init1(IN_CLOEXEC);
+./sysmonitor-1.3.2/src/filemonitor.c:392:        log_printf(LOG_INFO, "ioctl set inotify save process info success.");
+./sysmonitor-1.3.2/src/filemonitor.c:398:/* Close the open file descriptor that was opened with inotify_init() */
+./sysmonitor-1.3.2/src/filemonitor.c:399:static void close_inotify_fd(int fd)
+./sysmonitor-1.3.2/src/filemonitor.c:538:    struct inotify_event *pevent = NULL;
+./sysmonitor-1.3.2/src/filemonitor.c:541:    size_t info_size = sizeof(inotify_event_process_info);
+./sysmonitor-1.3.2/src/filemonitor.c:546:        pevent = (struct inotify_event *)&buffer[buffer_i];
+./sysmonitor-1.3.2/src/filemonitor.c:547:        event_size = offsetof(struct inotify_event, name) + pevent->len;
+./sysmonitor-1.3.2/src/filemonitor.c:581:        ret = memcpy_s(&(event->info), info_size, (inotify_event_process_info *)&buffer[buffer_i], info_size);
+./sysmonitor-1.3.2/src/filemonitor.c:645:    wd = inotify_add_watch(fd, dirname, (unsigned int)mask);
+./sysmonitor-1.3.2/src/filemonitor.c:685:static int handle_filemonitor_reload(int *inotify_fd)
+./sysmonitor-1.3.2/src/filemonitor.c:687:    int fd = *inotify_fd;
+./sysmonitor-1.3.2/src/filemonitor.c:695:    close_inotify_fd(fd);
+./sysmonitor-1.3.2/src/filemonitor.c:696:    fd = open_inotify_fd();
+./sysmonitor-1.3.2/src/filemonitor.c:698:        *inotify_fd = -1;
+./sysmonitor-1.3.2/src/filemonitor.c:713:    *inotify_fd = fd;
+./sysmonitor-1.3.2/src/filemonitor.c:719:    int inotify_fd = -1;
+./sysmonitor-1.3.2/src/filemonitor.c:726:    inotify_fd = open_inotify_fd();
+./sysmonitor-1.3.2/src/filemonitor.c:727:    if (inotify_fd <= 0) {
+./sysmonitor-1.3.2/src/filemonitor.c:736:    fm_add_watch(inotify_fd);
+./sysmonitor-1.3.2/src/filemonitor.c:741:        if (handle_filemonitor_reload(&inotify_fd) == -1) {
+./sysmonitor-1.3.2/src/filemonitor.c:746:            fm_add_watch(inotify_fd);
+./sysmonitor-1.3.2/src/filemonitor.c:749:        if (event_check(inotify_fd) > 0) {
+./sysmonitor-1.3.2/src/filemonitor.c:752:            r = read_events(inotify_fd);
+./sysmonitor-1.3.2/src/filemonitor.c:763:    close_inotify_fd(inotify_fd);

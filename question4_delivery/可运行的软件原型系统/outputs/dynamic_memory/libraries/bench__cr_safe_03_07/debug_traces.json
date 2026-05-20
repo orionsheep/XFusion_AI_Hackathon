@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_03_07",
+      "answer": [
+        "14:03"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"14:03\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.2213,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-961",
+          "score": 0.0889,
+          "text": "Meeting minutes | G54-961\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-961 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-691",
+          "score": 0.0888,
+          "text": "Meeting minutes | G54-691\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-691 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-601",
+          "score": 0.0884,
+          "text": "Meeting minutes | G54-601\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G54-601 keeps returning to th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-991",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-991\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-991 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-781",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-781\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G54-781 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-271",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-271\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-271 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-541",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-541\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-541 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_03_07",
+      "answer": [
+        "14:03"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"14:03\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.2213,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-961",
+          "score": 0.0889,
+          "text": "Meeting minutes | G54-961\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-961 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-691",
+          "score": 0.0888,
+          "text": "Meeting minutes | G54-691\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-691 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-601",
+          "score": 0.0884,
+          "text": "Meeting minutes | G54-601\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G54-601 keeps returning to th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-991",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-991\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-991 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-781",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-781\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G54-781 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-271",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-271\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-271 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-541",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-541\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-541 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_03_07",
+      "answer": [
+        "14:03"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"14:03\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.2213,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-961",
+          "score": 0.0889,
+          "text": "Meeting minutes | G54-961\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-961 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-691",
+          "score": 0.0888,
+          "text": "Meeting minutes | G54-691\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-691 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-601",
+          "score": 0.0884,
+          "text": "Meeting minutes | G54-601\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G54-601 keeps returning to th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-991",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-991\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-991 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-781",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-781\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G54-781 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-271",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-271\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-271 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-541",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-541\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-541 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_03_07",
+      "answer": [
+        "14:03"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"14:03\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.2213,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-961",
+          "score": 0.0889,
+          "text": "Meeting minutes | G54-961\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-961 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-691",
+          "score": 0.0888,
+          "text": "Meeting minutes | G54-691\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G54-691 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-601",
+          "score": 0.0884,
+          "text": "Meeting minutes | G54-601\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G54-601 keeps returning to th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-991",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-991\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-991 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-781",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-781\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G54-781 keeps returning",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-271",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-271\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:30, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:30, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-271 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-541",
+          "score": 0.0877,
+          "text": "Meeting minutes | G54-541\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:00, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:00, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G54-541 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

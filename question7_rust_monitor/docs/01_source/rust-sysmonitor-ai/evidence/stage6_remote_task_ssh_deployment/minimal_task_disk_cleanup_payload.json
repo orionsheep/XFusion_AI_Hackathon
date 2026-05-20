@@ -1,0 +1,14 @@
+{
+  "host_id": "vm-db-1",
+  "executor": "Ssh",
+  "task_type": "SshCommand",
+  "title": "dry-run cleanup test disk fill file",
+  "description": "Minimal Stage 6 dry-run remediation for disk_usage_high in the test mount.",
+  "command": "rm",
+  "args": ["-f", "/mnt/sysmonitor-disk-test/fill.bin"],
+  "file_path": "/mnt/sysmonitor-disk-test/fill.bin",
+  "dry_run": true,
+  "confirm_danger": false,
+  "permission_mode": "safe",
+  "created_by": "stage6-minimal-validation"
+}

@@ -1,0 +1,104 @@
+{
+  "score": 100.0,
+  "passed": 24,
+  "total": 24,
+  "runtime_uses_answer_key": false,
+  "details": [
+    {
+      "name": "small invoice finance",
+      "passed": true
+    },
+    {
+      "name": "small bank statement finance",
+      "passed": true
+    },
+    {
+      "name": "small course study",
+      "passed": true
+    },
+    {
+      "name": "small syllabus study",
+      "passed": true
+    },
+    {
+      "name": "small offer letter career",
+      "passed": true
+    },
+    {
+      "name": "small meeting work",
+      "passed": true
+    },
+    {
+      "name": "small standup work",
+      "passed": true
+    },
+    {
+      "name": "small screenshot",
+      "passed": true
+    },
+    {
+      "name": "small screen capture",
+      "passed": true
+    },
+    {
+      "name": "small archive",
+      "passed": true
+    },
+    {
+      "name": "small stale archive review",
+      "passed": true
+    },
+    {
+      "name": "small temporary review",
+      "passed": true
+    },
+    {
+      "name": "risky double extension",
+      "passed": true
+    },
+    {
+      "name": "risky double-extension flag",
+      "passed": true
+    },
+    {
+      "name": "risky powershell",
+      "passed": true
+    },
+    {
+      "name": "risky macro workbook",
+      "passed": true
+    },
+    {
+      "name": "duplicate reviewed",
+      "passed": true
+    },
+    {
+      "name": "project script code",
+      "passed": true
+    },
+    {
+      "name": "project settings work",
+      "passed": true
+    },
+    {
+      "name": "project readme work",
+      "passed": true
+    },
+    {
+      "name": "project skips generated Library",
+      "passed": true
+    },
+    {
+      "name": "project skips generated Logs",
+      "passed": true
+    },
+    {
+      "name": "image scale screenshots",
+      "passed": true
+    },
+    {
+      "name": "image scale photos",
+      "passed": true
+    }
+  ]
+}

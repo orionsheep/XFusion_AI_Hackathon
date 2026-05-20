@@ -1,0 +1,27 @@
+{
+  "id": "test-lab-iodelay",
+  "source": "iodelay",
+  "event_type": "io_latency_high",
+  "severity": "Warning",
+  "message": "Random write latency on /mnt/sysmonitor-disk-test is elevated during fio workload",
+  "metrics": [
+    {
+      "name": "io.write.latency_p95",
+      "value": 85.0,
+      "unit": "ms",
+      "labels": {
+        "mount": "/mnt/sysmonitor-disk-test",
+        "workload": "fio randwrite"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_iodelay.sh",
+    "fio randwrite bs=4k iodepth=32 numjobs=2",
+    "target is loopback mount"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain I/O latency under random write pressure and recommend checking queue depth, disk saturation, and workload placement."
+}
+

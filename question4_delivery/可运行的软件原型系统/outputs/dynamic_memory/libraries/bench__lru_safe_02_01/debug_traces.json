@@ -1,0 +1,501 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "answer": [
+        "Maple Room, Maple Desk, camera kit, and apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room, Maple Desk, camera kit, and apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-895",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-895\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-889",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-889\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-877",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-877\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-859",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-859\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-853",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-853\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-835",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-835\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-823",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-823\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-817",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-817\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room\", \"Maple Desk\", \"camera kit\", \"apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-895",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-895\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-889",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-889\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-877",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-877\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-859",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-859\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-853",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-853\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-835",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-835\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-823",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-823\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-817",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-817\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room\", \"Maple Desk\", \"camera kit\", \"apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-895",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-895\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-889",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-889\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-877",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-877\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-859",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-859\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-853",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-853\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-835",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-835\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-823",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-823\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-817",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-817\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room\", \"Maple Desk\", \"camera kit\", \"apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-895",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-895\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-889",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-889\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-877",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-877\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-859",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-859\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-853",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-853\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-835",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-835\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-823",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-823\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-817",
+          "score": 0.1858,
+          "text": "Long-form guide | G103-817\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and apple chips as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

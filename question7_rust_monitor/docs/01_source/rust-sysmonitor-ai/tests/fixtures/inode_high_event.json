@@ -1,0 +1,24 @@
+{
+  "id": "fixture-inode-high",
+  "source": "inode",
+  "event_type": "inode_usage_high",
+  "severity": "Warning",
+  "message": "Inode usage for /var is 92.00%",
+  "metrics": [
+    {
+      "name": "inode.usage",
+      "value": 92.0,
+      "unit": "%",
+      "labels": {
+        "mount": "/var"
+      },
+      "timestamp": 1779000003
+    }
+  ],
+  "evidence": [
+    "statvfs sampled",
+    "mount path: /var",
+    "alarm threshold: 90.00%"
+  ],
+  "timestamp": 1779000003
+}

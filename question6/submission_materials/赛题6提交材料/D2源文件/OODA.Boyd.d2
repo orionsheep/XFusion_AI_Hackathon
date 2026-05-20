@@ -1,0 +1,29 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+    theme-id: 101
+  }
+}
+direction: right
+title: "OODA动态决策循环"
+
+Observe: "观察 Observations"
+Observe.shape: rectangle
+Orientation: "认知处理 Orientation" {
+Genetic: "遗传背景 Genetic heritage"
+Culture: "文化传统 Cultural traditions"
+Experience: "过往经验 Previous experiences"
+Info: "新信息 New information"
+Analysis: "分析与综合 Analysis & synthesis"
+Genetic -> Analysis
+Culture -> Analysis
+Experience -> Analysis
+Info -> Analysis
+}
+Decision: "决策（假设） Decision (hypothesis)"
+Action: "行动（测试） Action (test)"
+Observe -> Orientation: "信息输入"
+Orientation -> Decision: "形成假设"
+Decision -> Action: "执行验证"
+Action -> Observe: "反馈"
+Action -> Orientation: "认知更新"

@@ -1,0 +1,1 @@
+{"status":"running","bind":"0.0.0.0:8080","dashboard_url":"http://127.0.0.1:8080/dashboard","dashboard_enabled":true,"dry_run_only":true,"permission_mode":"safe","ssh_executor_enabled":false,"agent_executor_enabled":true}

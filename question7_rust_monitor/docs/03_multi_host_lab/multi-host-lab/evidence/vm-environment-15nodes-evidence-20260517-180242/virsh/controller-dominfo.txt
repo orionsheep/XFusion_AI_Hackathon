@@ -1,0 +1,16 @@
+Id:             2
+Name:           controller
+UUID:           2595f3e4-a0da-405f-b8d4-37acc1777054
+OS Type:        hvm
+State:          running
+CPU(s):         4
+CPU time:       42.7s
+Max memory:     10485760 KiB
+Used memory:    10485760 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-2595f3e4-a0da-405f-b8d4-37acc1777054 (enforcing)
+

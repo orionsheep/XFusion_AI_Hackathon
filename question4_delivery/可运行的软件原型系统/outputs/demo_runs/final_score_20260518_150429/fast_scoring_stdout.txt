@@ -1,0 +1,82 @@
+[judge] enabled=true estimated_calls_per_submission=0 concurrency=12 cache_dir=/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/demo_runs/final_score_20260518_150429/judge_cache_fast
+[start] submission 1/3: run_01
+Running: /opt/homebrew/opt/python@3.14/bin/python3.14 -m scorer.cli --answers ../dataset/reference --submission ../dataset/submission/run_01/submission.json --output-dir ../dataset/scoring_results --scorer-config configs/scorer.example.yaml --pretty --enable-judge --judge-config /Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/demo_runs/final_score_20260518_150429/judge_config.fast.yaml
+[start] submission 2/3: run_02
+Running: /opt/homebrew/opt/python@3.14/bin/python3.14 -m scorer.cli --answers ../dataset/reference --submission ../dataset/submission/run_02/submission.json --output-dir ../dataset/scoring_results --scorer-config configs/scorer.example.yaml --pretty --enable-judge --judge-config /Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/demo_runs/final_score_20260518_150429/judge_config.fast.yaml
+[progress] submission 2/3: run_02 elapsed=0s
+[start] submission 3/3: run_03
+Running: /opt/homebrew/opt/python@3.14/bin/python3.14 -m scorer.cli --answers ../dataset/reference --submission ../dataset/submission/run_03/submission.json --output-dir ../dataset/scoring_results --scorer-config configs/scorer.example.yaml --pretty --enable-judge --judge-config /Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/demo_runs/final_score_20260518_150429/judge_config.fast.yaml
+[progress] submission 1/3: run_01 elapsed=0s
+[progress] submission 3/3: run_03 elapsed=0s
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/cli.py", line 127, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/cli.py", line 127, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/cli.py", line 91, in main
+    report = score_submission(
+        ground_truth_path=ground_truth_path,
+    ...<5 lines>...
+        scorer_config_path=Path(args.scorer_config) if args.scorer_config else None,
+    )
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/engine.py", line 557, in score_submission
+    ground_truth = load_ground_truth(ground_truth_path)
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/cli.py", line 91, in main
+    report = score_submission(
+        ground_truth_path=ground_truth_path,
+    ...<5 lines>...
+        scorer_config_path=Path(args.scorer_config) if args.scorer_config else None,
+    )
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/io/loader.py", line 19, in load_ground_truth
+    return _load_json(file_path)
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/engine.py", line 557, in score_submission
+    ground_truth = load_ground_truth(ground_truth_path)
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/io/loader.py", line 11, in _load_json
+    with file_path.open("r", encoding="utf-8") as file:
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/io/loader.py", line 19, in load_ground_truth
+    return _load_json(file_path)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/io/loader.py", line 11, in _load_json
+    with file_path.open("r", encoding="utf-8") as file:
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../dataset/reference'
+FileNotFoundError: [Errno 2] No such file or directory: '../dataset/reference'
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/cli.py", line 127, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/cli.py", line 91, in main
+    report = score_submission(
+        ground_truth_path=ground_truth_path,
+    ...<5 lines>...
+        scorer_config_path=Path(args.scorer_config) if args.scorer_config else None,
+    )
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/engine.py", line 557, in score_submission
+    ground_truth = load_ground_truth(ground_truth_path)
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/io/loader.py", line 19, in load_ground_truth
+    return _load_json(file_path)
+  File "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/benchmark/scorer/io/loader.py", line 11, in _load_json
+    with file_path.open("r", encoding="utf-8") as file:
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../dataset/reference'
+[failed:1] submission 1/3: run_01 elapsed=2s
+[failed:1] submission 2/3: run_02 elapsed=2s
+[failed:1] submission 3/3: run_03 elapsed=2s

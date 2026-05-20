@@ -1,0 +1,1231 @@
+{
+  "task_type": "Test_Time_Learning",
+  "contexts": [
+    {
+      "context_index": 0,
+      "context_file": "contexts/000.txt"
+    },
+    {
+      "context_index": 1,
+      "context_file": "contexts/001.txt"
+    },
+    {
+      "context_index": 2,
+      "context_file": "contexts/002.txt"
+    },
+    {
+      "context_index": 3,
+      "context_file": "contexts/003.txt"
+    },
+    {
+      "context_index": 4,
+      "context_file": "contexts/004.txt"
+    },
+    {
+      "context_index": 5,
+      "context_file": "contexts/005.txt"
+    }
+  ],
+  "qa_pairs": [
+    {
+      "qa_pair_id": "ttl_safe_00_01",
+      "context_index": 0,
+      "query_index": 0,
+      "question": "New request: Ava Bennett wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "context_index": 0,
+      "query_index": 1,
+      "question": "New request: Ruby Evans asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of apple chips is secondary. Which label fits best?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_03",
+      "context_index": 0,
+      "query_index": 2,
+      "question": "For a new request from Aiden Cooper, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while seed bars is only a side note. Which label is the best fit?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "context_index": 0,
+      "query_index": 3,
+      "question": "New request: Adrian Grant wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_05",
+      "context_index": 0,
+      "query_index": 4,
+      "question": "New request: Ivy Perry asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of apple chips is secondary. Which label fits best?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_06",
+      "context_index": 0,
+      "query_index": 5,
+      "question": "For a new request from Henry Sullivan, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while seed bars is only a side note. Which label is the best fit?",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_07",
+      "context_index": 0,
+      "query_index": 6,
+      "question": "New request: Caleb Murray wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_08",
+      "context_index": 0,
+      "query_index": 7,
+      "question": "New request: Ava Morgan asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of apple chips is secondary. Which label fits best?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_09",
+      "context_index": 0,
+      "query_index": 8,
+      "question": "For a new request from Ethan Foster, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while seed bars is only a side note. Which label is the best fit?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_10",
+      "context_index": 0,
+      "query_index": 9,
+      "question": "New request: Aiden Moore wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_11",
+      "context_index": 0,
+      "query_index": 10,
+      "question": "New request: Violet Hayes asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of apple chips is secondary. Which label fits best?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_12",
+      "context_index": 0,
+      "query_index": 11,
+      "question": "For a new request from Liam Carter, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while seed bars is only a side note. Which label is the best fit?",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_13",
+      "context_index": 0,
+      "query_index": 12,
+      "question": "New request: Henry Hughes wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_14",
+      "context_index": 0,
+      "query_index": 13,
+      "question": "New request: Hannah Reed asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of apple chips is secondary. Which label fits best?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_15",
+      "context_index": 0,
+      "query_index": 14,
+      "question": "For a new request from Ava Powell, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while seed bars is only a side note. Which label is the best fit?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_16",
+      "context_index": 0,
+      "query_index": 15,
+      "question": "New request: Ethan Bell wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_17",
+      "context_index": 0,
+      "query_index": 16,
+      "question": "New request: Chloe Turner asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of apple chips is secondary. Which label fits best?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_01",
+      "context_index": 1,
+      "query_index": 17,
+      "question": "如果 任承远 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_02",
+      "context_index": 1,
+      "query_index": 18,
+      "question": "新来件：季闻川 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_03",
+      "context_index": 1,
+      "query_index": 19,
+      "question": "新请求中，乔若宁 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_04",
+      "context_index": 1,
+      "query_index": 20,
+      "question": "如果 宋静姝 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_05",
+      "context_index": 1,
+      "query_index": 21,
+      "question": "新来件：余泽言 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_06",
+      "context_index": 1,
+      "query_index": 22,
+      "question": "新请求中，周之恒 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_07",
+      "context_index": 1,
+      "query_index": 23,
+      "question": "如果 罗景初 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_08",
+      "context_index": 1,
+      "query_index": 24,
+      "question": "新来件：裴书宁 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_09",
+      "context_index": 1,
+      "query_index": 25,
+      "question": "新请求中，顾嘉木 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_10",
+      "context_index": 1,
+      "query_index": 26,
+      "question": "如果 沈清朗 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_11",
+      "context_index": 1,
+      "query_index": 27,
+      "question": "新来件：许雨桐 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_12",
+      "context_index": 1,
+      "query_index": 28,
+      "question": "新请求中，董星然 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_13",
+      "context_index": 1,
+      "query_index": 29,
+      "question": "如果 江意宁 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_14",
+      "context_index": 1,
+      "query_index": 30,
+      "question": "新来件：谢清越 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_15",
+      "context_index": 1,
+      "query_index": 31,
+      "question": "新请求中，姜叙安 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_16",
+      "context_index": 1,
+      "query_index": 32,
+      "question": "如果 韩知夏 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_17",
+      "context_index": 1,
+      "query_index": 33,
+      "question": "新来件：何闻笙 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "context_index": 2,
+      "query_index": 34,
+      "question": "New request: Ethan Powell asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "context_index": 2,
+      "query_index": 35,
+      "question": "For a new request from Chloe Bell, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while apple chips is only a side note. Which label is the best fit?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_03",
+      "context_index": 2,
+      "query_index": 36,
+      "question": "New request: Isaac Turner wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about seed bars is secondary. Which label fits best?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_04",
+      "context_index": 2,
+      "query_index": 37,
+      "question": "New request: Liam Bailey asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_05",
+      "context_index": 2,
+      "query_index": 38,
+      "question": "For a new request from Sofia Scott, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while apple chips is only a side note. Which label is the best fit?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_06",
+      "context_index": 2,
+      "query_index": 39,
+      "question": "New request: Miles Collins wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about seed bars is secondary. Which label fits best?",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_07",
+      "context_index": 2,
+      "query_index": 40,
+      "question": "New request: Leo Rivera asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_08",
+      "context_index": 2,
+      "query_index": 41,
+      "question": "For a new request from Grace Price, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while apple chips is only a side note. Which label is the best fit?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_09",
+      "context_index": 2,
+      "query_index": 42,
+      "question": "New request: Chloe Watson wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about seed bars is secondary. Which label fits best?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_10",
+      "context_index": 2,
+      "query_index": 43,
+      "question": "New request: Isaac Ross asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_11",
+      "context_index": 2,
+      "query_index": 44,
+      "question": "For a new request from Ella Parker, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while apple chips is only a side note. Which label is the best fit?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_12",
+      "context_index": 2,
+      "query_index": 45,
+      "question": "New request: Sofia Ellis wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about seed bars is secondary. Which label fits best?",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_13",
+      "context_index": 2,
+      "query_index": 46,
+      "question": "New request: Miles Adams asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_14",
+      "context_index": 2,
+      "query_index": 47,
+      "question": "For a new request from Nina Brooks, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while apple chips is only a side note. Which label is the best fit?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_15",
+      "context_index": 2,
+      "query_index": 48,
+      "question": "New request: Grace Sanders wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about seed bars is secondary. Which label fits best?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_16",
+      "context_index": 2,
+      "query_index": 49,
+      "question": "New request: Nathan Ward asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of corn puffs is secondary. Which label fits best?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_17",
+      "context_index": 2,
+      "query_index": 50,
+      "question": "For a new request from Mia Bennett, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while apple chips is only a side note. Which label is the best fit?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_01",
+      "context_index": 3,
+      "query_index": 51,
+      "question": "新来件：沈景初 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_02",
+      "context_index": 3,
+      "query_index": 52,
+      "question": "新请求中，许书宁 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_03",
+      "context_index": 3,
+      "query_index": 53,
+      "question": "如果 董嘉木 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_04",
+      "context_index": 3,
+      "query_index": 54,
+      "question": "新来件：江清朗 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_05",
+      "context_index": 3,
+      "query_index": 55,
+      "question": "新请求中，谢雨桐 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_06",
+      "context_index": 3,
+      "query_index": 56,
+      "question": "如果 姜星然 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_07",
+      "context_index": 3,
+      "query_index": 57,
+      "question": "新来件：唐意宁 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_08",
+      "context_index": 3,
+      "query_index": 58,
+      "question": "新请求中，何清越 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_09",
+      "context_index": 3,
+      "query_index": 59,
+      "question": "如果 任叙安 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_10",
+      "context_index": 3,
+      "query_index": 60,
+      "question": "新来件：岳知夏 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_11",
+      "context_index": 3,
+      "query_index": 61,
+      "question": "新请求中，乔闻笙 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_12",
+      "context_index": 3,
+      "query_index": 62,
+      "question": "如果 宋言舟 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_13",
+      "context_index": 3,
+      "query_index": 63,
+      "question": "新来件：白安禾 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_14",
+      "context_index": 3,
+      "query_index": 64,
+      "question": "新请求中，周以宁 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_15",
+      "context_index": 3,
+      "query_index": 65,
+      "question": "如果 罗予安 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_16",
+      "context_index": 3,
+      "query_index": 66,
+      "question": "新来件：裴知衡 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_17",
+      "context_index": 3,
+      "query_index": 67,
+      "question": "新请求中，顾知行 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_01",
+      "context_index": 4,
+      "query_index": 68,
+      "question": "For a new request from Nathan Sanders, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while corn puffs is only a side note. Which label is the best fit?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_02",
+      "context_index": 4,
+      "query_index": 69,
+      "question": "New request: Mia Ward wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about apple chips is secondary. Which label fits best?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_03",
+      "context_index": 4,
+      "query_index": 70,
+      "question": "New request: Mason Bennett asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of seed bars is secondary. Which label fits best?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_04",
+      "context_index": 4,
+      "query_index": 71,
+      "question": "For a new request from Lucas Evans, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while corn puffs is only a side note. Which label is the best fit?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_05",
+      "context_index": 4,
+      "query_index": 72,
+      "question": "New request: Lucy Cooper wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about apple chips is secondary. Which label fits best?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_06",
+      "context_index": 4,
+      "query_index": 73,
+      "question": "New request: Nina Grant asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of seed bars is secondary. Which label fits best?",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_07",
+      "context_index": 4,
+      "query_index": 74,
+      "question": "For a new request from Julian Perry, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while corn puffs is only a side note. Which label is the best fit?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_08",
+      "context_index": 4,
+      "query_index": 75,
+      "question": "New request: Emily Sullivan wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about apple chips is secondary. Which label fits best?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_09",
+      "context_index": 4,
+      "query_index": 76,
+      "question": "New request: Mia Murray asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of seed bars is secondary. Which label fits best?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_10",
+      "context_index": 4,
+      "query_index": 77,
+      "question": "For a new request from Mason Morgan, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while corn puffs is only a side note. Which label is the best fit?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_11",
+      "context_index": 4,
+      "query_index": 78,
+      "question": "New request: Hazel Foster wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about apple chips is secondary. Which label fits best?",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_12",
+      "context_index": 4,
+      "query_index": 79,
+      "question": "New request: Lucy Moore asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of seed bars is secondary. Which label fits best?",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_13",
+      "context_index": 4,
+      "query_index": 80,
+      "question": "For a new request from Owen Hayes, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while corn puffs is only a side note. Which label is the best fit?",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_14",
+      "context_index": 4,
+      "query_index": 81,
+      "question": "New request: Clara Carter wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about apple chips is secondary. Which label fits best?",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_15",
+      "context_index": 4,
+      "query_index": 82,
+      "question": "New request: Emily Hughes asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of seed bars is secondary. Which label fits best?",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_16",
+      "context_index": 4,
+      "query_index": 83,
+      "question": "For a new request from Noah Reed, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while corn puffs is only a side note. Which label is the best fit?",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_01",
+      "context_index": 5,
+      "query_index": 84,
+      "question": "新来件：季意宁 提到 入场说明会，主要想确认 晨光室 的安排和 枫林台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_02",
+      "context_index": 5,
+      "query_index": 85,
+      "question": "新请求中，乔清越 围绕 编目工坊 询问，重点落在 清风厅 与 北门台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_03",
+      "context_index": 5,
+      "query_index": 86,
+      "question": "如果 宋叙安 的来件主线是 创作彩排，核心关注 星河坊 和 河湾台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_04",
+      "context_index": 5,
+      "query_index": 87,
+      "question": "新来件：白知夏 提到 社区阅读课，主要想确认 远山室 的安排和 花园台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_05",
+      "context_index": 5,
+      "query_index": 88,
+      "question": "新请求中，周闻笙 围绕 导览台演练 询问，重点落在 书湾厅 与 工坊台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_06",
+      "context_index": 5,
+      "query_index": 89,
+      "question": "如果 罗言舟 的来件主线是 展陈复核会，核心关注 竹影坊 和 书香台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_07",
+      "context_index": 5,
+      "query_index": 90,
+      "question": "新来件：裴安禾 提到 入场说明会，主要想确认 晨光室 的安排和 枫林台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_08",
+      "context_index": 5,
+      "query_index": 91,
+      "question": "新请求中，顾以宁 围绕 编目工坊 询问，重点落在 清风厅 与 北门台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_09",
+      "context_index": 5,
+      "query_index": 92,
+      "question": "如果 沈予安 的来件主线是 创作彩排，核心关注 星河坊 和 河湾台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_10",
+      "context_index": 5,
+      "query_index": 93,
+      "question": "新来件：许知衡 提到 社区阅读课，主要想确认 远山室 的安排和 花园台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_11",
+      "context_index": 5,
+      "query_index": 94,
+      "question": "新请求中，董知行 围绕 导览台演练 询问，重点落在 书湾厅 与 工坊台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "room-booking"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_12",
+      "context_index": 5,
+      "query_index": 95,
+      "question": "如果 江星阑 的来件主线是 展陈复核会，核心关注 竹影坊 和 书香台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "equipment-loan"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_13",
+      "context_index": 5,
+      "query_index": 96,
+      "question": "新来件：谢叙言 提到 入场说明会，主要想确认 晨光室 的安排和 枫林台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "schedule-change"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_14",
+      "context_index": 5,
+      "query_index": 97,
+      "question": "新请求中，姜明岚 围绕 编目工坊 询问，重点落在 清风厅 与 北门台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+      "answer": [
+        "front-desk-support"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_15",
+      "context_index": 5,
+      "query_index": 98,
+      "question": "如果 韩明远 的来件主线是 创作彩排，核心关注 星河坊 和 河湾台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+      "answer": [
+        "catering-request"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_16",
+      "context_index": 5,
+      "query_index": 99,
+      "question": "新来件：何清和 提到 社区阅读课，主要想确认 远山室 的安排和 花园台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "question_type": "icl-routing",
+      "metric_group": "ttl_icl_classification",
+      "sub_dataset": "safe_green_ttl"
+    }
+  ]
+}

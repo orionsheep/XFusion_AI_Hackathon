@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_02_13",
+      "answer": [
+        "portable speaker"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"portable speaker\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-309",
+          "score": 0.252,
+          "text": "Desk ledger | G03-309\nProgram: navigation desk drill. Lead: Adrian Hughes. Support: Grace Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:16; start 12:56. Asset line: active portable speaker; reserve label printer; refreshment apple chips.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G03-309 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-771",
+          "score": 0.2457,
+          "text": "Desk ledger | G03-771\nProgram: navigation desk drill. Lead: Adrian Scott. Support: Grace Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:10; start 10:50. Asset line: active portable speaker; reserve label printer; refreshment apple chips.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G03-771 keeps returning to the relationship between Sun Court, Studio Desk,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-337",
+          "score": 0.2445,
+          "text": "Operations brief | G03-337\nThe maker rehearsal brief records Ava Turner as lead and Sofia Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:32 and opening remarks at 08:12. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-547",
+          "score": 0.2444,
+          "text": "Operations brief | G03-547\nThe maker rehearsal brief records Nathan Turner as lead and Owen Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:02 and opening remarks at 10:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record su",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-253",
+          "score": 0.2444,
+          "text": "Operations brief | G03-253\nThe maker rehearsal brief records Hazel Perry as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:44 and opening remarks at 12:24. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-883",
+          "score": 0.2444,
+          "text": "Operations brief | G03-883\nThe maker rehearsal brief records Henry Perry as lead and Mia Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-043",
+          "score": 0.2444,
+          "text": "Operations brief | G03-043\nThe maker rehearsal brief records Isaac Perry as lead and Clara Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-421",
+          "score": 0.2444,
+          "text": "Operations brief | G03-421\nThe maker rehearsal brief records Henry Sanders as lead and Mia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:20 and opening remarks at 12:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_13",
+      "answer": [
+        "portable speaker"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"portable speaker\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-309",
+          "score": 0.252,
+          "text": "Desk ledger | G03-309\nProgram: navigation desk drill. Lead: Adrian Hughes. Support: Grace Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:16; start 12:56. Asset line: active portable speaker; reserve label printer; refreshment apple chips.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G03-309 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-771",
+          "score": 0.2457,
+          "text": "Desk ledger | G03-771\nProgram: navigation desk drill. Lead: Adrian Scott. Support: Grace Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:10; start 10:50. Asset line: active portable speaker; reserve label printer; refreshment apple chips.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G03-771 keeps returning to the relationship between Sun Court, Studio Desk,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-337",
+          "score": 0.2445,
+          "text": "Operations brief | G03-337\nThe maker rehearsal brief records Ava Turner as lead and Sofia Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:32 and opening remarks at 08:12. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-547",
+          "score": 0.2444,
+          "text": "Operations brief | G03-547\nThe maker rehearsal brief records Nathan Turner as lead and Owen Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:02 and opening remarks at 10:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record su",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-253",
+          "score": 0.2444,
+          "text": "Operations brief | G03-253\nThe maker rehearsal brief records Hazel Perry as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:44 and opening remarks at 12:24. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-883",
+          "score": 0.2444,
+          "text": "Operations brief | G03-883\nThe maker rehearsal brief records Henry Perry as lead and Mia Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-043",
+          "score": 0.2444,
+          "text": "Operations brief | G03-043\nThe maker rehearsal brief records Isaac Perry as lead and Clara Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-421",
+          "score": 0.2444,
+          "text": "Operations brief | G03-421\nThe maker rehearsal brief records Henry Sanders as lead and Mia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:20 and opening remarks at 12:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_13",
+      "answer": [
+        "portable speaker"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"portable speaker\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-309",
+          "score": 0.252,
+          "text": "Desk ledger | G03-309\nProgram: navigation desk drill. Lead: Adrian Hughes. Support: Grace Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:16; start 12:56. Asset line: active portable speaker; reserve label printer; refreshment apple chips.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G03-309 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-771",
+          "score": 0.2457,
+          "text": "Desk ledger | G03-771\nProgram: navigation desk drill. Lead: Adrian Scott. Support: Grace Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:10; start 10:50. Asset line: active portable speaker; reserve label printer; refreshment apple chips.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G03-771 keeps returning to the relationship between Sun Court, Studio Desk,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-337",
+          "score": 0.2445,
+          "text": "Operations brief | G03-337\nThe maker rehearsal brief records Ava Turner as lead and Sofia Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:32 and opening remarks at 08:12. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-547",
+          "score": 0.2444,
+          "text": "Operations brief | G03-547\nThe maker rehearsal brief records Nathan Turner as lead and Owen Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:02 and opening remarks at 10:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record su",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-253",
+          "score": 0.2444,
+          "text": "Operations brief | G03-253\nThe maker rehearsal brief records Hazel Perry as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:44 and opening remarks at 12:24. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-883",
+          "score": 0.2444,
+          "text": "Operations brief | G03-883\nThe maker rehearsal brief records Henry Perry as lead and Mia Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-043",
+          "score": 0.2444,
+          "text": "Operations brief | G03-043\nThe maker rehearsal brief records Isaac Perry as lead and Clara Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-421",
+          "score": 0.2444,
+          "text": "Operations brief | G03-421\nThe maker rehearsal brief records Henry Sanders as lead and Mia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:20 and opening remarks at 12:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:124:    (void)sys_resources_monitor_parse("CPU_MONITOR", "OFF", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:175:    (void)sys_resources_monitor_parse("CPU_MONITOR", "OFF", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:189:    (void)sys_resources_monitor_parse("CPU_MONITOR", "ON", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:251:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:262:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU usage resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:285:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU ID: 513'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:329:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU range: 2-1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:338:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU ID: 513'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:355:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU alarm/resume value:  1.0%, 2.0%'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:364:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU alarm value: abc'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:373:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU resume value: abc'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:399:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'repeated CPU ID 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:409:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'repeated CPU ID 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:552:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU resume value'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:559:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU alarm/resume value'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:579:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU 0 usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:589:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU 0 usage resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:610:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:630:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'failed to read CPU 2 stats, check cpu state'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:632:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'skip monitor on CPU 2'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:644:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU 1 usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:774:    (void)sys_resources_monitor_parse("CPU_MONITOR", "OFF", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:857:    (void)sys_resources_monitor_parse("CPU_MONITOR", "OFF", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:957:    (void)sys_resources_monitor_parse("CPU_MONITOR", "OFF", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1070:    (void)sys_resources_monitor_parse("CPU_MONITOR", "ON", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1115:    (void)sys_resources_monitor_parse("CPU_MONITOR", "ON", CPU, true);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1132:    (void)sys_resources_monitor_parse("CPU_MONITOR", "OFF", CPU, true);
+./sysmonitor-1.3.2/src/sys_resources.h:21:    CPU,
+./sysmonitor-1.3.2/src/sys_resources.c:40:#define CPU_STAT_PERIOD 300
+./sysmonitor-1.3.2/src/sys_resources.c:64:#define MAX_DOMAIN_CPU_COUNT 256
+./sysmonitor-1.3.2/src/sys_resources.c:66:#define DOMAIN_CPU_LEN 1024  /* x86 supports max 8192 CPUs */
+./sysmonitor-1.3.2/src/sys_resources.c:68:#define DOMAIN_CPU_LEN 64    /* riscv supports max 512 CPUs */
+./sysmonitor-1.3.2/src/sys_resources.c:70:#define DOMAIN_CPU_LEN 128   /* arm64 supports max 1024 CPUs */
+./sysmonitor-1.3.2/src/sys_resources.c:117:    unsigned char cpus[DOMAIN_CPU_LEN];     /* store domain cpu id by bit */
+./sysmonitor-1.3.2/src/sys_resources.c:235:    if (type != CPU) {
+./sysmonitor-1.3.2/src/sys_resources.c:315:    if (g_system_monitor_info[CPU].monitor && g_system_monitor_info[CPU].config_ok) {
+./sysmonitor-1.3.2/src/sys_resources.c:339:    if (cpu >= (unsigned int)nprocs || index >= DOMAIN_CPU_LEN) {
+./sysmonitor-1.3.2/src/sys_resources.c:340:        log_printf(LOG_ERR, "invalid CPU ID: %u", cpu);
+./sysmonitor-1.3.2/src/sys_resources.c:347:        log_printf(LOG_ERR, "repeated CPU ID %u in DOMAIN %s", cpu, domain->desc);
+./sysmonitor-1.3.2/src/sys_resources.c:354:            log_printf(LOG_ERR, "repeated CPU ID %u in DOMAIN %s", cpu, domain->desc);
+./sysmonitor-1.3.2/src/sys_resources.c:362:    if (domain->cpu_num > MAX_DOMAIN_CPU_COUNT) {
+./sysmonitor-1.3.2/src/sys_resources.c:363:        log_printf(LOG_ERR, "cpu num exceeds %d in one domain", MAX_DOMAIN_CPU_COUNT);
+./sysmonitor-1.3.2/src/sys_resources.c:387:            log_printf(LOG_ERR, "invalid CPU range: %u-%u", cpu_start, cpu_end);
+./sysmonitor-1.3.2/src/sys_resources.c:495:        log_printf(LOG_ERR, "invalid CPU alarm value: %s", key);
+./sysmonitor-1.3.2/src/sys_resources.c:516:        log_printf(LOG_ERR, "invalid CPU resume value: %s", key);
+./sysmonitor-1.3.2/src/sys_resources.c:538:        log_printf(LOG_ERR, "invalid CPU alarm/resume value: %4.1f%%,%4.1f%%", domain->alarm_value,
+./sysmonitor-1.3.2/src/sys_resources.c:546:        if (memcmp(domain->cpus, t->cpus, DOMAIN_CPU_LEN) == 0) {
+./sysmonitor-1.3.2/src/sys_resources.c:564:    if (type != CPU) {
+./sysmonitor-1.3.2/src/sys_resources.c:643:    return parse_line(config, CPU);
+./sysmonitor-1.3.2/src/sys_resources.c:685:    bool ret = parse_ok && check_config_common(CPU) && (g_system_monitor_info[CPU].stat_period != 0);
+./sysmonitor-1.3.2/src/sys_resources.c:780:        log_printf(LOG_WARNING, "failed to read CPU %d stats, check cpu state", cpu);
+./sysmonitor-1.3.2/src/sys_resources.c:786:        log_printf(LOG_WARNING, "failed to read CPU %d stats, check cpu state", cpu);
+./sysmonitor-1.3.2/src/sys_resources.c:821:        if (index >= DOMAIN_CPU_LEN) {
+./sysmonitor-1.3.2/src/sys_resources.c:907:            "CPU usage");
+./sysmonitor-1.3.2/src/sys_resources.c:910:            "CPU %s usage", domain->desc);
+./sysmonitor-1.3.2/src/sys_resources.c:928:        alarm = g_system_monitor_info[CPU].alarm_value;
+./sysmonitor-1.3.2/src/sys_resources.c:929:        resume = g_system_monitor_info[CPU].resume_value;
+./sysmonitor-1.3.2/src/sys_resources.c:930:        status = &g_system_monitor_info[CPU].status;
+./sysmonitor-1.3.2/src/sys_resources.c:977:            log_printf(LOG_WARNING, "skip monitor on CPU %s", t->desc);
+./sysmonitor-1.3.2/src/sys_resources.c:1043:    if ((stat_count++) * g_sys_res_period < g_system_monitor_info[CPU].stat_period) {
+./sysmonitor-1.3.2/src/sys_resources.c:1996:            if (i == CPU &&
+./sysmonitor-1.3.2/src/sys_resources.c:2045:    if (g_system_monitor_info[CPU].monitor && g_system_monitor_info[CPU].config_ok) {
+./sysmonitor-1.3.2/src/sys_resources.c:2046:        array_period[j++] = g_system_monitor_info[CPU].stat_period;
+./sysmonitor-1.3.2/src/sys_resources.c:2156:    if (g_system_monitor_info[CPU].monitor) {
+./sysmonitor-1.3.2/src/sys_resources.c:2157:        g_system_monitor_info[CPU].alarm_value = ALARM_RATIO_DEFAULT;
+./sysmonitor-1.3.2/src/sys_resources.c:2158:        g_system_monitor_info[CPU].resume_value = RESUME_RATIO_DEFAULT;
+./sysmonitor-1.3.2/src/sys_resources.c:2159:        g_system_monitor_info[CPU].monitor_period = MONITOR_PERIOD_DEFAULT;
+./sysmonitor-1.3.2/src/sys_resources.c:2160:        g_system_monitor_info[CPU].stat_period = CPU_STAT_PERIOD;
+./sysmonitor-1.3.2/src/sys_resources.c:2161:        g_system_monitor_info[CPU].monitor_count = MONITOR_COUNT_INIT;
+./sysmonitor-1.3.2/src/sys_resources.c:2162:        g_system_monitor_info[CPU].monitor_func = monitor_cpu;
+./sysmonitor-1.3.2/src/common.h:70:#define CPU_ABNORMAL 1001
+./sysmonitor-1.3.2/src/sysmonitor.c:596:    return sys_resources_monitor_parse(item, value, CPU, true);
+./sysmonitor-1.3.2/src/sysmonitor.c:675:    { "CPU_MONITOR", _parse__cpu_monitor },
+./sysmonitor-1.3.2/src/sys_event.c:70:    "SIGCHLD", "SIGCONT",   "SIGSTOP", "SIGTSTP",  "SIGTTIN", "SIGTTOU", "SIGURG",  "SIGXCPU",
+./sysmonitor-1.3.2/conf/sysmonitor:41:CPU_MONITOR="on"
+./docs/en/sysmonitor_user_guide.md:35:| CPU_MONITOR               | Whether to enable CPU monitoring. The value can be **on** or **off**.                   | No      | on                                   |
+./docs/en/sysmonitor_user_guide.md:311:- When the CPU usage and I/O usage are high, the `df` command execution may time out. As a result, the drive usage cannot be obtained.
+./docs/en/sysmonitor_user_guide.md:370:## CPU Monitoring
+./docs/en/sysmonitor_user_guide.md:374:The system monitors the global CPU usage or the CPU usage in a specified domain. When the CPU usage exceeds the configured alarm threshold, the system runs the configured log collection command.
+./docs/en/sysmonitor_user_guide.md:380:When the global CPU usage of the system is monitored, an example of the configuration file is as follows:
+./docs/en/sysmonitor_user_guide.md:399:When the CPU usage of a specific domain is monitored, an example of the configuration file is as follows:
+./docs/en/sysmonitor_user_guide.md:417:| ALARM          | Number greater than 0, indicating the CPU usage alarm threshold                                   | No      | 90     |
+./docs/en/sysmonitor_user_guide.md:418:| RESUME         | Number greater than or equal to 0, indicating the CPU usage alarm recovery threshold                               | No      | 80     |
+./docs/en/sysmonitor_user_guide.md:421:| DOMAIN         | CPU IDs in the domain, represented by decimal numbers<br>- CPU IDs can be enumerated and separated by commas, for example, **1,2,3**. CPU IDs can be specified as a range in the format of _X_-_Y_, for example, **0-2**. The two representations can be used together, for example, **0, 1, 2-3** or **0-1, 2-3**. Spaces or other characters are not allowed.<br>- Each monitoring domain has an independent configuration item. Each configuration item supports a maximum of 256 CPUs. A CPU ID must be unique in a domain and across domains.| No      | None    |
+./docs/en/sysmonitor_user_guide.md:422:| REPORT_COMMAND | Command for collecting logs after the CPU usage exceeds the alarm threshold                      | No      | None    |
+./docs/en/sysmonitor_user_guide.md:424:- After modifying the configuration file for CPU monitoring, run `systemctl reload sysmonitor`. The new configuration takes effect after a monitoring period.
+./docs/en/sysmonitor_user_guide.md:426:- After the CPU domain monitoring is configured, the global average CPU usage of the system is not monitored, and the separately configured **ALARM** and **RESUME** values do not take effect.
+./docs/en/sysmonitor_user_guide.md:427:- If the configuration of a monitoring domain is invalid, CPU monitoring is not performed at all.
+./docs/en/sysmonitor_user_guide.md:428:- All CPUs configured in **DOMAIN** must be online. Otherwise, the domain cannot be monitored.
+./docs/en/sysmonitor_user_guide.md:432:- Even if the CPU usage of multiple domains exceeds the threshold in a monitoring period, **REPORT_COMMAND** is executed only once.
+./docs/en/sysmonitor_user_guide.md:436:If a global CPU usage alarm is detected or cleared and the log collection command is configured, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:439:info|sysmonitor[127]: CPU usage alarm: 91.3%
+./docs/en/sysmonitor_user_guide.md:441:info|sysmonitor[127]: CPU usage resume 70.1%
+./docs/en/sysmonitor_user_guide.md:444:If a domain average CPU usage alarm is detected or cleared and the log collection command is configured, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:447:info|sysmonitor[127]: CPU 1,2,3 usage alarm: 91.3%
+./docs/en/sysmonitor_user_guide.md:449:info|sysmonitor[127]: CPU 1,2,3 usage resume 70.1%
+./docs/en/sysmonitor_user_guide.md:676:- When the CPU usage and I/O usage are high, the `df` command execution may time out. As a result, the drive inode usage cannot be obtained.
+./docs/zh/sysmonitor_user_guide.md:37:| CPU_MONITOR               | 设定是否开启 cpu 监控，on 为开启， off 为关闭                    | 否       | on                                   |
+./docs/zh/sysmonitor_user_guide.md:313:- 在 CPU 和 IO 高压场景下，df 命令执行超时，会导致磁盘利用率获取不到。
+./docs/zh/sysmonitor_user_guide.md:441:info|sysmonitor[127]: CPU usage alarm: 91.3%
+./docs/zh/sysmonitor_user_guide.md:443:info|sysmonitor[127]: CPU usage resume 70.1%
+./docs/zh/sysmonitor_user_guide.md:449:info|sysmonitor[127]: CPU 1,2,3 usage alarm: 91.3%
+./docs/zh/sysmonitor_user_guide.md:451:info|sysmonitor[127]: CPU 1,2,3 usage resume 70.1%
+./docs/zh/sysmonitor_user_guide.md:678:- 在 CPU 和 IO 高压场景下，df 执行命令超时，会导致磁盘 inode 利用率获取不到。

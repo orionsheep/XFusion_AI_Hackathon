@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_01_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-671",
+          "score": 0.2989,
+          "text": "已标注样例｜G152-558\n来件摘要：顾嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1544",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1284\n来件摘要：周明远 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1537",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1278\n来件摘要：沈嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1500",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1248\n来件摘要：江嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1486",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1236\n来件摘要：宋若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1450",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1206\n来件摘要：罗若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1443",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1200\n来件摘要：陈叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1407",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1170\n来件摘要：梁叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-671",
+          "score": 0.2989,
+          "text": "已标注样例｜G152-558\n来件摘要：顾嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1544",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1284\n来件摘要：周明远 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1537",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1278\n来件摘要：沈嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1500",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1248\n来件摘要：江嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1486",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1236\n来件摘要：宋若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1450",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1206\n来件摘要：罗若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1443",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1200\n来件摘要：陈叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1407",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1170\n来件摘要：梁叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-671",
+          "score": 0.2989,
+          "text": "已标注样例｜G152-558\n来件摘要：顾嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1544",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1284\n来件摘要：周明远 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1537",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1278\n来件摘要：沈嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1500",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1248\n来件摘要：江嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1486",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1236\n来件摘要：宋若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1450",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1206\n来件摘要：罗若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1443",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1200\n来件摘要：陈叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1407",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1170\n来件摘要：梁叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-671",
+          "score": 0.2989,
+          "text": "已标注样例｜G152-558\n来件摘要：顾嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1544",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1284\n来件摘要：周明远 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1537",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1278\n来件摘要：沈嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1500",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1248\n来件摘要：江嘉木 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1486",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1236\n来件摘要：宋若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1450",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1206\n来件摘要：罗若宁 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1443",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1200\n来件摘要：陈叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1407",
+          "score": 0.1567,
+          "text": "已标注样例｜G152-1170\n来件摘要：梁叙安 提到 入场说明会，主诉落在 晨光室 与 枫林台 的安排上，并附带问到 相机包 是否仍沿用原位置。\n标准标签：catering-request。路由：route-catering。备注：米香块、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

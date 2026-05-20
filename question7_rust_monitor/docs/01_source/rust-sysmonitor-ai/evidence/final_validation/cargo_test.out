@@ -1,0 +1,180 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running unittests src/lib.rs (target/debug/deps/rust_sysmonitor_ai-03555d85315d4b3a)
+
+running 92 tests
+test agent::config::tests::agent_host_id_must_not_be_empty ... ok
+test agent::config::tests::heartbeat_secs_must_be_positive ... ok
+test agent::config::tests::controller_url_must_not_be_empty ... ok
+test agent::config::tests::queue_limit_must_be_positive ... ok
+test agent::tests::heartbeat_serializes ... ok
+test agent::local_queue::tests::local_queue_drops_oldest_when_full ... ok
+test agent::tests::agent_registration_serializes ... ok
+test agent::tests::event_envelope_serializes ... ok
+test ai::anomaly::tests::classifies_required_event_risks ... ok
+test ai::policy::tests::suggestion_rules_are_specific_and_safe ... ok
+test ai::root_cause::tests::root_cause_rules_include_expected_terms ... ok
+test ai::trend::tests::history_detects_rising_falling_and_stable ... ok
+test ai::trend::tests::no_metric_returns_none ... ok
+test ai::trend::tests::single_event_rules_work ... ok
+test collectors::cpu::tests::calculates_cpu_usage ... ok
+test collectors::cpu::tests::zero_total_delta_returns_zero_usage ... ok
+test collectors::cpu::tests::rejects_invalid_cpu_sample ... ok
+test collectors::cpu::tests::parses_cpu_sample ... ok
+test collectors::disk::tests::calculates_disk_usage ... ok
+test collectors::fd::tests::file_nr_with_zero_max_does_not_panic ... ok
+test collectors::custom::tests::truncates_stdout_and_stderr_snippets ... ok
+test collectors::disk::tests::rejects_zero_disk_total ... ok
+test collectors::iodelay::tests::calculates_busy_ops_and_await ... ok
+test collectors::iodelay::tests::parses_diskstats ... ok
+test collectors::memory::tests::parses_meminfo ... ok
+test collectors::fd::tests::rejects_invalid_file_nr ... ok
+test collectors::iodelay::tests::iodelay_alarm_and_recovery_events_use_state_machine ... ok
+test collectors::file_event::tests::missing_watch_path_returns_error_event ... ok
+test collectors::file_event::tests::once_file_event_does_not_block ... ok
+test collectors::memory::tests::zero_swap_total_returns_zero_swap_usage ... ok
+test collectors::memory::tests::rejects_missing_required_meminfo_fields ... ok
+test collectors::network::tests::detects_interface_added_and_removed ... ok
+test collectors::network::tests::parses_proc_net_dev ... ok
+test collectors::network::tests::detects_operstate_change ... ok
+test collectors::network::tests::skips_loopback_by_default ... ok
+test collectors::file_event::tests::maps_file_event_kinds ... ok
+test collectors::inode::tests::zero_total_inode_usage_is_unavailable ... ok
+test collectors::iodelay::tests::filters_loop_ram_and_sr_by_default ... ok
+test collectors::fd::tests::sorts_top_fd_processes ... ok
+test collectors::memory::tests::calculates_memory_and_swap_usage ... ok
+test collectors::process::tests::calculates_process_and_thread_stats ... ok
+test collectors::fd::tests::parses_file_nr ... ok
+test collectors::inode::tests::calculates_inode_usage ... ok
+test collectors::process::tests::detects_numeric_pid_dirs ... ok
+test collectors::process::tests::evaluates_process_watch ... ok
+test collectors::process::tests::converts_cmdline_nul_bytes_to_spaces ... ok
+test collectors::process::tests::parse_proc_status_defaults_missing_threads_and_name ... ok
+test collectors::process::tests::parse_proc_status_rejects_invalid_numeric_fields ... ok
+test collectors::process::tests::parses_proc_status ... ok
+test collectors::zombie::tests::parses_zombie_status ... ok
+test collectors::zombie::tests::converts_empty_zombie_cmdline ... ok
+test collectors::zombie::tests::rejects_invalid_zombie_ppid ... ok
+test collectors::zombie::tests::sleeping_status_is_not_zombie ... ok
+test collectors::zombie::tests::sorts_and_limits_zombies ... ok
+test controller::config::tests::controller_bind_must_not_be_empty ... ok
+test controller::config::tests::danger_mode_requires_confirm_guard ... ok
+test controller::config::tests::controller_retention_limits_must_be_positive ... ok
+test controller::config::tests::default_permission_mode_is_safe ... ok
+test controller::config::tests::deployment_dirs_are_constrained ... ok
+test controller::dashboard::tests::dashboard_contains_required_sections ... ok
+test controller::policy::tests::docker_compose_security_checks_work ... ok
+test controller::policy::tests::danger_mode_requires_confirmation ... ok
+test controller::policy::tests::ops_mode_allows_controlled_write_and_rejects_ssh_path ... ok
+test controller::deployment::tests::fastapi_template_contains_expected_services ... ok
+test controller::policy::tests::rejects_common_danger_patterns ... ok
+test controller::ssh_executor::tests::ssh_command_is_arrayized ... ok
+test controller::dashboard::tests::dashboard_js_uses_fleet_summary_api ... ok
+test controller::policy::tests::safe_mode_rejects_real_execute ... ok
+test controller::ssh_executor::tests::truncates_stdout_and_stderr ... ok
+test remediate::executor::tests::dry_run_never_executes ... ok
+test remediate::executor::tests::suggest_mode_refuses_real_execution ... ok
+test remediate::executor::tests::non_allowlist_is_rejected ... ok
+test controller::ssh_executor::tests::dry_run_does_not_execute ... ok
+test controller::state::tests::register_heartbeat_and_event_update_host ... ok
+test controller::deployment::tests::dry_run_plan_assigns_expected_roles ... ok
+test controller::state::tests::event_retention_limit_is_applied ... ok
+test controller::api::tests::dashboard_route_is_accessible ... ok
+test remediate::executor::tests::truncates_stdout_stderr ... ok
+test remediate::tests::allows_test_disk_cleanup_but_rejects_root_mount ... ok
+test controller::api::tests::invalid_json_returns_structured_error ... ok
+test remediate::tests::plans_allowlisted_demo_worker_restart ... ok
+test remediate::tests::rejects_non_actionable_events ... ok
+test remediate::executor::tests::invalid_command_returns_structured_error ... ok
+test controller::api::tests::health_returns_ok ... ok
+test controller::api::tests::register_heartbeat_and_hosts_work ... ok
+test controller::api::tests::event_ingestion_creates_incident_and_summary ... ok
+test controller::api::tests::remediation_dry_run_api_returns_plan ... ok
+test controller::api::tests::deployment_templates_and_task_apis_work ... ok
+test controller::api::tests::deployment_from_template_dry_run_generates_audit ... ok
+test collectors::custom::tests::false_command_returns_failed ... ok
+test collectors::custom::tests::true_command_returns_ok ... ok
+test agent::uploader::tests::unavailable_controller_returns_error ... ok
+
+test result: ok. 92 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/main.rs (target/debug/deps/rust_sysmonitor-928b977273a98bf6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/unit_ai_remediation.rs (target/debug/deps/unit_ai_remediation-6469a800d5fa0a45)
+
+running 10 tests
+test allowlist_exact_match_required ... ok
+test invalid_event_json_returns_error ... ok
+test executor_rejects_non_allowlist_real_execution ... ok
+test analyze_trend_for_high_event_is_rising ... ok
+test explain_fixture_outputs_ai_report_fields ... ok
+test shell_injection_patterns_are_unsafe ... ok
+test remediation_policy_allows_only_specific_allowlist_actions ... ok
+test root_cause_and_suggestions_are_safe ... ok
+test analyze_reports_expected_risk_levels ... ok
+test remediate_fixture_dry_run_outputs_plan_and_does_not_execute ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/unit_cli.rs (target/debug/deps/unit_cli-2e46aff6bb1d5d45)
+
+running 4 tests
+test parses_once_command ... ok
+test parses_remediate_dry_run ... ok
+test parses_agent_run_command ... ok
+test parses_controller_run_command ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/unit_config.rs (target/debug/deps/unit_config-de6c829dc290196f)
+
+running 24 tests
+test alarm_must_be_greater_than_resume ... ok
+test custom_command_must_not_contain_shell_control ... ok
+test disk_mounts_must_not_be_empty ... ok
+test custom_period_secs_must_be_positive ... ok
+test custom_item_requires_name_command_and_timeout ... ok
+test fd_alarm_must_be_greater_than_resume ... ok
+test inode_alarm_must_be_greater_than_resume ... ok
+test file_watch_path_and_events_are_required ... ok
+test fd_top_n_must_be_positive ... ok
+test iodelay_top_n_must_be_positive ... ok
+test memory_window_must_be_positive ... ok
+test network_period_secs_must_be_positive ... ok
+test period_secs_must_be_positive ... ok
+test iodelay_busy_alarm_must_be_greater_than_resume ... ok
+test process_count_alarm_must_be_greater_than_resume ... ok
+test process_period_secs_must_be_positive ... ok
+test process_top_n_must_be_positive ... ok
+test process_watch_requires_name_and_match_cmdline ... ok
+test remediation_allowlist_requires_safe_exact_command ... ok
+test remediation_mode_must_be_known ... ok
+test thread_count_alarm_must_be_greater_than_resume ... ok
+test zombie_alarm_must_be_greater_than_or_equal_to_resume ... ok
+test zombie_top_n_must_be_positive ... ok
+test default_config_file_is_valid ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/unit_event_state.rs (target/debug/deps/unit_event_state-592bca24321f83c2)
+
+running 7 tests
+test fd_usage_threshold_alarms ... ok
+test process_count_threshold_alarms_and_recovers ... ok
+test thread_count_threshold_alarms ... ok
+test threshold_state_machine_alarms_and_recovers ... ok
+test threshold_state_machine_keeps_normal_below_alarm ... ok
+test threshold_state_machine_keeps_alarm_above_resume ... ok
+test zombie_count_threshold_alarms_and_recovers ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rust_sysmonitor_ai
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

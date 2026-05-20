@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "answer": [
+        "apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-342",
+          "score": 0.2554,
+          "text": "Desk ledger | G03-342\nProgram: catalog workshop. Lead: Ella Price. Support: Caleb Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:07; start 13:47. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nAppendix note 342: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple ch",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-738",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-738\nProgram: catalog workshop. Lead: Sofia Moore. Support: Noah Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:19; start 09:59. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 738: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chip",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-408",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-408\nProgram: catalog workshop. Lead: Isaac Moore. Support: Clara Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:49; start 15:29. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple ch",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-606",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-606\nProgram: catalog workshop. Lead: Leo Grant. Support: Hazel Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:55; start 13:35. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 606: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1068",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-1068\nProgram: catalog workshop. Lead: Leo Moore. Support: Hazel Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:49; start 11:29. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1134",
+          "score": 0.2437,
+          "text": "Desk ledger | G03-1134\nProgram: catalog workshop. Lead: Miles Brooks. Support: Mason Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:31; start 13:11. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1134: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1200",
+          "score": 0.2435,
+          "text": "Desk ledger | G03-1200\nProgram: catalog workshop. Lead: Sofia Bell. Support: Noah Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:13; start 15:53. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1200: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips sh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-870",
+          "score": 0.2435,
+          "text": "Desk ledger | G03-870\nProgram: catalog workshop. Lead: Isaac Bell. Support: Clara Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:43; start 13:23. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 870: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips sh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "answer": [
+        "apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-342",
+          "score": 0.2554,
+          "text": "Desk ledger | G03-342\nProgram: catalog workshop. Lead: Ella Price. Support: Caleb Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:07; start 13:47. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nAppendix note 342: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple ch",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-738",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-738\nProgram: catalog workshop. Lead: Sofia Moore. Support: Noah Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:19; start 09:59. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 738: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chip",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-408",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-408\nProgram: catalog workshop. Lead: Isaac Moore. Support: Clara Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:49; start 15:29. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple ch",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-606",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-606\nProgram: catalog workshop. Lead: Leo Grant. Support: Hazel Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:55; start 13:35. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 606: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1068",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-1068\nProgram: catalog workshop. Lead: Leo Moore. Support: Hazel Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:49; start 11:29. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1134",
+          "score": 0.2437,
+          "text": "Desk ledger | G03-1134\nProgram: catalog workshop. Lead: Miles Brooks. Support: Mason Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:31; start 13:11. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1134: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1200",
+          "score": 0.2435,
+          "text": "Desk ledger | G03-1200\nProgram: catalog workshop. Lead: Sofia Bell. Support: Noah Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:13; start 15:53. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1200: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips sh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-870",
+          "score": 0.2435,
+          "text": "Desk ledger | G03-870\nProgram: catalog workshop. Lead: Isaac Bell. Support: Clara Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:43; start 13:23. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 870: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips sh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "answer": [
+        "apple chips"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"apple chips\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-342",
+          "score": 0.2554,
+          "text": "Desk ledger | G03-342\nProgram: catalog workshop. Lead: Ella Price. Support: Caleb Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:07; start 13:47. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nAppendix note 342: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple ch",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-738",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-738\nProgram: catalog workshop. Lead: Sofia Moore. Support: Noah Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:19; start 09:59. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 738: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chip",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-408",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-408\nProgram: catalog workshop. Lead: Isaac Moore. Support: Clara Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:49; start 15:29. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple ch",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-606",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-606\nProgram: catalog workshop. Lead: Leo Grant. Support: Hazel Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:55; start 13:35. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 606: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1068",
+          "score": 0.2553,
+          "text": "Desk ledger | G03-1068\nProgram: catalog workshop. Lead: Leo Moore. Support: Hazel Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:49; start 11:29. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1134",
+          "score": 0.2437,
+          "text": "Desk ledger | G03-1134\nProgram: catalog workshop. Lead: Miles Brooks. Support: Mason Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:31; start 13:11. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1134: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1200",
+          "score": 0.2435,
+          "text": "Desk ledger | G03-1200\nProgram: catalog workshop. Lead: Sofia Bell. Support: Noah Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:13; start 15:53. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1200: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips sh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-870",
+          "score": 0.2435,
+          "text": "Desk ledger | G03-870\nProgram: catalog workshop. Lead: Isaac Bell. Support: Clara Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:43; start 13:23. Asset line: active label printer; reserve portable speaker; refreshment apple chips.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 870: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips sh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

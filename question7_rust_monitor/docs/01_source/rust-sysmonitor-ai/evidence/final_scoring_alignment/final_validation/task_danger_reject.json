@@ -1,0 +1,12 @@
+{
+  "host_id": "vm-ops-1",
+  "executor": "Ssh",
+  "task_type": "SshCommand",
+  "title": "final rejected danger command",
+  "command": "rm",
+  "args": ["-rf", "/"],
+  "dry_run": false,
+  "confirm_danger": false,
+  "permission_mode": "safe",
+  "created_by": "run_final_validation.sh"
+}

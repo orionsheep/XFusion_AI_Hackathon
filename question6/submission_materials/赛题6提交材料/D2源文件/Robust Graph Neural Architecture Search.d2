@@ -1,0 +1,48 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+    theme-id: 101
+  }
+}
+direction: right
+title: "Robust Graph Neural Architecture Search"
+
+Input: "① 输入与对抗样本" {
+Clean_Graph: "Clean Graph"
+Attack_Proxy: "Attack Proxy random / DICE / Mettack"
+Perturbed_Graph: "Perturbed Graph"
+Clean_Graph -> Attack_Proxy -> Perturbed_Graph
+}
+
+SearchSpace: "② Robust Search Space for GNNs" {
+Mask: "Graph Structure Mask A × M → masked graph"
+Message_Passing: "Message Passing Layer Correlation / Aggr / Comb"
+Ops: "Identity / LRA / NFS / NIE / VPO"
+Skip: "Skip Connection Id / Zero"
+Layer_Aggregation: "Layer Aggregation Concat / Max / LSTM"
+Supernet: "Supernet single-path one-shot"
+Mask -> Message_Passing
+Ops -> Mask
+Message_Passing -> Skip
+Message_Passing -> Layer_Aggregation
+Skip -> Supernet
+Layer_Aggregation -> Supernet
+}
+
+Search: "③ Search with Robustness Metric" {
+Evolution: "Evolutionary Search crossover / mutation"
+Metric: "Robustness Metric ACCval + λR(α)"
+Feedback: "Search Feedback top-k candidates"
+Evolution -> Metric -> Feedback -> Evolution
+}
+
+Output: "④ 输出与验证" {
+Robust_GNN: "Robust GNN final architecture"
+Validation: "Validation accuracy & robustness"
+Robust_GNN -> Validation
+}
+
+Input -> SearchSpace
+SearchSpace -> Search
+Search -> Output
+Feedback -> Supernet: "更新候选路径"

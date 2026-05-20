@@ -1,0 +1,27 @@
+{
+  "id": "test-lab-process-down",
+  "source": "process",
+  "event_type": "process_watch_down",
+  "severity": "Critical",
+  "message": "Watched process rust-sysmonitor-demo-worker is not running",
+  "metrics": [
+    {
+      "name": "process.watch.matched",
+      "value": 0.0,
+      "unit": "count",
+      "labels": {
+        "service": "rust-sysmonitor-demo-worker.service",
+        "match_cmdline": "demo-worker.sh"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_process_down.sh --mode stop",
+    "systemctl status rust-sysmonitor-demo-worker.service",
+    "allowlist candidate: systemctl restart rust-sysmonitor-demo-worker.service"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain service outage, user impact, restart recommendation, and dry-run remediation command."
+}
+

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AutoDiagram · Local SVG Console</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <canvas id="inkCanvas"></canvas>
+    </div>
+
+    <main class="page">
+      <section class="workspace" id="top">
+        <header class="masthead">
+          <div>
+            <p class="eyebrow">Diagram generation workspace</p>
+            <h1>AutoDiagram 工作台</h1>
+            <p class="mast-copy">
+              输入赛题描述，生成可下载的 SVG、PNG 与可编辑 PowerPoint。当前界面采用左侧输入、中间画布、右侧 Agent + image-2 的三栏布局。
+            </p>
+          </div>
+          <div class="product-status" id="runStatus">待生成</div>
+        </header>
+
+        <section class="flow">
+          <aside class="stage input-pane" id="inputPanel" aria-label="输入面板">
+            <div class="stage-header">
+              <div>
+                <span class="stage-kicker">Input</span>
+                <h2 class="stage-title">输入描述</h2>
+              </div>
+              <span class="action-index" id="charCount">0 字</span>
+            </div>
+
+            <div class="form-grid">
+              <label class="field-label" for="sampleSelect">选择样例</label>
+              <select id="sampleSelect">
+                <option value="">手动输入</option>
+                <option value="mec">5G核心网与MEC融合架构</option>
+                <option value="ooda">OODA动态决策闭环</option>
+                <option value="robust">Robust Graph Neural Architecture Search</option>
+                <option value="waterfall">瀑布式与敏捷迭代模型对比</option>
+              </select>
+
+              <label class="field-label" for="fileInput">描述文件</label>
+              <div id="fileUploadGroup" class="file-upload-card">
+                <input id="fileInput" class="file-input-native" type="file" accept=".txt,text/plain,.pdf,application/pdf,.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+                <button id="fileUploadBtn" class="file-upload-button" type="button">选择文件</button>
+                <span id="fileNameLabel" class="file-name-label">未选择文件</span>
+              </div>
+
+              <label class="field-label" for="promptInput">图形描述</label>
+              <textarea id="promptInput" spellcheck="false" placeholder="输入或粘贴赛题描述，点击“生成”创建 SVG 流程图"></textarea>
+
+              <div class="input-actions">
+                <button id="generateBtn" class="primary-button" type="button">生成</button>
+                <button id="clearBtn" class="quiet-button" type="button" title="清空输入" aria-label="清空输入">清空</button>
+              </div>
+            </div>
+          </aside>
+
+          <section class="stage result-pane" aria-label="生成画布">
+            <div class="stage-header result-head">
+              <div>
+                <span class="stage-kicker with-cn" data-cn="生成结果">Canvas</span>
+                <h2 class="stage-title">生成画布</h2>
+                <div id="canvasProgress" class="canvas-progress" role="progressbar" aria-label="生成进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                  <span></span>
+                </div>
+                <div id="modelTicker" class="model-ticker" aria-live="polite">AI模型：等待输入</div>
+              </div>
+              <div class="view-tools" aria-label="预览控制">
+                <button id="zoomOutBtn" class="tool-button" type="button" title="缩小预览" aria-label="缩小预览">−</button>
+                <span id="zoomLevel" class="tool-readout">100%</span>
+                <button id="zoomInBtn" class="tool-button" type="button" title="放大预览" aria-label="放大预览">＋</button>
+                <button id="fitViewBtn" class="tool-button wide" type="button" title="返回主界面" aria-label="返回主界面">归位</button>
+                <button id="focusViewBtn" class="tool-button wide" type="button" title="沉浸预览" aria-label="沉浸预览">沉浸</button>
+                <button id="editSvgBtn" class="tool-button wide" type="button" title="编辑 SVG 节点" aria-label="编辑 SVG 节点" disabled>编辑</button>
+              </div>
+            </div>
+
+            <div class="pipeline" aria-label="生成流程">
+              <div class="pipeline-step is-active" data-step="parse"><span>01</span>文本理解</div>
+              <div class="pipeline-step" data-step="plan"><span>02</span>结构规划</div>
+              <div class="pipeline-step" data-step="render"><span>03</span>SVG 渲染</div>
+              <div class="pipeline-step" data-step="export"><span>04</span>导出</div>
+            </div>
+
+            <div class="preview-frame" id="previewFrame">
+              <div class="empty-state">等待生成</div>
+            </div>
+
+            <section class="result-tools" id="resultTools" aria-label="结果操作">
+              <div class="meta-strip" id="exportPanel">
+                <div>
+                  <span class="meta-label">类型</span>
+                  <strong id="diagramType">-</strong>
+                </div>
+                <div>
+                  <span class="meta-label">耗时</span>
+                  <strong id="elapsedTime">-</strong>
+                </div>
+                <button id="downloadBtn" class="quiet-button" type="button" disabled>下载 SVG</button>
+                <button id="downloadPngBtn" class="quiet-button" type="button" disabled>下载 PNG</button>
+                <button id="downloadPptBtn" class="quiet-button" type="button" disabled>下载 PPTX</button>
+              </div>
+
+              <div class="hints" id="scoreHints" aria-live="polite"></div>
+            </section>
+
+            <section class="pre-result-tools" aria-label="结果操作提示">
+              <div class="meta-strip">
+                <div>
+                  <span class="meta-label">类型</span>
+                  <strong>-</strong>
+                </div>
+                <div>
+                  <span class="meta-label">耗时</span>
+                  <strong>-</strong>
+                </div>
+                <span class="result-lock">生成 SVG 后可下载，并在右侧继续进行论文理解与 image-2 相关功能。</span>
+              </div>
+            </section>
+          </section>
+
+          <aside class="stage side-pane" aria-label="AI Agent 与 image-2 面板">
+            <div class="stage-header side-head">
+              <div>
+                <span class="stage-kicker">Assistant</span>
+                <h2 class="stage-title">AI Agent</h2>
+              </div>
+            </div>
+
+            <details class="tool-panel agent-panel" id="agentPanel" open>
+              <summary class="panel-summary">
+                <span>
+                  <span class="stage-kicker">Agent</span>
+                  <strong>论文理解</strong>
+                </span>
+                <span class="panel-state">展开</span>
+              </summary>
+              <div class="agent-panel-body" aria-live="polite">
+                <div class="agent-quick-actions">
+                  <button id="agentQuickExplain" class="quiet-button compact-button" type="button">讲清楚</button>
+                  <button id="agentQuickSteps" class="quiet-button compact-button" type="button">梳理步骤</button>
+                </div>
+                <div class="agent-messages" id="agentMessages">
+                  <div class="agent-message is-assistant">生成 SVG 后，可以在这里继续询问论文在讲什么、第一步怎么做、方法链路和实验流程如何理解。当前 Agent 只做论文理解，不修改 SVG。</div>
+                </div>
+                <div class="agent-composer">
+                  <textarea id="agentInput" rows="2" placeholder="例如：这篇论文第一步从哪开始？核心方法和实验流程是什么？"></textarea>
+                  <button id="agentSendBtn" class="primary-button compact-button" type="button">发送</button>
+                </div>
+              </div>
+            </details>
+
+            <details class="tool-panel image-result" id="imageResult" open>
+              <summary class="panel-summary">
+                <span>
+                  <span class="stage-kicker">Image</span>
+                  <strong>AI 生图结果（image-2）</strong>
+                </span>
+                <span id="imageStatus">未启用</span>
+              </summary>
+              <div class="image-result-body" aria-live="polite">
+                <div class="image-actions">
+                  <button id="generateImageBtn" class="primary-button compact-button" type="button" disabled>生成图片</button>
+                  <button id="imageFocusBtn" class="quiet-button compact-button" type="button">沉浸</button>
+                  <button id="downloadImageBtn" class="quiet-button compact-button" type="button" disabled>下载图片</button>
+                </div>
+                <div class="image-preview" id="imagePreview">点击“生成”后会并行生成 SVG 与图片。</div>
+              </div>
+            </details>
+          </aside>
+        </section>
+      </section>
+    </main>
+
+    <script src="./dist/app.js"></script>
+  </body>
+</html>

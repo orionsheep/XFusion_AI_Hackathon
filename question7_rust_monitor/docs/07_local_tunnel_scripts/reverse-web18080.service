@@ -1,0 +1,12 @@
+[Unit]
+Description=Reverse web tunnel to VPS public 18080
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/autossh -M 0 -N -o ServerAliveInterval=30 -o ServerAliveCountMax=3 -o StrictHostKeyChecking=no -i /root/.ssh/id_vps -R 0.0.0.0:18080:127.0.0.1:18080 root@39.107.221.247
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

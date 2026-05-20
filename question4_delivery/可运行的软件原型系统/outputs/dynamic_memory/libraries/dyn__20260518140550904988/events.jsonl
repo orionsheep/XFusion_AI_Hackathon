@@ -1,0 +1,10 @@
+{"time": "2026-05-18 14:05:50", "event": "dynamic_ingest_received", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"documents": 1, "title": "连通性验证批次"}}
+{"time": "2026-05-18 14:05:50", "event": "sources_written", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"source_paths": ["sources/001-connectivity-note.txt"]}}
+{"time": "2026-05-18 14:05:50", "event": "source_hashes_created", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"source_hashes": {"sources/001-connectivity-note.txt": "729d61710fe32c675e4be95e53542bf8ad6d00a94210a486c36f38660cd3ef59"}}}
+{"time": "2026-05-18 14:05:50", "event": "chunks_indexed", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"chunk_count": 1, "index_stats": {"chunks": 1, "documents": 1, "unique_tokens": 13, "posting_lists": 13}}}
+{"time": "2026-05-18 14:05:50", "event": "retrieval_started", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"question": "G99-001 的最终会议室是什么？"}}
+{"time": "2026-05-18 14:05:50", "event": "evidence_retrieved", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"evidence_count": 1, "top_chunks": ["paragraph-000"], "top_sources": ["sources/001-connectivity-note.txt"]}}
+{"time": "2026-05-18 14:05:50", "event": "llm_wiki_compile_started", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"model": "qwen3.6-max-preview"}}
+{"time": "2026-05-18 14:06:53", "event": "llm_wiki_pages_written", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"pages": ["index.md", "evidence.md", "entities.md", "conflicts.md"], "wiki_dir": "outputs/dynamic_memory/libraries/dyn__20260518140550904988/wiki", "model": "qwen3.6-max-preview"}}
+{"time": "2026-05-18 14:06:53", "event": "answer_generated", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"strategy": "hermes_llm_wiki_memory_agent", "confidence": 1.0, "answer": "云杉厅"}}
+{"time": "2026-05-18 14:06:53", "event": "question_answered", "library_id": "dyn::20260518140550904988::连通性验证批次", "payload": {"question": "G99-001 的最终会议室是什么？", "strategy": "hermes_llm_wiki_memory_agent", "evidence_count": 1, "isolation_pass": true}}

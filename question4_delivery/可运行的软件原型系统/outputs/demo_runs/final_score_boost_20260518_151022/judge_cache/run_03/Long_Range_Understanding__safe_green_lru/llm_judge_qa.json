@@ -1,0 +1,1250 @@
+{
+  "entries": [
+    {
+      "prompt_hash": "b06cbf20662cdd3f17a42b78ffc92271af80c2817fee8822a14b6b4a9909bc9d",
+      "qa_pair_id": "lru_safe_00_17",
+      "question_type": "section-fact",
+      "question": "What four running examples hold the section on orientation clinic together?",
+      "prediction": "['Maple Room', 'Maple Desk', 'camera kit', 'seed bars']",
+      "ground_truth": [
+        "In Ivy Parker's orientation clinic guide, the four running examples are Maple Room, Maple Desk, camera kit, and seed bars"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:28.103966+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"答案完全一致，仅格式不同\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "答案完全一致，仅格式不同"
+      }
+    },
+    {
+      "prompt_hash": "a27184b2998bff67702f9fc771c6e358c63541f281733210e4f8c98baf5e0c64",
+      "qa_pair_id": "lru_safe_01_06",
+      "question_type": "section-fact",
+      "question": "编目工坊 这一章是借哪四条运行示例来撑起整体结构的？",
+      "prediction": "['清风厅', '北门台', '标签机', '牛奶饼']",
+      "ground_truth": [
+        "在 岳明岚 负责的 编目工坊 场景里，结尾归纳的四类失误是：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:30.173635+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全无关"
+      }
+    },
+    {
+      "prompt_hash": "672a92a6720f4550efb6f1f99b81d382d990579c92c475f3f5efacc64236976f",
+      "qa_pair_id": "lru_safe_00_05",
+      "question_type": "section-fact",
+      "question": "What four running examples hold the section on orientation clinic together?",
+      "prediction": "['Maple Room', 'Maple Desk', 'camera kit', 'seed bars']",
+      "ground_truth": [
+        "In Noah Murray's orientation clinic guide, the four running examples are Maple Room, Maple Desk, camera kit, and seed bars"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:30.360691+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"与参考答案完全一致，仅格式不同\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "与参考答案完全一致，仅格式不同"
+      }
+    },
+    {
+      "prompt_hash": "44b76f38e0a945fdd326fdc4bb1135d89858257ec96ce6da91d7dea5491a999a",
+      "qa_pair_id": "lru_safe_00_03",
+      "question_type": "section-fact",
+      "question": "What organizing sequence keeps repeating in the section on community reading lab?",
+      "prediction": "['ready the room, unify the signs, calm the check-in path, and close the day with written notes']",
+      "ground_truth": [
+        "For Emily Price's community reading lab sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:33.518407+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"精准匹配核心步骤，语义完全等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "精准匹配核心步骤，语义完全等价"
+      }
+    },
+    {
+      "prompt_hash": "81f43ef9946077d2d086a035be6a30dbc57ea16bc637a3a1ac08ec4cc8729013",
+      "qa_pair_id": "lru_safe_00_10",
+      "question_type": "section-fact",
+      "question": "What principle does the section on orientation clinic argue through its running examples?",
+      "prediction": "['Most confusion comes from noisy structure rather than missing effort.']",
+      "ground_truth": [
+        "In Adrian Scott's section, the module uses Maple Room, Maple Desk, the camera kit, and seed bars as anchors to argue that most confusion comes from noisy structure rather than missing effort."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:33.776443+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"精准命中问题所问的核心原则\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "精准命中问题所问的核心原则"
+      }
+    },
+    {
+      "prompt_hash": "f74d177c6c1e92ade0711281d0ae4760ccdab8b2d5f43409e181700700167081",
+      "qa_pair_id": "lru_safe_00_07",
+      "question_type": "section-fact",
+      "question": "What repeated sequence organizes the section on community reading lab?",
+      "prediction": "['ready the room, unify the signs, calm the check-in path, and close the day with written notes']",
+      "ground_truth": [
+        "For Ethan Price's community reading lab sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:33.956641+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"完全匹配核心步骤，语义等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "完全匹配核心步骤，语义等价。"
+      }
+    },
+    {
+      "prompt_hash": "e59b40af797750713858e8e4bd5b19aa84241dbf6a4fd90239f0b2121fde7372",
+      "qa_pair_id": "lru_safe_00_11",
+      "question_type": "section-fact",
+      "question": "Which recurring sequence structures the section on orientation clinic?",
+      "prediction": "['ready the room, unify the signs, calm the check-in path, and close the day with written notes']",
+      "ground_truth": [
+        "For Nina Bennett's orientation clinic sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:41.049483+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"与参考答案核心内容完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "与参考答案核心内容完全一致"
+      }
+    },
+    {
+      "prompt_hash": "1f33f28ad6f32ef2abb2283f63a1fbc9a53b85037bd453c812a80f73dd44afe1",
+      "qa_pair_id": "lru_safe_01_02",
+      "question_type": "section-fact",
+      "question": "导览台演练 这一章主要借哪四条运行示例来搭建结构？",
+      "prediction": "['书湾厅', '工坊台', '便携音箱', '牛奶饼']",
+      "ground_truth": [
+        "在 裴闻笙 负责的 导览台演练 场景里，结尾归纳的四类失误是：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:41.883018+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测与参考答案完全无关，事实错误。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案完全无关，事实错误。"
+      }
+    },
+    {
+      "prompt_hash": "1bcf9853c281322490ae26cef76b17d0b3bbdb2d800669fa2b0642629ab5001f",
+      "qa_pair_id": "lru_safe_01_07",
+      "question_type": "section-fact",
+      "question": "在首位参与者到场前，这部分材料要求优先看哪两个准备重点？",
+      "prediction": "['厅达到可进入状态', '周边导视、桌牌和排队线保持一致']",
+      "ground_truth": [
+        "先让 书湾厅 达到可进入状态，并由 岳语宁 与 顾明岚 让 工坊台 周边的导视、桌牌和排队线保持一致。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:43.576434+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"缺失关键主体书湾厅、人名及工坊台\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺失关键主体书湾厅、人名及工坊台"
+      }
+    },
+    {
+      "prompt_hash": "d0e108d3e0678318f482d854d6eb6cf80f23f189edff9284dab2cf48bdf1a0bf",
+      "qa_pair_id": "lru_safe_00_06",
+      "question_type": "section-fact",
+      "question": "What shared principle do the examples in the section on orientation clinic point toward?",
+      "prediction": "['Most confusion comes from noisy structure rather than missing effort.']",
+      "ground_truth": [
+        "In Ella Scott's section, the module uses Maple Room, Maple Desk, the camera kit, and seed bars as anchors to argue that most confusion comes from noisy structure rather than missing effort."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:45.777824+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"准确提取核心原则，语义完全等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义完全等价"
+      }
+    },
+    {
+      "prompt_hash": "19ffa5393a8e2ebe99dbf7469393435a75c10e2701b4c567667aedc0c75c3987",
+      "qa_pair_id": "lru_safe_01_04",
+      "question_type": "section-fact",
+      "question": "围绕设备、零食与例外标识，这部分材料给出的处理要求是什么？",
+      "prediction": "['无相关证据']",
+      "ground_truth": [
+        "在 编目工坊 场景里，标签机 的摆放要服务于整体动线，牛奶饼 不应抢在主提示之前出现，珊瑚 标识只用于例外情况。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:47.611320+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"未回答处理要求，与参考答案不符。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "未回答处理要求，与参考答案不符。"
+      }
+    },
+    {
+      "prompt_hash": "d3f3e8d0037b0b4a94d34838709ddc23d159a98d10c6712b594de5f938e4eb82",
+      "qa_pair_id": "lru_safe_00_13",
+      "question_type": "section-fact",
+      "question": "Which four running examples structure the section on community reading lab?",
+      "prediction": "['River Lab', 'Garden Desk', 'welcome board', 'seed bars']",
+      "ground_truth": [
+        "In Julian Bell's community reading lab guide, the four running examples are River Lab, Garden Desk, welcome board, and seed bars"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:47.653117+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"内容完全一致，仅格式不同\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "内容完全一致，仅格式不同"
+      }
+    },
+    {
+      "prompt_hash": "c7aeef49babdfddc77306cb9fd067a60d48aff840310f13195e3d3ea41bf342e",
+      "qa_pair_id": "lru_safe_00_02",
+      "question_type": "section-fact",
+      "question": "Which principle is reinforced by the running examples in the section on community reading lab?",
+      "prediction": "['most confusion comes from noisy structure rather than missing effort']",
+      "ground_truth": [
+        "In Henry Moore's section, the module uses River Lab, Garden Desk, the welcome board, and seed bars as anchors to argue that most confusion comes from noisy structure rather than missing effort."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:49.350664+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"准确命中核心原则，语义等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确命中核心原则，语义等价"
+      }
+    },
+    {
+      "prompt_hash": "438acafc2b73fdbd50150751fba50fe8e79484db67a6cf6c292fd64f71a64248",
+      "qa_pair_id": "lru_safe_00_15",
+      "question_type": "section-fact",
+      "question": "What organizing sequence keeps repeating in the section on community reading lab?",
+      "prediction": "['ready the room, unify the signs, calm the check-in path, and close the day with written notes']",
+      "ground_truth": [
+        "For Lucy Moore's community reading lab sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:49.404567+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"与参考答案核心序列完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "与参考答案核心序列完全一致"
+      }
+    },
+    {
+      "prompt_hash": "dfd508f3e40d9cdf1c03ae2073f5e1a50a83889baad22bf5bc6c1130c9a86b92",
+      "qa_pair_id": "lru_safe_00_14",
+      "question_type": "section-fact",
+      "question": "Which principle is reinforced by the running examples in the section on community reading lab?",
+      "prediction": "['most confusion comes from noisy structure rather than missing effort']",
+      "ground_truth": [
+        "In Chloe Brooks's section, the module uses River Lab, Garden Desk, the welcome board, and seed bars as anchors to argue that most confusion comes from noisy structure rather than missing effort."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:49.554227+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"准确提取核心原则，与参考答案语义等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，与参考答案语义等价。"
+      }
+    },
+    {
+      "prompt_hash": "710fbaf0ddbcdaa36eabe87fc2358603b7c0f1b52727263c43a7e98aaa177d8a",
+      "qa_pair_id": "lru_safe_00_09",
+      "question_type": "section-fact",
+      "question": "Which four examples provide the structural backbone of the section on community reading lab?",
+      "prediction": "['River Lab', 'Garden Desk', 'welcome board', 'seed bars']",
+      "ground_truth": [
+        "In Hannah Bell's community reading lab guide, the four running examples are River Lab, Garden Desk, welcome board, and seed bars"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:49.556880+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"答案与参考答案完全一致，语义等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "答案与参考答案完全一致，语义等价。"
+      }
+    },
+    {
+      "prompt_hash": "a65b0cec2ceade59f96a230754d7b7a8daa34e9c797beb744bb6de5e270f1330",
+      "qa_pair_id": "lru_safe_01_03",
+      "question_type": "section-fact",
+      "question": "这部分材料在首位参与者到场前重点强调了哪两项准备？",
+      "prediction": "['房间达到可进入状态', '周边导视、桌牌和排队线保持一致']",
+      "ground_truth": [
+        "先让 书湾厅 达到可进入状态，并由 周语宁 与 江明岚 让 工坊台 周边的导视、桌牌和排队线保持一致。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:50.665038+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"缺失书湾厅、负责人及工坊台等关键实体\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺失书湾厅、负责人及工坊台等关键实体"
+      }
+    },
+    {
+      "prompt_hash": "3333d1078f4e495c8d13e634c1b12e28050c1215fd529b1a502bce038dc2d711",
+      "qa_pair_id": "lru_safe_01_08",
+      "question_type": "section-fact",
+      "question": "本模块 对设备、零食和例外标识分别提出了什么处理要求？",
+      "prediction": "['设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。']",
+      "ground_truth": [
+        "在 导览台演练 场景里，便携音箱 的摆放要服务于整体动线，牛奶饼 不应抢在主提示之前出现，琥珀 标识只用于例外情况。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:08.029389+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"设备摆放要求与参考答案不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "设备摆放要求与参考答案不符"
+      }
+    },
+    {
+      "prompt_hash": "ca142d9a140649c9b3cd2f889e57c5904a6493dcb3dd7a75285d28e268c819bf",
+      "qa_pair_id": "lru_safe_01_10",
+      "question_type": "section-fact",
+      "question": "编目工坊 这一章四条关键运行示例分别是什么？",
+      "prediction": "['清风厅', '北门台', '标签机', '牛奶饼']",
+      "ground_truth": [
+        "在 苏明岚 负责的 编目工坊 场景里，结尾归纳的四类失误是：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:08.162330+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"预测答案与参考答案完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全无关"
+      }
+    },
+    {
+      "prompt_hash": "5fde9a278efa4aaa0f18aeb95695beebadf73ea6e05c9a73707ea0da51dae4a1",
+      "qa_pair_id": "lru_safe_01_16",
+      "question_type": "section-fact",
+      "question": "围绕设备、零食与例外标识，这部分材料给出的处理要求是什么？",
+      "prediction": "['无相关证据']",
+      "ground_truth": [
+        "在 编目工坊 场景里，标签机 的摆放要服务于整体动线，牛奶饼 不应抢在主提示之前出现，银灰 标识只用于例外情况。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:14.758689+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测称无证据，未回答任何处理要求。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测称无证据，未回答任何处理要求。"
+      }
+    },
+    {
+      "prompt_hash": "4bb0875c4c499465c3640c473d1fda415176f4fa20f29eb47241e0abb454e488",
+      "qa_pair_id": "lru_safe_01_14",
+      "question_type": "section-fact",
+      "question": "导览台演练 这一章主要借哪四条运行示例来搭建结构？",
+      "prediction": "['书湾厅', '工坊台', '便携音箱', '牛奶饼']",
+      "ground_truth": [
+        "在 梁泽言 负责的 导览台演练 场景里，结尾归纳的四类失误是：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:19.160448+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全无关"
+      }
+    },
+    {
+      "prompt_hash": "e4ab784bed2f0a336a3407d1a586f7ca6ba3ad453c8f4f2bbd17bda3847069f4",
+      "qa_pair_id": "lru_safe_01_11",
+      "question_type": "section-fact",
+      "question": "这部分材料在首位参与者到场前强调哪两个准备重点？",
+      "prediction": "['书湾厅/清风厅达到可进入状态', '导视、桌牌和排队线保持一致']",
+      "ground_truth": [
+        "先让 清风厅 达到可进入状态，并由 任书宁 与 乔泽言 让 北门台 周边的导视、桌牌和排队线保持一致。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:20.420346+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"缺失关键人员与地点信息\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺失关键人员与地点信息"
+      }
+    },
+    {
+      "prompt_hash": "cd85f207c00d555ae06aeec0852d967baf53ee051e3ac04e16492ed7bd1314ac",
+      "qa_pair_id": "lru_safe_02_03",
+      "question_type": "section-fact",
+      "question": "What reason does this section give for insisting on same-day logging?",
+      "prediction": "['Late documentation is a recurring failure.']",
+      "ground_truth": [
+        "Because Isaac Moore's team needs a reliable retrospective for Pine Loft rather than a reconstruction built from next-day memory."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:21.434551+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"语义不符，未答出核心原因\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "语义不符，未答出核心原因"
+      }
+    },
+    {
+      "prompt_hash": "933db5ade1226d7dfb3c5b812ad6a2a05ef2ce0a95f62c336792bf938691d371",
+      "qa_pair_id": "lru_safe_02_02",
+      "question_type": "section-fact",
+      "question": "What three constraints does this section keep foregrounding?",
+      "prediction": "['walking paths', 'sight lines', 'the ability to scan room labels quickly']",
+      "ground_truth": [
+        "In the exhibit setup review flow, corn puffs should wait until the queue stabilizes, teal notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:21.493773+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全无关"
+      }
+    },
+    {
+      "prompt_hash": "d10774d80511cf073c5c6167e6ab7164ce9826f8a84e15cf32dd8d8aaff4d52c",
+      "qa_pair_id": "lru_safe_02_01",
+      "question_type": "section-fact",
+      "question": "What four running examples hold the section on orientation clinic together?",
+      "prediction": "['Maple Room, Maple Desk, camera kit, and apple chips']",
+      "ground_truth": [
+        "In Lucas Sanders's orientation clinic guide, the four running examples are Maple Room, Maple Desk, camera kit, and apple chips"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:23.084288+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"与参考答案核心内容完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "与参考答案核心内容完全一致"
+      }
+    },
+    {
+      "prompt_hash": "f7e766312d655f6ae2696696d70af837e7fd12c28076330f807a49e2dfa9603d",
+      "qa_pair_id": "lru_safe_02_06",
+      "question_type": "section-fact",
+      "question": "What three operating constraints are emphasized in this section?",
+      "prediction": "['keep directional language short', 'use stable labels', 'avoid adding temporary wording unless the existing signs are clearly insufficient']",
+      "ground_truth": [
+        "In the maker rehearsal flow, corn puffs should wait until the queue stabilizes, green notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:23.607410+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测与参考答案语义完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案语义完全无关"
+      }
+    },
+    {
+      "prompt_hash": "725ac515fae98e1a74bc795ba7633fe9478b6d601db7d124529532f529ae2881",
+      "qa_pair_id": "lru_safe_02_04",
+      "question_type": "section-fact",
+      "question": "Why does this section keep the tablet cart and signage in one visual line?",
+      "prediction": "['Because a public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly.']",
+      "ground_truth": [
+        "They are kept together so Ava Hughes can reduce decision friction during the first fifteen minutes in North Studio."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:23.969405+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"预测原因与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测原因与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "dc2b93011eb9e63ee22730e147d239b84c058c5223df1e9056cd15a951332c5a",
+      "qa_pair_id": "lru_safe_01_12",
+      "question_type": "section-fact",
+      "question": "这部分材料分别怎样处理设备、零食和例外标识？",
+      "prediction": "['设备与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。']",
+      "ground_truth": [
+        "在 编目工坊 场景里，标签机 的摆放要服务于整体动线，牛奶饼 不应抢在主提示之前出现，银灰 标识只用于例外情况。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:23.982795+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"设备与零食处理方式与参考答案不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "设备与零食处理方式与参考答案不符"
+      }
+    },
+    {
+      "prompt_hash": "a446cde00b367623a5d71b55881e544bde3ed2e037fd3c7b0ddd8e8fc1cd3271",
+      "qa_pair_id": "lru_safe_01_15",
+      "question_type": "section-fact",
+      "question": "这部分材料在首位参与者到场前重点强调了哪两项准备？",
+      "prediction": "['场地达到可进入状态', '导视、桌牌和排队线保持一致']",
+      "ground_truth": [
+        "先让 书湾厅 达到可进入状态，并由 董闻笙 与 季清越 让 工坊台 周边的导视、桌牌和排队线保持一致。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:27.592708+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"缺失具体地点与执行主体\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺失具体地点与执行主体"
+      }
+    },
+    {
+      "prompt_hash": "f76dffd92db46a606aa9c1196619dd5b41f09385ee9fb62b23165a36cdfb6e91",
+      "qa_pair_id": "lru_safe_02_07",
+      "question_type": "section-fact",
+      "question": "Why does this section insist on same-day logging?",
+      "prediction": "['To ensure a reliable retrospective']",
+      "ground_truth": [
+        "Because Hazel Moore's team needs a reliable retrospective for Pine Loft rather than a reconstruction built from next-day memory."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:32.589380+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"结论不完整，缺失避免次日记忆的关键点\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "结论不完整，缺失避免次日记忆的关键点"
+      }
+    },
+    {
+      "prompt_hash": "463f987aebfa3cbb958838ac530709ec393b2ed3b04c3a910a70ff0c66b76614",
+      "qa_pair_id": "lru_safe_02_10",
+      "question_type": "section-fact",
+      "question": "Which three operating constraints are emphasized in this section?",
+      "prediction": "['placement of the label printer or portable speaker', 'timing of seed bars', 'limited role of notes for exceptions only']",
+      "ground_truth": [
+        "In the maker rehearsal flow, corn puffs should wait until the queue stabilizes, green notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:35.794250+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"仅一项匹配，其余关键约束错误。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "仅一项匹配，其余关键约束错误。"
+      }
+    },
+    {
+      "prompt_hash": "f0c232da0f5ef0994eed2baed16adbe632fd4e10cb32524fc1237e7422d247c3",
+      "qa_pair_id": "lru_safe_02_08",
+      "question_type": "section-fact",
+      "question": "What purpose is served by keeping the training binder and signage in one visual line in this module?",
+      "prediction": "['To reduce decision friction']",
+      "ground_truth": [
+        "They are kept together so Miles Price can reduce decision friction during the first fifteen minutes in Pine Loft."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:37.566973+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"核心目的准确，语义等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "核心目的准确，语义等价"
+      }
+    },
+    {
+      "prompt_hash": "603cfe9fc5c9a2a1bd6516658f84b61892eed50fd4da24d5b84fda196304dc75",
+      "qa_pair_id": "lru_safe_02_12",
+      "question_type": "section-fact",
+      "question": "What purpose is served by keeping the tablet cart and signage in one visual line in this section?",
+      "prediction": "['The section examines why the tablet cart and signage were kept in one visual line.']",
+      "ground_truth": [
+        "They are kept together so Hazel Bennett can reduce decision friction during the first fifteen minutes in North Studio."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:37.623455+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"未回答具体目的，仅复述题干。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "未回答具体目的，仅复述题干。"
+      }
+    },
+    {
+      "prompt_hash": "10097a79a44efc2139128df863993c2bf0e928c77777bfe83e948e2f4d881408",
+      "qa_pair_id": "lru_safe_03_03",
+      "question_type": "section-fact",
+      "question": "入场说明会 这部分材料材料始终按照什么顺序来组织？",
+      "prediction": "['先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则']",
+      "ground_truth": [
+        "对 白嘉木 负责的 入场说明会 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:46.672994+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"预测与参考答案核心顺序完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "预测与参考答案核心顺序完全一致"
+      }
+    },
+    {
+      "prompt_hash": "95ace30babe6ef51572a377f5fbf69a72501a0ba92e6a7ddedcd91218fa55f58",
+      "qa_pair_id": "lru_safe_02_11",
+      "question_type": "section-fact",
+      "question": "What reason is given here for keeping logging on the same day?",
+      "prediction": "['if the team wants a reliable retrospective']",
+      "ground_truth": [
+        "Because Ethan Scott's team needs a reliable retrospective for North Studio rather than a reconstruction built from next-day memory."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:49.196724+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"答案不完整，仅为条件句片段\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "答案不完整，仅为条件句片段"
+      }
+    },
+    {
+      "prompt_hash": "14bf642b49fefefe9d2688441cea1f3bd0b680f5e63e1fc80099d8780269977d",
+      "qa_pair_id": "lru_safe_02_14",
+      "question_type": "section-fact",
+      "question": "What three constraints does this section keep foregrounding?",
+      "prediction": "['walking paths', 'sight lines', 'the ability to scan room labels quickly']",
+      "ground_truth": [
+        "In the exhibit setup review flow, corn puffs should wait until the queue stabilizes, coral notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:52.110381+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"与参考答案语义完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案语义完全无关"
+      }
+    },
+    {
+      "prompt_hash": "26cd108b7dab3f0643164c19d1c5ad62056c685f8ff51b5ef9a81a180f22da6a",
+      "qa_pair_id": "lru_safe_02_15",
+      "question_type": "section-fact",
+      "question": "What reason does this section give for insisting on same-day logging?",
+      "prediction": "['Late documentation is listed as a recurring failure theme.']",
+      "ground_truth": [
+        "Because Nina Brooks's team needs a reliable retrospective for Pine Loft rather than a reconstruction built from next-day memory."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:52.135430+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"未答出核心原因，语义不等价\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "未答出核心原因，语义不等价"
+      }
+    },
+    {
+      "prompt_hash": "2b146c55a2b441441443fb1257e1c1cb2f9118aabda9eb254fbf8da2147b1fdd",
+      "qa_pair_id": "lru_safe_03_07",
+      "question_type": "section-fact",
+      "question": "入场说明会 这部分材料反复使用的组织顺序是什么？",
+      "prediction": "['先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则']",
+      "ground_truth": [
+        "对 林嘉木 负责的 入场说明会 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:52.229294+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"与参考答案核心内容完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "与参考答案核心内容完全一致"
+      }
+    },
+    {
+      "prompt_hash": "eccc85b9e206ab77bec263e7d221f0774264395e5be0a320a8e0c706bb04a581",
+      "qa_pair_id": "lru_safe_03_02",
+      "question_type": "section-fact",
+      "question": "围绕 入场说明会 的这部分材料，多条运行示例共同支撑了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "在 程明远 负责的这段记录里，围绕 晨光室、枫林台、相机包 和 米香块 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:57.421731+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"准确提取核心原则，语义完全等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义完全等价。"
+      }
+    },
+    {
+      "prompt_hash": "3b612acde2dbc30fe5bdc44f9887b220494494b7fc33aa7c19496f5a3292636e",
+      "qa_pair_id": "lru_safe_03_06",
+      "question_type": "section-fact",
+      "question": "围绕 社区阅读课 的这部分材料，这些示例反复想说明的原则是什么？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "在 林之恒 负责的这段记录里，围绕 远山室、花园台、签到板 和 米香块 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:58.469382+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"准确提取核心原则，语义等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义等价"
+      }
+    },
+    {
+      "prompt_hash": "ba0bbdae6cb496c17c697e60b0f2b165cc18f32778ed712d80fe17c90329cb74",
+      "qa_pair_id": "lru_safe_03_05",
+      "question_type": "section-fact",
+      "question": "围绕 社区阅读课 的这部分材料，多条运行示例共同支撑了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "乔星阑 负责的 社区阅读课 记录里，四条线分别是 远山室、花园台、签到板、米香块"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:58.990772+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案语义完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案语义完全不符"
+      }
+    },
+    {
+      "prompt_hash": "fc705bd323b1b6eade95677530bc6999378ee8435ff52a62db9720fa3888c631",
+      "qa_pair_id": "lru_safe_02_16",
+      "question_type": "section-fact",
+      "question": "Why does this section keep the tablet cart and signage in one visual line?",
+      "prediction": "['A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly.']",
+      "ground_truth": [
+        "They are kept together so Liam Bennett can reduce decision friction during the first fifteen minutes in North Studio."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:00.734299+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"语义不符，未提及关键人物与目的\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "语义不符，未提及关键人物与目的"
+      }
+    },
+    {
+      "prompt_hash": "ceee1b00ccd29464b28d0b29dc85717ea9821d00f6843fdf14b79690ee9d79b9",
+      "qa_pair_id": "lru_safe_03_11",
+      "question_type": "section-fact",
+      "question": "社区阅读课 这部分材料反复沿用的是哪一种组织顺序？",
+      "prediction": "['分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则']",
+      "ground_truth": [
+        "对 杜言舟 负责的 社区阅读课 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:05.306993+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"预测完整复现参考顺序，语义等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "预测完整复现参考顺序，语义等价"
+      }
+    },
+    {
+      "prompt_hash": "088db921516931807d0530f1d0edea7fe81749ce3bc117503063a8ddace8526e",
+      "qa_pair_id": "lru_safe_03_09",
+      "question_type": "section-fact",
+      "question": "围绕 入场说明会 的这部分材料，这些示例反复想说明的原则是什么？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "季若宁 负责的 入场说明会 记录里，四条线分别是 晨光室、枫林台、相机包、米香块"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:05.784155+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案语义完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案语义完全不符"
+      }
+    },
+    {
+      "prompt_hash": "b4a34338998bb2230f27a300d9bb9ff5e7712c1b3baa68622b576c47997504bd",
+      "qa_pair_id": "lru_safe_03_10",
+      "question_type": "section-fact",
+      "question": "围绕 社区阅读课 的这部分材料，反复示例主要论证了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "在 季之恒 负责的这段记录里，围绕 远山室、花园台、签到板 和 米香块 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:08.793423+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"准确提取核心原则，语义完全等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义完全等价。"
+      }
+    },
+    {
+      "prompt_hash": "3d6dfde5e128c81f5447d6409a97c67f0796828fcc4191193c6a30b19fe54664",
+      "qa_pair_id": "lru_safe_04_02",
+      "question_type": "section-fact",
+      "question": "What three operating constraints are emphasized in this section?",
+      "prediction": "['keep directional language short', 'use stable labels', 'avoid adding temporary wording unless the existing signs are clearly insufficient']",
+      "ground_truth": [
+        "In the exhibit setup review flow, seed bars should wait until the queue stabilizes, coral notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:12.974097+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测与参考答案内容完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案内容完全无关"
+      }
+    },
+    {
+      "prompt_hash": "d55da885b18b31dddd74bd6dacfea14a8598ccf6bb81efd0a766c0c92c7a12a1",
+      "qa_pair_id": "lru_safe_04_05",
+      "question_type": "section-fact",
+      "question": "Which four running examples structure the section on orientation clinic?",
+      "prediction": "['Maple Room', 'Maple Desk', 'camera kit', 'corn puffs']",
+      "ground_truth": [
+        "In Leo Powell's orientation clinic guide, the four running examples are Maple Room, Maple Desk, camera kit, and corn puffs"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:13.307770+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"完全匹配参考答案的四个示例\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "完全匹配参考答案的四个示例"
+      }
+    },
+    {
+      "prompt_hash": "435a349aa4be8dcf568d8c005e51e89208cccfffb890126b951a0c48240350d0",
+      "qa_pair_id": "lru_safe_03_15",
+      "question_type": "section-fact",
+      "question": "入场说明会 这部分材料材料始终按照什么顺序来组织？",
+      "prediction": "['先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则']",
+      "ground_truth": [
+        "对 许明远 负责的 入场说明会 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:16.894022+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"完全匹配参考答案核心顺序\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "完全匹配参考答案核心顺序"
+      }
+    },
+    {
+      "prompt_hash": "0267e2fc86989c40c4d1bdf892a514e512e33f5c320e4db509a092e789403b6f",
+      "qa_pair_id": "lru_safe_03_13",
+      "question_type": "section-fact",
+      "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "姜若宁 负责的 入场说明会 记录里，四条线分别是 晨光室、枫林台、相机包、米香块"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:18.643485+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案内容完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案内容完全不符"
+      }
+    },
+    {
+      "prompt_hash": "6bbd1f420bc72fe3c4e7d36469ba4e2ce586ed45a30ba3d44fde148416f66877",
+      "qa_pair_id": "lru_safe_03_14",
+      "question_type": "section-fact",
+      "question": "围绕 入场说明会 的这部分材料，多条运行示例共同支撑了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "在 江叙安 负责的这段记录里，围绕 晨光室、枫林台、相机包 和 米香块 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:18.905816+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"准确提取核心原则，语义完全等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义完全等价"
+      }
+    },
+    {
+      "prompt_hash": "4dc8b4e4439cd469d06979db1026e19fe420ce92e039082e461ea3a84a9716e3",
+      "qa_pair_id": "lru_safe_03_17",
+      "question_type": "section-fact",
+      "question": "围绕 社区阅读课 的这部分材料，多条运行示例共同支撑了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "顾星然 负责的 社区阅读课 记录里，四条线分别是 远山室、花园台、签到板、米香块"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:21.929997+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案语义完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案语义完全不符"
+      }
+    },
+    {
+      "prompt_hash": "f0f95776da5accdfa9187ebcb895ef2a80fbaf07d67b609f2dcaa7981a0aaac3",
+      "qa_pair_id": "lru_safe_04_04",
+      "question_type": "section-fact",
+      "question": "What purpose does the one-line placement of the tablet cart and signage serve in this section?",
+      "prediction": "['To make the equipment visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly, ensuring the room feels immediately understandable and the items appear as related signals rather than isolated nouns.']",
+      "ground_truth": [
+        "They are kept together so Emily Hayes can reduce decision friction during the first fifteen minutes in North Studio."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:22.967897+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"关键事实与参考答案完全不同\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "关键事实与参考答案完全不同"
+      }
+    },
+    {
+      "prompt_hash": "3341bf2ba19e6dbdb20375919028a893a5dfea2797049b190e2d7384654acf7b",
+      "qa_pair_id": "lru_safe_04_06",
+      "question_type": "section-fact",
+      "question": "Which principle is reinforced by the running examples in the section on community reading lab?",
+      "prediction": "['most confusion comes from noisy structure rather than missing effort']",
+      "ground_truth": [
+        "In Clara Sullivan's section, the module uses River Lab, Garden Desk, the welcome board, and corn puffs as anchors to argue that most confusion comes from noisy structure rather than missing effort."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:35.308873+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"准确提取核心原则，语义等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义等价。"
+      }
+    },
+    {
+      "prompt_hash": "da2d657058b67e0937acc330264ae397d9bc86815a974590ee5830cc6d21763a",
+      "qa_pair_id": "lru_safe_04_07",
+      "question_type": "section-fact",
+      "question": "What organizing sequence keeps repeating in the section on community reading lab?",
+      "prediction": "['ready the room, unify the signs, calm the check-in path, and close the day with written notes']",
+      "ground_truth": [
+        "For Chloe Bailey's community reading lab sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:37.195273+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"完整列出步骤，语义完全等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "完整列出步骤，语义完全等价"
+      }
+    },
+    {
+      "prompt_hash": "0b1b0111e2e161d0b9b2b5b6bb9ea8512cbb48c52f70e2898a7c6d8f33224864",
+      "qa_pair_id": "lru_safe_04_03",
+      "question_type": "section-fact",
+      "question": "Why does this section insist on same-day logging?",
+      "prediction": "['if the team wants a reliable retrospective']",
+      "ground_truth": [
+        "Because Henry Sanders's team needs a reliable retrospective for North Studio rather than a reconstruction built from next-day memory."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:37.209561+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"仅含部分关键词，结论不完整且未切题\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "仅含部分关键词，结论不完整且未切题"
+      }
+    },
+    {
+      "prompt_hash": "c3069e5a15caa49703b5779c012d8af4a971354ed0caaa12237d65a1fbacc0f5",
+      "qa_pair_id": "lru_safe_04_10",
+      "question_type": "section-fact",
+      "question": "Which four examples provide the structural backbone of the section on navigation desk drill?",
+      "prediction": "['room readiness', 'sign consistency', 'check-in pace', 'late documentation']",
+      "ground_truth": [
+        "In Aiden Parker's navigation desk drill section, the closing failure themes are room readiness, sign consistency, check-in pace, and late documentation."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:40.146615+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"准确列出参考答案的四个示例\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确列出参考答案的四个示例"
+      }
+    },
+    {
+      "prompt_hash": "ba00eae2af5cc997be0ca7a2c854da4d2e3318f5f1091d630352b74fdf47d2f0",
+      "qa_pair_id": "lru_safe_05_03",
+      "question_type": "section-fact",
+      "question": "社区阅读课 这部分材料材料始终按照什么顺序来组织？",
+      "prediction": "['先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则']",
+      "ground_truth": [
+        "对 白以宁 负责的 社区阅读课 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:42.447499+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"预测与参考答案核心顺序完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "预测与参考答案核心顺序完全一致"
+      }
+    },
+    {
+      "prompt_hash": "e197759523b13d5799c8c714125ca7ead3ba39aae99198f956417afe289335c3",
+      "qa_pair_id": "lru_safe_04_12",
+      "question_type": "section-fact",
+      "question": "What handling rules does this module set for the equipment, snack, and exception notes?",
+      "prediction": "['Movable equipment should be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; apple chips are handled according to their timing and placement; and notes are restricted to a limited role for exceptions only.']",
+      "ground_truth": [
+        "Place the portable speaker deliberately, delay apple chips until the flow is stable, and use amber notes only for exceptions."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:43.013921+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"零食规则缺失关键延迟条件，表述模糊\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "零食规则缺失关键延迟条件，表述模糊"
+      }
+    },
+    {
+      "prompt_hash": "335bb3c10ef6421c20f971f6687694e770a845dd2cc3bd16ea19d67180a715e5",
+      "qa_pair_id": "lru_safe_04_14",
+      "question_type": "section-fact",
+      "question": "What three operating constraints are emphasized in this section?",
+      "prediction": "['keep directional language short', 'use stable labels', 'avoid adding temporary wording unless the existing signs are clearly insufficient']",
+      "ground_truth": [
+        "In the maker rehearsal flow, seed bars should wait until the queue stabilizes, amber notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:46.136533+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测与参考答案语义完全无关\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案语义完全无关"
+      }
+    },
+    {
+      "prompt_hash": "cab284f18f01dfa4f7c9927b1c731d68382a9a37c2321ff102e0ba004fa085be",
+      "qa_pair_id": "lru_safe_05_01",
+      "question_type": "section-fact",
+      "question": "围绕 社区阅读课 的这部分材料，反复示例主要论证了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "邵书宁 负责的 社区阅读课 记录里，四条线分别是 远山室、花园台、签到板、牛奶饼"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:47.543445+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案语义完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案语义完全不符"
+      }
+    },
+    {
+      "prompt_hash": "6fe43bcaa46c949c5fe4256a79aa0e247fb14ec5fe8666f84039755d4637f38f",
+      "qa_pair_id": "lru_safe_05_06",
+      "question_type": "section-fact",
+      "question": "导览台演练 这一章四条关键运行示例分别是什么？",
+      "prediction": "['房间已开但不显得已就绪', '指示信息互相竞争', '签到发言过长', '观察记录延迟回写']",
+      "ground_truth": [
+        "在 余明远 负责的 导览台演练 场景里，结尾归纳的四类失误是：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:47.846274+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"预测与参考答案完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "预测与参考答案完全一致"
+      }
+    },
+    {
+      "prompt_hash": "f4a82629f2758a1f89a9725838cd2a94c31007f149b078f77b815434ae624d68",
+      "qa_pair_id": "lru_safe_04_16",
+      "question_type": "section-fact",
+      "question": "What purpose is served by keeping the training binder and signage in one visual line in this module?",
+      "prediction": "['To reduce decision friction']",
+      "ground_truth": [
+        "They are kept together so Clara Ellis can reduce decision friction during the first fifteen minutes in Pine Loft."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:48.036531+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"准确回答核心目的，语义等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确回答核心目的，语义等价。"
+      }
+    },
+    {
+      "prompt_hash": "6beeaf1a8407501f3badac2f7215dfb86bf3159320463fcce81ef6a21d6919f6",
+      "qa_pair_id": "lru_safe_04_11",
+      "question_type": "section-fact",
+      "question": "Before the first arrival, what two priorities define this module?",
+      "prediction": "['Harbor Hall must feel ready', 'keep the space around North Desk legible and calm']",
+      "ground_truth": [
+        "Make Harbor Hall feel ready, then let Isaac Bell and Liam Bell keep the space around North Desk legible and calm."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:48.082354+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"语义等价，准确概括两项核心优先事项\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "语义等价，准确概括两项核心优先事项"
+      }
+    },
+    {
+      "prompt_hash": "f1f966ca68da247f07cf8a6ef0e4d3310678c52ffb8f11729b4a829679d59cbd",
+      "qa_pair_id": "lru_safe_05_02",
+      "question_type": "section-fact",
+      "question": "围绕 入场说明会 的这部分材料，多条运行示例共同支撑了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "在 顾语宁 负责的这段记录里，围绕 晨光室、枫林台、相机包 和 牛奶饼 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:50.784491+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"准确提取核心原则，语义完全等价\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "准确提取核心原则，语义完全等价"
+      }
+    },
+    {
+      "prompt_hash": "a29bb56e5864fb7a61dbce379e5b0a0941ecdf17b102e135320933e6d21b360a",
+      "qa_pair_id": "lru_safe_05_10",
+      "question_type": "section-fact",
+      "question": "本模块 重点强调了哪三条操作约束？",
+      "prediction": "['未提供证据，无法回答']",
+      "ground_truth": [
+        "燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，所有观察都必须当天写回档案。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:53.419541+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测明确拒绝回答，未给出任何约束\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测明确拒绝回答，未给出任何约束"
+      }
+    },
+    {
+      "prompt_hash": "ff48aa0857f7282e5dbdaab1b50d33ff2523694f6046388711ea3f2692f6abd0",
+      "qa_pair_id": "lru_safe_04_15",
+      "question_type": "section-fact",
+      "question": "Why does this section insist on same-day logging?",
+      "prediction": "['if the team wants a reliable retrospective']",
+      "ground_truth": [
+        "Because Ella Reed's team needs a reliable retrospective for Pine Loft rather than a reconstruction built from next-day memory."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:56.764052+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"答案不完整，缺失关键原因。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "答案不完整，缺失关键原因。"
+      }
+    },
+    {
+      "prompt_hash": "e0120d65507881a83fcb9e016380e379afa61b68f7899f7d63daeaec3badb63a",
+      "qa_pair_id": "lru_safe_05_07",
+      "question_type": "section-fact",
+      "question": "这部分材料在首位参与者到场前强调哪两个准备重点？",
+      "prediction": "['场地达到可进入状态', '周边导视、桌牌和排队线保持一致']",
+      "ground_truth": [
+        "先让 书湾厅 达到可进入状态，并由 苏嘉木 与 周言舟 让 工坊台 周边的导视、桌牌和排队线保持一致。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:59.249836+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"缺失具体地点与负责人等关键实体\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺失具体地点与负责人等关键实体"
+      }
+    },
+    {
+      "prompt_hash": "caaed250f2e325006f42f6a21820a6973b4399da8ab5028f9f661cbfb8280fa2",
+      "qa_pair_id": "lru_safe_05_12",
+      "question_type": "section-fact",
+      "question": "本模块 把 培训手册箱 与导视牌放在同一视线带内的作用是什么？",
+      "prediction": "['在人流初期处理信息密度']",
+      "ground_truth": [
+        "这样做是为了让 罗清和 与 陆景初 在 竹影坊 的前段人流中降低信息密度带来的判断阻力。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:14:04.634508+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"缺少核心目的降低判断阻力，表述含糊\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺少核心目的降低判断阻力，表述含糊"
+      }
+    },
+    {
+      "prompt_hash": "4b1d20e14a3beaa9d4f877f6972402782069a4f58bb602cc37cd7c1c940222a2",
+      "qa_pair_id": "lru_safe_05_11",
+      "question_type": "section-fact",
+      "question": "本模块 强调所有观察必须当天写回档案的原因是什么？",
+      "prediction": "['第二天的会议很难复述真实细节']",
+      "ground_truth": [
+        "因为如果拖到第二天，会议就很难准确复述当时真正起作用的现场细节。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:14:08.212132+00:00",
+      "response_text": "{\"score\": 1, \"reason\": \"语义等价，准确概括核心原因。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "语义等价，准确概括核心原因。"
+      }
+    },
+    {
+      "prompt_hash": "dff8fb89abfb9fc59cb8c6beeac2ce8872fccb0ec4e29e93b6c4e19e8f2647d9",
+      "qa_pair_id": "lru_safe_05_13",
+      "question_type": "section-fact",
+      "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "沈知行 负责的 入场说明会 记录里，四条线分别是 晨光室、枫林台、相机包、牛奶饼"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:14:11.605971+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案内容完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案内容完全不符"
+      }
+    },
+    {
+      "prompt_hash": "8119cf26e7741f8f6ed31f5a655fb6d1ce346f31e5c057809f3fcc5f584d3faf",
+      "qa_pair_id": "lru_safe_05_08",
+      "question_type": "section-fact",
+      "question": "这部分材料分别怎样处理设备、零食和例外标识？",
+      "prediction": "['设备：讨论摆放位置（如便携音箱、标签机的摆放或与导视牌置于同一视线带）；零食：明确发放时机，强调不应过早摆上台面；例外标识：界定在例外情况中的使用边界，规定只能用于例外提示。']",
+      "ground_truth": [
+        "在 编目工坊 场景里，标签机 的摆放要服务于整体动线，米香块 不应抢在主提示之前出现，暖金 标识只用于例外情况。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:14:18.039344+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"缺失关键实体与具体限制，表述笼统\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "缺失关键实体与具体限制，表述笼统"
+      }
+    },
+    {
+      "prompt_hash": "8c80ac74e98690ad5be5349fa9fc34aea61ce1c42ade809d8cd551943204f812",
+      "qa_pair_id": "lru_safe_05_15",
+      "question_type": "section-fact",
+      "question": "入场说明会 这部分材料材料始终按照什么顺序来组织？",
+      "prediction": "['先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则']",
+      "ground_truth": [
+        "对 季泽言 负责的 入场说明会 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:14:21.640571+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"预测与参考答案核心顺序完全一致\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "预测与参考答案核心顺序完全一致"
+      }
+    },
+    {
+      "prompt_hash": "52d75dd85448d88ab90de7e7aeaacd29225a98afa19695574fecee83957758f0",
+      "qa_pair_id": "lru_safe_05_14",
+      "question_type": "section-fact",
+      "question": "围绕 社区阅读课 的这部分材料，多条运行示例共同支撑了什么原则？",
+      "prediction": "['不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "在 周清越 负责的这段记录里，围绕 远山室、花园台、签到板 和 牛奶饼 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:14:24.649649+00:00",
+      "response_text": "{\"score\":1,\"reason\":\"直接给出核心原则，语义完全等价。\"}",
+      "response_json": {
+        "score": 1,
+        "reason": "直接给出核心原则，语义完全等价。"
+      }
+    }
+  ],
+  "submission_name": "run_03",
+  "team_id": "run_03",
+  "task_type": "Long_Range_Understanding",
+  "sub_dataset": "safe_green_lru",
+  "metric_name": "llm_judge_qa"
+}

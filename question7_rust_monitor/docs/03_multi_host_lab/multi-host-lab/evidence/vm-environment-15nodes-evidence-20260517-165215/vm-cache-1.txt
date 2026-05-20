@@ -1,0 +1,7 @@
+host_id=vm-cache-1
+role=cache-primary
+ip=192.168.150.17
+mac=52:54:00:50:00:17
+vcpus=3
+memory_mb=8192
+disk_gb=40

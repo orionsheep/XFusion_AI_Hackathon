@@ -1,0 +1,315 @@
+{
+  "entries": [
+    {
+      "prompt_hash": "9ab4ecb8c303624d00edf56db11600c18e0ab3bfcbb08139848df3bd3ff1156a",
+      "qa_pair_id": "ar_safe_03_15",
+      "question_type": "multi-record-retrieval",
+      "question": "社区阅读课 这条记录由 余清越 负责、协作同事 协同时，当前主会场应记为哪里？",
+      "prediction": "['远山室']",
+      "ground_truth": [
+        "余清越，温闻笙"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:51.341654+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "987e1fcf32fa74086e1a1639f1b66d0b49f1f06970e331b5019ed05a64616eda",
+      "qa_pair_id": "ar_safe_05_05",
+      "question_type": "multi-record-retrieval",
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "prediction": "['清风厅']",
+      "ground_truth": [
+        "温闻川，乔雨桐"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:52.549530+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "458c89df3cbe56969022350b9581f24df645828cae01190501dec401c7647d11",
+      "qa_pair_id": "ar_safe_05_15",
+      "question_type": "multi-record-retrieval",
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "prediction": "['清风厅']",
+      "ground_truth": [
+        "程闻川，罗雨桐"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:52.634726+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "382476d96b47da8b477887c66fc081ec0db325224831380236ddc65a51baaa05",
+      "qa_pair_id": "ar_safe_03_10",
+      "question_type": "multi-record-retrieval",
+      "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 燕麦饼，主会场是哪一个？",
+      "prediction": "['星河坊']",
+      "ground_truth": [
+        "程安禾，陆知衡"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:53.911171+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全不同\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不同"
+      }
+    },
+    {
+      "prompt_hash": "a15d75479659d66141c088ee4ca3ca577779d8c29de7ce6275027765fc1eb0af",
+      "qa_pair_id": "ar_safe_04_05",
+      "question_type": "multi-record-retrieval",
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+      "prediction": "['Maple Room']",
+      "ground_truth": [
+        "Violet Bennett and Emily Rivera"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:55.402854+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"预测答案与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "59fead0eada93a2c137d4d99cc43ee6e7f343303173e2e2bee8e173f6511b38f",
+      "qa_pair_id": "ar_safe_04_15",
+      "question_type": "multi-record-retrieval",
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+      "prediction": "['Maple Room']",
+      "ground_truth": [
+        "Mason Bennett and Leo Rivera"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:55.784263+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "9a7a2c9fc8aaf87e328ef28b50703cd1bc0d6ecc844b8b8241e6b1e72899bf05",
+      "qa_pair_id": "ar_safe_01_10",
+      "question_type": "multi-record-retrieval",
+      "question": "在 入场说明会 这条安排里，如果服务点是 枫林台、现场补给是 米香块，主会场是哪一个？",
+      "prediction": "['晨光室']",
+      "ground_truth": [
+        "裴嘉木，岳之恒"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:56.178196+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全不一致\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不一致"
+      }
+    },
+    {
+      "prompt_hash": "ab17c701330ec5cd9a056229293b622047aca5b17d1e3c9ab9da592f9b9c4838",
+      "qa_pair_id": "ar_safe_00_05",
+      "question_type": "multi-record-retrieval",
+      "question": "For the navigation desk drill setup that routes check-in through Studio Desk and keeps seed bars on hand, which room stays active?",
+      "prediction": "['Sun Court']",
+      "ground_truth": [
+        "Caleb Adams and Violet Scott"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:57.047696+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "e7b0786a5d2f25a0d2d458cfe055c80906f68eefde9c362fb1c021b41a425c98",
+      "qa_pair_id": "ar_safe_01_05",
+      "question_type": "multi-record-retrieval",
+      "question": "展陈复核会 这条记录由 姜清越 负责、顾雨桐 协同时，当前主会场应记为哪里？",
+      "prediction": "['竹影坊']",
+      "ground_truth": [
+        "姜清越，顾雨桐"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:57.048632+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案不符"
+      }
+    },
+    {
+      "prompt_hash": "10f8cfdba45d245482a0568d6a447c2087d05eec6ca470e52c32addfd2f2243f",
+      "qa_pair_id": "ar_safe_04_10",
+      "question_type": "multi-record-retrieval",
+      "question": "Which active room goes with the community reading lab record led by Leo Bell with the listed support coordinator?",
+      "prediction": "['River Lab']",
+      "ground_truth": [
+        "Leo Bell and Violet Sullivan"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:57.097824+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"实体完全不同，语义不等价。\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "实体完全不同，语义不等价。"
+      }
+    },
+    {
+      "prompt_hash": "bd6162e000034af89ab8c98745e6305de4292a64a7b2ce9d45d93617752cf186",
+      "qa_pair_id": "ar_safe_00_15",
+      "question_type": "multi-record-retrieval",
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps apple chips on hand, which room stays active?",
+      "prediction": "['Maple Room']",
+      "ground_truth": [
+        "Henry Turner and Chloe Foster"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:57.335916+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"预测答案与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "1e5ae0a18de7fa57e0efbea81f1f76ec324d3dcbc1a40a0492afdc67296adc14",
+      "qa_pair_id": "ar_safe_03_05",
+      "question_type": "multi-record-retrieval",
+      "question": "编目工坊 这条记录由 梁星阑 负责、何明远 协同时，当前主会场应记为哪里？",
+      "prediction": "['清风厅']",
+      "ground_truth": [
+        "梁星阑，何明远"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:57.932901+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"与参考答案完全不一致\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案完全不一致"
+      }
+    },
+    {
+      "prompt_hash": "a1721b491a977a5190c8887386b3d571794d9f0b6b7f0ff360b8c407e999c626",
+      "qa_pair_id": "ar_safe_02_10",
+      "question_type": "multi-record-retrieval",
+      "question": "Which active room goes with the catalog workshop record led by Ethan Moore and supported by Lucy Bell?",
+      "prediction": "['Harbor Hall']",
+      "ground_truth": [
+        "Ethan Moore and Lucy Bell"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:58.976568+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"与参考答案实体不匹配\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "与参考答案实体不匹配"
+      }
+    },
+    {
+      "prompt_hash": "aa5df7aef4d964b709bd96b694661caf72638c2f81ae21962e4772136a8d5efd",
+      "qa_pair_id": "ar_safe_01_15",
+      "question_type": "multi-record-retrieval",
+      "question": "编目工坊 这条记录由 林静姝 负责、杜承远 协同时，当前主会场应记为哪里？",
+      "prediction": "['清风厅']",
+      "ground_truth": [
+        "林静姝，杜承远"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:59.450971+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "f569369e57b7def60bfeefa11063e4e1cd96d803ca0d34b8b4c81e62ea12a2b6",
+      "qa_pair_id": "ar_safe_00_10",
+      "question_type": "multi-record-retrieval",
+      "question": "Which active room goes with the exhibit setup review record led by Nina Price and supported by Mason Reed?",
+      "prediction": "['Pine Loft']",
+      "ground_truth": [
+        "Nina Price and Mason Reed"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:00.231958+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案不符"
+      }
+    },
+    {
+      "prompt_hash": "69a96c289db12c5dbae0b5556792a3a2a8c57b9ff866e2c4bfaabc99b9b83f1a",
+      "qa_pair_id": "ar_safe_02_05",
+      "question_type": "multi-record-retrieval",
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps corn puffs on hand, which room stays active?",
+      "prediction": "['Maple Room']",
+      "ground_truth": [
+        "Mia Powell and Henry Rivera"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:01.536591+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"预测与参考答案实体完全不同\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测与参考答案实体完全不同"
+      }
+    },
+    {
+      "prompt_hash": "b968a761492a99fda17ea7916580d419d879f2d28acd223a0fcc9a57d0de5f80",
+      "qa_pair_id": "ar_safe_02_15",
+      "question_type": "multi-record-retrieval",
+      "question": "For the maker rehearsal setup that routes check-in through River Desk and keeps seed bars on hand, which room stays active?",
+      "prediction": "['North Studio']",
+      "ground_truth": [
+        "Emily Perry and Liam Hayes"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:01.549763+00:00",
+      "response_text": "{\"score\": 0, \"reason\": \"预测答案与参考答案完全不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案完全不符"
+      }
+    },
+    {
+      "prompt_hash": "6d455f335f0f8a0ac747b639c612982146ab315dbf6d2dfb4f33982ad5085444",
+      "qa_pair_id": "ar_safe_05_10",
+      "question_type": "multi-record-retrieval",
+      "question": "导览台演练 这条记录由 韩闻笙 负责、许明岚 协同时，当前主会场应记为哪里？",
+      "prediction": "['书湾厅']",
+      "ground_truth": [
+        "韩闻笙，许明岚"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:04.139366+00:00",
+      "response_text": "{\"score\":0,\"reason\":\"预测答案与参考答案不符\"}",
+      "response_json": {
+        "score": 0,
+        "reason": "预测答案与参考答案不符"
+      }
+    }
+  ],
+  "submission_name": "run_03",
+  "team_id": "run_03",
+  "task_type": "Accurate_Retrieval",
+  "sub_dataset": "safe_green_ar",
+  "metric_name": "llm_judge_qa"
+}

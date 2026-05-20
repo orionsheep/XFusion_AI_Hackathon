@@ -1,0 +1,58 @@
+{
+  "name": "openclaw-industrial-control-agent",
+  "displayName": "OpenClaw 工控板 Agent",
+  "version": "0.2.0",
+  "language": "zh-CN",
+  "systemPrompt": "openclaw/system-prompt.md",
+  "skill": "skills/industrial-control-board/SKILL.md",
+  "toolsCatalog": "openclaw/tools.catalog.json",
+  "resources": {
+    "attachmentIndex": "openclaw/resources/attachment-index.json",
+    "softwareAttachments": "openclaw/resources/software_attachments"
+  },
+  "tools": {
+    "profile": "industrial-board-full",
+    "allow": [
+      "read_temperature_humidity",
+      "set_rgb_light",
+      "blink_rgb_light",
+      "trigger_alarm",
+      "temperature_condition_control",
+      "board_doctor",
+      "serial_doctor",
+      "hardware_acceptance",
+      "export_dialogue_history",
+      "hardware_knowledge_lookup",
+      "open_attachment_resource"
+    ]
+  },
+  "defaultHardware": "auto",
+  "entrypoints": {
+    "chatCli": "npm run openclaw:chat -- --instruction \"读取当前温湿度\"",
+    "webChat": "npm run openclaw:web -- --hardware remote --port 8787",
+    "acceptance": "npm run hardware:acceptance -- --hardware remote --alarm-track 2 --alarm-seconds 2"
+  },
+  "hardwareProfiles": {
+    "remote": {
+      "host": "192.168.1.101",
+      "user": "root",
+      "sensorPort": "/dev/ttyUSB1",
+      "lightPort": "/dev/ttyUSB0",
+      "baud": 9600,
+      "sensorAddr": "AUTO",
+      "lightAddr": "0x01"
+    },
+    "sim": {
+      "sensorPort": "SIM",
+      "lightPort": "SIM",
+      "baud": 9600,
+      "sensorAddr": "0x01",
+      "lightAddr": "0xFF"
+    }
+  },
+  "evidence": {
+    "jsonl": "logs/dialogue.jsonl",
+    "html": "/Users/mychanging/Desktop/HTML报告/xfusion-q3-real-hardware-history.html",
+    "package": "dist/submission_source.zip"
+  }
+}

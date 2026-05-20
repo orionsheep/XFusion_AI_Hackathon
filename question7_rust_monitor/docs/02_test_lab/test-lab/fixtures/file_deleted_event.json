@@ -1,0 +1,26 @@
+{
+  "id": "test-lab-file-deleted",
+  "source": "file_watch",
+  "event_type": "file_deleted",
+  "severity": "Info",
+  "message": "Watched file b.txt was deleted from demo-watch",
+  "metrics": [
+    {
+      "name": "file.event.count",
+      "value": 1.0,
+      "unit": "count",
+      "labels": {
+        "path": "/home/xfusion/rust-sysmonitor-work/test-lab/demo-watch/b.txt",
+        "operation": "delete"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_file_event.sh",
+    "watched path: test-lab/demo-watch"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain file deletion event with path, operation sequence, and audit value."
+}
+

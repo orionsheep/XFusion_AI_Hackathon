@@ -1,0 +1,297 @@
+./sysmonitor-kmod.spec:63:install -d -m 700 %{buildroot}%{_sysconfdir}/sysmonitor/process
+./sysmonitor-kmod.spec:70:install -m 600 conf/process/* %{buildroot}%{_sysconfdir}/sysmonitor/process
+./sysmonitor-kmod.spec:83:install -m 600 conf/process_fd_conf %{buildroot}%{_sysconfdir}/sysmonitor/process_fd_conf
+./sysmonitor-kmod.spec:98:install -m 500 script/process_clock_data.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:142:%dir %{_sysconfdir}/sysmonitor/process
+./sysmonitor-kmod.spec:151:%config(noreplace) %{_sysconfdir}/sysmonitor/process/*
+./sysmonitor-1.3.2/test/process/CMakeLists.txt:8:add_executable(process_llt ../../src/common.c ../../src/process.c ../common_interface/common_interface.c ../../src/monitor_thread.c process_llt.c)
+./sysmonitor-1.3.2/test/process/process_llt.c:31:#define PROCESS_TEST_LOG "/home/process.log"
+./sysmonitor-1.3.2/test/process/process_llt.c:41:    (void)exec_cmd_test("mv /etc/sysmonitor/process /etc/sysmonitor/process-bak");
+./sysmonitor-1.3.2/test/process/process_llt.c:55:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:56:    (void)exec_cmd_test("mv /etc/sysmonitor/process-bak /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:66:    ret = exec_cmd_test("cat /home/process.log | grep 'process monitor starting up'");
+./sysmonitor-1.3.2/test/process/process_llt.c:68:    ret = exec_cmd_test("cat /home/process.log | grep 'process monitor started'");
+./sysmonitor-1.3.2/test/process/process_llt.c:70:    ret = exec_cmd_test("cat /home/process.log | grep '/etc/sysmonitor/process not exist'");
+./sysmonitor-1.3.2/test/process/process_llt.c:72:    (void)exec_cmd_test("mkdir -p /etc/sysmonitor && mkdir /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:73:    (void)exec_cmd_test("chmod -R 777 /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:76:    ret = exec_cmd_test("cat /home/process.log | grep '/etc/sysmonitor/process: bad file mode'");
+./sysmonitor-1.3.2/test/process/process_llt.c:78:    (void)exec_cmd_test("chmod -R 700 /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:79:    (void)exec_cmd_test("touch /etc/sysmonitor/process/test1 && chmod 777 /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:82:    ret = exec_cmd_test("cat /home/process.log | grep 'test1: bad file mode'");
+./sysmonitor-1.3.2/test/process/process_llt.c:84:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:92:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' > /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:93:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:94:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:95:    (void)exec_cmd_test("echo 'MONITOR_MODE=serial' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:96:    (void)exec_cmd_test("echo 'CHECK_AS_PARAM   =off' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:99:    ret = exec_cmd_test("cat /home/process.log | grep 'someitems is empty on process monitor! "
+./sysmonitor-1.3.2/test/process/process_llt.c:102:    ret = exec_cmd_test("cat /home/process.log | grep 'parse test4 error'");
+./sysmonitor-1.3.2/test/process/process_llt.c:104:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:106:    (void)exec_cmd_test("echo 'NAME=sshd666' > /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:107:    (void)exec_cmd_test("echo 'USER=root' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:108:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:109:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:110:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:111:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:112:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=0' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:115:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:118:    ret = exec_cmd_test("cat /home/process.log | grep 'parse test6 error'");
+./sysmonitor-1.3.2/test/process/process_llt.c:120:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:130:                        "1234567890123456789012345678901234567890123456789' > /etc/sysmonitor/process/test10");
+./sysmonitor-1.3.2/test/process/process_llt.c:133:    ret = exec_cmd_test("cat /home/process.log | grep 'get_value_from_config: config size should be less than 200'");
+./sysmonitor-1.3.2/test/process/process_llt.c:135:    ret = exec_cmd_test("cat /home/process.log | grep 'parse test10 error'");
+./sysmonitor-1.3.2/test/process/process_llt.c:137:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test10");
+./sysmonitor-1.3.2/test/process/process_llt.c:139:    (void)exec_cmd_test("echo 'NAME=!@#$%^&*()' > /etc/sysmonitor/process/test11");
+./sysmonitor-1.3.2/test/process/process_llt.c:142:    ret = exec_cmd_test("cat /home/process.log | grep 'include nonsecure character!' | grep '!@#' | grep '()'");
+./sysmonitor-1.3.2/test/process/process_llt.c:144:    ret = exec_cmd_test("cat /home/process.log | grep 'parse test11 error'");
+./sysmonitor-1.3.2/test/process/process_llt.c:146:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test11");
+./sysmonitor-1.3.2/test/process/process_llt.c:154:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:155:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:156:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:157:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:158:    (void)exec_cmd_test("echo 'MONITOR_MODE=unknown' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:161:    ret = exec_cmd_test("cat /home/process.log | grep 'MONITOR_MODE config illegal, check unknown'");
+./sysmonitor-1.3.2/test/process/process_llt.c:163:    ret = exec_cmd_test("cat /home/process.log | grep 'parse test7 error'");
+./sysmonitor-1.3.2/test/process/process_llt.c:165:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:167:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:168:    (void)exec_cmd_test("echo 'NAME=sshd888' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:169:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:170:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:171:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:174:    ret = exec_cmd_test("cat /home/process.log | grep 'add sshd888 to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:176:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:178:    (void)exec_cmd_test("echo 'NAME=sshd999' > /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:179:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:180:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/test.sh' >> /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:181:    (void)exec_cmd_test("echo 'STOP_COMMAND=/home/stop.sh' >> /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:184:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:187:    ret = exec_cmd_test("cat /home/process.log | grep 'add sshd999 to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:189:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:197:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' > /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:198:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:199:    (void)exec_cmd_test("echo 'NAME=sshd-test' >> /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:202:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:205:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:207:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd-test1' > /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:208:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=systemctl status sshd-test1' >> /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:209:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd-test1' >> /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:210:    (void)exec_cmd_test("echo 'NAME=sshd-test1' >> /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:213:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:216:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:218:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=sleep 1' > /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:219:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=sleep 35' >> /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:220:    (void)exec_cmd_test("echo 'STOP_COMMAND=sleep 1' >> /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:221:    (void)exec_cmd_test("echo 'NAME=test333' >> /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:224:    ret = exec_cmd_test("cat /home/process.log | grep 'execute sleep 35 error'");
+./sysmonitor-1.3.2/test/process/process_llt.c:226:    ret = exec_cmd_test("cat /home/process.log | grep 'add test333 to process monitor list failed'");
+./sysmonitor-1.3.2/test/process/process_llt.c:228:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:239:    (void)exec_cmd_test("echo '#test process monitor' > /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:240:    (void)exec_cmd_test("echo '    NAME=sshd111' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:241:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:242:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:243:    (void)exec_cmd_test("echo 'STOP_COMMAND=   systemctl restart sshd' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:246:    ret = exec_cmd_test("cat /home/process.log | grep 'add sshd111 to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:248:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:251:    (void)exec_cmd_test("echo 'NAME=sshd111' > /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:252:    (void)exec_cmd_test("echo 'USER=test' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:253:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:254:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:255:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:256:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:257:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=10' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:260:    ret = exec_cmd_test("cat /home/process.log | grep 'error: user test not exsit in system'");
+./sysmonitor-1.3.2/test/process/process_llt.c:262:    (void)exec_cmd_test("cat /home/process.log");
+./sysmonitor-1.3.2/test/process/process_llt.c:263:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:265:    (void)exec_cmd_test("echo 'NAME=sshd222' > /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:266:    (void)exec_cmd_test("echo 'USER=test' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:267:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:268:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:269:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:273:    ret = exec_cmd_test("cat /home/process.log | grep 'add sshd222 to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:275:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:289:    (void)exec_cmd_test("rm -rf /home/process.log");
+./sysmonitor-1.3.2/test/process/process_llt.c:292:        ret = exec_cmd_test("cat /home/process.log | grep 'reload process monitor end'");
+./sysmonitor-1.3.2/test/process/process_llt.c:305:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:306:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:307:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:308:    (void)exec_cmd_test("echo 'STOP_COMMAND=/home/stop.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:309:    (void)exec_cmd_test("echo 'CHECK_AS_PARAM=on' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:321:    ret = exec_cmd_test("cat /home/process.log | grep 'add /home/test.sh to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:327:    ret = exec_cmd_test("cat /home/process.log | grep 'execute MONITOR_COMMAND' | "
+./sysmonitor-1.3.2/test/process/process_llt.c:334:    ret = exec_cmd_test("cat /home/process.log | "
+./sysmonitor-1.3.2/test/process/process_llt.c:337:    ret = exec_cmd_test("cat /home/process.log | grep 'use \"/home/recover.sh 1\" recover failed,errno 1'");
+./sysmonitor-1.3.2/test/process/process_llt.c:342:    ret = exec_cmd_test("cat /home/process.log | grep '/home/test.sh is recovered'");
+./sysmonitor-1.3.2/test/process/process_llt.c:345:    (void)exec_cmd_test("rm -rf /home/recover.sh && rm -rf /home/stop.sh && rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:350:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:351:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:352:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:353:    (void)exec_cmd_test("echo 'USE_CMD_ALARM=on' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:371:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:375:    (void)exec_cmd_test("echo 'ALARM_RECOVER_COMMAND=/home/alarm_recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:382:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:391:    (void)exec_cmd_test("rm -rf /home/process.log");
+./sysmonitor-1.3.2/test/process/process_llt.c:393:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:408:    ret = exec_cmd_test("cat /home/process.log | grep 'add /home/test.sh to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:410:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:414:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:417:    (void)exec_cmd_test("echo 'ALARM_COMMAND=/home/alarm.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:425:    ret = exec_cmd_test("cat /home/process.log | grep 'add /home/test.sh to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:427:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:431:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:441:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:451:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:456:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:457:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:458:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:459:    (void)exec_cmd_test("echo 'STOP_COMMAND=/home/stop.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:460:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:461:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=1' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:488:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:492:    (void)exec_cmd_test("rm -rf /home/stop.sh && rm -rf /home/monitor.log && rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:500:    (void)exec_cmd_test("echo 'USE_CMD_ALARM=on' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:501:    (void)exec_cmd_test("echo 'ALARM_COMMAND=/home/alarm.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:506:    (void)exec_cmd_test("echo 'ALARM_RECOVER_COMMAND=/home/alarm_recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:514:    ret = exec_cmd_test("cat /home/process.log | grep 'add /home/test.sh to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:516:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:523:    ret = exec_cmd_test("cat /home/process.log | "
+./sysmonitor-1.3.2/test/process/process_llt.c:527:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:536:    ret = exec_cmd_test("cat /home/process.log | grep "
+./sysmonitor-1.3.2/test/process/process_llt.c:549:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:550:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:558:    ret = exec_cmd_test("cat /home/process.log | grep 'add /home/test.sh to process monitor list'");
+./sysmonitor-1.3.2/test/process/process_llt.c:564:    ret = exec_cmd_test("cat /home/process.log | "
+./sysmonitor-1.3.2/test/process/process_llt.c:570:    ret = exec_cmd_test("cat /home/process.log | grep '/home/test.sh is recovered'");
+./sysmonitor-1.3.2/test/process/process_llt.c:579:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:586:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/*");
+./sysmonitor-1.3.2/test/process/process_llt.c:587:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:588:    (void)exec_cmd_test("echo 'NAME=testdbus' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:589:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:590:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=3' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:591:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/test_dbus.sh' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:618:    ret = exec_cmd_test("cat /home/process.log | grep 'testdbus is abnormal' | grep 'sysmonitor'");
+./sysmonitor-1.3.2/test/process/process_llt.c:623:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:630:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/*");
+./sysmonitor-1.3.2/test/process/process_llt.c:631:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:632:    (void)exec_cmd_test("echo 'NAME=testdbus' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:633:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:634:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=3' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:635:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/test_dbus.sh' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:662:    ret = exec_cmd_test("cat /home/process.log | grep 'testdbus is abnormal' | grep 'sysmonitor'");
+./sysmonitor-1.3.2/test/process/process_llt.c:668:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:690:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:697:    (void)exec_cmd_test("echo 'cat >/etc/sysmonitor/process/paral${i} <<EOF' >> /home/prepare.sh");
+./sysmonitor-1.3.2/test/process/process_llt.c:724:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/paral* /home/monitor*.sh /home/monitor*.log");
+./sysmonitor-1.3.2/test/common_interface/common_interface.h:21:#define PROC_FDTHRESHOLD "/proc/fdthreshold"
+./sysmonitor-1.3.2/test/common_interface/common_interface.h:22:#define RROC_FDENABLE "/proc/fdenable"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:314:    (void)exec_cmd_test("cp ./common/process_exit_test /home");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:317:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:324:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:329:    (void)exec_cmd_test("rm -rf /home/process_exit_test && rm -rf /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:388:    (void)exec_cmd_test("cp ./common/process_exit_test /home");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:389:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:398:    (void)exec_cmd_test("rm -rf /home/process_exit_test && rm -rf /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:488:    (void)exec_cmd_test("cp ./common/process_exit_test /home");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:489:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:501:    (void)exec_cmd_test("rm -rf /home/process_exit_test && rm -rf /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/sysmonitor/CMakeLists.txt:16:add_executable(${EXE_TEST} ../../src/common.c ../../src/custom.c ../../src/disk.c ../../src/fsmonitor.c ../../src/filemonitor.c ../../src/process.c ../../src/sys_resources.c ../../src/sys_event.c ../../src/sysmonitor.c ../../src/zombie.c ../../src/monitor_thread.c)
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:113:    (void)exec_cmd_test("echo 'NAME=test' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:114:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=echo 1' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:115:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:116:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=1' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:127:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:388:    (void)exec_cmd_test("mv /etc/sysmonitor/process_fd_conf /etc/sysmonitor/process_fd_conf-bak");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:391:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'open /etc/sysmonitor/process_fd_conf error'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:393:    (void)exec_cmd_test("echo 'PR_FD_ALARM=\"80.0\"' > /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:399:    (void)exec_cmd_test("echo 'PR_FD_ALARM=\"0\"' > /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:405:    (void)exec_cmd_test("echo 'PR_FD_ALARM=\"100\"' > /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:411:    (void)exec_cmd_test("mv /etc/sysmonitor/process_fd_conf-bak /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:415:    (void)monitor_popen("cat /proc/fdthreshold", buf, sizeof(buf) - 1, 0, NULL);
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:423:    (void)monitor_popen("cat /proc/fdenable", enablebuf, sizeof(enablebuf) - 1, 0, NULL);
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:63:    ret = exec_cmd_test("cat /home/file.log | grep '(/proc /sys /dev)file /proc no need to monitor'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:65:    ret = exec_cmd_test("cat /home/file.log | grep '(/proc /sys /dev)file /sys no need to monitor'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:67:    ret = exec_cmd_test("cat /home/file.log | grep '(/proc /sys /dev)file /dev no need to monitor'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:114:    (void)exec_cmd_test("echo '/proc 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/common/common_llt.c:47:    (void)monitor_cmd(DEFAULT_USER_ID, "cp ./common/process_exit_test /home", 0, NULL, true);
+./sysmonitor-1.3.2/test/common/common_llt.c:48:    ret = monitor_popen("/home/process_exit_test", temp, sizeof(temp), MIN_TEST_TEMP, NULL);
+./sysmonitor-1.3.2/test/common/common_llt.c:414:    ret = set_value_to_file("1", "/proc/fdenable1");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1022:    (void)monitor_popen("cat /proc/sys/fs/file-max", temp, sizeof(temp) - 1, 0, NULL);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1357:    ret = set_sys_resources_max("/proc/sys/kernel/pid_max", g_pid_max, PID_MAX);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1358:    ret += set_sys_resources_max("/proc/sys/kernel/threads-max", g_threads_max, THREADS_MAX);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1359:    ret += set_sys_resources_max("/proc/sys/fs/file-max", g_file_max, FILE_MAX);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1366:    ret = recover_sys_resources_max("/proc/sys/kernel/pid_max", g_pid_max);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1367:    ret += recover_sys_resources_max("/proc/sys/kernel/threads-max", g_threads_max);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1368:    ret += recover_sys_resources_max("/proc/sys/fs/file-max", g_file_max);
+./sysmonitor-1.3.2/src/process.c:29:#define PS_CONFIG_DIR "/etc/sysmonitor/process"
+./sysmonitor-1.3.2/src/process.c:635: * Repo alarm by alarm cmd (configure by /etc/sysmonitor/process/XXX) when process is recovered
+./sysmonitor-1.3.2/src/sys_resources.c:43:#define PROC_SYSRQ_TRIGGER "/proc/sysrq-trigger"
+./sysmonitor-1.3.2/src/sys_resources.c:104:    unsigned long long u, n, s, i, w, x, y, z;                                 /* as represented in /proc/stat */
+./sysmonitor-1.3.2/src/sys_resources.c:773:    ret = snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "cat /proc/stat | grep -w cpu%u", cpu);
+./sysmonitor-1.3.2/src/sys_resources.c:847:    fp = fopen("/proc/stat", "r");
+./sysmonitor-1.3.2/src/sys_resources.c:849:        log_printf(LOG_ERR, "failed /proc/stat open [%d]", errno);
+./sysmonitor-1.3.2/src/sys_resources.c:857:        log_printf(LOG_ERR, "failed /proc/stat read [%d]", errno);
+./sysmonitor-1.3.2/src/sys_resources.c:864:        log_printf(LOG_INFO, "failed /proc/stat read");
+./sysmonitor-1.3.2/src/sys_resources.c:1091:    fd = open("/proc/meminfo", O_RDONLY);
+./sysmonitor-1.3.2/src/sys_resources.c:1093:        log_printf(LOG_ERR, "get_mem_info: open /proc/meminfo failed, errno[%d]", errno);
+./sysmonitor-1.3.2/src/sys_resources.c:1101:        log_printf(LOG_ERR, "get_mem_info: read /proc/meminfo failed, rrno[%d]", errno);
+./sysmonitor-1.3.2/src/sys_resources.c:1168:    fp = fopen("/proc/meminfo", "r");
+./sysmonitor-1.3.2/src/sys_resources.c:1170:        log_printf(LOG_ERR, "show_memory_info: fopen /proc/meminfo error [%d]", errno);
+./sysmonitor-1.3.2/src/sys_resources.c:1173:    log_printf(LOG_INFO, "---------------show /proc/meminfo: ---------------");
+./sysmonitor-1.3.2/src/sys_resources.c:1407:    ret = snprintf_s(path, MAX_TEMPSTR, MAX_TEMPSTR - 1, "/proc/%s/task", name);
+./sysmonitor-1.3.2/src/sys_resources.c:1427: * get process count and threads count from /proc/xxx/task/
+./sysmonitor-1.3.2/src/sys_resources.c:1428: * read /proc/xxx/task/ count for process count and count for dir, which name is number for threads count
+./sysmonitor-1.3.2/src/sys_resources.c:1440:    dir = opendir("/proc");
+./sysmonitor-1.3.2/src/sys_resources.c:1442:        log_printf(LOG_ERR, "open /proc failed");
+./sysmonitor-1.3.2/src/sys_resources.c:1641:    ret = get_item_from_proc_file("/proc/sys/kernel/threads-max", &cnt_threads_max);
+./sysmonitor-1.3.2/src/sys_resources.c:1669:    ret = get_item_from_proc_file("/proc/sys/kernel/pid_max", &cnt_max);
+./sysmonitor-1.3.2/src/sys_resources.c:1740:    ret = snprintf_s(cmd_file, sizeof(cmd_file), sizeof(cmd_file) - 1, "/proc/%s/cmdline", pid);
+./sysmonitor-1.3.2/src/sys_resources.c:1846:    dp = opendir("/proc");
+./sysmonitor-1.3.2/src/sys_resources.c:1848:        log_printf(LOG_ERR, "dir [/proc] not exist,failed to get open fd most three processes");
+./sysmonitor-1.3.2/src/sys_resources.c:1874:            ret = snprintf_s(fd_dir, sizeof(fd_dir), sizeof(fd_dir) - 1, "/proc/%s/fd", dirp->d_name);
+./sysmonitor-1.3.2/src/sys_resources.c:1893:    char file[MAX_TEMPSTR] = "/proc/sys/fs/file-nr";
+./sysmonitor-1.3.2/src/filemonitor.c:221:    /* check /proc/ /sys/ /dev/ */
+./sysmonitor-1.3.2/src/filemonitor.c:222:    if (!memcmp(tmp_path, "/proc/", strlen("/proc/")) ||
+./sysmonitor-1.3.2/src/filemonitor.c:224:        log_printf(LOG_INFO, "(/proc /sys /dev)file %s no need to monitor.", file_path);
+./sysmonitor-1.3.2/src/filemonitor.c:278:    /* add / to last to check /proc/ /sys/ /dev/ and /var/log/ */
+./sysmonitor-1.3.2/src/fsmonitor.c:40:    ret = monitor_popen("cat /proc/mounts | grep -E -w 'ext3|ext4' |awk '{print $1}'",
+./sysmonitor-1.3.2/src/sys_event.c:24:#define SYS_EVENT_FD_PATH "/proc/sysmonitor"
+./sysmonitor-1.3.2/src/sys_event.c:25:#define PROC_FDTHRESHOLD "/proc/fdthreshold"
+./sysmonitor-1.3.2/src/sys_event.c:26:#define RROC_FDENABLE "/proc/fdenable"
+./sysmonitor-1.3.2/src/sys_event.c:608:    { "/etc/sysmonitor/process_fd_conf", parse_process_fd_line, check_process_fd_config },
+./sysmonitor-1.3.2/src/disk.c:959:        ret = snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "cat /proc/diskstats | grep -w %s",
+./sysmonitor-1.3.2/src/disk.c:986:        ret = snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "cat /proc/diskstats | grep -w %s",
+./sysmonitor-1.3.2/module/signo_catch.c:14:#include <linux/proc_fs.h>
+./sysmonitor-1.3.2/module/signo_catch.c:292:		printk(KERN_ERR "signo_catch: create /proc/sig_catch failed.\n");
+./sysmonitor-1.3.2/module/sysmonitor_main.c:13:#include <linux/proc_fs.h>
+./sysmonitor-1.3.2/module/sysmonitor_main.c:179:		pr_err("[sysmonitor]: create /proc/sysmonitor failed.\n");
+./sysmonitor-1.3.2/module/fdstat.c:12:#include <linux/proc_fs.h>
+./sysmonitor-1.3.2/conf/collect_fd_list:7:#收集的进程执行路径及参数，与/proc/pid/cmdline中一致，不支持模糊匹配
+./sysmonitor-1.3.2/service/sysmonitor.service:12:ExecStartPre=-/bin/bash /usr/libexec/sysmonitor/process_clock_data.sh init
+./sysmonitor-1.3.2/service/sysmonitor.service:16:ExecStopPost=-/bin/bash /usr/libexec/sysmonitor/process_clock_data.sh rm
+./sysmonitor-1.3.2/script/rm_duplicat_conf.sh:10:	local process_path="/etc/sysmonitor/process"
+./sysmonitor-1.3.2/script/check_syslog.sh:22:if [ ! -d /proc/${G_SYSLOG_PID}/fd ]; then
+./sysmonitor-1.3.2/script/check_syslog.sh:23:	logger -t "sysmonitor" "[$(date +"%Y-%m-%d:%H:%M:%S")]sysmonitor[$(pidof sysmonitor)]: The directory of /proc/${G_SYSLOG_PID}/fd does not exist, now restart rsyslog"
+./sysmonitor-1.3.2/script/check_syslog.sh:28:for i in $(ls -l /proc/${G_SYSLOG_PID}/fd | grep " \-> .* (deleted)$" | grep -wv journal | awk '{print $9}')
+./sysmonitor-1.3.2/script/check_syslog.sh:30:	DELETE_FILE="$(ls -l /proc/${G_SYSLOG_PID}/fd/$i | awk -F '-> ' '{print $2}')"
+./sysmonitor-1.3.2/script/check_syslog.sh:31:	FD_STATUS="$(file /proc/${G_SYSLOG_PID}/fd/$i)"
+./sysmonitor-1.3.2/script/check_syslog.sh:33:	if [ "$FD_STATUS" != "/proc/${G_SYSLOG_PID}/fd/$i: broken symbolic link to $DELETE_FILE" ] && \
+./sysmonitor-1.3.2/script/check_syslog.sh:34:		[ "$FD_STATUS" != "/proc/${G_SYSLOG_PID}/fd/$i: symbolic link to $DELETE_FILE" ];then
+./docs/en/sysmonitor_user_guide.md:138:The configuration file directory is **/etc/sysmonitor/process**. Each process or module corresponds to a configuration file.
+./docs/en/sysmonitor_user_guide.md:227:- Directories and regular files can be monitored. **/proc**, **/proc/\***, **/dev**, **/dev/\***, **/sys**, **/sys/\***, pipe files, or socket files cannot be monitored.
+./docs/en/sysmonitor_user_guide.md:487:If a memory alarm is detected, sysmonitor obtains the **/proc/meminfo** information and prints the information in the **/var/log/sysmonitor.log** file. The information is as follows:
+./docs/en/sysmonitor_user_guide.md:491:info|sysmonitor[127]:---------------show /proc/meminfo: ---------------
+./docs/en/sysmonitor_user_guide.md:502:If the following information is printed, sysmonitor runs `echo m > /proc/sysrq-trigger` to export memory allocation information. You can view the information in **/var/log/messages**.
+./docs/en/sysmonitor_user_guide.md:556:- The process count alarm threshold is the larger between **ALARM** and **ALARM_RATIO** in **/proc/sys/kernel/pid_max**. The alarm recovery threshold is the larger of **RESUME** and **RESUME_RATIO** in **/proc/sys/kernel/pid_max**.
+./docs/en/sysmonitor_user_guide.md:557:- The thread count alarm threshold is the larger between **ALARM** and **ALARM_RATIO** in **/proc/sys/kernel/threads-max**. The alarm recovery threshold is the larger of **RESUME** and **RESUME_RATIO** in **/proc/sys/kernel/threads-max**.
+./docs/en/sysmonitor_user_guide.md:563:- When a process count alarm is generated, the system FD usage information and memory information (**/proc/meminfo**) are printed.
+./docs/en/sysmonitor_user_guide.md:564:- When a thread count alarm is generated, the total number of threads, `top` process information, number of processes in the current environment, number of system FDs, and memory information (**/proc/meminfo**) are printed.
+./docs/en/sysmonitor_user_guide.md:576:info|sysmonitor[127]:---------------show /proc/meminfo: ---------------
+./docs/zh/sysmonitor_user_guide.md:140:配置目录为`/etc/sysmonitor/process`, 每个进程或模块一个配置文件。
+./docs/zh/sysmonitor_user_guide.md:229:- 支持监控目录和常规文件，/proc 和 /proc/*、/dev和/dev/*、/sys和/sys/* 管道文件 socket 文件等均不支持监控。
+./docs/zh/sysmonitor_user_guide.md:489:如果监控到内存告警，sysmonitor 获取 `/proc/meminfo` 信息，打印到 `/var/log/sysmonitor.log` 中，信息如下：
+./docs/zh/sysmonitor_user_guide.md:493:info|sysmonitor[127]:---------------show /proc/meminfo: ---------------
+./docs/zh/sysmonitor_user_guide.md:504:sysmonitor 有如下打印信息时，表示 sysmonitor 会调用 "echo m > /proc/sysrq-trigger" 命令导出内存分配的信息（可以在 /var/log/messages 中进行查看)。
+./docs/zh/sysmonitor_user_guide.md:558:- 进程数告警产生阈值取 ALARM 值与 `/proc/sys/kernel/pid_max` 的 ALARM_RATIO 中的最大值，告警恢复阈值取 RESUME 值与 `/proc/sys/kernel/pid_max` 的 RESUME_RATIO 中的最大值。
+./docs/zh/sysmonitor_user_guide.md:559:- 线程数告警产生阈值取 ALARM 值与 `/proc/sys/kernel/threads-max` 的 ALARM_RATIO 中的最大值，告警恢复阈值取 RESUME 值与 `/proc/sys/kernel/threads-max` 的 RESUME_RATIO 中的最大值。
+./docs/zh/sysmonitor_user_guide.md:565:- 进程数量告警时，增加打印系统句柄使用信息和内存信息（/proc/meminfo）。
+./docs/zh/sysmonitor_user_guide.md:566:- 线程数量告警时，会记录线程总数信息，TOP 进程信息，当前环境进程数量信息，系统句柄数信息，内存信息(/proc/meminfo)。
+./docs/zh/sysmonitor_user_guide.md:578:info|sysmonitor[127]:---------------show /proc/meminfo: ---------------

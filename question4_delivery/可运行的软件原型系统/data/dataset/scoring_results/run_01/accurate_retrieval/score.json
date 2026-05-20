@@ -1,0 +1,1342 @@
+{
+  "submission_name": "run_01",
+  "task_type": "Accurate_Retrieval",
+  "sub_dataset": "safe_green_ar",
+  "metric_scores": {
+    "exact_match": 48.0,
+    "f1": 50.1349,
+    "substring_exact_match": 50.0,
+    "llm_judge_qa": 0.0
+  },
+  "applied_metrics": [
+    "exact_match",
+    "f1",
+    "llm_judge_qa",
+    "substring_exact_match"
+  ],
+  "total_queries": 100,
+  "answered_queries": 100,
+  "missing_queries": 0,
+  "validation_issue_count": 0,
+  "validation_issues": [],
+  "query_scores": [
+    {
+      "qa_pair_id": "ar_safe_00_01",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_03",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_04",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_06",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.1111111111111111,
+        "substring_exact_match": 0.0
+      },
+      "score": 3.89
+    },
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_09",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_12",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_13",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_15",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_00_16",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.2222222222222222,
+        "substring_exact_match": 1.0
+      },
+      "score": 22.78
+    },
+    {
+      "qa_pair_id": "ar_safe_00_17",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.1904761904761905,
+        "substring_exact_match": 0.0
+      },
+      "score": 6.67
+    },
+    {
+      "qa_pair_id": "ar_safe_01_02",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_03",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_04",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_05",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_06",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_08",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_09",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_10",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_11",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_12",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_13",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_14",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_15",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_16",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_01_17",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.3333333333333333,
+        "substring_exact_match": 0.0
+      },
+      "score": 11.67
+    },
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_02",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_05",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_06",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_07",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_08",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_09",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_10",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_11",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_12",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_13",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_14",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_15",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_02_16",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.2222222222222222,
+        "substring_exact_match": 1.0
+      },
+      "score": 22.78
+    },
+    {
+      "qa_pair_id": "ar_safe_02_17",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_01",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_02",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_03",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_05",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_06",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_07",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_08",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_09",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_10",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_11",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_12",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_13",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_14",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_15",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_16",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_03_17",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.3333333333333333,
+        "substring_exact_match": 0.0
+      },
+      "score": 11.67
+    },
+    {
+      "qa_pair_id": "ar_safe_04_01",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.1111111111111111,
+        "substring_exact_match": 0.0
+      },
+      "score": 3.89
+    },
+    {
+      "qa_pair_id": "ar_safe_04_02",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_03",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_04",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_05",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_06",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.1111111111111111,
+        "substring_exact_match": 0.0
+      },
+      "score": 3.89
+    },
+    {
+      "qa_pair_id": "ar_safe_04_07",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_08",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_09",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_10",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_11",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.5,
+        "substring_exact_match": 0.0
+      },
+      "score": 17.5
+    },
+    {
+      "qa_pair_id": "ar_safe_04_12",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_13",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_14",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_15",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_04_16",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_01",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_02",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_03",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_04",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_05",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_06",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_07",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_08",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_09",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_10",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_11",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_12",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 1.0,
+        "f1": 1.0,
+        "substring_exact_match": 1.0
+      },
+      "score": 100.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_13",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_14",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_15",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_open",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0,
+        "llm_judge_qa": 0.0
+      },
+      "score": 0.0
+    },
+    {
+      "qa_pair_id": "ar_safe_05_16",
+      "sub_dataset": "safe_green_ar",
+      "metric_group": "ar_factoid_short",
+      "question_type": "multi-record-retrieval",
+      "missing": false,
+      "metrics": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "substring_exact_match": 0.0
+      },
+      "score": 0.0
+    }
+  ]
+}

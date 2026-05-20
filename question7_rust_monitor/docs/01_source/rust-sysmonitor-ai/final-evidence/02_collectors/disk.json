@@ -1,0 +1,56 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor once --collector disk --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "disk-disk_usage-/-1779027859",
+    "source": "disk",
+    "event_type": "disk_usage",
+    "severity": "Info",
+    "message": "Disk usage for / is 13.43%",
+    "metrics": [
+      {
+        "name": "disk.usage",
+        "value": 13.431156047109372,
+        "unit": "%",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      },
+      {
+        "name": "disk.total_bytes",
+        "value": 1967316500480.0,
+        "unit": "bytes",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      },
+      {
+        "name": "disk.used_bytes",
+        "value": 264233349120.0,
+        "unit": "bytes",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      },
+      {
+        "name": "disk.available_bytes",
+        "value": 1703083151360.0,
+        "unit": "bytes",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      }
+    ],
+    "evidence": [
+      "statvfs sampled",
+      "mount path: /",
+      "alarm threshold: 90.00%",
+      "resume threshold: 80.00%"
+    ],
+    "timestamp": 1779027859
+  }
+]

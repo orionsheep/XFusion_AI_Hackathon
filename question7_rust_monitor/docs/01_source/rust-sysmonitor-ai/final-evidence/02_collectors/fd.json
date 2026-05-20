@@ -1,0 +1,72 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor once --collector fd --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "fd-fd_usage-1779027860",
+    "source": "fd",
+    "event_type": "fd_usage",
+    "severity": "Info",
+    "message": "System FD usage is 0.00% (13874/9223372036854775807)",
+    "metrics": [
+      {
+        "name": "fd.used",
+        "value": 13874.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "fd.allocated",
+        "value": 13874.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "fd.unused",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "fd.max",
+        "value": 9.223372036854776e+18,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "fd.usage",
+        "value": 1.5042220941063889e-13,
+        "unit": "%",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "process.skipped",
+        "value": 522.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      }
+    ],
+    "evidence": [
+      "/proc/sys/fs/file-nr sampled",
+      "skipped pid count: 522",
+      "alarm threshold: 80.00%",
+      "resume threshold: 70.00%",
+      "top fd process: pid=10074 name=systemd fd_count=134 cmd=/usr/lib/systemd/systemd --user",
+      "top fd process: pid=392000 name=dbus-daemon fd_count=75 cmd=/usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only",
+      "top fd process: pid=401985 name=Xorg fd_count=67 cmd=/usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -nolisten tcp -background none -noreset -keeptty -novtswitch -verbose 3",
+      "top fd process: pid=402117 name=gnome-shell fd_count=67 cmd=/usr/bin/gnome-shell",
+      "top fd process: pid=402678 name=tracker-miner-f fd_count=54 cmd=/usr/libexec/tracker-miner-fs-3",
+      "top fd process: pid=10090 name=pipewire fd_count=53 cmd=/usr/bin/pipewire",
+      "top fd process: pid=998104 name=ToDesk fd_count=41 cmd=/opt/todesk/bin/ToDesk",
+      "top fd process: pid=942165 name=codex fd_count=39 cmd=/usr/local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex/codex --enable goals --dangerously-bypass-approvals-and-sandbox",
+      "top fd process: pid=10092 name=wireplumber fd_count=37 cmd=/usr/bin/wireplumber",
+      "top fd process: pid=426941 name=gnome-terminal- fd_count=37 cmd=/usr/libexec/gnome-terminal-server"
+    ],
+    "timestamp": 1779027860
+  }
+]

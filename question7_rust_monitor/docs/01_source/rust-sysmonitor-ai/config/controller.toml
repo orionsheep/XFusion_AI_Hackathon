@@ -1,0 +1,42 @@
+[controller]
+bind = "0.0.0.0:8080"
+dashboard_enabled = true
+host_offline_after_secs = 15
+event_retention_limit = 5000
+incident_retention_limit = 1000
+
+[dashboard]
+title = "Rust SysMonitor AI Fleet"
+refresh_secs = 3
+
+[security]
+permission_mode = "safe"
+allow_execute = false
+dry_run_only = true
+require_allowlist = true
+require_confirm_danger = true
+ssh_executor_enabled = false
+agent_executor_enabled = true
+
+[ssh_executor]
+enabled = false
+default_user = "xfusion"
+private_key = "/home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519"
+connect_timeout_secs = 10
+command_timeout_secs = 60
+strict_host_key_checking = false
+
+[deployment]
+enabled = true
+base_dir = "/opt/sysmonitor-deploy"
+compose_dir = "/opt/sysmonitor-deploy/compose"
+demo_service_prefix = "rust-sysmonitor-demo-"
+app_service_prefix = "sysmon-app-"
+
+[tasks]
+enabled = true
+default_timeout_secs = 60
+max_concurrent_tasks_per_host = 2
+max_stdout_bytes = 8192
+max_stderr_bytes = 8192
+task_retention_limit = 5000

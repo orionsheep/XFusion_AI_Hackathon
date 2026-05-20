@@ -1,0 +1,4 @@
+Local Control Center: http://127.0.0.1:18080/control-center
+Public Control Center: http://39.107.221.247:18080/control-center
+Legacy Dashboard: http://127.0.0.1:18080/dashboard
+Controller process: tmux session sysmonitor18080, port 18080

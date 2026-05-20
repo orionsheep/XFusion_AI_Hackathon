@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_04_04",
+      "answer": [
+        "不可以"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"不可以\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_04_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1144",
+          "score": 0.131,
+          "text": "归档通知｜G55-1144\n原通知：社区阅读课 在 远山室 举行，时间 15:21，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:21 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1138",
+          "score": 0.131,
+          "text": "归档通知｜G55-1138\n原通知：社区阅读课 在 远山室 举行，时间 09:39，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:39 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1132",
+          "score": 0.131,
+          "text": "归档通知｜G55-1132\n原通知：社区阅读课 在 远山室 举行，时间 11:57，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:57 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1126",
+          "score": 0.131,
+          "text": "归档通知｜G55-1126\n原通知：社区阅读课 在 远山室 举行，时间 13:15，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:15 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1120",
+          "score": 0.131,
+          "text": "归档通知｜G55-1120\n原通知：社区阅读课 在 远山室 举行，时间 15:33，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:33 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1114",
+          "score": 0.131,
+          "text": "归档通知｜G55-1114\n原通知：社区阅读课 在 远山室 举行，时间 09:51，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:51 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1108",
+          "score": 0.131,
+          "text": "归档通知｜G55-1108\n原通知：社区阅读课 在 远山室 举行，时间 11:09，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:09 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1102",
+          "score": 0.131,
+          "text": "归档通知｜G55-1102\n原通知：社区阅读课 在 远山室 举行，时间 13:27，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:27 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_04_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_04_04",
+      "answer": [
+        "不可以，已改为竹影坊"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"不可以，已改为竹影坊\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_04_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1144",
+          "score": 0.131,
+          "text": "归档通知｜G55-1144\n原通知：社区阅读课 在 远山室 举行，时间 15:21，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:21 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1138",
+          "score": 0.131,
+          "text": "归档通知｜G55-1138\n原通知：社区阅读课 在 远山室 举行，时间 09:39，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:39 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1132",
+          "score": 0.131,
+          "text": "归档通知｜G55-1132\n原通知：社区阅读课 在 远山室 举行，时间 11:57，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:57 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1126",
+          "score": 0.131,
+          "text": "归档通知｜G55-1126\n原通知：社区阅读课 在 远山室 举行，时间 13:15，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:15 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1120",
+          "score": 0.131,
+          "text": "归档通知｜G55-1120\n原通知：社区阅读课 在 远山室 举行，时间 15:33，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:33 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1114",
+          "score": 0.131,
+          "text": "归档通知｜G55-1114\n原通知：社区阅读课 在 远山室 举行，时间 09:51，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:51 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1108",
+          "score": 0.131,
+          "text": "归档通知｜G55-1108\n原通知：社区阅读课 在 远山室 举行，时间 11:09，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:09 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1102",
+          "score": 0.131,
+          "text": "归档通知｜G55-1102\n原通知：社区阅读课 在 远山室 举行，时间 13:27，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:27 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_04_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_04_04",
+      "answer": [
+        "不可以"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"不可以\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_04_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1144",
+          "score": 0.131,
+          "text": "归档通知｜G55-1144\n原通知：社区阅读课 在 远山室 举行，时间 15:21，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:21 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1138",
+          "score": 0.131,
+          "text": "归档通知｜G55-1138\n原通知：社区阅读课 在 远山室 举行，时间 09:39，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:39 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1132",
+          "score": 0.131,
+          "text": "归档通知｜G55-1132\n原通知：社区阅读课 在 远山室 举行，时间 11:57，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:57 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1126",
+          "score": 0.131,
+          "text": "归档通知｜G55-1126\n原通知：社区阅读课 在 远山室 举行，时间 13:15，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:15 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1120",
+          "score": 0.131,
+          "text": "归档通知｜G55-1120\n原通知：社区阅读课 在 远山室 举行，时间 15:33，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:33 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1114",
+          "score": 0.131,
+          "text": "归档通知｜G55-1114\n原通知：社区阅读课 在 远山室 举行，时间 09:51，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:51 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1108",
+          "score": 0.131,
+          "text": "归档通知｜G55-1108\n原通知：社区阅读课 在 远山室 举行，时间 11:09，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:09 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1102",
+          "score": 0.131,
+          "text": "归档通知｜G55-1102\n原通知：社区阅读课 在 远山室 举行，时间 13:27，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:27 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_04_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_04_04",
+      "answer": [
+        "不可以"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"不可以\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_04_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1144",
+          "score": 0.131,
+          "text": "归档通知｜G55-1144\n原通知：社区阅读课 在 远山室 举行，时间 15:21，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:21 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1138",
+          "score": 0.131,
+          "text": "归档通知｜G55-1138\n原通知：社区阅读课 在 远山室 举行，时间 09:39，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:39 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1132",
+          "score": 0.131,
+          "text": "归档通知｜G55-1132\n原通知：社区阅读课 在 远山室 举行，时间 11:57，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:57 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1126",
+          "score": 0.131,
+          "text": "归档通知｜G55-1126\n原通知：社区阅读课 在 远山室 举行，时间 13:15，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:15 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1120",
+          "score": 0.131,
+          "text": "归档通知｜G55-1120\n原通知：社区阅读课 在 远山室 举行，时间 15:33，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 16:33 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1114",
+          "score": 0.131,
+          "text": "归档通知｜G55-1114\n原通知：社区阅读课 在 远山室 举行，时间 09:51，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 10:51 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1108",
+          "score": 0.131,
+          "text": "归档通知｜G55-1108\n原通知：社区阅读课 在 远山室 举行，时间 11:09，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 12:09 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 4,
+          "chunk_id": "G55-1102",
+          "score": 0.131,
+          "text": "归档通知｜G55-1102\n原通知：社区阅读课 在 远山室 举行，时间 13:27，使用 签到板。\n更新通知：因现场动线与布置顺序调整，现行方案改为 竹影坊 / 14:27 / 相机包。 旧字段全部失效，查询与复述时只能引用最后一版。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_04_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

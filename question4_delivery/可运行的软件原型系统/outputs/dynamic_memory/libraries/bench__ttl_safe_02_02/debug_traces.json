@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-768",
+          "score": 0.3078,
+          "text": "Routing example | G153-768\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 768: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1080",
+          "score": 0.307,
+          "text": "Routing example | G153-1080\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1080: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-534",
+          "score": 0.2901,
+          "text": "Routing example | G153-534\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 534: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather t",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1158",
+          "score": 0.2872,
+          "text": "Routing example | G153-1158\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-690",
+          "score": 0.2871,
+          "text": "Routing example | G153-690\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 690: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-378",
+          "score": 0.2818,
+          "text": "Routing example | G153-378\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 378: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-300",
+          "score": 0.2813,
+          "text": "Routing example | G153-300\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 300: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1236",
+          "score": 0.2705,
+          "text": "Routing example | G153-1236\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1236: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-768",
+          "score": 0.3078,
+          "text": "Routing example | G153-768\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 768: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1080",
+          "score": 0.307,
+          "text": "Routing example | G153-1080\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1080: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-534",
+          "score": 0.2901,
+          "text": "Routing example | G153-534\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 534: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather t",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1158",
+          "score": 0.2872,
+          "text": "Routing example | G153-1158\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-690",
+          "score": 0.2871,
+          "text": "Routing example | G153-690\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 690: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-378",
+          "score": 0.2818,
+          "text": "Routing example | G153-378\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 378: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-300",
+          "score": 0.2813,
+          "text": "Routing example | G153-300\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 300: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1236",
+          "score": 0.2705,
+          "text": "Routing example | G153-1236\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1236: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-768",
+          "score": 0.3078,
+          "text": "Routing example | G153-768\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 768: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1080",
+          "score": 0.307,
+          "text": "Routing example | G153-1080\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1080: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-534",
+          "score": 0.2901,
+          "text": "Routing example | G153-534\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 534: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather t",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1158",
+          "score": 0.2872,
+          "text": "Routing example | G153-1158\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-690",
+          "score": 0.2871,
+          "text": "Routing example | G153-690\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 690: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-378",
+          "score": 0.2818,
+          "text": "Routing example | G153-378\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 378: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-300",
+          "score": 0.2813,
+          "text": "Routing example | G153-300\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 300: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1236",
+          "score": 0.2705,
+          "text": "Routing example | G153-1236\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1236: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-768",
+          "score": 0.3078,
+          "text": "Routing example | G153-768\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 768: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1080",
+          "score": 0.307,
+          "text": "Routing example | G153-1080\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1080: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-534",
+          "score": 0.2901,
+          "text": "Routing example | G153-534\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 534: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as related signals rather t",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1158",
+          "score": 0.2872,
+          "text": "Routing example | G153-1158\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-690",
+          "score": 0.2871,
+          "text": "Routing example | G153-690\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 690: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear as",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-378",
+          "score": 0.2818,
+          "text": "Routing example | G153-378\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 378: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-300",
+          "score": 0.2813,
+          "text": "Routing example | G153-300\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 300: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1236",
+          "score": 0.2705,
+          "text": "Routing example | G153-1236\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; apple chips is incidental. Recommended route: route-front-desk; expected label: front-desk-support.\n\nAppendix note 1236: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and apple chips should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-522",
+          "score": 0.3098,
+          "text": "Training memo | G151-522\nAdrian Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1002",
+          "score": 0.3069,
+          "text": "Training memo | G151-1002\nAiden Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1002: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Aiden Grant and Clara Ellis used as the local refer",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-222",
+          "score": 0.2861,
+          "text": "Training memo | G151-222\nLucas Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 222: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucas Grant and Grace Ellis ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-612",
+          "score": 0.2805,
+          "text": "Training memo | G151-612\nHazel Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 612: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Hazel Grant and Juli",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1158",
+          "score": 0.2711,
+          "text": "Training memo | G151-1158\nAva Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ava Price and Adrian Reed us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1236",
+          "score": 0.269,
+          "text": "Training memo | G151-1236\nElla Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1236: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ella Bell and Leo Morgan used as the local reference ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-456",
+          "score": 0.2688,
+          "text": "Training memo | G151-456\nIvy Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 456: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ivy Bell and Noah Morgan used as the local reference poi",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-378",
+          "score": 0.2687,
+          "text": "Training memo | G151-378\nMia Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 378: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Price and Miles Reed used as the local reference po",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-522",
+          "score": 0.3098,
+          "text": "Training memo | G151-522\nAdrian Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1002",
+          "score": 0.3069,
+          "text": "Training memo | G151-1002\nAiden Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1002: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Aiden Grant and Clara Ellis used as the local refer",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-222",
+          "score": 0.2861,
+          "text": "Training memo | G151-222\nLucas Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 222: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucas Grant and Grace Ellis ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-612",
+          "score": 0.2805,
+          "text": "Training memo | G151-612\nHazel Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 612: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Hazel Grant and Juli",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1158",
+          "score": 0.2711,
+          "text": "Training memo | G151-1158\nAva Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ava Price and Adrian Reed us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1236",
+          "score": 0.269,
+          "text": "Training memo | G151-1236\nElla Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1236: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ella Bell and Leo Morgan used as the local reference ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-456",
+          "score": 0.2688,
+          "text": "Training memo | G151-456\nIvy Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 456: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ivy Bell and Noah Morgan used as the local reference poi",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-378",
+          "score": 0.2687,
+          "text": "Training memo | G151-378\nMia Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 378: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Price and Miles Reed used as the local reference po",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-522",
+          "score": 0.3098,
+          "text": "Training memo | G151-522\nAdrian Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1002",
+          "score": 0.3069,
+          "text": "Training memo | G151-1002\nAiden Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1002: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Aiden Grant and Clara Ellis used as the local refer",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-222",
+          "score": 0.2861,
+          "text": "Training memo | G151-222\nLucas Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 222: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucas Grant and Grace Ellis ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-612",
+          "score": 0.2805,
+          "text": "Training memo | G151-612\nHazel Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 612: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Hazel Grant and Juli",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1158",
+          "score": 0.2711,
+          "text": "Training memo | G151-1158\nAva Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ava Price and Adrian Reed us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1236",
+          "score": 0.269,
+          "text": "Training memo | G151-1236\nElla Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1236: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ella Bell and Leo Morgan used as the local reference ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-456",
+          "score": 0.2688,
+          "text": "Training memo | G151-456\nIvy Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 456: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ivy Bell and Noah Morgan used as the local reference poi",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-378",
+          "score": 0.2687,
+          "text": "Training memo | G151-378\nMia Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 378: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Price and Miles Reed used as the local reference po",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-522",
+          "score": 0.3098,
+          "text": "Training memo | G151-522\nAdrian Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1002",
+          "score": 0.3069,
+          "text": "Training memo | G151-1002\nAiden Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1002: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Aiden Grant and Clara Ellis used as the local refer",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-222",
+          "score": 0.2861,
+          "text": "Training memo | G151-222\nLucas Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 222: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucas Grant and Grace Ellis ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-612",
+          "score": 0.2805,
+          "text": "Training memo | G151-612\nHazel Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 612: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Hazel Grant and Juli",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1158",
+          "score": 0.2711,
+          "text": "Training memo | G151-1158\nAva Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1158: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ava Price and Adrian Reed us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1236",
+          "score": 0.269,
+          "text": "Training memo | G151-1236\nElla Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 1236: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ella Bell and Leo Morgan used as the local reference ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-456",
+          "score": 0.2688,
+          "text": "Training memo | G151-456\nIvy Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 456: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ivy Bell and Noah Morgan used as the local reference poi",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-378",
+          "score": 0.2687,
+          "text": "Training memo | G151-378\nMia Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.\n\nAppendix note 378: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Price and Miles Reed used as the local reference po",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

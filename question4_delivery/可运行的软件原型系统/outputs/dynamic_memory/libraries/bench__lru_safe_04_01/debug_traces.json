@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_04_01",
+      "answer": [
+        "The section argues that revising the sequence and placement of physical elements to function as related signals reduces decision friction and ensures reliable operations more effectively than relying on repeated verbal explanations."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section argues that revising the sequence and placement of physical elements to function as related signals reduces decision friction and ensures reliable operations more effectively than relying on repeated verbal explanations.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-739",
+          "score": 0.2561,
+          "text": "Review report | G105-739\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hayes reduced decision friction and why Julian Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 739: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-685",
+          "score": 0.2561,
+          "text": "Review report | G105-685\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Violet Sanders reduced decision friction and why Ivy Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 685: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and plac",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-577",
+          "score": 0.2561,
+          "text": "Review report | G105-577\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Perry reduced decision friction and why Caleb Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 577: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-487",
+          "score": 0.2561,
+          "text": "Review report | G105-487\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Perry reduced decision friction and why Ava Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 487: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-649",
+          "score": 0.2561,
+          "text": "Review report | G105-649\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Hayes reduced decision friction and why Emily Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 649: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placeme",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-793",
+          "score": 0.251,
+          "text": "Review report | G105-793\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Ethan Watson reduced decision friction and why Aiden Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 793: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-613",
+          "score": 0.251,
+          "text": "Review report | G105-613\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Watson reduced decision friction and why Liam Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 613: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-433",
+          "score": 0.251,
+          "text": "Review report | G105-433\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Watson reduced decision friction and why Miles Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 433: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_01",
+      "answer": [
+        "The section reviews the maker rehearsal's execution to demonstrate that reducing decision friction, arranging physical elements as a cohesive sequence rather than isolated items, and logging concrete observations on the same day are essential for structural clarity and reliable retrospectives."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section reviews the maker rehearsal's execution to demonstrate that reducing decision friction, arranging physical elements as a cohesive sequence rather than isolated items, and logging concrete observations on the same day are essential for structural clarity and reliable retrospectives.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-739",
+          "score": 0.2561,
+          "text": "Review report | G105-739\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hayes reduced decision friction and why Julian Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 739: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-685",
+          "score": 0.2561,
+          "text": "Review report | G105-685\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Violet Sanders reduced decision friction and why Ivy Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 685: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and plac",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-577",
+          "score": 0.2561,
+          "text": "Review report | G105-577\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Perry reduced decision friction and why Caleb Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 577: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-487",
+          "score": 0.2561,
+          "text": "Review report | G105-487\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Perry reduced decision friction and why Ava Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 487: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-649",
+          "score": 0.2561,
+          "text": "Review report | G105-649\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Hayes reduced decision friction and why Emily Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 649: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placeme",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-793",
+          "score": 0.251,
+          "text": "Review report | G105-793\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Ethan Watson reduced decision friction and why Aiden Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 793: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-613",
+          "score": 0.251,
+          "text": "Review report | G105-613\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Watson reduced decision friction and why Liam Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 613: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-433",
+          "score": 0.251,
+          "text": "Review report | G105-433\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Watson reduced decision friction and why Miles Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 433: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_01",
+      "answer": [
+        "The section reviews the maker rehearsal to argue that optimizing structural sequence and placement reduces decision friction and improves workflow more effectively than relying on repeated verbal explanations."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section reviews the maker rehearsal to argue that optimizing structural sequence and placement reduces decision friction and improves workflow more effectively than relying on repeated verbal explanations.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-739",
+          "score": 0.2561,
+          "text": "Review report | G105-739\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hayes reduced decision friction and why Julian Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 739: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-685",
+          "score": 0.2561,
+          "text": "Review report | G105-685\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Violet Sanders reduced decision friction and why Ivy Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 685: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and plac",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-577",
+          "score": 0.2561,
+          "text": "Review report | G105-577\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Perry reduced decision friction and why Caleb Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 577: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-487",
+          "score": 0.2561,
+          "text": "Review report | G105-487\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Perry reduced decision friction and why Ava Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 487: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-649",
+          "score": 0.2561,
+          "text": "Review report | G105-649\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Hayes reduced decision friction and why Emily Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 649: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placeme",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-793",
+          "score": 0.251,
+          "text": "Review report | G105-793\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Ethan Watson reduced decision friction and why Aiden Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 793: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-613",
+          "score": 0.251,
+          "text": "Review report | G105-613\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Watson reduced decision friction and why Liam Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 613: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-433",
+          "score": 0.251,
+          "text": "Review report | G105-433\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Watson reduced decision friction and why Miles Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 433: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_01",
+      "answer": [
+        "The section argues that improving the maker rehearsal relies on revising the sequence and placement of physical elements to reduce decision friction rather than adding explanations, while enforcing same-day logging and exception-only notes to ensure reliable retrospectives."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section argues that improving the maker rehearsal relies on revising the sequence and placement of physical elements to reduce decision friction rather than adding explanations, while enforcing same-day logging and exception-only notes to ensure reliable retrospectives.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-739",
+          "score": 0.2561,
+          "text": "Review report | G105-739\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hayes reduced decision friction and why Julian Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 739: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-685",
+          "score": 0.2561,
+          "text": "Review report | G105-685\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Violet Sanders reduced decision friction and why Ivy Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 685: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and plac",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-577",
+          "score": 0.2561,
+          "text": "Review report | G105-577\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Perry reduced decision friction and why Caleb Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 577: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placemen",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-487",
+          "score": 0.2561,
+          "text": "Review report | G105-487\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Perry reduced decision friction and why Ava Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 487: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-649",
+          "score": 0.2561,
+          "text": "Review report | G105-649\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Hayes reduced decision friction and why Emily Hayes kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 649: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placeme",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-793",
+          "score": 0.251,
+          "text": "Review report | G105-793\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Ethan Watson reduced decision friction and why Aiden Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 793: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-613",
+          "score": 0.251,
+          "text": "Review report | G105-613\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Watson reduced decision friction and why Liam Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 613: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-433",
+          "score": 0.251,
+          "text": "Review report | G105-433\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Watson reduced decision friction and why Miles Watson kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nAppendix note 433: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the contex",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

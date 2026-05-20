@@ -1,0 +1,99 @@
+{
+  "root": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk",
+  "files": [
+    {
+      "relative_path": "budget.xlsm",
+      "absolute_path": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk\\budget.xlsm",
+      "name": "budget.xlsm",
+      "extension": ".xlsm",
+      "category": "unknown",
+      "mime_type": "application/vnd.ms-excel.sheet.macroEnabled.12",
+      "size_bytes": 26,
+      "modified_at": 1779002551.427516,
+      "accessed_at": 1779002551.427516,
+      "created_at": 1779002551.4264402,
+      "sha256": "fb767da5a5d87a083de32fc90ed2429599651d72a6033319d82e8e95b8f879c7",
+      "content_preview": "",
+      "signals": []
+    },
+    {
+      "relative_path": "cleanup.ps1",
+      "absolute_path": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk\\cleanup.ps1",
+      "name": "cleanup.ps1",
+      "extension": ".ps1",
+      "category": "code",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 13,
+      "modified_at": 1779002551.4264402,
+      "accessed_at": 1779002551.4264402,
+      "created_at": 1779002551.4264402,
+      "sha256": "0644466266f9b44980327286269e8be3c4b0737a13f4eebb908a7a82af0da766",
+      "content_preview": "Remove-Item *",
+      "signals": []
+    },
+    {
+      "relative_path": "copy_a.txt",
+      "absolute_path": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk\\copy_a.txt",
+      "name": "copy_a.txt",
+      "extension": ".txt",
+      "category": "document",
+      "mime_type": "text/plain",
+      "size_bytes": 17,
+      "modified_at": 1779002551.427516,
+      "accessed_at": 1779002551.427516,
+      "created_at": 1779002551.427516,
+      "sha256": "9ecdebad208a0bd80f82fee680af0c2bea0cfca1a6049f7cb3bcb81bbd859d55",
+      "content_preview": "duplicate payload",
+      "signals": []
+    },
+    {
+      "relative_path": "copy_b.txt",
+      "absolute_path": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk\\copy_b.txt",
+      "name": "copy_b.txt",
+      "extension": ".txt",
+      "category": "document",
+      "mime_type": "text/plain",
+      "size_bytes": 17,
+      "modified_at": 1779002551.427516,
+      "accessed_at": 1779002551.427516,
+      "created_at": 1779002551.427516,
+      "sha256": "9ecdebad208a0bd80f82fee680af0c2bea0cfca1a6049f7cb3bcb81bbd859d55",
+      "content_preview": "duplicate payload",
+      "signals": []
+    },
+    {
+      "relative_path": "invoice.pdf.exe",
+      "absolute_path": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk\\invoice.pdf.exe",
+      "name": "invoice.pdf.exe",
+      "extension": ".exe",
+      "category": "unknown",
+      "mime_type": "application/x-msdownload",
+      "size_bytes": 18,
+      "modified_at": 1779002551.4264402,
+      "accessed_at": 1779002551.4264402,
+      "created_at": 1779002551.4264402,
+      "sha256": "8ac8dd84944893b41c64fdc5d72f6d75d286e5b72a8f30f567769bcc2db2786a",
+      "content_preview": "",
+      "signals": []
+    }
+  ],
+  "summary": {
+    "total_files": 5,
+    "total_bytes": 91,
+    "categories": {
+      "code": 1,
+      "document": 2,
+      "unknown": 2
+    },
+    "extensions": {
+      ".exe": 1,
+      ".ps1": 1,
+      ".txt": 2,
+      ".xlsm": 1
+    },
+    "stale_files": 0,
+    "skipped_dirs": [],
+    "truncated": false,
+    "max_files": 5000
+  }
+}

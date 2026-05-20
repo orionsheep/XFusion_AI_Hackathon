@@ -1,0 +1,494 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_01_08",
+      "answer": [
+        "设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-874",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-874\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 韩明远 在人流初期如何处理信息密度，为什么 林星阑 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 874：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 韩明远 和 林星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-841",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-841\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋言舟 在人流初期如何处理信息密度，为什么 陈叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-841 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 宋言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-831",
+          "score": 0.0214,
+          "text": "手册章节｜G102-831\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 白书宁 与 程泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 珊瑚 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 编目工坊 这类场景中，像 G102-831 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 白书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-820",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-820\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任叙安 在人流初期如何处理信息密度，为什么 温星然 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 820：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 温星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-816",
+          "score": 0.0214,
+          "text": "手册章节｜G102-816\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 姜知行 与 余以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 银灰 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G102-816 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 姜知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-802",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-802\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 江予安 在人流初期如何处理信息密度，为什么 苏言舟 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 802：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江予安 和 苏言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-796",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-796\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 何若宁 在人流初期如何处理信息密度，为什么 罗景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 创作彩排 这类场景中，像 G102-796 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 何若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-781",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-781\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 沈言舟 在人流初期如何处理信息密度，为什么 杜叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-781 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_01_08",
+      "answer": [
+        "设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-874",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-874\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 韩明远 在人流初期如何处理信息密度，为什么 林星阑 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 874：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 韩明远 和 林星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-841",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-841\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋言舟 在人流初期如何处理信息密度，为什么 陈叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-841 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 宋言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-831",
+          "score": 0.0214,
+          "text": "手册章节｜G102-831\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 白书宁 与 程泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 珊瑚 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 编目工坊 这类场景中，像 G102-831 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 白书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-820",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-820\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任叙安 在人流初期如何处理信息密度，为什么 温星然 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 820：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 温星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-816",
+          "score": 0.0214,
+          "text": "手册章节｜G102-816\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 姜知行 与 余以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 银灰 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G102-816 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 姜知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-802",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-802\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 江予安 在人流初期如何处理信息密度，为什么 苏言舟 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 802：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江予安 和 苏言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-796",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-796\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 何若宁 在人流初期如何处理信息密度，为什么 罗景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 创作彩排 这类场景中，像 G102-796 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 何若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-781",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-781\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 沈言舟 在人流初期如何处理信息密度，为什么 杜叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-781 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_01_08",
+      "answer": [
+        "设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-874",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-874\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 韩明远 在人流初期如何处理信息密度，为什么 林星阑 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 874：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 韩明远 和 林星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-841",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-841\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋言舟 在人流初期如何处理信息密度，为什么 陈叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-841 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 宋言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-831",
+          "score": 0.0214,
+          "text": "手册章节｜G102-831\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 白书宁 与 程泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 珊瑚 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 编目工坊 这类场景中，像 G102-831 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 白书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-820",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-820\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任叙安 在人流初期如何处理信息密度，为什么 温星然 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 820：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 温星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-816",
+          "score": 0.0214,
+          "text": "手册章节｜G102-816\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 姜知行 与 余以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 银灰 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G102-816 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 姜知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-802",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-802\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 江予安 在人流初期如何处理信息密度，为什么 苏言舟 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 802：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江予安 和 苏言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-796",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-796\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 何若宁 在人流初期如何处理信息密度，为什么 罗景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 创作彩排 这类场景中，像 G102-796 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 何若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-781",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-781\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 沈言舟 在人流初期如何处理信息密度，为什么 杜叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-781 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_01_08",
+      "answer": [
+        "设备：需与导视牌放在同一视线带内",
+        "零食：不应过早摆上台面",
+        "例外标识：只能用于例外提示"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备：需与导视牌放在同一视线带内\", \"零食：不应过早摆上台面\", \"例外标识：只能用于例外提示\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-874",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-874\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 韩明远 在人流初期如何处理信息密度，为什么 林星阑 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 874：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 韩明远 和 林星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-841",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-841\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋言舟 在人流初期如何处理信息密度，为什么 陈叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-841 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 宋言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-831",
+          "score": 0.0214,
+          "text": "手册章节｜G102-831\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 白书宁 与 程泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 珊瑚 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 编目工坊 这类场景中，像 G102-831 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 白书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-820",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-820\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任叙安 在人流初期如何处理信息密度，为什么 温星然 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 820：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 温星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-816",
+          "score": 0.0214,
+          "text": "手册章节｜G102-816\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 姜知行 与 余以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 银灰 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G102-816 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 姜知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-802",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-802\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 江予安 在人流初期如何处理信息密度，为什么 苏言舟 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 802：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江予安 和 苏言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-796",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-796\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 何若宁 在人流初期如何处理信息密度，为什么 罗景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 创作彩排 这类场景中，像 G102-796 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 何若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-781",
+          "score": 0.0214,
+          "text": "复盘报告｜G102-781\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 沈言舟 在人流初期如何处理信息密度，为什么 杜叙安 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 展陈复核会 这类场景中，像 G102-781 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "answer": [
+        "tablet cart"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"tablet cart\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-367",
+          "score": 0.2809,
+          "text": "Operations brief | G03-367\nThe maker rehearsal brief records Mason Turner as lead and Caleb Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:02 and opening remarks at 14:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1207",
+          "score": 0.2809,
+          "text": "Operations brief | G03-1207\nThe maker rehearsal brief records Miles Turner as lead and Mason Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:02 and opening remarks at 14:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-763",
+          "score": 0.2808,
+          "text": "Operations brief | G03-763\nThe maker rehearsal brief records Lucas Perry as lead and Ava Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-049",
+          "score": 0.2808,
+          "text": "Operations brief | G03-049\nThe maker rehearsal brief records Ivy Watson as lead and Nathan Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:56 and opening remarks at 08:36. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-721",
+          "score": 0.2808,
+          "text": "Operations brief | G03-721\nThe maker rehearsal brief records Miles Sanders as lead and Ruby Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:20 and opening remarks at 08:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-283",
+          "score": 0.2808,
+          "text": "Operations brief | G03-283\nThe maker rehearsal brief records Miles Perry as lead and Ruby Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1081",
+          "score": 0.2807,
+          "text": "Operations brief | G03-1081\nThe maker rehearsal brief records Aiden Sanders as lead and Nina Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:20 and opening remarks at 08:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-409",
+          "score": 0.2807,
+          "text": "Operations brief | G03-409\nThe maker rehearsal brief records Mia Watson as lead and Henry Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:56 and opening remarks at 08:36. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "answer": [
+        "tablet cart"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"tablet cart\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-367",
+          "score": 0.2809,
+          "text": "Operations brief | G03-367\nThe maker rehearsal brief records Mason Turner as lead and Caleb Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:02 and opening remarks at 14:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1207",
+          "score": 0.2809,
+          "text": "Operations brief | G03-1207\nThe maker rehearsal brief records Miles Turner as lead and Mason Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:02 and opening remarks at 14:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-763",
+          "score": 0.2808,
+          "text": "Operations brief | G03-763\nThe maker rehearsal brief records Lucas Perry as lead and Ava Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-049",
+          "score": 0.2808,
+          "text": "Operations brief | G03-049\nThe maker rehearsal brief records Ivy Watson as lead and Nathan Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:56 and opening remarks at 08:36. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-721",
+          "score": 0.2808,
+          "text": "Operations brief | G03-721\nThe maker rehearsal brief records Miles Sanders as lead and Ruby Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:20 and opening remarks at 08:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-283",
+          "score": 0.2808,
+          "text": "Operations brief | G03-283\nThe maker rehearsal brief records Miles Perry as lead and Ruby Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1081",
+          "score": 0.2807,
+          "text": "Operations brief | G03-1081\nThe maker rehearsal brief records Aiden Sanders as lead and Nina Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:20 and opening remarks at 08:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-409",
+          "score": 0.2807,
+          "text": "Operations brief | G03-409\nThe maker rehearsal brief records Mia Watson as lead and Henry Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:56 and opening remarks at 08:36. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "answer": [
+        "tablet cart"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"tablet cart\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-367",
+          "score": 0.2809,
+          "text": "Operations brief | G03-367\nThe maker rehearsal brief records Mason Turner as lead and Caleb Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:02 and opening remarks at 14:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1207",
+          "score": 0.2809,
+          "text": "Operations brief | G03-1207\nThe maker rehearsal brief records Miles Turner as lead and Mason Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:02 and opening remarks at 14:42. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-763",
+          "score": 0.2808,
+          "text": "Operations brief | G03-763\nThe maker rehearsal brief records Lucas Perry as lead and Ava Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-049",
+          "score": 0.2808,
+          "text": "Operations brief | G03-049\nThe maker rehearsal brief records Ivy Watson as lead and Nathan Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:56 and opening remarks at 08:36. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-721",
+          "score": 0.2808,
+          "text": "Operations brief | G03-721\nThe maker rehearsal brief records Miles Sanders as lead and Ruby Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:20 and opening remarks at 08:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-283",
+          "score": 0.2808,
+          "text": "Operations brief | G03-283\nThe maker rehearsal brief records Miles Perry as lead and Ruby Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:14 and opening remarks at 10:54. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1081",
+          "score": 0.2807,
+          "text": "Operations brief | G03-1081\nThe maker rehearsal brief records Aiden Sanders as lead and Nina Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:20 and opening remarks at 08:00. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-409",
+          "score": 0.2807,
+          "text": "Operations brief | G03-409\nThe maker rehearsal brief records Mia Watson as lead and Henry Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:56 and opening remarks at 08:36. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

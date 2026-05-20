@@ -1,0 +1,263 @@
+{
+  "task_type": "Long_Range_Understanding",
+  "contexts": [
+    {
+      "context_index": 0,
+      "context_file": "contexts/000.txt"
+    },
+    {
+      "context_index": 1,
+      "context_file": "contexts/001.txt"
+    },
+    {
+      "context_index": 2,
+      "context_file": "contexts/002.txt"
+    },
+    {
+      "context_index": 3,
+      "context_file": "contexts/003.txt"
+    }
+  ],
+  "qa_pairs": [
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "context_index": 0,
+      "query_index": 0,
+      "question": "Summarize the section on navigation desk drill in one sentence.",
+      "answer": [
+        "G101-001 frames navigation desk drill around making Sun Court feel ready before arrival, keeping the area around Studio Desk legible, sequencing the portable speaker and corn puffs, and reserving gold notes for exceptions."
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_02",
+      "context_index": 0,
+      "query_index": 1,
+      "question": "Which three operating constraints are emphasized in this section?",
+      "answer": [
+        "In the exhibit setup review flow, apple chips should wait until the queue stabilizes, green notes should mark exceptions only, and the final log should be written on the same day."
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_03",
+      "context_index": 0,
+      "query_index": 2,
+      "question": "What organizing sequence keeps repeating in the section on orientation clinic?",
+      "answer": [
+        "For Ethan Hughes's orientation clinic sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_04",
+      "context_index": 0,
+      "query_index": 3,
+      "question": "What handling rules does this module set for the equipment, snack, and exception notes?",
+      "answer": [
+        "Place the portable speaker deliberately, delay corn puffs until the flow is stable, and use blue notes only for exceptions."
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_05",
+      "context_index": 0,
+      "query_index": 4,
+      "question": "Give a one-sentence summary of the section on exhibit setup review.",
+      "answer": [
+        "G101-146 revisits the exhibit setup review by reconstructing the first fifteen minutes in Pine Loft, reducing decision friction, keeping the training binder aligned with signage, and requiring same-day logging."
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_01",
+      "context_index": 1,
+      "query_index": 5,
+      "question": "请用一句话总结围绕 展陈复核会 展开的这一章核心意思。",
+      "answer": [
+        "G102-001 复盘了 展陈复核会 在 竹影坊 的前段执行，强调通过把 培训手册箱 与导视牌置于同一视线带来降低判断阻力，并要求当天完成记录回写。"
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_02",
+      "context_index": 1,
+      "query_index": 6,
+      "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+      "answer": [
+        "在 邵安禾 负责的这段记录里，围绕 晨光室、枫林台、相机包 和 燕麦饼 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_03",
+      "context_index": 1,
+      "query_index": 7,
+      "question": "这部分材料在首位参与者到场前重点强调了哪两项准备？",
+      "answer": [
+        "先让 清风厅 达到可进入状态，并由 许以宁 与 任闻笙 让 北门台 周边的导视、桌牌和排队线保持一致。"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_04",
+      "context_index": 1,
+      "query_index": 8,
+      "question": "本模块 把 培训手册箱 与导视牌放在同一视线带内的作用是什么？",
+      "answer": [
+        "这样做是为了让 许星然 与 任嘉木 在 竹影坊 的前段人流中降低信息密度带来的判断阻力。"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_05",
+      "context_index": 1,
+      "query_index": 9,
+      "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+      "answer": [
+        "顾意宁 负责的 入场说明会 记录里，四条线分别是 晨光室、枫林台、相机包、燕麦饼"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "context_index": 2,
+      "query_index": 10,
+      "question": "What four running examples hold the section on orientation clinic together?",
+      "answer": [
+        "In Lucas Sanders's orientation clinic guide, the four running examples are Maple Room, Maple Desk, camera kit, and apple chips"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_02",
+      "context_index": 2,
+      "query_index": 11,
+      "question": "Which four examples provide the structural backbone of the section on catalog workshop?",
+      "answer": [
+        "In Leo Ward's catalog workshop section, the closing failure themes are room readiness, sign consistency, check-in pace, and late documentation."
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_03",
+      "context_index": 2,
+      "query_index": 12,
+      "question": "What reason does this section give for insisting on same-day logging?",
+      "answer": [
+        "Because Aiden Bennett's team needs a reliable retrospective for North Studio rather than a reconstruction built from next-day memory."
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_04",
+      "context_index": 2,
+      "query_index": 13,
+      "question": "Give a one-sentence summary of the section on orientation clinic.",
+      "answer": [
+        "G103-109 uses Maple Room, Maple Desk, camera kit, and apple chips to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "context_index": 2,
+      "query_index": 14,
+      "question": "In one sentence, what is the core point of the section on catalog workshop?",
+      "answer": [
+        "G103-146 frames catalog workshop around making Harbor Hall feel ready before arrival, keeping the area around North Desk legible, sequencing the label printer and seed bars, and reserving gold notes for exceptions."
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_01",
+      "context_index": 3,
+      "query_index": 15,
+      "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+      "answer": [
+        "G104-001 围绕 编目工坊 展开，要求先让 清风厅 呈现可进入状态，再统一 北门台 周边导视，并按顺序处理 标签机、燕麦饼，同时把 海蓝 标识限定为例外提示。"
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_02",
+      "context_index": 3,
+      "query_index": 16,
+      "question": "本模块 重点强调了哪三条操作约束？",
+      "answer": [
+        "牛奶饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，所有观察都必须当天写回档案。"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_03",
+      "context_index": 3,
+      "query_index": 17,
+      "question": "社区阅读课 这部分材料材料始终按照什么顺序来组织？",
+      "answer": [
+        "对 陆景川 负责的 社区阅读课 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_04",
+      "context_index": 3,
+      "query_index": 18,
+      "question": "本模块 对设备、零食和例外标识分别提出了什么处理要求？",
+      "answer": [
+        "在 编目工坊 场景里，标签机 的摆放要服务于整体动线，燕麦饼 不应抢在主提示之前出现，湖青 标识只用于例外情况。"
+      ],
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_05",
+      "context_index": 3,
+      "query_index": 19,
+      "question": "请简要概括围绕 创作彩排 展开的这一章的核心意思。",
+      "answer": [
+        "G104-146 复盘了 创作彩排 在 星河坊 的前段执行，强调通过把 平板车 与导视牌置于同一视线带来降低判断阻力，并要求当天完成记录回写。"
+      ],
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    }
+  ]
+}

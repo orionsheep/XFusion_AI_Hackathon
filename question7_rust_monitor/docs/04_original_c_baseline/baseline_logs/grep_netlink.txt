@@ -1,0 +1,5 @@
+./sysmonitor-1.3.2/src/common.c:25:#include <linux/netlink.h>
+./sysmonitor-1.3.2/src/fsmonitor.c:23:#include <linux/netlink.h>
+./sysmonitor-1.3.2/src/sys_event.c:370:static bool set_rtnetlink_group(const char *event, netask *e)
+./sysmonitor-1.3.2/src/sys_event.c:441:    if (set_rtnetlink_group(event, e) == false) {
+./sysmonitor-1.3.2/module/signo_catch.c:12:#include <linux/netlink.h>

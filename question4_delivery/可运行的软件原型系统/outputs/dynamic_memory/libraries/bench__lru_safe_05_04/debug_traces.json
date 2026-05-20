@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_05_04",
+      "answer": [
+        "该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-895",
+          "score": 0.0933,
+          "text": "执行长记｜G106-895\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-889",
+          "score": 0.0933,
+          "text": "执行长记｜G106-889\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-877",
+          "score": 0.0933,
+          "text": "执行长记｜G106-877\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-859",
+          "score": 0.0933,
+          "text": "执行长记｜G106-859\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-853",
+          "score": 0.0933,
+          "text": "执行长记｜G106-853\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-835",
+          "score": 0.0933,
+          "text": "执行长记｜G106-835\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-823",
+          "score": 0.0933,
+          "text": "执行长记｜G106-823\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-817",
+          "score": 0.0933,
+          "text": "执行长记｜G106-817\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_04",
+      "answer": [
+        "本章通过分段叙述与四条线索反复论证了同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"本章通过分段叙述与四条线索反复论证了同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-895",
+          "score": 0.0933,
+          "text": "执行长记｜G106-895\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-889",
+          "score": 0.0933,
+          "text": "执行长记｜G106-889\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-877",
+          "score": 0.0933,
+          "text": "执行长记｜G106-877\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-859",
+          "score": 0.0933,
+          "text": "执行长记｜G106-859\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-853",
+          "score": 0.0933,
+          "text": "执行长记｜G106-853\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-835",
+          "score": 0.0933,
+          "text": "执行长记｜G106-835\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-823",
+          "score": 0.0933,
+          "text": "执行长记｜G106-823\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-817",
+          "score": 0.0933,
+          "text": "执行长记｜G106-817\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_04",
+      "answer": [
+        "本章通过分段叙述空间、导视、签到与留痕四个环节，反复论证了不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录这一核心原则。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"本章通过分段叙述空间、导视、签到与留痕四个环节，反复论证了不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录这一核心原则。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-895",
+          "score": 0.0933,
+          "text": "执行长记｜G106-895\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-889",
+          "score": 0.0933,
+          "text": "执行长记｜G106-889\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-877",
+          "score": 0.0933,
+          "text": "执行长记｜G106-877\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-859",
+          "score": 0.0933,
+          "text": "执行长记｜G106-859\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-853",
+          "score": 0.0933,
+          "text": "执行长记｜G106-853\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-835",
+          "score": 0.0933,
+          "text": "执行长记｜G106-835\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-823",
+          "score": 0.0933,
+          "text": "执行长记｜G106-823\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-817",
+          "score": 0.0933,
+          "text": "执行长记｜G106-817\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_04",
+      "answer": [
+        "本章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"本章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-895",
+          "score": 0.0933,
+          "text": "执行长记｜G106-895\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-889",
+          "score": 0.0933,
+          "text": "执行长记｜G106-889\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-877",
+          "score": 0.0933,
+          "text": "执行长记｜G106-877\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-859",
+          "score": 0.0933,
+          "text": "执行长记｜G106-859\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-853",
+          "score": 0.0933,
+          "text": "执行长记｜G106-853\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-835",
+          "score": 0.0933,
+          "text": "执行长记｜G106-835\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-823",
+          "score": 0.0933,
+          "text": "执行长记｜G106-823\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-817",
+          "score": 0.0933,
+          "text": "执行长记｜G106-817\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

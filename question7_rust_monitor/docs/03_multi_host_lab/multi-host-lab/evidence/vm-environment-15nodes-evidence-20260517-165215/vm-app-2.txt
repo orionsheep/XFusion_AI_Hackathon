@@ -1,0 +1,7 @@
+host_id=vm-app-2
+role=app-worker
+ip=192.168.150.14
+mac=52:54:00:50:00:14
+vcpus=3
+memory_mb=6144
+disk_gb=40

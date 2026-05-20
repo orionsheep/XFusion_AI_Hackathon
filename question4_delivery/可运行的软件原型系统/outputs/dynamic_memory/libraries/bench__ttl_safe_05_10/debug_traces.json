@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_05_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-684",
+          "score": 0.2639,
+          "text": "已标注样例｜G156-569\n来件摘要：许知衡 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-685",
+          "score": 0.2079,
+          "text": "参考摘录：公开服务类资料通常建议，入口信息要尽量短、尽量稳，不要为了临时情况叠加太多新提示，否则参与者会把真正重要的信息淹没掉。 因此在 社区阅读课 这类场景中，像 G156-569 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 许知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1265\n来件摘要：陈清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1145\n来件摘要：林清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1232",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1025\n来件摘要：邵清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1146",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-953\n来件摘要：陆静姝 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1088",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-905\n来件摘要：裴清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-338",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-281\n来件摘要：唐清和 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-684",
+          "score": 0.2639,
+          "text": "已标注样例｜G156-569\n来件摘要：许知衡 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-685",
+          "score": 0.2079,
+          "text": "参考摘录：公开服务类资料通常建议，入口信息要尽量短、尽量稳，不要为了临时情况叠加太多新提示，否则参与者会把真正重要的信息淹没掉。 因此在 社区阅读课 这类场景中，像 G156-569 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 许知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1265\n来件摘要：陈清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1145\n来件摘要：林清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1232",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1025\n来件摘要：邵清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1146",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-953\n来件摘要：陆静姝 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1088",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-905\n来件摘要：裴清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-338",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-281\n来件摘要：唐清和 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-684",
+          "score": 0.2639,
+          "text": "已标注样例｜G156-569\n来件摘要：许知衡 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-685",
+          "score": 0.2079,
+          "text": "参考摘录：公开服务类资料通常建议，入口信息要尽量短、尽量稳，不要为了临时情况叠加太多新提示，否则参与者会把真正重要的信息淹没掉。 因此在 社区阅读课 这类场景中，像 G156-569 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 许知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1265\n来件摘要：陈清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1145\n来件摘要：林清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1232",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1025\n来件摘要：邵清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1146",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-953\n来件摘要：陆静姝 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1088",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-905\n来件摘要：裴清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-338",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-281\n来件摘要：唐清和 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-684",
+          "score": 0.2639,
+          "text": "已标注样例｜G156-569\n来件摘要：许知衡 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-685",
+          "score": 0.2079,
+          "text": "参考摘录：公开服务类资料通常建议，入口信息要尽量短、尽量稳，不要为了临时情况叠加太多新提示，否则参与者会把真正重要的信息淹没掉。 因此在 社区阅读课 这类场景中，像 G156-569 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 许知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1521",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1265\n来件摘要：陈清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1376",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1145\n来件摘要：林清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1232",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-1025\n来件摘要：邵清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1146",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-953\n来件摘要：陆静姝 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1088",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-905\n来件摘要：裴清朗 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-338",
+          "score": 0.1383,
+          "text": "已标注样例｜G156-281\n来件摘要：唐清和 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：wayfinding-update。路由：route-wayfinding。备注：燕麦饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

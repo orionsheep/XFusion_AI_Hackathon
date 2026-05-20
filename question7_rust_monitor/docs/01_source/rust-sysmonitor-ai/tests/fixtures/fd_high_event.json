@@ -1,0 +1,22 @@
+{
+  "id": "fixture-fd-high",
+  "source": "fd",
+  "event_type": "fd_usage_high",
+  "severity": "Warning",
+  "message": "System FD usage is 85.00%",
+  "metrics": [
+    {
+      "name": "fd.usage",
+      "value": 85.0,
+      "unit": "%",
+      "labels": {},
+      "timestamp": 1779000005
+    }
+  ],
+  "evidence": [
+    "/proc/sys/fs/file-nr sampled",
+    "top FD process: pid=123 name=demo fd_count=5000",
+    "alarm threshold: 80.00%"
+  ],
+  "timestamp": 1779000005
+}

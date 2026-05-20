@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_00_07",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-105",
+          "score": 0.2885,
+          "text": "Training memo | G151-105\nCaleb Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-105 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Hughes's setup pass as a concrete example instead of treating those it",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-543",
+          "score": 0.2829,
+          "text": "Training memo | G151-543\nCaleb Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-573",
+          "score": 0.2783,
+          "text": "Training memo | G151-573\nMia Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 573: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Murray and Miles Sanders use",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-153",
+          "score": 0.2709,
+          "text": "Training memo | G151-153\nEmily Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-153 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1233",
+          "score": 0.2706,
+          "text": "Training memo | G151-1233\nNina Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-1233 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Nina Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-729",
+          "score": 0.2631,
+          "text": "Training memo | G151-729\nJulian Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-729 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Julian Parker's setup pass as a concrete example instead of treating those i",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-963",
+          "score": 0.2624,
+          "text": "Training memo | G151-963\nNoah Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 963: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Noah Murray and Lucy Sanders used as the ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-183",
+          "score": 0.2563,
+          "text": "Training memo | G151-183\nIsaac Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 183: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Isaac Murray and Hannah Sanders us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_07",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-105",
+          "score": 0.2885,
+          "text": "Training memo | G151-105\nCaleb Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-105 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Hughes's setup pass as a concrete example instead of treating those it",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-543",
+          "score": 0.2829,
+          "text": "Training memo | G151-543\nCaleb Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-573",
+          "score": 0.2783,
+          "text": "Training memo | G151-573\nMia Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 573: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Murray and Miles Sanders use",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-153",
+          "score": 0.2709,
+          "text": "Training memo | G151-153\nEmily Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-153 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1233",
+          "score": 0.2706,
+          "text": "Training memo | G151-1233\nNina Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-1233 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Nina Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-729",
+          "score": 0.2631,
+          "text": "Training memo | G151-729\nJulian Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-729 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Julian Parker's setup pass as a concrete example instead of treating those i",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-963",
+          "score": 0.2624,
+          "text": "Training memo | G151-963\nNoah Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 963: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Noah Murray and Lucy Sanders used as the ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-183",
+          "score": 0.2563,
+          "text": "Training memo | G151-183\nIsaac Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 183: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Isaac Murray and Hannah Sanders us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_07",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-105",
+          "score": 0.2885,
+          "text": "Training memo | G151-105\nCaleb Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-105 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Hughes's setup pass as a concrete example instead of treating those it",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-543",
+          "score": 0.2829,
+          "text": "Training memo | G151-543\nCaleb Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-573",
+          "score": 0.2783,
+          "text": "Training memo | G151-573\nMia Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 573: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Murray and Miles Sanders use",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-153",
+          "score": 0.2709,
+          "text": "Training memo | G151-153\nEmily Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-153 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1233",
+          "score": 0.2706,
+          "text": "Training memo | G151-1233\nNina Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-1233 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Nina Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-729",
+          "score": 0.2631,
+          "text": "Training memo | G151-729\nJulian Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-729 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Julian Parker's setup pass as a concrete example instead of treating those i",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-963",
+          "score": 0.2624,
+          "text": "Training memo | G151-963\nNoah Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 963: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Noah Murray and Lucy Sanders used as the ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-183",
+          "score": 0.2563,
+          "text": "Training memo | G151-183\nIsaac Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 183: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Isaac Murray and Hannah Sanders us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_07",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-105",
+          "score": 0.2885,
+          "text": "Training memo | G151-105\nCaleb Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-105 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Hughes's setup pass as a concrete example instead of treating those it",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-543",
+          "score": 0.2829,
+          "text": "Training memo | G151-543\nCaleb Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-573",
+          "score": 0.2783,
+          "text": "Training memo | G151-573\nMia Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 573: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Mia Murray and Miles Sanders use",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-153",
+          "score": 0.2709,
+          "text": "Training memo | G151-153\nEmily Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-153 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1233",
+          "score": 0.2706,
+          "text": "Training memo | G151-1233\nNina Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-1233 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Nina Murray's setup pass as a concrete example instead of treating those ite",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-729",
+          "score": 0.2631,
+          "text": "Training memo | G151-729\nJulian Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-729 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Julian Parker's setup pass as a concrete example instead of treating those i",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-963",
+          "score": 0.2624,
+          "text": "Training memo | G151-963\nNoah Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 963: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Noah Murray and Lucy Sanders used as the ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-183",
+          "score": 0.2563,
+          "text": "Training memo | G151-183\nIsaac Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.\n\nAppendix note 183: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Isaac Murray and Hannah Sanders us",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

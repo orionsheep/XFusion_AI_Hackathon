@@ -1,0 +1,1 @@
+./sysmonitor-1.3.2/src/sys_resources.c:1893:    char file[MAX_TEMPSTR] = "/proc/sys/fs/file-nr";

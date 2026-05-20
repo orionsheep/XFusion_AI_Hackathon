@@ -1,0 +1,152 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_05_10",
+      "answer": [
+        "未提供证据，无法回答"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"未提供证据，无法回答\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [],
+      "library_id": "bench::lru_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_10",
+      "answer": [
+        "无证据"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"无证据\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [],
+      "library_id": "bench::lru_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_10",
+      "answer": [
+        "无证据"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"无证据\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [],
+      "library_id": "bench::lru_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_10",
+      "answer": [
+        "未提供证据"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"未提供证据\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [],
+      "library_id": "bench::lru_safe_05_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [],
+      "isolation_pass": true
+    }
+  ]
+}

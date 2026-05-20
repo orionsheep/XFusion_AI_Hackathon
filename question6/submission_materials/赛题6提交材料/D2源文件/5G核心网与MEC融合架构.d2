@@ -1,0 +1,57 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+    theme-id: 101
+  }
+}
+direction: right
+title: "5G核心网与MEC融合架构"
+
+Core: "5G核心网控制面" {
+AUSF: "AUSF 认证服务"
+AUSF.shape: rectangle
+PCF: "PCF 策略控制"
+PCF.shape: rectangle
+NEF: "NEF 能力开放"
+NEF.shape: rectangle
+AMF: "AMF 接入移动性"
+AMF.shape: rectangle
+SMF: "SMF 会话管理"
+SMF.shape: rectangle
+SBA: "SBA服务化架构总线"
+AUSF -> SBA
+PCF -> SBA
+NEF -> SBA
+AMF -> SBA
+SMF -> SBA
+}
+
+Access: "接入网与终端层" {
+UE: "UE 用户终端"
+gNodeB: "gNodeB 5G基站"
+eNodeB: "eNodeB 4G基站"
+CU: "CU 集中单元"
+DU: "DU 分布单元"
+MEP_Access: "MEP 边缘平台下沉"
+UE -> gNodeB
+UE -> eNodeB
+gNodeB -> CU
+gNodeB -> DU
+DU -> MEP_Access
+}
+
+Edge: "用户面与MEC边缘计算层" {
+UPF: "UPF 用户面转发"
+SP_GW: "S/P-GW 4G网关"
+MME: "MME 移动性管理"
+MEC_Function: "MEC Function AF / M&O / MEP / APP / LDNS"
+DN: "DN 数据网络"
+UPF -> DN: "用户数据流"
+SP_GW -> UPF
+MME -> UPF
+MEC_Function -> DN: "就近卸载"
+}
+
+SBA -> UPF: "控制策略"
+NEF -> MEC_Function: "能力开放接口"
+MEP_Access -> MEC_Function: "边缘协同"

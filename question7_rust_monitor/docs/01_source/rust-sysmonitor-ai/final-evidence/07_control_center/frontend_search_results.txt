@@ -1,0 +1,11 @@
+./rust-sysmonitor-ai/backup/empty-control-center-20260518-104619/control-center/index.html
+./rust-sysmonitor-ai/evidence/final_scoring_alignment/final_validation/dashboard.html
+./rust-sysmonitor-ai/evidence/final_scoring_alignment/stage5_5/dashboard_index.html
+./rust-sysmonitor-ai/evidence/final_validation/dashboard.html
+./rust-sysmonitor-ai/evidence/stage5_5_15vm/dashboard.html
+./rust-sysmonitor-ai/evidence/stage5_5_15vm/dashboard_index.html
+./rust-sysmonitor-ai/evidence/stage6_remote_task_ssh_deployment/dashboard_final.html
+./rust-sysmonitor-ai/final-evidence/04_fleet_15vm/dashboard_index.html
+./rust-sysmonitor-ai/final-evidence/07_control_center/control_center.html
+./rust-sysmonitor-ai/src/controller/static/control-center/index.html
+./rust-sysmonitor-ai/src/controller/static/index.html

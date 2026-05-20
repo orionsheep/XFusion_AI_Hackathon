@@ -1,0 +1,36 @@
+{
+  "name": "openclaw-industrial-control-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenClaw industrial-control board AI Agent demo implemented in TypeScript.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build --silent && node --test \"dist-js/tests/*.test.js\"",
+    "agent": "npm run build --silent && node dist-js/generated/current_task.js",
+    "runner": "npm run build --silent && node dist-js/scripts/run_agent_task.js",
+    "demo": "npm run build --silent && node dist-js/scripts/run_demo_sequence.js",
+    "serial": "npm run build --silent && node dist-js/scripts/serial_doctor.js",
+    "board": "npm run build --silent && node dist-js/scripts/board_doctor.js",
+    "hardware:acceptance": "npm run build --silent && node dist-js/scripts/hardware_acceptance.js",
+    "remote": "npm run build --silent && node dist-js/scripts/run_remote_agent_task.js",
+    "openclaw:chat": "npm run build --silent && node dist-js/scripts/openclaw_agent.js",
+    "openclaw:web": "npm run build --silent && node dist-js/scripts/openclaw_server.js",
+    "codegen": "npm run build --silent && node dist-js/scripts/codegen_agent.js",
+    "llm:health": "npm run build --silent && node dist-js/scripts/llm_health.js",
+    "openclaw:ui:install": "npm --prefix vendor/openclaw/ui install",
+    "openclaw:ui:build": "npm --prefix vendor/openclaw/ui run build",
+    "openclaw:web:full": "npm run build --silent && npm run openclaw:ui:build --silent && node dist-js/scripts/openclaw_server.js",
+    "openclaw:acceptance": "npm test && npm run openclaw:chat -- --hardware sim --instruction \"读取当前温湿度\" && npm run openclaw:chat -- --hardware sim --instruction \"绿色闪烁 5 次\" && npm run openclaw:chat -- --hardware sim --instruction \"温度超过 25°C 时红灯报警，否则绿灯\"",
+    "sensor-scan": "npm run build --silent && node dist-js/scripts/sensor_scan.js",
+    "export-history": "npm run build --silent && node dist-js/scripts/export_history_html.js",
+    "dialogue:evidence": "npm run build --silent && node dist-js/scripts/export_dialogue_evidence.js",
+    "package-submission": "npm run build --silent && node dist-js/scripts/export_dialogue_evidence.js && node dist-js/scripts/package_submission.js"
+  },
+  "dependencies": {
+    "serialport": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

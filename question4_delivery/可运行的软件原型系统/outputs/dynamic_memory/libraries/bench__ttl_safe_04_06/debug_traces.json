@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_04_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-540",
+          "score": 0.3392,
+          "text": "Labeled case | G155-540\nRequest summary: Nina Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-300",
+          "score": 0.3074,
+          "text": "Labeled case | G155-300\nRequest summary: Ella Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color teal remain contextual only.\n\nAppendix note 300: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals rather than as isolated nouns, with th",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1080",
+          "score": 0.3061,
+          "text": "Labeled case | G155-1080\nRequest summary: Ruby Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 1080: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-588",
+          "score": 0.3004,
+          "text": "Labeled case | G155-588\nRequest summary: Nina Brooks mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-126",
+          "score": 0.3004,
+          "text": "Labeled case | G155-126\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1026",
+          "score": 0.2994,
+          "text": "Labeled case | G155-1026\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-564",
+          "score": 0.2993,
+          "text": "Labeled case | G155-564\nRequest summary: Nina Bell mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-102",
+          "score": 0.2993,
+          "text": "Labeled case | G155-102\nRequest summary: Nina Moore mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-540",
+          "score": 0.3392,
+          "text": "Labeled case | G155-540\nRequest summary: Nina Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-300",
+          "score": 0.3074,
+          "text": "Labeled case | G155-300\nRequest summary: Ella Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color teal remain contextual only.\n\nAppendix note 300: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals rather than as isolated nouns, with th",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1080",
+          "score": 0.3061,
+          "text": "Labeled case | G155-1080\nRequest summary: Ruby Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 1080: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-588",
+          "score": 0.3004,
+          "text": "Labeled case | G155-588\nRequest summary: Nina Brooks mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-126",
+          "score": 0.3004,
+          "text": "Labeled case | G155-126\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1026",
+          "score": 0.2994,
+          "text": "Labeled case | G155-1026\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-564",
+          "score": 0.2993,
+          "text": "Labeled case | G155-564\nRequest summary: Nina Bell mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-102",
+          "score": 0.2993,
+          "text": "Labeled case | G155-102\nRequest summary: Nina Moore mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-540",
+          "score": 0.3392,
+          "text": "Labeled case | G155-540\nRequest summary: Nina Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-300",
+          "score": 0.3074,
+          "text": "Labeled case | G155-300\nRequest summary: Ella Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color teal remain contextual only.\n\nAppendix note 300: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals rather than as isolated nouns, with th",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1080",
+          "score": 0.3061,
+          "text": "Labeled case | G155-1080\nRequest summary: Ruby Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 1080: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-588",
+          "score": 0.3004,
+          "text": "Labeled case | G155-588\nRequest summary: Nina Brooks mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-126",
+          "score": 0.3004,
+          "text": "Labeled case | G155-126\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1026",
+          "score": 0.2994,
+          "text": "Labeled case | G155-1026\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-564",
+          "score": 0.2993,
+          "text": "Labeled case | G155-564\nRequest summary: Nina Bell mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-102",
+          "score": 0.2993,
+          "text": "Labeled case | G155-102\nRequest summary: Nina Moore mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-540",
+          "score": 0.3392,
+          "text": "Labeled case | G155-540\nRequest summary: Nina Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-300",
+          "score": 0.3074,
+          "text": "Labeled case | G155-300\nRequest summary: Ella Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color teal remain contextual only.\n\nAppendix note 300: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals rather than as isolated nouns, with th",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1080",
+          "score": 0.3061,
+          "text": "Labeled case | G155-1080\nRequest summary: Ruby Grant mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 1080: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and seed bars should appear as related signals ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-588",
+          "score": 0.3004,
+          "text": "Labeled case | G155-588\nRequest summary: Nina Brooks mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-126",
+          "score": 0.3004,
+          "text": "Labeled case | G155-126\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1026",
+          "score": 0.2994,
+          "text": "Labeled case | G155-1026\nRequest summary: Nina Price mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-564",
+          "score": 0.2993,
+          "text": "Labeled case | G155-564\nRequest summary: Nina Bell mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-102",
+          "score": 0.2993,
+          "text": "Labeled case | G155-102\nRequest summary: Nina Moore mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: equipment-loan. Route: route-equipment-loan. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

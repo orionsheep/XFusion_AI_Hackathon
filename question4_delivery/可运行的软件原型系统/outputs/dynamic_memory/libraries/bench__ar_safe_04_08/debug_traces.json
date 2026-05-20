@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_04_08",
+      "answer": [
+        "welcome board"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"welcome board\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1002",
+          "score": 0.2798,
+          "text": "Message digest | G05-1002\nFrom: Aiden Moore\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:07 and the welcome starts at 09:47. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-1002 keeps returning to the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-540",
+          "score": 0.2798,
+          "text": "Message digest | G05-540\nFrom: Aiden Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:13 and the welcome starts at 11:53. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-540 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-210",
+          "score": 0.2789,
+          "text": "Message digest | G05-210\nFrom: Ava Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:43 and the welcome starts at 09:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the silver badge color, and keep correction notes in the amber style.\n\nAppendix note 210: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means R",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-474",
+          "score": 0.2789,
+          "text": "Message digest | G05-474\nFrom: Violet Bell\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:31 and the welcome starts at 09:11. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 474: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means R",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-666",
+          "score": 0.2667,
+          "text": "Message digest | G05-666\nFrom: Miles Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:55 and the welcome starts at 09:35. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-666 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-960",
+          "score": 0.2667,
+          "text": "Message digest | G05-960\nFrom: Adrian Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:13 and the welcome starts at 15:53. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-960 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-036",
+          "score": 0.2667,
+          "text": "Message digest | G05-036\nFrom: Violet Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:25 and the welcome starts at 11:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-036 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-792",
+          "score": 0.2667,
+          "text": "Message digest | G05-792\nFrom: Mia Moore\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:37 and the welcome starts at 15:17. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-792 keeps returning to the rela",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_08",
+      "answer": [
+        "welcome board"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"welcome board\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1002",
+          "score": 0.2798,
+          "text": "Message digest | G05-1002\nFrom: Aiden Moore\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:07 and the welcome starts at 09:47. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-1002 keeps returning to the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-540",
+          "score": 0.2798,
+          "text": "Message digest | G05-540\nFrom: Aiden Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:13 and the welcome starts at 11:53. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-540 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-210",
+          "score": 0.2789,
+          "text": "Message digest | G05-210\nFrom: Ava Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:43 and the welcome starts at 09:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the silver badge color, and keep correction notes in the amber style.\n\nAppendix note 210: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means R",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-474",
+          "score": 0.2789,
+          "text": "Message digest | G05-474\nFrom: Violet Bell\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:31 and the welcome starts at 09:11. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 474: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means R",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-666",
+          "score": 0.2667,
+          "text": "Message digest | G05-666\nFrom: Miles Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:55 and the welcome starts at 09:35. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-666 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-960",
+          "score": 0.2667,
+          "text": "Message digest | G05-960\nFrom: Adrian Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:13 and the welcome starts at 15:53. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-960 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-036",
+          "score": 0.2667,
+          "text": "Message digest | G05-036\nFrom: Violet Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:25 and the welcome starts at 11:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-036 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-792",
+          "score": 0.2667,
+          "text": "Message digest | G05-792\nFrom: Mia Moore\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:37 and the welcome starts at 15:17. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-792 keeps returning to the rela",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_08",
+      "answer": [
+        "welcome board"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"welcome board\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1002",
+          "score": 0.2798,
+          "text": "Message digest | G05-1002\nFrom: Aiden Moore\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:07 and the welcome starts at 09:47. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-1002 keeps returning to the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-540",
+          "score": 0.2798,
+          "text": "Message digest | G05-540\nFrom: Aiden Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:13 and the welcome starts at 11:53. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-540 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-210",
+          "score": 0.2789,
+          "text": "Message digest | G05-210\nFrom: Ava Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:43 and the welcome starts at 09:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the silver badge color, and keep correction notes in the amber style.\n\nAppendix note 210: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means R",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-474",
+          "score": 0.2789,
+          "text": "Message digest | G05-474\nFrom: Violet Bell\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:31 and the welcome starts at 09:11. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 474: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means R",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-666",
+          "score": 0.2667,
+          "text": "Message digest | G05-666\nFrom: Miles Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:55 and the welcome starts at 09:35. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-666 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-960",
+          "score": 0.2667,
+          "text": "Message digest | G05-960\nFrom: Adrian Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:13 and the welcome starts at 15:53. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-960 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-036",
+          "score": 0.2667,
+          "text": "Message digest | G05-036\nFrom: Violet Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:25 and the welcome starts at 11:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-036 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-792",
+          "score": 0.2667,
+          "text": "Message digest | G05-792\nFrom: Mia Moore\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:37 and the welcome starts at 15:17. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-792 keeps returning to the rela",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_05_12",
+      "answer": [
+        "在人流初期处理信息密度"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"在人流初期处理信息密度\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-897",
+          "score": 0.217,
+          "text": "复盘报告｜G106-897\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 陆知夏 在人流初期如何处理信息密度，为什么 任叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-885",
+          "score": 0.217,
+          "text": "复盘报告｜G106-885\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 任清朗 在人流初期如何处理信息密度，为什么 顾安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-879",
+          "score": 0.217,
+          "text": "复盘报告｜G106-879\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 白知衡 在人流初期如何处理信息密度，为什么 江承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-873",
+          "score": 0.217,
+          "text": "复盘报告｜G106-873\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 顾静姝 在人流初期如何处理信息密度，为什么 杜意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-855",
+          "score": 0.217,
+          "text": "复盘报告｜G106-855\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋清朗 在人流初期如何处理信息密度，为什么 董安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-849",
+          "score": 0.217,
+          "text": "复盘报告｜G106-849\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 裴知衡 在人流初期如何处理信息密度，为什么 唐承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-843",
+          "score": 0.217,
+          "text": "复盘报告｜G106-843\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董静姝 在人流初期如何处理信息密度，为什么 苏意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-837",
+          "score": 0.217,
+          "text": "复盘报告｜G106-837\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 韩知夏 在人流初期如何处理信息密度，为什么 罗叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_12",
+      "answer": [
+        "在人流初期处理信息密度"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"在人流初期处理信息密度\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-897",
+          "score": 0.217,
+          "text": "复盘报告｜G106-897\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 陆知夏 在人流初期如何处理信息密度，为什么 任叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-885",
+          "score": 0.217,
+          "text": "复盘报告｜G106-885\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 任清朗 在人流初期如何处理信息密度，为什么 顾安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-879",
+          "score": 0.217,
+          "text": "复盘报告｜G106-879\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 白知衡 在人流初期如何处理信息密度，为什么 江承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-873",
+          "score": 0.217,
+          "text": "复盘报告｜G106-873\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 顾静姝 在人流初期如何处理信息密度，为什么 杜意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-855",
+          "score": 0.217,
+          "text": "复盘报告｜G106-855\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋清朗 在人流初期如何处理信息密度，为什么 董安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-849",
+          "score": 0.217,
+          "text": "复盘报告｜G106-849\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 裴知衡 在人流初期如何处理信息密度，为什么 唐承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-843",
+          "score": 0.217,
+          "text": "复盘报告｜G106-843\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董静姝 在人流初期如何处理信息密度，为什么 苏意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-837",
+          "score": 0.217,
+          "text": "复盘报告｜G106-837\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 韩知夏 在人流初期如何处理信息密度，为什么 罗叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_12",
+      "answer": [
+        "在人流初期处理信息密度"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"在人流初期处理信息密度\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-897",
+          "score": 0.217,
+          "text": "复盘报告｜G106-897\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 陆知夏 在人流初期如何处理信息密度，为什么 任叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-885",
+          "score": 0.217,
+          "text": "复盘报告｜G106-885\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 任清朗 在人流初期如何处理信息密度，为什么 顾安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-879",
+          "score": 0.217,
+          "text": "复盘报告｜G106-879\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 白知衡 在人流初期如何处理信息密度，为什么 江承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-873",
+          "score": 0.217,
+          "text": "复盘报告｜G106-873\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 顾静姝 在人流初期如何处理信息密度，为什么 杜意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-855",
+          "score": 0.217,
+          "text": "复盘报告｜G106-855\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋清朗 在人流初期如何处理信息密度，为什么 董安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-849",
+          "score": 0.217,
+          "text": "复盘报告｜G106-849\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 裴知衡 在人流初期如何处理信息密度，为什么 唐承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-843",
+          "score": 0.217,
+          "text": "复盘报告｜G106-843\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董静姝 在人流初期如何处理信息密度，为什么 苏意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-837",
+          "score": 0.217,
+          "text": "复盘报告｜G106-837\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 韩知夏 在人流初期如何处理信息密度，为什么 罗叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_12",
+      "answer": [
+        "在人流初期处理信息密度"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"在人流初期处理信息密度\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-897",
+          "score": 0.217,
+          "text": "复盘报告｜G106-897\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 陆知夏 在人流初期如何处理信息密度，为什么 任叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-885",
+          "score": 0.217,
+          "text": "复盘报告｜G106-885\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 任清朗 在人流初期如何处理信息密度，为什么 顾安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-879",
+          "score": 0.217,
+          "text": "复盘报告｜G106-879\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 白知衡 在人流初期如何处理信息密度，为什么 江承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-873",
+          "score": 0.217,
+          "text": "复盘报告｜G106-873\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 顾静姝 在人流初期如何处理信息密度，为什么 杜意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-855",
+          "score": 0.217,
+          "text": "复盘报告｜G106-855\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 宋清朗 在人流初期如何处理信息密度，为什么 董安禾 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-849",
+          "score": 0.217,
+          "text": "复盘报告｜G106-849\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 裴知衡 在人流初期如何处理信息密度，为什么 唐承远 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-843",
+          "score": 0.217,
+          "text": "复盘报告｜G106-843\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董静姝 在人流初期如何处理信息密度，为什么 苏意宁 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-837",
+          "score": 0.217,
+          "text": "复盘报告｜G106-837\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 韩知夏 在人流初期如何处理信息密度，为什么 罗叙言 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

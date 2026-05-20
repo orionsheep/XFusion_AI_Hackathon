@@ -1,0 +1,25 @@
+{
+  "id": "fixture-disk-high",
+  "source": "disk",
+  "event_type": "disk_usage_high",
+  "severity": "Warning",
+  "message": "Disk usage for /mnt/sysmonitor-disk-test is 86.20%",
+  "metrics": [
+    {
+      "name": "disk.usage",
+      "value": 86.2,
+      "unit": "%",
+      "labels": {
+        "mount": "/mnt/sysmonitor-disk-test"
+      },
+      "timestamp": 1779000002
+    }
+  ],
+  "evidence": [
+    "statvfs sampled",
+    "mount path: /mnt/sysmonitor-disk-test",
+    "test fill file: /mnt/sysmonitor-disk-test/fill.bin",
+    "alarm threshold: 60.00%"
+  ],
+  "timestamp": 1779000002
+}

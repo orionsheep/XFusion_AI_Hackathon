@@ -1,0 +1,17 @@
+usage: safefile [-h] {analyze,plan,llm-test,apply,undo,learn,web} ...
+
+Explainable, reversible AI file organizer.
+
+positional arguments:
+  {analyze,plan,llm-test,apply,undo,learn,web}
+    analyze             Scan a directory and write analysis JSON.
+    plan                Generate an explainable organization plan.
+    llm-test            Check configured LLM connectivity without exposing the
+                        API key.
+    apply               Apply a generated plan.
+    undo                Undo a confirmed run.
+    learn               Learn keyword routes from accepted plan moves.
+    web                 Run the browser-based chat UI.
+
+options:
+  -h, --help            show this help message and exit

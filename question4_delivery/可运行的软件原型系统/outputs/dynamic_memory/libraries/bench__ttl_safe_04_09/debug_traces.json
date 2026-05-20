@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_04_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-561",
+          "score": 0.3032,
+          "text": "Labeled case | G155-561\nRequest summary: Mia Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G155-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of seed bars, using Mia Murray'",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-261",
+          "score": 0.2925,
+          "text": "Labeled case | G155-261\nRequest summary: Chloe Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 261: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and seed bars should appear as related signals rather than as isolated nouns, with the sequence be",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-147",
+          "score": 0.2882,
+          "text": "Labeled case | G155-147\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1071",
+          "score": 0.2874,
+          "text": "Labeled case | G155-1071\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1023",
+          "score": 0.2873,
+          "text": "Labeled case | G155-1023\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-123",
+          "score": 0.2873,
+          "text": "Labeled case | G155-123\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1047",
+          "score": 0.2872,
+          "text": "Labeled case | G155-1047\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-171",
+          "score": 0.2864,
+          "text": "Labeled case | G155-171\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-561",
+          "score": 0.3032,
+          "text": "Labeled case | G155-561\nRequest summary: Mia Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G155-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of seed bars, using Mia Murray'",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-261",
+          "score": 0.2925,
+          "text": "Labeled case | G155-261\nRequest summary: Chloe Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 261: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and seed bars should appear as related signals rather than as isolated nouns, with the sequence be",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-147",
+          "score": 0.2882,
+          "text": "Labeled case | G155-147\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1071",
+          "score": 0.2874,
+          "text": "Labeled case | G155-1071\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1023",
+          "score": 0.2873,
+          "text": "Labeled case | G155-1023\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-123",
+          "score": 0.2873,
+          "text": "Labeled case | G155-123\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1047",
+          "score": 0.2872,
+          "text": "Labeled case | G155-1047\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-171",
+          "score": 0.2864,
+          "text": "Labeled case | G155-171\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-561",
+          "score": 0.3032,
+          "text": "Labeled case | G155-561\nRequest summary: Mia Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G155-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of seed bars, using Mia Murray'",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-261",
+          "score": 0.2925,
+          "text": "Labeled case | G155-261\nRequest summary: Chloe Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 261: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and seed bars should appear as related signals rather than as isolated nouns, with the sequence be",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-147",
+          "score": 0.2882,
+          "text": "Labeled case | G155-147\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1071",
+          "score": 0.2874,
+          "text": "Labeled case | G155-1071\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1023",
+          "score": 0.2873,
+          "text": "Labeled case | G155-1023\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-123",
+          "score": 0.2873,
+          "text": "Labeled case | G155-123\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1047",
+          "score": 0.2872,
+          "text": "Labeled case | G155-1047\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-171",
+          "score": 0.2864,
+          "text": "Labeled case | G155-171\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_09",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-561",
+          "score": 0.3032,
+          "text": "Labeled case | G155-561\nRequest summary: Mia Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G155-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of seed bars, using Mia Murray'",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-261",
+          "score": 0.2925,
+          "text": "Labeled case | G155-261\nRequest summary: Chloe Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color green remain contextual only.\n\nAppendix note 261: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and seed bars should appear as related signals rather than as isolated nouns, with the sequence be",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-147",
+          "score": 0.2882,
+          "text": "Labeled case | G155-147\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1071",
+          "score": 0.2874,
+          "text": "Labeled case | G155-1071\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1023",
+          "score": 0.2873,
+          "text": "Labeled case | G155-1023\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-123",
+          "score": 0.2873,
+          "text": "Labeled case | G155-123\nRequest summary: Mia Hughes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1047",
+          "score": 0.2872,
+          "text": "Labeled case | G155-1047\nRequest summary: Mia Parker mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-171",
+          "score": 0.2864,
+          "text": "Labeled case | G155-171\nRequest summary: Isaac Murray mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: catering-request. Route: route-catering. Details such as seed bars and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[agent]
+host_id = "vm-edge-2"
+role = "edge-node"
+controller_url = "http://192.168.150.10:8080"
+agent_port = 9100
+heartbeat_secs = 5
+upload_events = true
+upload_ai_reports = true
+offline_queue_limit = 1000
+
+[runtime]
+pid_file = "/tmp/rust-sysmonitor-agent.pid"
+log_file = "/tmp/rust-sysmonitor-agent.log"
+tick_secs = 5
+
+[collectors]
+enabled = true
+
+[security]
+allow_remote_execute = false
+dry_run_only = true

@@ -1,0 +1,20 @@
+# Core HTTP uses Python stdlib, so these are all OPTIONAL but recommended.
+# Install with: pip install -r requirements.txt
+
+# Pretty terminal output (tables, colors)
+rich>=13.7.0
+
+# Terminal charts
+plotext>=5.2.8
+
+# PNG charts
+matplotlib>=3.7.0
+
+# YAML output (--fmt yaml)
+PyYAML>=6.0
+
+# Brotli decoding for responses using content-encoding: br
+brotli>=1.1.0
+
+# zstd decoding
+zstandard>=0.22.0

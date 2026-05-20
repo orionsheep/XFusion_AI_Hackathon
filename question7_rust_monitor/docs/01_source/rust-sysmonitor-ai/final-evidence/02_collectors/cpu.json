@@ -1,0 +1,26 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running `target/debug/rust-sysmonitor once --collector cpu --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "cpu-cpu_usage-1779027859",
+    "source": "cpu",
+    "event_type": "cpu_usage",
+    "severity": "Info",
+    "message": "CPU usage is 8.47%",
+    "metrics": [
+      {
+        "name": "cpu.usage",
+        "value": 8.46774193548387,
+        "unit": "%",
+        "labels": {},
+        "timestamp": 1779027859
+      }
+    ],
+    "evidence": [
+      "/proc/stat sampled",
+      "alarm threshold: 90.00%",
+      "resume threshold: 80.00%"
+    ],
+    "timestamp": 1779027859
+  }
+]

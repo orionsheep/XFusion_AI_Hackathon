@@ -1,0 +1,56 @@
+./sysmonitor-kmod.spec:66:install -d %{buildroot}/etc/rsyslog.d/
+./sysmonitor-kmod.spec:89:install -m 600 conf/rsyslog.d/sysmonitor.conf %{buildroot}/etc/rsyslog.d/sysmonitor.conf
+./sysmonitor-kmod.spec:90:install -m 500 script/check_syslog.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:162:%config(noreplace) /etc/rsyslog.d/sysmonitor.conf
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:125:        syslog(priority, "log_it snprintf_s for msg error [%d]", ret);
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:127:    syslog(priority, "%s", msg);
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:152: * write info to log file, use syslog or write interface
+./sysmonitor-1.3.2/src/common.h:27:#include <syslog.h>
+./sysmonitor-1.3.2/src/CMakeLists.txt:11:set(CMAKE_INSTALL_SYSLOGDIR "/etc/rsyslog.d")
+./sysmonitor-1.3.2/src/CMakeLists.txt:28:install(DIRECTORY ../conf/ DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysmonitor PATTERN "rsyslog.d " EXCLUDE PATTERN "clock_transition" EXCLUDE PATTERN "io_monitor" EXCLUDE PATTERN "logind_monitor" EXCLUDE PATTERN "sysmonitor" EXCLUDE PATTERN "io_monitor" EXCLUDE)
+./sysmonitor-1.3.2/src/CMakeLists.txt:29:install(FILES ../conf/rsyslog.d/sysmonitor.conf DESTINATION ${CMAKE_INSTALL_SYSLOGDIR})
+./sysmonitor-1.3.2/src/CMakeLists.txt:42:	COMMAND rm -rf /etc/sysmonitor ${CMAKE_INSTALL_SYSCONFDIR}/sysconfig/sysmonitor /usr/libexec/sysmonitor /etc/rsyslog.d/sysmonitor.conf /etc/sysmonitor.d/
+./sysmonitor-1.3.2/src/sysmonitor.c:187:        syslog(priority, "log_it snprintf_s for msg error [%d]", ret);
+./sysmonitor-1.3.2/src/sysmonitor.c:189:    syslog(priority, "%s", msg);
+./sysmonitor-1.3.2/src/sysmonitor.c:222: * write info to log file, use syslog or write interface
+./sysmonitor-1.3.2/conf/process/syslog:2:NAME=rsyslogd
+./sysmonitor-1.3.2/conf/process/syslog:3:RECOVER_COMMAND=systemctl restart rsyslog
+./sysmonitor-1.3.2/conf/process/syslog:4:MONITOR_COMMAND=/usr/libexec/sysmonitor/check_syslog.sh
+./sysmonitor-1.3.2/conf/process/syslog:5:STOP_COMMAND=systemctl stop rsyslog
+./sysmonitor-1.3.2/conf/logrotate.d/sysmonitor-logrotate:13:        /bin/kill -HUP `cat /var/run/rsyslogd.pid 2> /dev/null` 2> /dev/null || true
+./sysmonitor-1.3.2/conf/rsyslog.d/sysmonitor.conf:1:$template sysmonitorformat,"%TIMESTAMP:::date-rfc3339%|%syslogseverity-text%|%msg%\n"
+./sysmonitor-1.3.2/conf/rsyslog.d/sysmonitor.conf:4:if ($programname == 'sysmonitor' and $syslogseverity <= 6) then {
+./sysmonitor-1.3.2/conf/rsyslog.d/sysmonitor.conf:14:if ($programname == 'sysmonitor' and $syslogseverity > 6) then {
+./sysmonitor-1.3.2/conf/collect_fd_list:9:CMD_LINE="/usr/sbin/rsyslogd -n"
+./sysmonitor-1.3.2/script/clocktransition.py:16:import syslog
+./sysmonitor-1.3.2/script/clocktransition.py:27:        syslog.syslog(syslog.LOG_INFO, "wait for restarting dhclient")
+./sysmonitor-1.3.2/script/clocktransition.py:31:            syslog.syslog(syslog.LOG_ERR, "restart NetworkManager failed.")
+./sysmonitor-1.3.2/script/clocktransition.py:36:        syslog.syslog(syslog.LOG_ERR, "start dhclient failed.")
+./sysmonitor-1.3.2/script/clocktransition.py:41:        syslog.syslog(syslog.LOG_ERR, ("create dhcliet error,"
+./sysmonitor-1.3.2/script/clocktransition.py:58:            syslog.syslog(syslog.LOG_ERR, "write pid of dhclient failed.")
+./sysmonitor-1.3.2/script/clocktransition.py:104:            syslog.syslog(syslog.LOG_ERR, "invaild cmd user, continue")
+./sysmonitor-1.3.2/script/clocktransition.py:108:            syslog.syslog(syslog.LOG_ERR, "invaild cmd name, continue")
+./sysmonitor-1.3.2/script/clocktransition.py:115:                syslog.syslog(syslog.LOG_ERR, str_info)
+./sysmonitor-1.3.2/script/clocktransition.py:137:            syslog.syslog(syslog.LOG_ERR, "killed dhclient failed.")
+./sysmonitor-1.3.2/script/clocktransition.py:139:            syslog.syslog(syslog.LOG_INFO, "killed dhclient successed.")
+./sysmonitor-1.3.2/script/clocktransition.py:141:            syslog.syslog(syslog.LOG_INFO, "process kill dhclient end.")
+./sysmonitor-1.3.2/script/clocktransition.py:180:            syslog.syslog(syslog.LOG_WARNING, str_time)
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:109:log_bak_dir=$(cat /etc/esyslog/oslogdump.conf | grep LOG_BAK_DIR= | awk -F = '{print $2}')
+./sysmonitor-1.3.2/script/getzombieparent.py:12:import syslog
+./sysmonitor-1.3.2/script/getzombieparent.py:20:        syslog.syslog(syslog.LOG_WARNING, "Failed to get all process info!")
+./sysmonitor-1.3.2/script/getzombieparent.py:34:        syslog.syslog(syslog.LOG_ERR, str_log)
+./sysmonitor-1.3.2/script/check_syslog.sh:4:# Description: check syslog service enable/disable
+./sysmonitor-1.3.2/script/check_syslog.sh:21:G_SYSLOG_PID=$(systemctl status rsyslog | grep "Main PID:" | awk '{print $3}')
+./sysmonitor-1.3.2/script/check_syslog.sh:23:	logger -t "sysmonitor" "[$(date +"%Y-%m-%d:%H:%M:%S")]sysmonitor[$(pidof sysmonitor)]: The directory of /proc/${G_SYSLOG_PID}/fd does not exist, now restart rsyslog"
+./sysmonitor-1.3.2/script/check_syslog.sh:27:#rsyslog can ensure correct reading, so do not check journal log.
+./sysmonitor-1.3.2/script/check_syslog.sh:66:		logger -t "sysmonitor" "[$(date +"%Y-%m-%d:%H:%M:%S")]sysmonitor[$(pidof sysmonitor)]: The fd of $MEM_LIST in rsyslog is abnormal, now restart rsyslog"
+./sysmonitor-1.3.2/script/check_syslog.sh:74:			logger -t "sysmonitor" "[$(date +"%Y-%m-%d:%H:%M:%S")]sysmonitor[$(pidof sysmonitor)]: The fd of $DISK_LIST in rsyslog is abnormal, now restart rsyslog"
+./sysmonitor-1.3.2/script/check_syslog.sh:76:			logger -t "sysmonitor" "[$(date +"%Y-%m-%d:%H:%M:%S")]sysmonitor[$(pidof sysmonitor)]: The fd of $DISK_LIST;$MEM_LIST in rsyslog is abnormal, now restart rsyslog"
+./docs/en/sysmonitor_user_guide.md:84:The configuration file is **/etc/rsyslog.d/sysmonitor.conf**. Because this rsyslog configuration file is added, after sysmonitor is installed for the first time, you need to restart the rsyslog service to make the sysmonitor log configuration take effect.
+./docs/en/sysmonitor_user_guide.md:87:$template sysmonitorformat,"%TIMESTAMP:::date-rfc3339%|%syslogseverity-text%|%msg%\n"
+./docs/en/sysmonitor_user_guide.md:90:if ($programname == 'sysmonitor' and $syslogseverity <= 6) then {
+./docs/en/sysmonitor_user_guide.md:100:if ($programname == 'sysmonitor' and $syslogseverity > 6) then {
+./docs/zh/sysmonitor_user_guide.md:86:配置文件为 `/etc/rsyslog.d/sysmonitor.conf`，因为增加了 rsyslog 配置文件，第一次安装 sysmonitor 后，需要重启 rsyslog 服务生效 sysmonitor 日志配置。
+./docs/zh/sysmonitor_user_guide.md:89:$template sysmonitorformat,"%TIMESTAMP:::date-rfc3339%|%syslogseverity-text%|%msg%\n"
+./docs/zh/sysmonitor_user_guide.md:92:if ($programname == 'sysmonitor' and $syslogseverity <= 6) then {
+./docs/zh/sysmonitor_user_guide.md:102:if ($programname == 'sysmonitor' and $syslogseverity > 6) then {

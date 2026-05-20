@@ -1,0 +1,25 @@
+{
+  "id": "fixture-process-down",
+  "source": "process",
+  "event_type": "process_watch_down",
+  "severity": "Critical",
+  "message": "Watched process demo-worker is down",
+  "metrics": [
+    {
+      "name": "process.watch.matched",
+      "value": 0.0,
+      "unit": "count",
+      "labels": {
+        "watch": "demo-worker"
+      },
+      "timestamp": 1779000004
+    }
+  ],
+  "evidence": [
+    "watch name: demo-worker",
+    "match_cmdline: demo-worker.sh",
+    "service: rust-sysmonitor-demo-worker.service",
+    "no matching process found"
+  ],
+  "timestamp": 1779000004
+}

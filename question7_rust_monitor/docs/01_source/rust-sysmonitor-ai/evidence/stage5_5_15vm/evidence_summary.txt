@@ -1,0 +1,12 @@
+evidence_collected_at=2026-05-17T20:20:10+08:00
+fleet_summary={"total_hosts":15,"online_hosts":15,"offline_hosts":0,"warning_count":125,"critical_count":17,"latest_event_count":100,"incidents":2}
+hosts_count=15
+events_count=1000
+incidents_count=2
+custom_failed_events=5
+file_events=0
+file_events_after_retrigger=8
+custom_failed_after_trigger=2
+cpu_events_after_trigger=2
+remediation_dry_run_executed=false
+remediation_dry_run_would_execute=["rm -f /mnt/sysmonitor-disk-test/fill.bin"]

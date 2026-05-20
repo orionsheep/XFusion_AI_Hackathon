@@ -1,0 +1,496 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_04_11",
+      "answer": [
+        "Harbor Hall must feel ready",
+        "keep the space around North Desk legible and calm"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall must feel ready\", \"keep the space around North Desk legible and calm\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-900",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-900\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Caleb Grant and Noah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-888",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-888\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Brooks and Lucas Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-870",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-870\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Grant and Hannah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-864",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-864\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Bell and Lucas Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-858",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-858\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Brooks and Ruby Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-834",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-834\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Bell and Ruby Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-828",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-828\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Miles Brooks and Leo Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-822",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-822\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Moore and Miles Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_11",
+      "answer": [
+        "Harbor Hall must feel ready",
+        "keep the space around North Desk legible and calm"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall must feel ready\", \"keep the space around North Desk legible and calm\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-900",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-900\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Caleb Grant and Noah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-888",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-888\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Brooks and Lucas Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-870",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-870\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Grant and Hannah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-864",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-864\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Bell and Lucas Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-858",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-858\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Brooks and Ruby Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-834",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-834\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Bell and Ruby Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-828",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-828\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Miles Brooks and Leo Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-822",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-822\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Moore and Miles Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_11",
+      "answer": [
+        "Harbor Hall must feel ready",
+        "keep the space around North Desk legible and calm"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall must feel ready\", \"keep the space around North Desk legible and calm\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-900",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-900\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Caleb Grant and Noah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-888",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-888\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Brooks and Lucas Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-870",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-870\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Grant and Hannah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-864",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-864\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Bell and Lucas Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-858",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-858\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Brooks and Ruby Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-834",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-834\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Bell and Ruby Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-828",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-828\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Miles Brooks and Leo Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-822",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-822\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Moore and Miles Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_11",
+      "answer": [
+        "Harbor Hall must feel ready",
+        "Keep the space around North Desk legible and calm"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall must feel ready\", \"Keep the space around North Desk legible and calm\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-900",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-900\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Caleb Grant and Noah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-888",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-888\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Brooks and Lucas Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-870",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-870\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Sofia Grant and Hannah Grant keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-864",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-864\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Bell and Lucas Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-858",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-858\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Brooks and Ruby Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-834",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-834\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ava Bell and Ruby Bell keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-828",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-828\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Miles Brooks and Leo Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-822",
+          "score": 0.1226,
+          "text": "Handbook chapter | G105-822\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Moore and Miles Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

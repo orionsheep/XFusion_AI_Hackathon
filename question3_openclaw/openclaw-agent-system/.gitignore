@@ -1,0 +1,14 @@
+.omx/
+node_modules/
+dist-js/
+attachments/
+attachments_tools/
+extracted_docx_objects/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.local

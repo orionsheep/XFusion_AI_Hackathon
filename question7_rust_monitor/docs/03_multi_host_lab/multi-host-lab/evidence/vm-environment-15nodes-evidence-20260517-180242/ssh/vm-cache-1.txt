@@ -1,0 +1,26 @@
+vm-cache-1
+Linux vm-cache-1 6.8.0-106-generic #106-Ubuntu SMP PREEMPT_DYNAMIC Fri Mar  6 07:44:40 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       350Mi       6.7Gi       1.2Mi       832Mi       7.4Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           792M  1.3M  791M   1% /run
+efivarfs        256K   15K  242K   6% /sys/firmware/efi/efivars
+/dev/vda1        38G  2.1G   36G   6% /
+tmpfs           3.9G     0  3.9G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/vda16      891M   61M  768M   8% /boot
+/dev/vda15       98M  6.4M   92M   7% /boot/efi
+tmpfs           792M   12K  792M   1% /run/user/1000
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 52:54:00:50:00:17 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.150.17/24 metric 100 brd 192.168.150.255 scope global dynamic eth0
+       valid_lft 3349sec preferred_lft 3349sec
+    inet6 fe80::5054:ff:fe50:17/64 scope link 
+       valid_lft forever preferred_lft forever

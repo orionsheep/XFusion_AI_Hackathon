@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_03_09",
+      "answer": [
+        "route-catering"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-catering\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-674",
+          "score": 0.1932,
+          "text": "附录说明 560：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 导览台演练 而言，这意味着 书湾厅、工坊台、便携音箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 宋言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1561",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1298\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1554",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1292\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1546",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1286\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1539",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1280\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1532",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1274\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1525",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1268\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1517",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1262\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_09",
+      "answer": [
+        "route-catering"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-catering\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-674",
+          "score": 0.1932,
+          "text": "附录说明 560：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 导览台演练 而言，这意味着 书湾厅、工坊台、便携音箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 宋言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1561",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1298\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1554",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1292\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1546",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1286\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1539",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1280\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1532",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1274\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1525",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1268\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1517",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1262\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_09",
+      "answer": [
+        "route-catering"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-catering\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-674",
+          "score": 0.1932,
+          "text": "附录说明 560：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 导览台演练 而言，这意味着 书湾厅、工坊台、便携音箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 宋言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1561",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1298\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1554",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1292\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1546",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1286\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1539",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1280\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1532",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1274\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1525",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1268\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1517",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1262\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_09",
+      "answer": [
+        "route-catering"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"route-catering\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-674",
+          "score": 0.1932,
+          "text": "附录说明 560：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 导览台演练 而言，这意味着 书湾厅、工坊台、便携音箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 任叙安 和 宋言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1561",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1298\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1554",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1292\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1546",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1286\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1539",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1280\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1532",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1274\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1525",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1268\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1517",
+          "score": 0.1497,
+          "text": "路由示例｜G154-1262\n若来件围绕 导览台演练 的主操作展开，并且真正需要处理的是空间、时间、设备或导视中的某一项，则先根据主动作分到 catering-request。 本例中的信号词来自 书湾厅、工坊台 与 便携音箱；米香块 只是附带信息。推荐路由：route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

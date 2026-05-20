@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>高并发补跑监控</title>
+  <style>
+    :root { --blue:#2563eb; --ink:#0f172a; --muted:#64748b; --line:#dbe4f0; --bg:#f4f7fb; --ok:#10b981; --bad:#ef4444; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+    header { position:sticky; top:0; z-index:3; background:rgba(255,255,255,.92); backdrop-filter: blur(16px); border-bottom:1px solid var(--line); padding:18px 28px; display:flex; justify-content:space-between; gap:18px; align-items:center; }
+    h1 { margin:0; font-size:26px; letter-spacing:-.02em; }
+    .sub { margin-top:4px; color:var(--muted); }
+    .pill { border:1px solid var(--line); background:#fff; padding:10px 14px; border-radius:12px; color:#334155; font-weight:700; }
+    main { padding:24px 28px; display:grid; grid-template-columns: 360px 1fr 380px; gap:18px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:0 10px 30px rgba(15,23,42,.04); }
+    .card h2 { margin:0; padding:16px 18px; border-bottom:1px solid var(--line); font-size:18px; }
+    .body { padding:18px; }
+    .metric { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .metric div { border:1px solid var(--line); border-radius:14px; padding:14px; background:#f8fafc; }
+    .metric b { font-size:30px; display:block; }
+    .metric span { color:var(--muted); }
+    .bar { height:12px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin:16px 0 4px; }
+    .bar i { display:block; height:100%; width:0%; background:linear-gradient(90deg,var(--blue),#14b8a6); }
+    .event { border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:14px; padding:14px; margin-bottom:10px; background:#fff; }
+    .event.ok { border-left-color: var(--ok); }
+    .event.bad { border-left-color: var(--bad); }
+    .event b { display:block; margin-bottom:6px; }
+    .event small, code { color:var(--muted); }
+    .answer { margin-top:8px; font-size:17px; font-weight:800; color:#0f172a; }
+    .log { max-height: calc(100vh - 170px); overflow:auto; padding:18px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @media (max-width: 1200px) { main { grid-template-columns:1fr; } .log { max-height:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>高并发补跑监控</h1>
+      <div class="sub">独立监控指定 run 的高并发补跑进度；可与原 Web 完整验收页同时运行。</div>
+    </div>
+    <div class="pill mono" id="runId">run_id=...</div>
+  </header>
+  <main>
+    <section class="card">
+      <h2>实时进度</h2>
+      <div class="body">
+        <div class="metric">
+          <div><b id="answered">0</b><span>已完成</span></div>
+          <div><b id="total">800</b><span>目标总数</span></div>
+          <div><b id="percent">0%</b><span>进度</span></div>
+          <div><b id="state">等待</b><span>状态</span></div>
+        </div>
+        <div class="bar"><i id="bar"></i></div>
+        <p id="message" class="sub">等待启动。</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2>逐题实时输出</h2>
+      <div class="log" id="answers"></div>
+    </section>
+    <section class="card">
+      <h2>事件日志</h2>
+      <div class="log" id="events"></div>
+    </section>
+  </main>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const runId = params.get("run_id") || "";
+    document.getElementById("runId").textContent = `run_id=${runId || "latest"}`;
+
+    function esc(v) {
+      return String(v ?? "").replace(/[&<>"']/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[ch]));
+    }
+    function renderEvent(ev) {
+      const p = ev.payload || {};
+      const cls = ev.event === "question_answered" ? "ok" : ev.event.includes("fail") ? "bad" : "";
+      const answer = Array.isArray(p.answer) ? p.answer.join("；") : (p.answer_preview || "");
+      return `<div class="event ${cls}">
+        <b>${esc(ev.message || ev.event)}</b>
+        <small>${esc(ev.time || "")} · ${esc(p.run_name || "")} · ${esc(p.qa_pair_id || "")}</small>
+        ${answer ? `<div class="answer">${esc(answer)}</div>` : ""}
+        ${p.evidence_count != null ? `<small>证据 ${esc(p.evidence_count)} 条 · 隔离 ${p.isolation_pass ? "通过" : "待检查"} · ${esc(p.solve_seconds || "")}s</small>` : ""}
+      </div>`;
+    }
+    async function tick() {
+      const suffix = runId ? `?run_id=${encodeURIComponent(runId)}` : "";
+      const res = await fetch(`/api/demo/full-run/status${suffix}`, { cache: "no-store" });
+      const data = await res.json();
+      const progress = data.progress || {};
+      document.getElementById("answered").textContent = progress.answered ?? 0;
+      document.getElementById("total").textContent = progress.total ?? 800;
+      document.getElementById("percent").textContent = `${Math.round(progress.percent || 0)}%`;
+      document.getElementById("bar").style.width = `${Math.max(0, Math.min(100, progress.percent || 0))}%`;
+      document.getElementById("state").textContent = data.state || "运行中";
+      document.getElementById("message").textContent = data.message || data.stage || "";
+      const events = data.events || [];
+      const answers = events.filter(ev => ev.event === "question_answered").slice(-80).reverse();
+      document.getElementById("answers").innerHTML = answers.map(renderEvent).join("") || "<p class='sub'>等待逐题结果。</p>";
+      document.getElementById("events").innerHTML = events.slice(-80).reverse().map(renderEvent).join("") || "<p class='sub'>等待事件。</p>";
+    }
+    tick();
+    setInterval(tick, 1200);
+  </script>
+</body>
+</html>

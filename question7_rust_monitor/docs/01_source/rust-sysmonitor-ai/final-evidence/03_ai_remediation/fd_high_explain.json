@@ -1,0 +1,68 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor explain --event ./tests/fixtures/fd_high_event.json`
+{
+  "event_id": "fixture-fd-high",
+  "event_type": "fd_usage_high",
+  "source": "fd",
+  "risk_level": "High",
+  "confidence": 0.85,
+  "diagnosis": "File descriptor usage alarm classified as High risk",
+  "root_cause": "基于事件证据的本地规则判断。证据中包含 top FD 进程，疑似 FD 泄漏、连接泄漏或进程未关闭文件句柄。",
+  "trend": {
+    "metric_name": "fd.usage",
+    "direction": "Rising",
+    "slope": 0.0,
+    "confidence": 0.55,
+    "prediction": "File descriptor usage is rising; connection or FD leak risk should be checked.",
+    "evidence": [
+      "not enough history is available; trend inferred from current event type",
+      "current metric fd.usage=85.00"
+    ]
+  },
+  "findings": [
+    {
+      "finding_type": "anomaly_classification",
+      "severity": "High",
+      "title": "File descriptor usage threshold exceeded",
+      "description": "System FD usage is 85.00%",
+      "evidence": [
+        "/proc/sys/fs/file-nr sampled",
+        "top FD process: pid=123 name=demo fd_count=5000",
+        "alarm threshold: 80.00%"
+      ],
+      "confidence": 0.85
+    }
+  ],
+  "evidence": [
+    "/proc/sys/fs/file-nr sampled",
+    "top FD process: pid=123 name=demo fd_count=5000",
+    "alarm threshold: 80.00%",
+    "/proc/sys/fs/file-nr sampled",
+    "top FD process: pid=123 name=demo fd_count=5000",
+    "alarm threshold: 80.00%",
+    "metric fd.usage=85 % labels={}"
+  ],
+  "suggested_actions": [
+    "检查 top FD 进程和连接数。",
+    "确认是否存在连接泄漏或文件句柄未关闭。",
+    "Stage 4 不自动 kill 进程。"
+  ],
+  "remediation_plan": {
+    "plan_id": "plan-fd_usage_high-1779000005",
+    "event_type": "fd_usage_high",
+    "mode": "Suggest",
+    "allowed": false,
+    "actions": [],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected"
+    ],
+    "expected_result": "No automatic action is expected; operator review is required.",
+    "rollback_hint": "No rollback because no action is planned.",
+    "reason": "FD high events only allow investigation; killing processes is refused"
+  },
+  "explanation": "系统检测到 File descriptor usage alarm classified as High risk，风险等级为 High。关键证据包括：/proc/sys/fs/file-nr sampled；top FD process: pid=123 name=demo fd_count=5000；alarm threshold: 80.00%；/proc/sys/fs/file-nr sampled。 基于事件证据的本地规则判断。证据中包含 top FD 进程，疑似 FD 泄漏、连接泄漏或进程未关闭文件句柄。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：检查 top FD 进程和连接数。 自动处置未被允许：FD high events only allow investigation; killing processes is refused。Stage 4 不会绕过 allowlist 执行命令。",
+  "generated_at": 1779027963
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>集群轻量负载演示台</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>集群轻量负载演示台</h1>
+          <p id="nodeLine">等待节点状态</p>
+        </div>
+        <div class="top-actions">
+          <input id="tokenInput" class="token-input" type="password" placeholder="粘贴控制 Token" autocomplete="off" />
+          <button id="stopSelectedBtn" class="danger">停止选中节点</button>
+          <button id="refreshBtn">刷新</button>
+        </div>
+      </header>
+
+      <section class="metric-grid" aria-label="当前节点指标">
+        <article class="metric">
+          <span>CPU</span>
+          <strong id="cpuMetric">0%</strong>
+          <div class="bar"><i id="cpuBar"></i></div>
+        </article>
+        <article class="metric">
+          <span>内存</span>
+          <strong id="memMetric">0%</strong>
+          <div class="bar"><i id="memBar"></i></div>
+        </article>
+        <article class="metric">
+          <span>临时磁盘</span>
+          <strong id="diskMetric">0%</strong>
+          <div class="bar"><i id="diskBar"></i></div>
+        </article>
+        <article class="metric">
+          <span>任务数</span>
+          <strong id="taskMetric">0</strong>
+          <div class="bar"><i id="taskBar"></i></div>
+        </article>
+      </section>
+
+      <section class="layout">
+        <aside class="panel targets-panel">
+          <div class="panel-title">
+            <h2>目标节点</h2>
+            <div class="panel-actions">
+              <button id="selectAllBtn">全选在线</button>
+              <button id="selectLocalBtn">只选本机</button>
+            </div>
+          </div>
+          <div id="targetsList" class="target-list"></div>
+        </aside>
+
+        <section class="panel controls-panel">
+          <div class="panel-title">
+            <h2>负载任务</h2>
+            <span id="capsLine" class="caps-line">读取安全上限</span>
+          </div>
+
+          <div class="control-strip">
+            <label>
+              时长
+              <input id="durationInput" type="number" min="5" max="300" value="90" />
+            </label>
+            <label>
+              CPU worker
+              <input id="cpuWorkersInput" type="number" min="1" max="2" value="1" />
+            </label>
+            <label>
+              CPU %
+              <input id="cpuPercentInput" type="number" min="5" max="45" value="30" />
+            </label>
+            <label>
+              内存 MB
+              <input id="memoryInput" type="number" min="32" max="512" value="128" />
+            </label>
+            <label>
+              磁盘 MB
+              <input id="diskInput" type="number" min="16" max="256" value="64" />
+            </label>
+            <label>
+              HTTP QPS
+              <input id="qpsInput" type="number" min="1" max="20" value="5" />
+            </label>
+          </div>
+
+          <div class="task-grid">
+            <article class="task-card accent-red">
+              <h3>CPU 拉升</h3>
+              <p>按每台 VM 核数拉高 CPU，适合看 15 节点仪表盘波峰</p>
+              <button data-kind="cpu_surge">启动</button>
+            </article>
+            <article class="task-card accent-green">
+              <h3>综合演示</h3>
+              <p>CPU、内存、磁盘、HTTP 小流量</p>
+              <button data-kind="mixed">启动</button>
+            </article>
+            <article class="task-card accent-blue">
+              <h3>CPU 波动</h3>
+              <p>低占空比忙等，制造曲线起伏</p>
+              <button data-kind="cpu">启动</button>
+            </article>
+            <article class="task-card accent-amber">
+              <h3>内存占用</h3>
+              <p>分段申请内存，到期自动释放</p>
+              <button data-kind="memory">启动</button>
+            </article>
+            <article class="task-card accent-purple">
+              <h3>磁盘 I/O</h3>
+              <p>只写 runtime 临时文件</p>
+              <button data-kind="disk">启动</button>
+            </article>
+            <article class="task-card accent-slate">
+              <h3>HTTP 活动</h3>
+              <p>本机服务请求，轻量网络与 CPU</p>
+              <button data-kind="http">启动</button>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="bottom-grid">
+        <section class="panel">
+          <div class="panel-title">
+            <h2>运行任务</h2>
+            <button id="stopLocalBtn" class="danger subtle">停止本机</button>
+          </div>
+          <div id="tasksList" class="tasks-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-title">
+            <h2>事件</h2>
+            <span id="statusText" class="status-text">等待刷新</span>
+          </div>
+          <div id="eventsList" class="events-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

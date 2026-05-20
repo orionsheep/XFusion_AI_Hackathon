@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>比赛题目7 - Rust SysMonitor AI Fleet 介绍策略</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --ink: #15171a;
+      --muted: #5b6470;
+      --line: #d8dde5;
+      --blue: #1f5eff;
+      --green: #138a52;
+      --red: #bd2d2d;
+      --amber: #a06700;
+      --slate: #263241;
+      --soft-blue: #eaf0ff;
+      --soft-green: #e9f7f0;
+      --soft-amber: #fff4df;
+      --soft-red: #fff0f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.62;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 40px));
+      margin: 28px auto 56px;
+    }
+
+    header {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px 32px;
+      box-shadow: 0 10px 28px rgba(28, 39, 56, 0.06);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 12px 0 0;
+      max-width: 880px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    button,
+    .pill {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--slate);
+      border-radius: 6px;
+      padding: 7px 11px;
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 18px;
+      margin-top: 18px;
+      align-items: start;
+    }
+
+    nav {
+      position: sticky;
+      top: 16px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    nav a {
+      display: block;
+      color: var(--slate);
+      text-decoration: none;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      background: var(--soft-blue);
+      color: var(--blue);
+    }
+
+    section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(28, 39, 56, 0.045);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    ul,
+    ol {
+      margin: 8px 0 12px 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fff;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .lead {
+      font-size: 18px;
+      color: var(--slate);
+    }
+
+    .quote {
+      border-left: 4px solid var(--blue);
+      background: var(--soft-blue);
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+      color: #172b60;
+      font-weight: 650;
+    }
+
+    .ok {
+      border-color: #bfe6d3;
+      background: var(--soft-green);
+    }
+
+    .warn {
+      border-color: #f1d8a5;
+      background: var(--soft-amber);
+    }
+
+    .risk {
+      border-color: #f0c2c2;
+      background: var(--soft-red);
+    }
+
+    .tag {
+      display: inline-block;
+      margin: 2px 4px 2px 0;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      color: var(--slate);
+      background: #fff;
+      white-space: nowrap;
+    }
+
+    .time {
+      display: inline-block;
+      min-width: 86px;
+      color: var(--blue);
+      font-weight: 750;
+    }
+
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      background: #eef1f5;
+      border: 1px solid #dfe4ec;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 0.92em;
+    }
+
+    pre {
+      overflow: auto;
+      background: #111827;
+      color: #edf2f7;
+      border-radius: 8px;
+      padding: 13px 14px;
+      font-size: 13px;
+      line-height: 1.52;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f0f3f8;
+      text-align: left;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .status-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .status-line span {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-size: 13px;
+      background: #fff;
+    }
+
+    @media (max-width: 880px) {
+      .page {
+        width: min(100% - 24px, 1120px);
+        margin-top: 12px;
+      }
+
+      header {
+        padding: 22px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        position: static;
+      }
+
+      .grid,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: auto;
+        margin: 0;
+      }
+
+      header,
+      section,
+      nav {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      nav,
+      .toolbar {
+        display: none;
+      }
+
+      main {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="eyebrow">比赛题目7 · RUST重构操作系统智能监控模块</p>
+      <h1>Rust SysMonitor AI Fleet 讲解策略</h1>
+      <p class="subtitle">
+        目标不是把功能全部罗列出来，而是把项目讲成一条清晰主线：
+        从 openEuler C 版 sysmonitor 的行为基线出发，用 Rust 重构核心监控能力，
+        再扩展出 AI-lite 可解释分析、安全 dry-run 处置和 15 VM Fleet Control Center。
+      </p>
+      <div class="toolbar">
+        <button onclick="window.print()">打印 / 导出 PDF</button>
+        <a class="pill" href="http://39.107.221.247:18080/control-center">打开 Control Center</a>
+        <span class="pill">建议讲解时长：6-8 分钟</span>
+        <span class="pill">讲解顺序：主线优先，功能服务于主线</span>
+      </div>
+    </header>
+
+    <main>
+      <nav aria-label="目录">
+        <a href="#position">1. 总体定位</a>
+        <a href="#opening">2. 开场话术</a>
+        <a href="#route">3. 演示路线</a>
+        <a href="#score">4. 评分点对齐</a>
+        <a href="#demo">5. 现场演示策略</a>
+        <a href="#safety">6. 安全边界</a>
+        <a href="#qa">7. 评委问答</a>
+        <a href="#backup">8. 应急策略</a>
+        <a href="#closing">9. 收尾总结</a>
+      </nav>
+
+      <div>
+        <section id="position">
+          <h2>1. 总体定位</h2>
+          <p class="lead">
+            讲解时只抓一条主线：这是一个围绕赛题 7 的 Rust 安全重构作品，不是单纯做了一个监控页面。
+          </p>
+          <div class="quote">
+            一句话定位：Rust SysMonitor AI Fleet 是对 openEuler C 版 sysmonitor 的 Rust 重构，
+            实现了真实 Linux 监控 collector、本地 AI-lite 异常分析、可解释 remediation dry-run，
+            并在 15 台 VM 上完成 Agent Fleet 多主机验证。
+          </div>
+          <h3>讲解策略</h3>
+          <ul>
+            <li>先讲“为什么重构”：C 版 sysmonitor 有系统级监控价值，但 Rust 更适合提升安全性、错误处理和模块边界。</li>
+            <li>再讲“重构了什么”：collector、配置、daemon、事件状态机、AI 分析、处置策略、Controller/Agent。</li>
+            <li>最后讲“怎么证明是真的”：cargo 验证、collector evidence、15 VM live data、Control Center 动态刷新。</li>
+          </ul>
+          <div class="status-line">
+            <span>核心关键词：Rust 重构</span>
+            <span>真实 Linux 指标</span>
+            <span>AI-lite 本地分析</span>
+            <span>dry-run 安全闭环</span>
+            <span>15 VM Fleet</span>
+          </div>
+        </section>
+
+        <section id="opening">
+          <h2>2. 开场话术</h2>
+          <h3>30 秒版本</h3>
+          <div class="card ok">
+            大家好，我的作品对应比赛题目 7：Rust 重构操作系统智能监控模块。
+            我没有只做一个监控前端，而是先分析 openEuler C 版 sysmonitor 的功能和行为，
+            然后用 Rust 重新实现核心操作系统监控能力，包括 CPU、内存、磁盘、inode、进程、FD、僵尸进程、文件事件、网络和 I/O 延迟。
+            在此基础上，我加入了本地 AI-lite 分析、可解释处置 dry-run，以及 15 台 VM 的 Agent Fleet 和 Control Center，用来证明系统能在真实多主机环境里运行。
+          </div>
+
+          <h3>15 秒压缩版</h3>
+          <div class="card">
+            这个项目的主线是：用 Rust 重构 C 版 sysmonitor，把单机监控升级为多主机智能监控系统。
+            它能采集真实 Linux 指标，生成 AI-lite 分析和安全处置建议，并在 15 台 VM 上完成了注册、心跳、事件上报和可视化验证。
+          </div>
+        </section>
+
+        <section id="route">
+          <h2>3. 推荐演示路线</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>展示内容</th>
+                <th>讲解重点</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time">0:00-0:40</span></td>
+                <td>项目定位</td>
+                <td>强调赛题主线：C sysmonitor 到 Rust 的安全重构。</td>
+              </tr>
+              <tr>
+                <td><span class="time">0:40-1:30</span></td>
+                <td>工程结构与构建验证</td>
+                <td>展示 <code>cargo fmt --check</code>、<code>cargo build</code>、<code>cargo test</code>、<code>cargo build --release</code> 都通过。</td>
+              </tr>
+              <tr>
+                <td><span class="time">1:30-2:40</span></td>
+                <td>真实 collector</td>
+                <td>说明数据来自 <code>/proc</code>、<code>/sys</code>、statvfs、inotify 等真实 Linux 数据源，不是 mock。</td>
+              </tr>
+              <tr>
+                <td><span class="time">2:40-4:10</span></td>
+                <td>Control Center</td>
+                <td>展示 15 VM Fleet、host table、role 分组、latest metrics、events/min、incidents。</td>
+              </tr>
+              <tr>
+                <td><span class="time">4:10-5:20</span></td>
+                <td>AI-lite 和 AI 问答</td>
+                <td>本地 AI-lite 可解释；AI 问答只读 Controller 数据，有 API Key 时可走模型，无 Key 可 fallback。</td>
+              </tr>
+              <tr>
+                <td><span class="time">5:20-6:30</span></td>
+                <td>remediation dry-run</td>
+                <td>强调 <code>executed=false</code>、allowlist、安全检查、危险命令拒绝。</td>
+              </tr>
+              <tr>
+                <td><span class="time">6:30-结束</span></td>
+                <td>总结与评分点</td>
+                <td>收束到 Rust 重构、真实验证、智能分析、安全闭环和工程质量。</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="score">
+          <h2>4. 评分点对齐</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Rust 重构</h3>
+              <p>从 C 版 sysmonitor 建立行为基线，再按 Rust 模块化结构实现。</p>
+              <p>
+                <span class="tag">config</span>
+                <span class="tag">daemon</span>
+                <span class="tag">collectors</span>
+                <span class="tag">event</span>
+                <span class="tag">ai</span>
+                <span class="tag">remediate</span>
+                <span class="tag">controller</span>
+              </p>
+            </div>
+            <div class="card">
+              <h3>核心监控能力</h3>
+              <p>覆盖 CPU、Memory、Disk、Inode、Process、Thread、FD、Zombie、File Event、Network、I/O Delay、Custom。</p>
+              <p class="note">讲法：每个 collector 都能指出真实系统数据来源。</p>
+            </div>
+            <div class="card">
+              <h3>异常管理</h3>
+              <p>阈值、Warning/Critical、recover 状态机和事件输出。</p>
+              <p class="note">讲法：不是只采集数值，还能形成状态化告警。</p>
+            </div>
+            <div class="card">
+              <h3>AI 与可解释性</h3>
+              <p>AI-lite 输出 risk、diagnosis、root cause、evidence、suggested actions。</p>
+              <p class="note">讲法：本地 AI-lite 自主可控，模型 API 是可选增强。</p>
+            </div>
+            <div class="card">
+              <h3>安全处置</h3>
+              <p>remediation 默认 dry-run，动作必须经过 allowlist 和 safety checks。</p>
+              <p class="note">讲法：处置建议可解释，真实执行不自动放开。</p>
+            </div>
+            <div class="card">
+              <h3>真实验证</h3>
+              <p>15 VM Agent Fleet：register、heartbeat、event upload、Control Center 展示。</p>
+              <p class="note">讲法：这是从单机组件升级到多主机监控平台的证据。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="demo">
+          <h2>5. 现场演示策略</h2>
+          <h3>优先打开页面</h3>
+          <pre>http://39.107.221.247:18080/control-center</pre>
+          <ol>
+            <li>先看 Fleet Overview：说明当前控制中心连接真实 Controller/live proxy，展示 15 台主机。</li>
+            <li>切到 Host List：重点看 role 不再大量 unknown，Agent 在线，CPU/MEM/DISK/FD/ZOMBIE 有 latest metrics。</li>
+            <li>切到 Events / Incidents：说明 Agent 持续上报事件，Controller 聚合风险。</li>
+            <li>切到 AI Analysis：展示本地 AI-lite explain 的 risk、evidence、suggested actions。</li>
+            <li>切到 Remediation Dry-run：展示 executed=false、would_execute、safety checks。</li>
+            <li>切到 AI Chat：提问“当前集群风险最高的主机是哪台？”，展示 mode、evidence、used_context、safety_notes。</li>
+          </ol>
+
+          <h3>可以展示的命令</h3>
+          <pre>cd /home/xfusion/rust-sysmonitor-work/rust-sysmonitor-ai
+cargo fmt --check
+cargo build
+cargo test
+cargo build --release</pre>
+
+          <pre>cargo run -- once --collector cpu --config ./config/sysmonitor.toml
+cargo run -- explain --event ./tests/fixtures/high_disk_event.json
+cargo run -- remediate --event ./tests/fixtures/high_disk_event.json --dry-run</pre>
+
+          <h3>讲解时要强调的“真数据”证据</h3>
+          <ul>
+            <li>collector 读取真实 Linux 数据源，而不是前端写死。</li>
+            <li>Control Center 的 host metrics 优先来自 <code>host.latest_metrics</code>。</li>
+            <li>events/min 只统计最近 60 秒事件，不使用累计 event_count 伪装速率。</li>
+            <li>role 归一化只用于展示分类，不篡改原始 host 数据。</li>
+            <li>AI 问答只读 Controller 上下文，不执行 SSH 或命令。</li>
+          </ul>
+        </section>
+
+        <section id="safety">
+          <h2>6. 安全边界</h2>
+          <div class="grid">
+            <div class="card ok">
+              <h3>可以主动强调</h3>
+              <ul>
+                <li>默认 dry-run，不自动执行高风险处置。</li>
+                <li>处置动作必须经过 allowlist。</li>
+                <li>AI 只提供分析建议，不直接控制服务器。</li>
+                <li>前端没有 Web Terminal，没有任意命令输入框。</li>
+                <li>API Key 只在 Controller 环境变量中，不写入前端、文档或 evidence。</li>
+              </ul>
+            </div>
+            <div class="card warn">
+              <h3>不要主动展开</h3>
+              <ul>
+                <li>不要把重点放到复杂 Docker Compose 部署平台。</li>
+                <li>不要把 Danger Mode 当作主能力讲。</li>
+                <li>不要说 AI 会自动修复机器。</li>
+                <li>不要说外部 LLM 是系统必要依赖。</li>
+              </ul>
+            </div>
+          </div>
+          <p class="note">
+            推荐表述：复杂部署平台和 Claude Agent SDK 属于 future work，本次最终演示聚焦赛题主线：Rust 重构操作系统智能监控模块。
+          </p>
+        </section>
+
+        <section id="qa">
+          <h2>7. 评委可能会问的问题</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>问题</th>
+                <th>建议回答</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>你们是不是只做了一个前端？</td>
+                <td>不是。前端只是展示层，核心是 Rust collector、daemon、event 状态机、AI-lite、remediation、Controller/Agent。Control Center 展示的是这些后端能力的集成结果。</td>
+              </tr>
+              <tr>
+                <td>这些指标是真实采集的吗？</td>
+                <td>是。collector 读取 <code>/proc</code>、<code>/sys</code>、statvfs、inotify 等系统数据。15 VM 页面里的 metrics 由 Agent 事件上报后在 Controller 聚合。</td>
+              </tr>
+              <tr>
+                <td>AI 是否依赖外部模型？</td>
+                <td>核心 AI-lite 不依赖外部模型；它本地基于规则、趋势和证据链生成解释。AI 问答可以可选接入比赛模型 API，但没有 API Key 时仍有本地 fallback。</td>
+              </tr>
+              <tr>
+                <td>处置会不会误删文件或误杀进程？</td>
+                <td>默认不会。系统默认 dry-run，输出 would_execute 和 safety_checks。真实动作需要 allowlist 和人工确认，危险命令会被拒绝。</td>
+              </tr>
+              <tr>
+                <td>为什么要做 15 台 VM？</td>
+                <td>这是为了证明重构后的监控模块不是只能在单机跑，而是可以作为 Agent Fleet 在多主机环境持续注册、心跳和上报事件。</td>
+              </tr>
+              <tr>
+                <td>和原 C 版相比改进在哪里？</td>
+                <td>Rust 带来更清晰的错误处理和内存安全边界；同时新增结构化事件、AI-lite 分析、dry-run 安全处置、多主机 Controller 和可视化体验。</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="backup">
+          <h2>8. 应急策略</h2>
+          <div class="grid">
+            <div class="card risk">
+              <h3>如果页面刷新慢</h3>
+              <p>不要停在等待状态。直接说明：Control Center 通过 Rust Controller API 获取 live data，同时打开 evidence 或运行 curl 展示 API 输出。</p>
+              <pre>curl -s http://127.0.0.1:18080/api/health
+curl -s http://127.0.0.1:18080/api/ai-chat/status</pre>
+            </div>
+            <div class="card warn">
+              <h3>如果某项指标显示 N/A</h3>
+              <p>说明这是“等待采样”而不是假数据。系统不会用静态 mock 填充未知指标；有最新 collector event 后会更新 latest_metrics。</p>
+            </div>
+            <div class="card">
+              <h3>如果模型 API 不可用</h3>
+              <p>强调系统会返回 <code>fallback_no_api_key</code> 或 <code>fallback_api_error</code>，仍基于 Controller 数据给出本地分析，不影响主流程。</p>
+            </div>
+            <div class="card">
+              <h3>如果被问到部署平台</h3>
+              <p>回答：复杂分布式部署不是本次赛题主线，最终版本已收束为 Safe Mode dry-run 和审计，避免偏离“操作系统智能监控模块”。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="closing">
+          <h2>9. 收尾总结</h2>
+          <div class="quote">
+            这个作品的价值在于：它不是把 C 代码简单翻译成 Rust，而是把原 sysmonitor 的操作系统监控能力重构成一个更安全、可测试、可解释、可扩展的 Rust 监控系统；
+            同时通过 AI-lite、dry-run 和 15 VM Fleet，把监控、分析、处置和可视化连成了完整闭环。
+          </div>
+
+          <h3>最后 20 秒话术</h3>
+          <p>
+            总结来说，我完成了赛题 7 的核心要求：对原 C 版 sysmonitor 做 Rust 重构，保留并扩展核心操作系统监控能力；
+            用本地 AI-lite 实现异常解释和处置建议；用 dry-run 和 allowlist 保证安全边界；
+            最后用 15 台 VM 和 Control Center 证明系统可以在真实多主机环境中运行。谢谢。
+          </p>
+
+          <h3>讲解禁忌</h3>
+          <ul>
+            <li>不要把“前端好看”作为第一卖点，前端只是证明后端闭环的入口。</li>
+            <li>不要说所有处置都能自动执行，应该强调安全 dry-run。</li>
+            <li>不要说指标是模拟值，应该强调真实采集和 evidence。</li>
+            <li>不要在答辩中展示或说出任何 API Key。</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

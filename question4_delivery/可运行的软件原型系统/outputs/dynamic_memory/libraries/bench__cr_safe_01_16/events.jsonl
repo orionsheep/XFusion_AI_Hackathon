@@ -1,0 +1,1 @@
+{"time": "2026-05-18 14:12:28", "event": "benchmark_library_built", "library_id": "bench::cr_safe_01_16", "payload": {"qa_pair_id": "cr_safe_01_16", "task": "conflict_resolution", "context_index": 1, "source_path": "reference/conflict_resolution/contexts/001.txt", "chunk_count": 1150}}

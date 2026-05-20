@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "answer": [
+        "The section revisits the maker rehearsal's execution by analyzing early studio setup and decision friction, outlining rules for queue stabilization and exception marking, and stressing the need for same-day logging to ensure a reliable retrospective."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section revisits the maker rehearsal's execution by analyzing early studio setup and decision friction, outlining rules for queue stabilization and exception marking, and stressing the need for same-day logging to ensure a reliable retrospective.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-879",
+          "score": 0.2507,
+          "text": "Review report | G103-879\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Chloe Hughes reduced decision friction and why Hazel Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-789",
+          "score": 0.2507,
+          "text": "Review report | G103-789\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Hughes reduced decision friction and why Adrian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-729",
+          "score": 0.2507,
+          "text": "Review report | G103-729\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Hughes reduced decision friction and why Julian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-639",
+          "score": 0.2507,
+          "text": "Review report | G103-639\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Hughes reduced decision friction and why Emily Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-549",
+          "score": 0.2507,
+          "text": "Review report | G103-549\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Leo Hughes reduced decision friction and why Noah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-519",
+          "score": 0.2507,
+          "text": "Review report | G103-519\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Hughes reduced decision friction and why Hannah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-459",
+          "score": 0.2507,
+          "text": "Review report | G103-459\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Grace Hughes reduced decision friction and why Ruby Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-429",
+          "score": 0.2507,
+          "text": "Review report | G103-429\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hughes reduced decision friction and why Leo Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "answer": [
+        "The section reviews the maker rehearsal's execution by reconstructing the initial setup, analyzing efforts to reduce decision friction and align equipment, and establishing protocols for snack timing, exception notes, and same-day logging to ensure a reliable retrospective."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section reviews the maker rehearsal's execution by reconstructing the initial setup, analyzing efforts to reduce decision friction and align equipment, and establishing protocols for snack timing, exception notes, and same-day logging to ensure a reliable retrospective.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-879",
+          "score": 0.2507,
+          "text": "Review report | G103-879\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Chloe Hughes reduced decision friction and why Hazel Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-789",
+          "score": 0.2507,
+          "text": "Review report | G103-789\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Hughes reduced decision friction and why Adrian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-729",
+          "score": 0.2507,
+          "text": "Review report | G103-729\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Hughes reduced decision friction and why Julian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-639",
+          "score": 0.2507,
+          "text": "Review report | G103-639\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Hughes reduced decision friction and why Emily Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-549",
+          "score": 0.2507,
+          "text": "Review report | G103-549\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Leo Hughes reduced decision friction and why Noah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-519",
+          "score": 0.2507,
+          "text": "Review report | G103-519\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Hughes reduced decision friction and why Hannah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-459",
+          "score": 0.2507,
+          "text": "Review report | G103-459\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Grace Hughes reduced decision friction and why Ruby Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-429",
+          "score": 0.2507,
+          "text": "Review report | G103-429\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hughes reduced decision friction and why Leo Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "answer": [
+        "The section reviews the maker rehearsal's execution by reconstructing the initial studio setup, analyzing strategies to reduce decision friction and align equipment, and establishing guidelines for snack timing, exception notes, and same-day logging to ensure a reliable retrospective."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section reviews the maker rehearsal's execution by reconstructing the initial studio setup, analyzing strategies to reduce decision friction and align equipment, and establishing guidelines for snack timing, exception notes, and same-day logging to ensure a reliable retrospective.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-879",
+          "score": 0.2507,
+          "text": "Review report | G103-879\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Chloe Hughes reduced decision friction and why Hazel Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-789",
+          "score": 0.2507,
+          "text": "Review report | G103-789\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Hughes reduced decision friction and why Adrian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-729",
+          "score": 0.2507,
+          "text": "Review report | G103-729\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Hughes reduced decision friction and why Julian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-639",
+          "score": 0.2507,
+          "text": "Review report | G103-639\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Hughes reduced decision friction and why Emily Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-549",
+          "score": 0.2507,
+          "text": "Review report | G103-549\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Leo Hughes reduced decision friction and why Noah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-519",
+          "score": 0.2507,
+          "text": "Review report | G103-519\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Hughes reduced decision friction and why Hannah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-459",
+          "score": 0.2507,
+          "text": "Review report | G103-459\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Grace Hughes reduced decision friction and why Ruby Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-429",
+          "score": 0.2507,
+          "text": "Review report | G103-429\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hughes reduced decision friction and why Leo Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "answer": [
+        "The section reviews the execution of the maker rehearsal, focusing on reducing decision friction, keeping the tablet cart and signage in one visual line, delaying corn puffs until the queue stabilizes, using colored notes only for exceptions, and writing the final log on the same day to ensure a reliable retrospective."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section reviews the execution of the maker rehearsal, focusing on reducing decision friction, keeping the tablet cart and signage in one visual line, delaying corn puffs until the queue stabilizes, using colored notes only for exceptions, and writing the final log on the same day to ensure a reliable retrospective.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-879",
+          "score": 0.2507,
+          "text": "Review report | G103-879\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Chloe Hughes reduced decision friction and why Hazel Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-789",
+          "score": 0.2507,
+          "text": "Review report | G103-789\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Hughes reduced decision friction and why Adrian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-729",
+          "score": 0.2507,
+          "text": "Review report | G103-729\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Henry Hughes reduced decision friction and why Julian Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-639",
+          "score": 0.2507,
+          "text": "Review report | G103-639\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hannah Hughes reduced decision friction and why Emily Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-549",
+          "score": 0.2507,
+          "text": "Review report | G103-549\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Leo Hughes reduced decision friction and why Noah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-519",
+          "score": 0.2507,
+          "text": "Review report | G103-519\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Hughes reduced decision friction and why Hannah Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-459",
+          "score": 0.2507,
+          "text": "Review report | G103-459\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Grace Hughes reduced decision friction and why Ruby Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-429",
+          "score": 0.2507,
+          "text": "Review report | G103-429\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Owen Hughes reduced decision friction and why Leo Sanders kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+controller=http://192.168.150.10:8080
+health={"status":"ok"}
+status={"status":"running","bind":"0.0.0.0:8080","dashboard_url":"http://127.0.0.1:8080/dashboard","dashboard_enabled":true,"dry_run_only":true,"permission_mode":"safe","ssh_executor_enabled":false,"agent_executor_enabled":true}
+fleet={"total_hosts":15,"online_hosts":15,"offline_hosts":0,"latest_event_count":100}
+
+tasks={"count":12}
+
+audit={"count":12,"rejected":3}
+

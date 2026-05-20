@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "answer": [
+        "远山室"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"远山室\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-393",
+          "score": 0.2351,
+          "text": "邮件摘录｜G02-393\n发件人：季星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-393 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-981",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-981\n发件人：林言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-981 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 林言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-015",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-015\n发件人：唐景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:58，开场时间 14:38。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-015 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 唐景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1191",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1191\n发件人：季言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:10，开场时间 14:50。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1191 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1149",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1149\n发件人：江星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:16，开场时间 12:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1149 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 江星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1065",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1065\n发件人：任景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:28，开场时间 08:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1065 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 任景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-099",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-099\n发件人：陈星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:46，开场时间 10:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-099 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 陈星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1233",
+          "score": 0.0808,
+          "text": "邮件摘录｜G02-1233\n发件人：温星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 社区阅读课 这类场景中，像 G02-1233 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 温星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1233：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 社区阅读课 而言，这意味着 远山室、花园台、签到板、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 温星阑 和 季予安 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "answer": [
+        "远山室"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"远山室\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-393",
+          "score": 0.2351,
+          "text": "邮件摘录｜G02-393\n发件人：季星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-393 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-981",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-981\n发件人：林言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-981 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 林言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-015",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-015\n发件人：唐景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:58，开场时间 14:38。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-015 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 唐景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1191",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1191\n发件人：季言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:10，开场时间 14:50。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1191 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1149",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1149\n发件人：江星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:16，开场时间 12:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1149 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 江星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1065",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1065\n发件人：任景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:28，开场时间 08:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1065 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 任景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-099",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-099\n发件人：陈星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:46，开场时间 10:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-099 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 陈星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1233",
+          "score": 0.0808,
+          "text": "邮件摘录｜G02-1233\n发件人：温星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 社区阅读课 这类场景中，像 G02-1233 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 温星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1233：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 社区阅读课 而言，这意味着 远山室、花园台、签到板、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 温星阑 和 季予安 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "answer": [
+        "远山室"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"远山室\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-393",
+          "score": 0.2351,
+          "text": "邮件摘录｜G02-393\n发件人：季星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-393 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-981",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-981\n发件人：林言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-981 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 林言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-015",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-015\n发件人：唐景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:58，开场时间 14:38。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-015 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 唐景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1191",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1191\n发件人：季言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:10，开场时间 14:50。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1191 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1149",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1149\n发件人：江星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:16，开场时间 12:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1149 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 江星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1065",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1065\n发件人：任景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:28，开场时间 08:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1065 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 任景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-099",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-099\n发件人：陈星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:46，开场时间 10:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-099 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 陈星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1233",
+          "score": 0.0808,
+          "text": "邮件摘录｜G02-1233\n发件人：温星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 社区阅读课 这类场景中，像 G02-1233 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 温星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1233：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 社区阅读课 而言，这意味着 远山室、花园台、签到板、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 温星阑 和 季予安 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "answer": [
+        "远山室"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"远山室\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-393",
+          "score": 0.2351,
+          "text": "邮件摘录｜G02-393\n发件人：季星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-393 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-981",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-981\n发件人：林言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:40，开场时间 12:20。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-981 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 林言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-015",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-015\n发件人：唐景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:58，开场时间 14:38。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-015 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 唐景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1191",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1191\n发件人：季言舟\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 14:10，开场时间 14:50。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1191 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 季言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1149",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1149\n发件人：江星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 12:16，开场时间 12:56。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1149 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 江星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1065",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-1065\n发件人：任景川\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:28，开场时间 08:08。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-1065 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 任景川 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-099",
+          "score": 0.0915,
+          "text": "邮件摘录｜G02-099\n发件人：陈星然\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 10:46，开场时间 10:26。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G02-099 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 陈星然 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1233",
+          "score": 0.0808,
+          "text": "邮件摘录｜G02-1233\n发件人：温星阑\n主题：社区阅读课 现场准备确认\n正文：请保留 远山室 作为主会场，竹影坊 只作静态备用。签到台设在 花园台，签到开始时间 08:04，开场时间 08:44。 主设备继续使用 签到板，备用设备为 相机包。现场零食按 米香块 发放，胸牌使用 青绿 色，零散说明统一贴 湖青 标识。\n\n参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 社区阅读课 这类场景中，像 G02-1233 这样的记录才会反复提到 远山室、花园台、签到板 与 米香块 的相对顺序， 并以 温星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1233：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 社区阅读课 而言，这意味着 远山室、花园台、签到板、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 温星阑 和 季予安 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

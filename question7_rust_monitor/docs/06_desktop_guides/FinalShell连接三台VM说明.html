@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinalShell 连接三台 VM 说明</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --paper: #ffffff;
+      --ink: #151922;
+      --muted: #5d6777;
+      --line: #d9e0ea;
+      --blue: #225cff;
+      --green: #0f8a55;
+      --amber: #9a6700;
+      --red: #bb2b2b;
+      --soft-blue: #edf3ff;
+      --soft-green: #eaf8f0;
+      --soft-amber: #fff5df;
+      --soft-red: #fff0f0;
+      --code: #111827;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    .wrap {
+      width: min(1060px, calc(100% - 36px));
+      margin: 26px auto 56px;
+    }
+
+    header,
+    section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 10px 26px rgba(29, 42, 62, 0.06);
+    }
+
+    header {
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+
+    section {
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 23px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+
+    p { margin: 8px 0; }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-weight: 750;
+      font-size: 13px;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    .sub {
+      max-width: 880px;
+      color: var(--muted);
+      font-size: 16px;
+      margin: 12px 0 0;
+    }
+
+    .status {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+      background: #fff;
+      color: #2c3a50;
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fff;
+    }
+
+    .card h3 { margin-top: 0; }
+
+    .ok { background: var(--soft-green); border-color: #bfe8d2; }
+    .warn { background: var(--soft-amber); border-color: #f0d7a3; }
+    .risk { background: var(--soft-red); border-color: #efc3c3; }
+    .info { background: var(--soft-blue); border-color: #cbd9ff; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef2f8;
+      text-align: left;
+    }
+
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      background: #eef1f5;
+      border: 1px solid #dde3ec;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 0.92em;
+    }
+
+    pre {
+      background: var(--code);
+      color: #eff6ff;
+      border-radius: 8px;
+      padding: 13px 14px;
+      overflow: auto;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    ol,
+    ul {
+      margin: 8px 0 12px 22px;
+      padding: 0;
+    }
+
+    li { margin: 5px 0; }
+
+    .copybox {
+      border: 1px dashed #b8c3d4;
+      border-radius: 8px;
+      background: #fbfcff;
+      padding: 10px 12px;
+      margin: 8px 0;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 14px;
+      color: #1d2738;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .important {
+      border-left: 4px solid var(--red);
+      background: var(--soft-red);
+      border-radius: 0 8px 8px 0;
+      padding: 11px 13px;
+      color: #6f1e1e;
+      font-weight: 650;
+    }
+
+    @media (max-width: 860px) {
+      .wrap { width: min(100% - 24px, 1060px); margin-top: 12px; }
+      header { padding: 22px; }
+      h1 { font-size: 27px; }
+      .grid,
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .wrap { width: auto; margin: 0; }
+      header,
+      section { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">FinalShell 连接说明</p>
+      <h1>通过公网端口连接三台 Rust SysMonitor VM</h1>
+      <p class="sub">
+        这三台 VM 位于内网 <code>192.168.150.0/24</code>，当前已通过 VPS
+        <code>39.107.221.247</code> 做 SSH 反向隧道公网暴露。FinalShell 里按下面参数新建 SSH 连接即可。
+      </p>
+      <div class="status">
+        <span class="pill">公网 IP：39.107.221.247</span>
+        <span class="pill">登录用户：xfusion</span>
+        <span class="pill">认证方式：密码</span>
+        <span class="pill">root 密码登录未开启</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. 三个连接配置</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>FinalShell 名称</th>
+            <th>主机</th>
+            <th>端口</th>
+            <th>用户名</th>
+            <th>密码</th>
+            <th>实际连接到</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>vm-web-1</code></td>
+            <td><code>39.107.221.247</code></td>
+            <td><code>19988</code></td>
+            <td><code>xfusion</code></td>
+            <td><code>请填写实际密码</code></td>
+            <td><code>vm-web-1 / 192.168.150.11</code></td>
+          </tr>
+          <tr>
+            <td><code>vm-app-1</code></td>
+            <td><code>39.107.221.247</code></td>
+            <td><code>19989</code></td>
+            <td><code>xfusion</code></td>
+            <td><code>请填写实际密码</code></td>
+            <td><code>vm-app-1 / 192.168.150.13</code></td>
+          </tr>
+          <tr>
+            <td><code>vm-db-1</code></td>
+            <td><code>39.107.221.247</code></td>
+            <td><code>19990</code></td>
+            <td><code>xfusion</code></td>
+            <td><code>请填写实际密码</code></td>
+            <td><code>vm-db-1 / 192.168.150.15</code></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="important">
+        密码请按实际环境填写。用户名必须是 <code>xfusion</code>，不要用 <code>root</code>。
+      </div>
+    </section>
+
+    <section>
+      <h2>2. FinalShell 新建连接步骤</h2>
+      <ol>
+        <li>打开 FinalShell。</li>
+        <li>点击左上角连接管理，选择“新建连接”。</li>
+        <li>选择连接类型：<strong>SSH连接</strong>。</li>
+        <li>名称填写：例如 <code>vm-web-1</code>。</li>
+        <li>主机填写：<code>39.107.221.247</code>。</li>
+        <li>端口填写对应端口：<code>19988</code>、<code>19989</code> 或 <code>19990</code>。</li>
+        <li>用户名填写：<code>xfusion</code>。</li>
+        <li>认证方式选择：<strong>密码</strong>。</li>
+        <li>密码填写：<code>请填写实际密码</code>。</li>
+        <li>保存后双击连接。</li>
+        <li>如果提示保存主机指纹，选择“接受”或“继续”。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>3. 三个连接分别怎么填</h2>
+      <div class="grid">
+        <div class="card ok">
+          <h3>vm-web-1</h3>
+          <div class="copybox">名称：vm-web-1</div>
+          <div class="copybox">主机：39.107.221.247</div>
+          <div class="copybox">端口：19988</div>
+          <div class="copybox">用户名：xfusion</div>
+          <div class="copybox">密码：请填写实际密码</div>
+        </div>
+        <div class="card ok">
+          <h3>vm-app-1</h3>
+          <div class="copybox">名称：vm-app-1</div>
+          <div class="copybox">主机：39.107.221.247</div>
+          <div class="copybox">端口：19989</div>
+          <div class="copybox">用户名：xfusion</div>
+          <div class="copybox">密码：请填写实际密码</div>
+        </div>
+        <div class="card ok">
+          <h3>vm-db-1</h3>
+          <div class="copybox">名称：vm-db-1</div>
+          <div class="copybox">主机：39.107.221.247</div>
+          <div class="copybox">端口：19990</div>
+          <div class="copybox">用户名：xfusion</div>
+          <div class="copybox">密码：请填写实际密码</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. 命令行备用验证</h2>
+      <p>如果 FinalShell 连不上，可以先在任意终端里测试：</p>
+      <pre>ssh -p 19988 xfusion@39.107.221.247
+ssh -p 19989 xfusion@39.107.221.247
+ssh -p 19990 xfusion@39.107.221.247</pre>
+      <p>首次连接如果出现下面提示：</p>
+      <pre>Are you sure you want to continue connecting (yes/no/[fingerprint])?</pre>
+      <p>输入：</p>
+      <pre>yes</pre>
+      <p>然后再输入密码。</p>
+    </section>
+
+    <section>
+      <h2>5. 登录成功后如何确认进到了哪台 VM</h2>
+      <p>进入终端后执行：</p>
+      <pre>hostname
+id -un
+ip -4 addr show | grep -o "192\\.168\\.150\\.[0-9]*" | head -1</pre>
+      <p>期望结果：</p>
+      <table>
+        <thead>
+          <tr>
+            <th>公网端口</th>
+            <th>hostname</th>
+            <th>用户</th>
+            <th>内网 IP</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>19988</code></td><td><code>vm-web-1</code></td><td><code>xfusion</code></td><td><code>192.168.150.11</code></td></tr>
+          <tr><td><code>19989</code></td><td><code>vm-app-1</code></td><td><code>xfusion</code></td><td><code>192.168.150.13</code></td></tr>
+          <tr><td><code>19990</code></td><td><code>vm-db-1</code></td><td><code>xfusion</code></td><td><code>192.168.150.15</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>6. 常见问题排查</h2>
+      <div class="grid-2">
+        <div class="card warn">
+          <h3>一直提示输入密码</h3>
+          <ul>
+            <li>确认用户名是 <code>xfusion</code>，不是 <code>root</code>。</li>
+            <li>确认密码与实际环境一致，避免复制时带入空格或换行。</li>
+            <li>确认 FinalShell 认证方式选的是“密码”，不是“公钥”。</li>
+            <li>如果复制密码失败，手动输入一遍。</li>
+          </ul>
+        </div>
+        <div class="card warn">
+          <h3>连接超时</h3>
+          <ul>
+            <li>确认主机只填 <code>39.107.221.247</code>，不要带 <code>http://</code>。</li>
+            <li>确认端口分别是 <code>19988</code>、<code>19989</code>、<code>19990</code>。</li>
+            <li>确认本地网络没有拦截非标准 SSH 端口。</li>
+          </ul>
+        </div>
+        <div class="card warn">
+          <h3>提示主机指纹变化</h3>
+          <ul>
+            <li>FinalShell 里删除旧连接，再重新创建。</li>
+            <li>或者清理 FinalShell 中旧的 known_hosts 记录。</li>
+            <li>这是因为三个公网端口转发到不同 VM，指纹不同是正常的。</li>
+          </ul>
+        </div>
+        <div class="card info">
+          <h3>安全说明</h3>
+          <ul>
+            <li>当前只开放 <code>xfusion</code> 用户密码登录。</li>
+            <li>root 密码登录没有开启。</li>
+            <li>SSH key 登录仍然保留。</li>
+            <li>演示结束后建议关闭公网密码登录或停掉隧道。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>7. 当前公网映射状态</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>VPS 监听地址</th>
+            <th>转发目标</th>
+            <th>登录方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>0.0.0.0:19988</code></td><td><code>192.168.150.11:22</code></td><td><code>xfusion + 密码</code></td></tr>
+          <tr><td><code>0.0.0.0:19989</code></td><td><code>192.168.150.13:22</code></td><td><code>xfusion + 密码</code></td></tr>
+          <tr><td><code>0.0.0.0:19990</code></td><td><code>192.168.150.15:22</code></td><td><code>xfusion + 密码</code></td></tr>
+        </tbody>
+      </table>
+      <p class="note">
+        这三个端口是通过 SSH 反向隧道暴露到 VPS 的公网端口，不是 VM 自身直接拥有公网 IP。
+      </p>
+    </section>
+  </div>
+</body>
+</html>

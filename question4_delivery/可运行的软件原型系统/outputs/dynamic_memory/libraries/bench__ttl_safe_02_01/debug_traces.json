@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-503",
+          "score": 0.3282,
+          "text": "Labeled case | G153-503\nRequest summary: Ethan Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-989",
+          "score": 0.2982,
+          "text": "Labeled case | G153-989\nRequest summary: Ethan Cooper mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.\n\nAppendix note 989: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1223",
+          "score": 0.2929,
+          "text": "Labeled case | G153-1223\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.\n\nAppendix note 1223: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-833",
+          "score": 0.2895,
+          "text": "Labeled case | G153-833\nRequest summary: Violet Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color coral remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G153-833 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of corn puffs, using ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-527",
+          "score": 0.2884,
+          "text": "Labeled case | G153-527\nRequest summary: Ethan Adams mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-965",
+          "score": 0.2874,
+          "text": "Labeled case | G153-965\nRequest summary: Ethan Rivera mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-551",
+          "score": 0.2873,
+          "text": "Labeled case | G153-551\nRequest summary: Ethan Foster mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-323",
+          "score": 0.2864,
+          "text": "Labeled case | G153-323\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color teal remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-503",
+          "score": 0.3282,
+          "text": "Labeled case | G153-503\nRequest summary: Ethan Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-989",
+          "score": 0.2982,
+          "text": "Labeled case | G153-989\nRequest summary: Ethan Cooper mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.\n\nAppendix note 989: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1223",
+          "score": 0.2929,
+          "text": "Labeled case | G153-1223\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.\n\nAppendix note 1223: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-833",
+          "score": 0.2895,
+          "text": "Labeled case | G153-833\nRequest summary: Violet Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color coral remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G153-833 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of corn puffs, using ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-527",
+          "score": 0.2884,
+          "text": "Labeled case | G153-527\nRequest summary: Ethan Adams mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-965",
+          "score": 0.2874,
+          "text": "Labeled case | G153-965\nRequest summary: Ethan Rivera mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-551",
+          "score": 0.2873,
+          "text": "Labeled case | G153-551\nRequest summary: Ethan Foster mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-323",
+          "score": 0.2864,
+          "text": "Labeled case | G153-323\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color teal remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-503",
+          "score": 0.3282,
+          "text": "Labeled case | G153-503\nRequest summary: Ethan Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-989",
+          "score": 0.2982,
+          "text": "Labeled case | G153-989\nRequest summary: Ethan Cooper mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.\n\nAppendix note 989: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1223",
+          "score": 0.2929,
+          "text": "Labeled case | G153-1223\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.\n\nAppendix note 1223: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-833",
+          "score": 0.2895,
+          "text": "Labeled case | G153-833\nRequest summary: Violet Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color coral remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G153-833 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of corn puffs, using ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-527",
+          "score": 0.2884,
+          "text": "Labeled case | G153-527\nRequest summary: Ethan Adams mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-965",
+          "score": 0.2874,
+          "text": "Labeled case | G153-965\nRequest summary: Ethan Rivera mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-551",
+          "score": 0.2873,
+          "text": "Labeled case | G153-551\nRequest summary: Ethan Foster mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-323",
+          "score": 0.2864,
+          "text": "Labeled case | G153-323\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color teal remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "answer": [
+        "schedule-change"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"schedule-change\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-503",
+          "score": 0.3282,
+          "text": "Labeled case | G153-503\nRequest summary: Ethan Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-989",
+          "score": 0.2982,
+          "text": "Labeled case | G153-989\nRequest summary: Ethan Cooper mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.\n\nAppendix note 989: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1223",
+          "score": 0.2929,
+          "text": "Labeled case | G153-1223\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.\n\nAppendix note 1223: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and corn puffs should appear as related signals rather ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-833",
+          "score": 0.2895,
+          "text": "Labeled case | G153-833\nRequest summary: Violet Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color coral remain contextual only.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G153-833 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of corn puffs, using ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-527",
+          "score": 0.2884,
+          "text": "Labeled case | G153-527\nRequest summary: Ethan Adams mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-965",
+          "score": 0.2874,
+          "text": "Labeled case | G153-965\nRequest summary: Ethan Rivera mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-551",
+          "score": 0.2873,
+          "text": "Labeled case | G153-551\nRequest summary: Ethan Foster mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-323",
+          "score": 0.2864,
+          "text": "Labeled case | G153-323\nRequest summary: Isaac Powell mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: schedule-change. Route: route-schedule-change. Details such as corn puffs and badge color teal remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

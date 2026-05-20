@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "answer": [
+        "label printer"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"label printer\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-914",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-914\nProgram: catalog workshop. Lead: Sofia Ward. Support: Nathan Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:51; start 09:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 914: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1046",
+          "score": 0.2221,
+          "text": "Desk ledger | G01-1046\nProgram: catalog workshop. Lead: Isaac Sullivan. Support: Nina Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:15; start 13:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 1046: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and see",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1149",
+          "score": 0.2208,
+          "text": "Operations brief | G01-1149\nThe maker rehearsal brief records Ivy Parker as lead and Ethan Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:16 and opening remarks at 12:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-015",
+          "score": 0.2208,
+          "text": "Operations brief | G01-015\nThe maker rehearsal brief records Lucas Hughes as lead and Emily Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-603",
+          "score": 0.2208,
+          "text": "Operations brief | G01-603\nThe maker rehearsal brief records Emily Murray as lead and Adrian Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:34 and opening remarks at 10:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-855",
+          "score": 0.2208,
+          "text": "Operations brief | G01-855\nThe maker rehearsal brief records Leo Hughes as lead and Ella Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-099",
+          "score": 0.2208,
+          "text": "Operations brief | G01-099\nThe maker rehearsal brief records Noah Parker as lead and Ivy Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:46 and opening remarks at 10:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record suc",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "answer": [
+        "label printer"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"label printer\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-914",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-914\nProgram: catalog workshop. Lead: Sofia Ward. Support: Nathan Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:51; start 09:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 914: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1046",
+          "score": 0.2221,
+          "text": "Desk ledger | G01-1046\nProgram: catalog workshop. Lead: Isaac Sullivan. Support: Nina Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:15; start 13:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 1046: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and see",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1149",
+          "score": 0.2208,
+          "text": "Operations brief | G01-1149\nThe maker rehearsal brief records Ivy Parker as lead and Ethan Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:16 and opening remarks at 12:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-015",
+          "score": 0.2208,
+          "text": "Operations brief | G01-015\nThe maker rehearsal brief records Lucas Hughes as lead and Emily Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-603",
+          "score": 0.2208,
+          "text": "Operations brief | G01-603\nThe maker rehearsal brief records Emily Murray as lead and Adrian Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:34 and opening remarks at 10:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-855",
+          "score": 0.2208,
+          "text": "Operations brief | G01-855\nThe maker rehearsal brief records Leo Hughes as lead and Ella Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-099",
+          "score": 0.2208,
+          "text": "Operations brief | G01-099\nThe maker rehearsal brief records Noah Parker as lead and Ivy Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:46 and opening remarks at 10:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record suc",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "answer": [
+        "label printer"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"label printer\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-914",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-914\nProgram: catalog workshop. Lead: Sofia Ward. Support: Nathan Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:51; start 09:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 914: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1046",
+          "score": 0.2221,
+          "text": "Desk ledger | G01-1046\nProgram: catalog workshop. Lead: Isaac Sullivan. Support: Nina Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:15; start 13:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 1046: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and see",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1149",
+          "score": 0.2208,
+          "text": "Operations brief | G01-1149\nThe maker rehearsal brief records Ivy Parker as lead and Ethan Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:16 and opening remarks at 12:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-015",
+          "score": 0.2208,
+          "text": "Operations brief | G01-015\nThe maker rehearsal brief records Lucas Hughes as lead and Emily Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-603",
+          "score": 0.2208,
+          "text": "Operations brief | G01-603\nThe maker rehearsal brief records Emily Murray as lead and Adrian Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:34 and opening remarks at 10:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-855",
+          "score": 0.2208,
+          "text": "Operations brief | G01-855\nThe maker rehearsal brief records Leo Hughes as lead and Ella Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-099",
+          "score": 0.2208,
+          "text": "Operations brief | G01-099\nThe maker rehearsal brief records Noah Parker as lead and Ivy Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:46 and opening remarks at 10:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record suc",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "answer": [
+        "label printer"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"label printer\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-914",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-914\nProgram: catalog workshop. Lead: Sofia Ward. Support: Nathan Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:51; start 09:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 914: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2222,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1046",
+          "score": 0.2221,
+          "text": "Desk ledger | G01-1046\nProgram: catalog workshop. Lead: Isaac Sullivan. Support: Nina Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:15; start 13:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 1046: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and see",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1149",
+          "score": 0.2208,
+          "text": "Operations brief | G01-1149\nThe maker rehearsal brief records Ivy Parker as lead and Ethan Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:16 and opening remarks at 12:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-015",
+          "score": 0.2208,
+          "text": "Operations brief | G01-015\nThe maker rehearsal brief records Lucas Hughes as lead and Emily Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record s",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-603",
+          "score": 0.2208,
+          "text": "Operations brief | G01-603\nThe maker rehearsal brief records Emily Murray as lead and Adrian Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:34 and opening remarks at 10:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-855",
+          "score": 0.2208,
+          "text": "Operations brief | G01-855\nThe maker rehearsal brief records Leo Hughes as lead and Ella Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-099",
+          "score": 0.2208,
+          "text": "Operations brief | G01-099\nThe maker rehearsal brief records Noah Parker as lead and Ivy Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:46 and opening remarks at 10:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record suc",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

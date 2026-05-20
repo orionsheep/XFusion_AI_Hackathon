@@ -1,0 +1,17 @@
+[Unit]
+Description=Rust SysMonitor AI Controller
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=xfusion
+WorkingDirectory=/home/xfusion
+ExecStart=/home/xfusion/rust-sysmonitor controller run --config /home/xfusion/controller.toml
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/home/xfusion/controller.log
+StandardError=append:/home/xfusion/controller.log
+
+[Install]
+WantedBy=multi-user.target

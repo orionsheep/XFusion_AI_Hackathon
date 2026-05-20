@@ -1,0 +1,68 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor explain --event ./tests/fixtures/network_down_event.json`
+{
+  "event_id": "fixture-network-down",
+  "event_type": "network_interface_down",
+  "source": "network",
+  "risk_level": "Critical",
+  "confidence": 0.9,
+  "diagnosis": "network reported network_interface_down; local AI-lite classified it as Critical risk",
+  "root_cause": "基于事件证据的本地规则判断。网络接口状态变化，若该接口承载业务流量，可能影响网络连通性。Stage 4 不会自动修改真实网卡。",
+  "trend": {
+    "metric_name": "network.interface_count",
+    "direction": "Rising",
+    "slope": 0.0,
+    "confidence": 0.55,
+    "prediction": "No enough history is available; trend is inferred from current event type.",
+    "evidence": [
+      "not enough history is available; trend inferred from current event type",
+      "current metric network.interface_count=1.00"
+    ]
+  },
+  "findings": [
+    {
+      "finding_type": "anomaly_classification",
+      "severity": "Critical",
+      "title": "Network interface is down",
+      "description": "Network interface eth0 changed state from up to down",
+      "evidence": [
+        "interface=eth0",
+        "operstate=down",
+        "previous_operstate=up"
+      ],
+      "confidence": 0.9
+    }
+  ],
+  "evidence": [
+    "interface=eth0",
+    "operstate=down",
+    "previous_operstate=up",
+    "interface=eth0",
+    "operstate=down",
+    "previous_operstate=up",
+    "metric network.interface_count=1 count labels={\"interface\": \"eth0\"}"
+  ],
+  "suggested_actions": [
+    "确认接口是否为测试 dummy/xmon 接口。",
+    "如果是真实业务接口，检查链路、驱动、地址配置和上游交换设备。",
+    "Stage 4 不自动修改真实网卡。"
+  ],
+  "remediation_plan": {
+    "plan_id": "plan-network_interface_down-1779000008",
+    "event_type": "network_interface_down",
+    "mode": "Suggest",
+    "allowed": false,
+    "actions": [],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected"
+    ],
+    "expected_result": "No automatic action is expected; operator review is required.",
+    "rollback_hint": "No rollback because no action is planned.",
+    "reason": "network events do not modify real interfaces automatically"
+  },
+  "explanation": "系统检测到 network reported network_interface_down; local AI-lite classified it as Critical risk，风险等级为 Critical。关键证据包括：interface=eth0；operstate=down；previous_operstate=up；interface=eth0。 基于事件证据的本地规则判断。网络接口状态变化，若该接口承载业务流量，可能影响网络连通性。Stage 4 不会自动修改真实网卡。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：确认接口是否为测试 dummy/xmon 接口。 自动处置未被允许：network events do not modify real interfaces automatically。Stage 4 不会绕过 allowlist 执行命令。",
+  "generated_at": 1779027963
+}

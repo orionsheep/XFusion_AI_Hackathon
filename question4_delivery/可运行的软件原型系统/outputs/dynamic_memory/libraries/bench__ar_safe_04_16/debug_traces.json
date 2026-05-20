@@ -1,0 +1,391 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_04_16",
+      "answer": [
+        "Henry Turner",
+        "Miles Watson",
+        "Mason Perry",
+        "Mason Hayes",
+        "Violet Hayes",
+        "Chloe Turner",
+        "Violet Sanders",
+        "Chloe Hayes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Henry Turner\", \"Miles Watson\", \"Mason Perry\", \"Mason Hayes\", \"Violet Hayes\", \"Chloe Turner\", \"Violet Sanders\", \"Chloe Hayes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-001",
+          "score": 0.3102,
+          "text": "Desk ledger | G05-001\nProgram: navigation desk drill. Lead: Henry Turner. Support: Mason Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:20; start 08:00. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G05-001 keeps returning to the relationship between Sun Court, Studio Desk, the portable ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-253",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-253\nProgram: navigation desk drill. Lead: Miles Watson. Support: Chloe Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:44; start 12:24. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-253 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-337",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-337\nProgram: navigation desk drill. Lead: Mason Perry. Support: Nina Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:32; start 08:12. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-337 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-799",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-799\nProgram: navigation desk drill. Lead: Mason Hayes. Support: Nina Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:26; start 14:06. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-799 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1009",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-1009\nProgram: navigation desk drill. Lead: Violet Hayes. Support: Caleb Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:56; start 08:36. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-1009 keeps returning to the relationship between Sun Court, Studio Desk, t",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1051",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-1051\nProgram: navigation desk drill. Lead: Chloe Turner. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:50; start 10:30. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-1051 keeps returning to the relationship between Sun Court, Studio Desk, th",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-085",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-085\nProgram: navigation desk drill. Lead: Violet Sanders. Support: Caleb Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:08; start 12:48. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-085 keeps returning to the relationship between Sun Court, Studio Desk, the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-589",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-589\nProgram: navigation desk drill. Lead: Chloe Hayes. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:56; start 12:36. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-589 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_16",
+      "answer": [
+        "Henry Turner",
+        "Miles Watson",
+        "Mason Perry",
+        "Mason Hayes",
+        "Violet Hayes",
+        "Chloe Turner",
+        "Violet Sanders",
+        "Chloe Hayes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Henry Turner\", \"Miles Watson\", \"Mason Perry\", \"Mason Hayes\", \"Violet Hayes\", \"Chloe Turner\", \"Violet Sanders\", \"Chloe Hayes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-001",
+          "score": 0.3102,
+          "text": "Desk ledger | G05-001\nProgram: navigation desk drill. Lead: Henry Turner. Support: Mason Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:20; start 08:00. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G05-001 keeps returning to the relationship between Sun Court, Studio Desk, the portable ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-253",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-253\nProgram: navigation desk drill. Lead: Miles Watson. Support: Chloe Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:44; start 12:24. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-253 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-337",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-337\nProgram: navigation desk drill. Lead: Mason Perry. Support: Nina Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:32; start 08:12. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-337 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-799",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-799\nProgram: navigation desk drill. Lead: Mason Hayes. Support: Nina Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:26; start 14:06. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-799 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1009",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-1009\nProgram: navigation desk drill. Lead: Violet Hayes. Support: Caleb Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:56; start 08:36. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-1009 keeps returning to the relationship between Sun Court, Studio Desk, t",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1051",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-1051\nProgram: navigation desk drill. Lead: Chloe Turner. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:50; start 10:30. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-1051 keeps returning to the relationship between Sun Court, Studio Desk, th",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-085",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-085\nProgram: navigation desk drill. Lead: Violet Sanders. Support: Caleb Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:08; start 12:48. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-085 keeps returning to the relationship between Sun Court, Studio Desk, the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-589",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-589\nProgram: navigation desk drill. Lead: Chloe Hayes. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:56; start 12:36. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-589 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_16",
+      "answer": [
+        "Henry Turner",
+        "Miles Watson",
+        "Mason Perry",
+        "Mason Hayes",
+        "Violet Hayes",
+        "Chloe Turner",
+        "Violet Sanders",
+        "Chloe Hayes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Henry Turner\", \"Miles Watson\", \"Mason Perry\", \"Mason Hayes\", \"Violet Hayes\", \"Chloe Turner\", \"Violet Sanders\", \"Chloe Hayes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-001",
+          "score": 0.3102,
+          "text": "Desk ledger | G05-001\nProgram: navigation desk drill. Lead: Henry Turner. Support: Mason Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:20; start 08:00. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G05-001 keeps returning to the relationship between Sun Court, Studio Desk, the portable ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-253",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-253\nProgram: navigation desk drill. Lead: Miles Watson. Support: Chloe Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:44; start 12:24. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-253 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-337",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-337\nProgram: navigation desk drill. Lead: Mason Perry. Support: Nina Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:32; start 08:12. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-337 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-799",
+          "score": 0.3073,
+          "text": "Desk ledger | G05-799\nProgram: navigation desk drill. Lead: Mason Hayes. Support: Nina Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:26; start 14:06. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-799 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1009",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-1009\nProgram: navigation desk drill. Lead: Violet Hayes. Support: Caleb Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:56; start 08:36. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-1009 keeps returning to the relationship between Sun Court, Studio Desk, t",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1051",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-1051\nProgram: navigation desk drill. Lead: Chloe Turner. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:50; start 10:30. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-1051 keeps returning to the relationship between Sun Court, Studio Desk, th",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-085",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-085\nProgram: navigation desk drill. Lead: Violet Sanders. Support: Caleb Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:08; start 12:48. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-085 keeps returning to the relationship between Sun Court, Studio Desk, the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-589",
+          "score": 0.3072,
+          "text": "Desk ledger | G05-589\nProgram: navigation desk drill. Lead: Chloe Hayes. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:56; start 12:36. Asset line: active portable speaker; reserve label printer; refreshment corn puffs.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-589 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

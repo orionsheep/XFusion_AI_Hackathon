@@ -1,0 +1,7 @@
+host_id=vm-db-2
+role=database-replica
+ip=192.168.150.16
+mac=52:54:00:50:00:16
+vcpus=3
+memory_mb=8192
+disk_gb=60

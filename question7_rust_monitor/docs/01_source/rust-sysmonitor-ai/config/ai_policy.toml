@@ -1,0 +1,8 @@
+[ai]
+enabled = true
+mode = "rules"
+confidence_floor = 0.5
+
+[explanation]
+include_evidence = true
+include_suggested_actions = true

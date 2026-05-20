@@ -1,0 +1,7 @@
+host_id=controller
+role=control-plane
+ip=192.168.150.10
+mac=52:54:00:50:00:10
+vcpus=4
+memory_mb=10240
+disk_gb=60

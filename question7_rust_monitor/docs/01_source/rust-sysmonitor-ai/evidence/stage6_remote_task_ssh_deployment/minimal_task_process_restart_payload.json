@@ -1,0 +1,15 @@
+{
+  "host_id": "vm-app-2",
+  "executor": "Ssh",
+  "task_type": "DeploySystemdService",
+  "title": "dry-run restart demo worker for process_watch_down",
+  "description": "Minimal Stage 6 dry-run remediation for process watch down.",
+  "command": "systemctl",
+  "args": ["restart", "rust-sysmonitor-demo-worker.service"],
+  "service_name": "rust-sysmonitor-demo-worker.service",
+  "working_dir": "/opt/sysmonitor-deploy/demo",
+  "dry_run": true,
+  "confirm_danger": false,
+  "permission_mode": "safe",
+  "created_by": "stage6-minimal-validation"
+}

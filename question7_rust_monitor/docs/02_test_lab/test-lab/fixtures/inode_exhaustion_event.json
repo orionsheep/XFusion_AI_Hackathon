@@ -1,0 +1,35 @@
+{
+  "id": "test-lab-inode-exhaustion",
+  "source": "inode",
+  "event_type": "inode_usage_high",
+  "severity": "Warning",
+  "message": "Inode usage for /mnt/sysmonitor-inode-test is 91.2%, above alarm threshold 60%",
+  "metrics": [
+    {
+      "name": "inode.usage",
+      "value": 91.2,
+      "unit": "%",
+      "labels": {
+        "mount": "/mnt/sysmonitor-inode-test"
+      },
+      "timestamp": 1778990000
+    },
+    {
+      "name": "inode.used",
+      "value": 3735.0,
+      "unit": "count",
+      "labels": {
+        "mount": "/mnt/sysmonitor-inode-test"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_inode_exhaustion.sh --count 3500",
+    "mkfs.ext4 -N 4096 inode-test.img",
+    "recovery: recover_inode_exhaustion.sh"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain inode exhaustion separately from bytes used, identify many small files, recommend cleanup of test files."
+}
+

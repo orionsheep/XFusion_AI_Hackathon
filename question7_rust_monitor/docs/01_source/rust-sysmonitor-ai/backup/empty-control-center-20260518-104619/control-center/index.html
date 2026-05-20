@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rust SysMonitor AI Fleet Control Center</title>
+    <link rel="stylesheet" href="/control-center/assets/control_center.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">RS</div>
+          <div>
+            <div class="brand-name">Rust SysMonitor AI</div>
+            <div class="brand-sub">Fleet Control Center</div>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#overview">Fleet Overview</a>
+          <a href="#hosts">Host Table</a>
+          <a href="#events">Recent Events</a>
+          <a href="#incidents">Incidents</a>
+          <a href="#ai">AI-lite Explain</a>
+          <a href="#remediation">Remediation Dry-run</a>
+          <a href="#faults">Safe Fault Injection</a>
+          <a href="#evidence">Evidence / Docs Links</a>
+        </nav>
+        <div class="sidebar-footer">
+          <span class="dot dot-ok"></span>
+          <span>Local AI-lite · no external LLM</span>
+        </div>
+      </aside>
+
+      <header class="topbar">
+        <div>
+          <h1>Rust SysMonitor AI Fleet Control Center</h1>
+          <p>智能监控控制中心：Rust 重构、异常识别、AI-lite 分析、dry-run 处置与 15 VM Fleet 验证。</p>
+        </div>
+        <div class="topbar-actions">
+          <a class="link-button" href="/dashboard">Open Legacy Dashboard</a>
+          <span class="status-pill" id="api-status"><span class="dot dot-warn"></span>Loading</span>
+        </div>
+      </header>
+
+      <main>
+        <section id="overview" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>评分主线</h2>
+              <p>页面聚焦 Rust 重构 sysmonitor + AI 智能监控闭环 + 15 VM Fleet 真实验证。</p>
+            </div>
+          </div>
+          <div class="score-grid">
+            <article class="score-card">
+              <span>Rust 重构与核心监控能力</span>
+              <strong>CPU / Memory / Disk / Process / File / Network / I/O / Custom</strong>
+            </article>
+            <article class="score-card">
+              <span>异常管理能力</span>
+              <strong>Warning / Critical / alarm-recover / incidents</strong>
+            </article>
+            <article class="score-card ai">
+              <span>AI 智能处置与可解释闭环</span>
+              <strong>risk_level / root_cause / evidence / suggested_actions</strong>
+            </article>
+            <article class="score-card safe">
+              <span>安全边界</span>
+              <strong>dry-run / allowlist / no Web terminal / no arbitrary command</strong>
+            </article>
+          </div>
+
+          <div class="section-head compact">
+            <div>
+              <h2>Fleet Overview</h2>
+              <p>数据来自 Rust Controller API，每 3 秒刷新。</p>
+            </div>
+          </div>
+          <div class="metric-grid">
+            <div class="metric"><span>Total Hosts</span><strong id="total-hosts">-</strong></div>
+            <div class="metric"><span>Online</span><strong id="online-hosts">-</strong></div>
+            <div class="metric"><span>Offline</span><strong id="offline-hosts">-</strong></div>
+            <div class="metric"><span>Warnings</span><strong id="warning-count">-</strong></div>
+            <div class="metric critical"><span>Critical</span><strong id="critical-count">-</strong></div>
+            <div class="metric"><span>Recent Events</span><strong id="event-count">-</strong></div>
+            <div class="metric"><span>Incidents</span><strong id="incident-count">-</strong></div>
+            <div class="metric safe"><span>Safety Mode</span><strong id="safety-mode">dry-run</strong></div>
+          </div>
+        </section>
+
+        <section id="hosts" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>Host Table</h2>
+              <p>展示 Agent 注册状态、风险等级、heartbeat 和事件计数。</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Host</th>
+                  <th>Role</th>
+                  <th>Status</th>
+                  <th>Risk</th>
+                  <th>Last Heartbeat</th>
+                  <th>Events</th>
+                  <th>Warning</th>
+                  <th>Critical</th>
+                </tr>
+              </thead>
+              <tbody id="hosts-body">
+                <tr><td colspan="8" class="empty">Loading hosts...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="events" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>Recent Events</h2>
+              <p>展示 SystemEvent 与是否附带 AI-lite report。</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Host</th>
+                  <th>Source</th>
+                  <th>Event Type</th>
+                  <th>Severity</th>
+                  <th>AI Report</th>
+                  <th>Message</th>
+                </tr>
+              </thead>
+              <tbody id="events-body">
+                <tr><td colspan="7" class="empty">Loading events...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="incidents" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>Incidents</h2>
+              <p>Controller 根据 Warning/Critical 事件聚合 incident。</p>
+            </div>
+          </div>
+          <div id="incidents-list" class="incident-list">
+            <div class="empty">Loading incidents...</div>
+          </div>
+        </section>
+
+        <section id="ai" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>AI-lite Explain</h2>
+              <p>固定 fixture 调用本地 AI-lite pipeline，不调用外部 LLM。</p>
+            </div>
+          </div>
+          <div class="demo-grid">
+            <div class="panel">
+              <label for="collector-select">Collector Demo Panel</label>
+              <div class="button-grid" id="collector-buttons">
+                <button data-collector="cpu">CPU</button>
+                <button data-collector="memory">Memory</button>
+                <button data-collector="disk">Disk</button>
+                <button data-collector="inode">Inode</button>
+                <button data-collector="process">Process</button>
+                <button data-collector="fd">FD</button>
+                <button data-collector="zombie">Zombie</button>
+                <button data-collector="network">Network</button>
+                <button data-collector="iodelay">I/O Delay</button>
+                <button data-collector="custom">Custom</button>
+                <button data-collector="file_event">File Event</button>
+              </div>
+              <pre id="collector-output" class="json-box">Click a collector to run an allowlisted in-process demo.</pre>
+            </div>
+
+            <div class="panel ai-panel">
+              <label for="explain-fixture">AI-lite Explain Panel</label>
+              <div class="form-row">
+                <select id="explain-fixture">
+                  <option value="high_cpu_event">high_cpu_event</option>
+                  <option value="high_memory_event">high_memory_event</option>
+                  <option value="high_disk_event" selected>high_disk_event</option>
+                  <option value="process_down_event">process_down_event</option>
+                  <option value="fd_high_event">fd_high_event</option>
+                  <option value="zombie_high_event">zombie_high_event</option>
+                  <option value="file_deleted_event">file_deleted_event</option>
+                  <option value="network_down_event">network_down_event</option>
+                  <option value="iodelay_high_event">iodelay_high_event</option>
+                  <option value="custom_failed_event">custom_failed_event</option>
+                </select>
+                <button id="run-explain">Run Explain</button>
+              </div>
+              <div id="explain-summary" class="summary-box">No AI-lite report yet.</div>
+              <pre id="explain-output" class="json-box">Raw JSON will appear here.</pre>
+            </div>
+          </div>
+        </section>
+
+        <section id="remediation" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>Remediation Dry-run</h2>
+              <p>只生成处置计划、would_execute 和 safety_checks，保证 executed=false。</p>
+            </div>
+          </div>
+          <div class="panel">
+            <label for="remediation-fixture">Remediation fixture</label>
+            <div class="form-row">
+              <select id="remediation-fixture">
+                <option value="high_disk_event" selected>high_disk_event</option>
+                <option value="process_down_event">process_down_event</option>
+                <option value="custom_failed_event">custom_failed_event</option>
+              </select>
+              <button id="run-remediation">Run Dry-run</button>
+            </div>
+            <div id="remediation-summary" class="summary-box">No remediation dry-run yet.</div>
+            <pre id="remediation-output" class="json-box">Raw JSON will appear here.</pre>
+          </div>
+        </section>
+
+        <section id="faults" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>Safe Fault Injection</h2>
+              <p>固定安全动作：不接受任意 host，不接受任意 command，不提供 Web terminal。</p>
+            </div>
+          </div>
+          <div class="fault-grid">
+            <button data-trigger="/api/demo/trigger/file-event">Trigger File Event</button>
+            <button data-trigger="/api/demo/trigger/cpu-stress">Trigger CPU Stress</button>
+            <button data-trigger="/api/demo/trigger/custom-fail">Trigger Custom Fail</button>
+            <button data-trigger="/api/demo/trigger/custom-recover">Recover Custom Fail</button>
+          </div>
+          <pre id="fault-output" class="json-box">Safe trigger output will appear here.</pre>
+        </section>
+
+        <section id="evidence" class="page-section">
+          <div class="section-head">
+            <div>
+              <h2>Evidence / Docs Links</h2>
+              <p>演示和评分材料索引。</p>
+            </div>
+          </div>
+          <div class="link-grid">
+            <a href="/api/demo/status">Demo Status API</a>
+            <a href="/api/fleet/summary">Fleet Summary API</a>
+            <a href="/api/hosts">Hosts API</a>
+            <a href="/api/events?limit=100">Recent Events API</a>
+            <a href="/api/incidents">Incidents API</a>
+            <code>docs/control_center_frontend_integration.md</code>
+            <code>docs/final_demo_script.md</code>
+            <code>docs/score_mapping_table.md</code>
+            <code>final-evidence/07_control_center/</code>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="/control-center/assets/control_center.js"></script>
+  </body>
+</html>

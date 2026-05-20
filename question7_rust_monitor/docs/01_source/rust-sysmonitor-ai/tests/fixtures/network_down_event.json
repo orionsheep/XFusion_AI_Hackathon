@@ -1,0 +1,24 @@
+{
+  "id": "fixture-network-down",
+  "source": "network",
+  "event_type": "network_interface_down",
+  "severity": "Warning",
+  "message": "Network interface eth0 changed state from up to down",
+  "metrics": [
+    {
+      "name": "network.interface_count",
+      "value": 1.0,
+      "unit": "count",
+      "labels": {
+        "interface": "eth0"
+      },
+      "timestamp": 1779000008
+    }
+  ],
+  "evidence": [
+    "interface=eth0",
+    "operstate=down",
+    "previous_operstate=up"
+  ],
+  "timestamp": 1779000008
+}

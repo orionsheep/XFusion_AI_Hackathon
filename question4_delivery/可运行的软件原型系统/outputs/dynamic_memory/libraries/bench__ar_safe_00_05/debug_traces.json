@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "answer": [
+        "Sun Court"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Sun Court\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-617",
+          "score": 0.2741,
+          "text": "Desk ledger | G01-617\nProgram: navigation desk drill. Lead: Ruby Foster. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:12; start 08:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-617 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1079",
+          "score": 0.2686,
+          "text": "Desk ledger | G01-1079\nProgram: navigation desk drill. Lead: Mason Powell. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:06; start 14:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-1079 keeps returning to the relationship between Sun Court, Studio Desk, the portable",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-485",
+          "score": 0.2588,
+          "text": "Desk ledger | G01-485\nProgram: navigation desk drill. Lead: Adrian Cooper. Support: Ava Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:48; start 12:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 485: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1211",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1211\nProgram: navigation desk drill. Lead: Emily Rivera. Support: Adrian Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 1211: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1145",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1145\nProgram: navigation desk drill. Lead: Noah Cooper. Support: Ivy Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:48; start 08:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 1145: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and se",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-683",
+          "score": 0.2585,
+          "text": "Desk ledger | G01-683\nProgram: navigation desk drill. Lead: Noah Adams. Support: Ivy Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:54; start 10:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 683: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed b",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-491",
+          "score": 0.2533,
+          "text": "Desk ledger | G01-491\nProgram: navigation desk drill. Lead: Nina Rivera. Support: Mason Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-491 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-407",
+          "score": 0.2532,
+          "text": "Desk ledger | G01-407\nProgram: navigation desk drill. Lead: Nathan Foster. Support: Lucy Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:42; start 14:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-407 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "answer": [
+        "Sun Court"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Sun Court\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-617",
+          "score": 0.2741,
+          "text": "Desk ledger | G01-617\nProgram: navigation desk drill. Lead: Ruby Foster. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:12; start 08:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-617 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1079",
+          "score": 0.2686,
+          "text": "Desk ledger | G01-1079\nProgram: navigation desk drill. Lead: Mason Powell. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:06; start 14:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-1079 keeps returning to the relationship between Sun Court, Studio Desk, the portable",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-485",
+          "score": 0.2588,
+          "text": "Desk ledger | G01-485\nProgram: navigation desk drill. Lead: Adrian Cooper. Support: Ava Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:48; start 12:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 485: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1211",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1211\nProgram: navigation desk drill. Lead: Emily Rivera. Support: Adrian Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 1211: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1145",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1145\nProgram: navigation desk drill. Lead: Noah Cooper. Support: Ivy Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:48; start 08:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 1145: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and se",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-683",
+          "score": 0.2585,
+          "text": "Desk ledger | G01-683\nProgram: navigation desk drill. Lead: Noah Adams. Support: Ivy Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:54; start 10:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 683: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed b",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-491",
+          "score": 0.2533,
+          "text": "Desk ledger | G01-491\nProgram: navigation desk drill. Lead: Nina Rivera. Support: Mason Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-491 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-407",
+          "score": 0.2532,
+          "text": "Desk ledger | G01-407\nProgram: navigation desk drill. Lead: Nathan Foster. Support: Lucy Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:42; start 14:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-407 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "answer": [
+        "Sun Court"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Sun Court\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-617",
+          "score": 0.2741,
+          "text": "Desk ledger | G01-617\nProgram: navigation desk drill. Lead: Ruby Foster. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:12; start 08:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-617 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1079",
+          "score": 0.2686,
+          "text": "Desk ledger | G01-1079\nProgram: navigation desk drill. Lead: Mason Powell. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:06; start 14:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-1079 keeps returning to the relationship between Sun Court, Studio Desk, the portable",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-485",
+          "score": 0.2588,
+          "text": "Desk ledger | G01-485\nProgram: navigation desk drill. Lead: Adrian Cooper. Support: Ava Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:48; start 12:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 485: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1211",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1211\nProgram: navigation desk drill. Lead: Emily Rivera. Support: Adrian Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 1211: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1145",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1145\nProgram: navigation desk drill. Lead: Noah Cooper. Support: Ivy Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:48; start 08:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 1145: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and se",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-683",
+          "score": 0.2585,
+          "text": "Desk ledger | G01-683\nProgram: navigation desk drill. Lead: Noah Adams. Support: Ivy Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:54; start 10:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 683: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed b",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-491",
+          "score": 0.2533,
+          "text": "Desk ledger | G01-491\nProgram: navigation desk drill. Lead: Nina Rivera. Support: Mason Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-491 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-407",
+          "score": 0.2532,
+          "text": "Desk ledger | G01-407\nProgram: navigation desk drill. Lead: Nathan Foster. Support: Lucy Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:42; start 14:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-407 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "answer": [
+        "Sun Court"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Sun Court\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-617",
+          "score": 0.2741,
+          "text": "Desk ledger | G01-617\nProgram: navigation desk drill. Lead: Ruby Foster. Support: Henry Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:12; start 08:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-617 keeps returning to the relationship between Sun Court, Studio Desk, the p",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1079",
+          "score": 0.2686,
+          "text": "Desk ledger | G01-1079\nProgram: navigation desk drill. Lead: Mason Powell. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:06; start 14:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-1079 keeps returning to the relationship between Sun Court, Studio Desk, the portable",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-485",
+          "score": 0.2588,
+          "text": "Desk ledger | G01-485\nProgram: navigation desk drill. Lead: Adrian Cooper. Support: Ava Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 12:48; start 12:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 485: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1211",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1211\nProgram: navigation desk drill. Lead: Emily Rivera. Support: Adrian Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 1211: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1145",
+          "score": 0.2586,
+          "text": "Desk ledger | G01-1145\nProgram: navigation desk drill. Lead: Noah Cooper. Support: Ivy Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 08:48; start 08:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 1145: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and se",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-683",
+          "score": 0.2585,
+          "text": "Desk ledger | G01-683\nProgram: navigation desk drill. Lead: Noah Adams. Support: Ivy Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:54; start 10:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 683: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed b",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-491",
+          "score": 0.2533,
+          "text": "Desk ledger | G01-491\nProgram: navigation desk drill. Lead: Nina Rivera. Support: Mason Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-491 keeps returning to the relationship between Sun Court, Studio Desk, the po",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-407",
+          "score": 0.2532,
+          "text": "Desk ledger | G01-407\nProgram: navigation desk drill. Lead: Nathan Foster. Support: Lucy Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.\nSchedule line: check-in 14:42; start 14:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-407 keeps returning to the relationship between Sun Court, Studio Desk, the ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+.python-version
+
+# Credentials & HAR captures — NEVER commit
+*.har
+.tyc/
+auth.json
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Claude Code session state
+.claude/
+
+# Generated output
+*.log
+*.png
+!docs/**/*.png

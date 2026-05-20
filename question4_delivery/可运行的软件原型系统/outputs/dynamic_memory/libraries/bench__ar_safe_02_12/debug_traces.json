@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_02_12",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-718",
+          "score": 0.2645,
+          "text": "Operations brief | G03-718\nThe exhibit setup review brief records Emily Collins as lead and Ivy Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:59 and opening remarks at 13:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-658",
+          "score": 0.2337,
+          "text": "Operations brief | G03-658\nThe exhibit setup review brief records Ella Collins as lead and Emily Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-298",
+          "score": 0.2316,
+          "text": "Operations brief | G03-298\nThe exhibit setup review brief records Clara Collins as lead and Violet Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 298: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-958",
+          "score": 0.2225,
+          "text": "Operations brief | G03-958\nThe exhibit setup review brief records Hazel Collins as lead and Ava Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:59 and opening remarks at 13:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays amber, and margin notes use the coral version.\n\nAppendix note 958: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup revi",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-628",
+          "score": 0.2217,
+          "text": "Operations brief | G03-628\nThe exhibit setup review brief records Noah Collins as lead and Henry Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:29 and opening remarks at 11:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 628: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately unders",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1156",
+          "score": 0.2212,
+          "text": "Operations brief | G03-1156\nThe exhibit setup review brief records Emily Reed as lead and Liam Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:05 and opening remarks at 11:45. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a reco",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-778",
+          "score": 0.2169,
+          "text": "Operations brief | G03-778\nThe exhibit setup review brief records Ivy Collins as lead and Chloe Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-538",
+          "score": 0.2105,
+          "text": "Operations brief | G03-538\nThe exhibit setup review brief records Ruby Collins as lead and Hannah Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays amber, and margin notes use the coral version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_12",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-718",
+          "score": 0.2645,
+          "text": "Operations brief | G03-718\nThe exhibit setup review brief records Emily Collins as lead and Ivy Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:59 and opening remarks at 13:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-658",
+          "score": 0.2337,
+          "text": "Operations brief | G03-658\nThe exhibit setup review brief records Ella Collins as lead and Emily Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-298",
+          "score": 0.2316,
+          "text": "Operations brief | G03-298\nThe exhibit setup review brief records Clara Collins as lead and Violet Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 298: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-958",
+          "score": 0.2225,
+          "text": "Operations brief | G03-958\nThe exhibit setup review brief records Hazel Collins as lead and Ava Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:59 and opening remarks at 13:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays amber, and margin notes use the coral version.\n\nAppendix note 958: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup revi",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-628",
+          "score": 0.2217,
+          "text": "Operations brief | G03-628\nThe exhibit setup review brief records Noah Collins as lead and Henry Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:29 and opening remarks at 11:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 628: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately unders",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1156",
+          "score": 0.2212,
+          "text": "Operations brief | G03-1156\nThe exhibit setup review brief records Emily Reed as lead and Liam Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:05 and opening remarks at 11:45. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a reco",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-778",
+          "score": 0.2169,
+          "text": "Operations brief | G03-778\nThe exhibit setup review brief records Ivy Collins as lead and Chloe Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-538",
+          "score": 0.2105,
+          "text": "Operations brief | G03-538\nThe exhibit setup review brief records Ruby Collins as lead and Hannah Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays amber, and margin notes use the coral version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_12",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-718",
+          "score": 0.2645,
+          "text": "Operations brief | G03-718\nThe exhibit setup review brief records Emily Collins as lead and Ivy Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:59 and opening remarks at 13:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-658",
+          "score": 0.2337,
+          "text": "Operations brief | G03-658\nThe exhibit setup review brief records Ella Collins as lead and Emily Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-298",
+          "score": 0.2316,
+          "text": "Operations brief | G03-298\nThe exhibit setup review brief records Clara Collins as lead and Violet Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 298: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-958",
+          "score": 0.2225,
+          "text": "Operations brief | G03-958\nThe exhibit setup review brief records Hazel Collins as lead and Ava Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:59 and opening remarks at 13:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays amber, and margin notes use the coral version.\n\nAppendix note 958: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup revi",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-628",
+          "score": 0.2217,
+          "text": "Operations brief | G03-628\nThe exhibit setup review brief records Noah Collins as lead and Henry Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:29 and opening remarks at 11:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 628: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately unders",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-1156",
+          "score": 0.2212,
+          "text": "Operations brief | G03-1156\nThe exhibit setup review brief records Emily Reed as lead and Liam Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:05 and opening remarks at 11:45. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a reco",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-778",
+          "score": 0.2169,
+          "text": "Operations brief | G03-778\nThe exhibit setup review brief records Ivy Collins as lead and Chloe Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays blue, and margin notes use the gold version.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-538",
+          "score": 0.2105,
+          "text": "Operations brief | G03-538\nThe exhibit setup review brief records Ruby Collins as lead and Hannah Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:59 and opening remarks at 09:39. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays amber, and margin notes use the coral version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

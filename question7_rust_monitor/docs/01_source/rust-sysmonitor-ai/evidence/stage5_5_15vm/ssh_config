@@ -1,0 +1,134 @@
+Host controller
+  HostName 192.168.150.10
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-web-1
+  HostName 192.168.150.11
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-web-2
+  HostName 192.168.150.12
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-app-1
+  HostName 192.168.150.13
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-app-2
+  HostName 192.168.150.14
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-db-1
+  HostName 192.168.150.15
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-db-2
+  HostName 192.168.150.16
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-cache-1
+  HostName 192.168.150.17
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-cache-2
+  HostName 192.168.150.18
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-queue-1
+  HostName 192.168.150.19
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-ops-1
+  HostName 192.168.150.20
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-ops-2
+  HostName 192.168.150.21
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-edge-1
+  HostName 192.168.150.22
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-edge-2
+  HostName 192.168.150.23
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5
+
+Host vm-edge-3
+  HostName 192.168.150.24
+  User xfusion
+  IdentityFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+  IdentitiesOnly yes
+  StrictHostKeyChecking no
+  UserKnownHostsFile /home/xfusion/rust-sysmonitor-work/multi-host-lab/logs/known_hosts
+  ConnectTimeout 5

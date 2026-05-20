@@ -1,0 +1,140 @@
+[network]
+name = "sysmonitor-net"
+bridge = "virbr150"
+cidr = "192.168.150.0/24"
+gateway = "192.168.150.1"
+
+[[vms]]
+name = "controller"
+role = "control-plane"
+ip = "192.168.150.10"
+vcpus = 4
+memory_mb = 10240
+disk_gb = 60
+mac = "52:54:00:50:00:10"
+
+[[vms]]
+name = "vm-web-1"
+role = "web"
+ip = "192.168.150.11"
+vcpus = 2
+memory_mb = 4096
+disk_gb = 30
+mac = "52:54:00:50:00:11"
+
+[[vms]]
+name = "vm-web-2"
+role = "web"
+ip = "192.168.150.12"
+vcpus = 2
+memory_mb = 4096
+disk_gb = 30
+mac = "52:54:00:50:00:12"
+
+[[vms]]
+name = "vm-app-1"
+role = "app-api"
+ip = "192.168.150.13"
+vcpus = 3
+memory_mb = 6144
+disk_gb = 40
+mac = "52:54:00:50:00:13"
+
+[[vms]]
+name = "vm-app-2"
+role = "app-worker"
+ip = "192.168.150.14"
+vcpus = 3
+memory_mb = 6144
+disk_gb = 40
+mac = "52:54:00:50:00:14"
+
+[[vms]]
+name = "vm-db-1"
+role = "database-primary"
+ip = "192.168.150.15"
+vcpus = 4
+memory_mb = 12288
+disk_gb = 80
+mac = "52:54:00:50:00:15"
+
+[[vms]]
+name = "vm-db-2"
+role = "database-replica"
+ip = "192.168.150.16"
+vcpus = 3
+memory_mb = 8192
+disk_gb = 60
+mac = "52:54:00:50:00:16"
+
+[[vms]]
+name = "vm-cache-1"
+role = "cache-primary"
+ip = "192.168.150.17"
+vcpus = 3
+memory_mb = 8192
+disk_gb = 40
+mac = "52:54:00:50:00:17"
+
+[[vms]]
+name = "vm-cache-2"
+role = "cache-replica"
+ip = "192.168.150.18"
+vcpus = 2
+memory_mb = 6144
+disk_gb = 40
+mac = "52:54:00:50:00:18"
+
+[[vms]]
+name = "vm-queue-1"
+role = "message-queue"
+ip = "192.168.150.19"
+vcpus = 2
+memory_mb = 4096
+disk_gb = 30
+mac = "52:54:00:50:00:19"
+
+[[vms]]
+name = "vm-ops-1"
+role = "ops-chaos"
+ip = "192.168.150.20"
+vcpus = 2
+memory_mb = 4096
+disk_gb = 30
+mac = "52:54:00:50:00:20"
+
+[[vms]]
+name = "vm-ops-2"
+role = "ops-network-io"
+ip = "192.168.150.21"
+vcpus = 2
+memory_mb = 4096
+disk_gb = 30
+mac = "52:54:00:50:00:21"
+
+[[vms]]
+name = "vm-edge-1"
+role = "edge-node"
+ip = "192.168.150.22"
+vcpus = 1
+memory_mb = 3072
+disk_gb = 25
+mac = "52:54:00:50:00:22"
+
+[[vms]]
+name = "vm-edge-2"
+role = "edge-node"
+ip = "192.168.150.23"
+vcpus = 1
+memory_mb = 3072
+disk_gb = 25
+mac = "52:54:00:50:00:23"
+
+[[vms]]
+name = "vm-edge-3"
+role = "edge-node"
+ip = "192.168.150.24"
+vcpus = 1
+memory_mb = 3072
+disk_gb = 25
+mac = "52:54:00:50:00:24"

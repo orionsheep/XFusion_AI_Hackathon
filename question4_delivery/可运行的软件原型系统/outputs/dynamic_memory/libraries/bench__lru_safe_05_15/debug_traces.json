@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_05_15",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-898",
+          "score": 0.0912,
+          "text": "执行长记｜G106-898\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-880",
+          "score": 0.0912,
+          "text": "执行长记｜G106-880\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-868",
+          "score": 0.0912,
+          "text": "执行长记｜G106-868\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-862",
+          "score": 0.0912,
+          "text": "执行长记｜G106-862\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-850",
+          "score": 0.0912,
+          "text": "执行长记｜G106-850\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-844",
+          "score": 0.0912,
+          "text": "执行长记｜G106-844\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-832",
+          "score": 0.0912,
+          "text": "执行长记｜G106-832\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-814",
+          "score": 0.0912,
+          "text": "执行长记｜G106-814\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_15",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-898",
+          "score": 0.0912,
+          "text": "执行长记｜G106-898\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-880",
+          "score": 0.0912,
+          "text": "执行长记｜G106-880\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-868",
+          "score": 0.0912,
+          "text": "执行长记｜G106-868\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-862",
+          "score": 0.0912,
+          "text": "执行长记｜G106-862\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-850",
+          "score": 0.0912,
+          "text": "执行长记｜G106-850\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-844",
+          "score": 0.0912,
+          "text": "执行长记｜G106-844\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-832",
+          "score": 0.0912,
+          "text": "执行长记｜G106-832\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-814",
+          "score": 0.0912,
+          "text": "执行长记｜G106-814\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_15",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-898",
+          "score": 0.0912,
+          "text": "执行长记｜G106-898\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-880",
+          "score": 0.0912,
+          "text": "执行长记｜G106-880\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-868",
+          "score": 0.0912,
+          "text": "执行长记｜G106-868\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-862",
+          "score": 0.0912,
+          "text": "执行长记｜G106-862\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-850",
+          "score": 0.0912,
+          "text": "执行长记｜G106-850\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-844",
+          "score": 0.0912,
+          "text": "执行长记｜G106-844\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-832",
+          "score": 0.0912,
+          "text": "执行长记｜G106-832\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-814",
+          "score": 0.0912,
+          "text": "执行长记｜G106-814\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_15",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-898",
+          "score": 0.0912,
+          "text": "执行长记｜G106-898\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-880",
+          "score": 0.0912,
+          "text": "执行长记｜G106-880\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-868",
+          "score": 0.0912,
+          "text": "执行长记｜G106-868\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-862",
+          "score": 0.0912,
+          "text": "执行长记｜G106-862\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-850",
+          "score": 0.0912,
+          "text": "执行长记｜G106-850\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-844",
+          "score": 0.0912,
+          "text": "执行长记｜G106-844\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-832",
+          "score": 0.0912,
+          "text": "执行长记｜G106-832\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-814",
+          "score": 0.0912,
+          "text": "执行长记｜G106-814\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、牛奶饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

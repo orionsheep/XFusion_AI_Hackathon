@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_04_16",
+      "answer": [
+        "To reduce decision friction"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To reduce decision friction\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-688",
+          "score": 0.2315,
+          "text": "Review report | G105-688\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Morgan reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-664",
+          "score": 0.2315,
+          "text": "Review report | G105-664\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Ellis reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-232",
+          "score": 0.2315,
+          "text": "Review report | G105-232\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Collins reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-184",
+          "score": 0.2315,
+          "text": "Review report | G105-184\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Ellis reduced decision friction and why Hazel Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-670",
+          "score": 0.2315,
+          "text": "Review report | G105-670\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Reed reduced decision friction and why Hazel Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-250",
+          "score": 0.2315,
+          "text": "Review report | G105-250\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Reed reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-898",
+          "score": 0.2227,
+          "text": "Review report | G105-898\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Nathan Morgan reduced decision friction and why Isaac Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-862",
+          "score": 0.2227,
+          "text": "Review report | G105-862\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Liam Collins reduced decision friction and why Henry Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_16",
+      "answer": [
+        "The provided evidence does not specify the purpose; it only mentions that the report examines why the training binder and signage were kept in one visual line."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The provided evidence does not specify the purpose; it only mentions that the report examines why the training binder and signage were kept in one visual line.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-688",
+          "score": 0.2315,
+          "text": "Review report | G105-688\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Morgan reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-664",
+          "score": 0.2315,
+          "text": "Review report | G105-664\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Ellis reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-232",
+          "score": 0.2315,
+          "text": "Review report | G105-232\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Collins reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-184",
+          "score": 0.2315,
+          "text": "Review report | G105-184\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Ellis reduced decision friction and why Hazel Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-670",
+          "score": 0.2315,
+          "text": "Review report | G105-670\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Reed reduced decision friction and why Hazel Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-250",
+          "score": 0.2315,
+          "text": "Review report | G105-250\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Reed reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-898",
+          "score": 0.2227,
+          "text": "Review report | G105-898\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Nathan Morgan reduced decision friction and why Isaac Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-862",
+          "score": 0.2227,
+          "text": "Review report | G105-862\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Liam Collins reduced decision friction and why Henry Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_16",
+      "answer": [
+        "The provided evidence does not specify the purpose."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The provided evidence does not specify the purpose.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-688",
+          "score": 0.2315,
+          "text": "Review report | G105-688\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Morgan reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-664",
+          "score": 0.2315,
+          "text": "Review report | G105-664\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Ellis reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-232",
+          "score": 0.2315,
+          "text": "Review report | G105-232\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Collins reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-184",
+          "score": 0.2315,
+          "text": "Review report | G105-184\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Ellis reduced decision friction and why Hazel Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-670",
+          "score": 0.2315,
+          "text": "Review report | G105-670\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Reed reduced decision friction and why Hazel Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-250",
+          "score": 0.2315,
+          "text": "Review report | G105-250\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Reed reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-898",
+          "score": 0.2227,
+          "text": "Review report | G105-898\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Nathan Morgan reduced decision friction and why Isaac Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-862",
+          "score": 0.2227,
+          "text": "Review report | G105-862\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Liam Collins reduced decision friction and why Henry Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_16",
+      "answer": [
+        "To reduce decision friction"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To reduce decision friction\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-688",
+          "score": 0.2315,
+          "text": "Review report | G105-688\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Morgan reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-664",
+          "score": 0.2315,
+          "text": "Review report | G105-664\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Ellis reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-232",
+          "score": 0.2315,
+          "text": "Review report | G105-232\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Collins reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-184",
+          "score": 0.2315,
+          "text": "Review report | G105-184\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Ellis reduced decision friction and why Hazel Ellis kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-670",
+          "score": 0.2315,
+          "text": "Review report | G105-670\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Reed reduced decision friction and why Hazel Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-250",
+          "score": 0.2315,
+          "text": "Review report | G105-250\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ava Reed reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-898",
+          "score": 0.2227,
+          "text": "Review report | G105-898\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Nathan Morgan reduced decision friction and why Isaac Morgan kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-862",
+          "score": 0.2227,
+          "text": "Review report | G105-862\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Liam Collins reduced decision friction and why Henry Collins kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

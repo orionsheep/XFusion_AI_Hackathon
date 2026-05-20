@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "answer": [
+        "平板车"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"平板车\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_03_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-936",
+          "score": 0.1117,
+          "text": "活动备忘｜G04-936\n创作彩排 的执行摘要显示：主协调人 邵意宁，协同人 宋知夏，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 15:25 开始，正式开场时间是 15:05。\n\n附录说明 936：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 邵意宁 和 宋知夏 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-012",
+          "score": 0.1115,
+          "text": "活动备忘｜G04-012\n创作彩排 的执行摘要显示：主协调人 杜承远，协同人 苏静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 11:37 开始，正式开场时间是 11:17。\n\n附录说明 12：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 杜承远 和 苏静姝 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-870",
+          "score": 0.1115,
+          "text": "活动备忘｜G04-870\n创作彩排 的执行摘要显示：主协调人 陈叙言，协同人 梁清和，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:43 开始，正式开场时间是 13:23。\n\n附录说明 870：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈叙言 和 梁清和 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-474",
+          "score": 0.1109,
+          "text": "活动备忘｜G04-474\n创作彩排 的执行摘要显示：主协调人 姜景初，协同人 任清朗，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 09:31 开始，正式开场时间是 09:11。\n\n附录说明 474：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 姜景初 和 任清朗 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-408",
+          "score": 0.1108,
+          "text": "活动备忘｜G04-408\n创作彩排 的执行摘要显示：主协调人 裴安禾，协同人 许知衡，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 15:49 开始，正式开场时间是 15:29。\n\n附录说明 408：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴安禾 和 许知衡 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1206",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-1206\n创作彩排 的执行摘要显示：主协调人 温意宁，协同人 许知夏，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:55 开始，正式开场时间是 13:35。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1122",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-1122\n创作彩排 的执行摘要显示：主协调人 江承远，协同人 唐静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 09:07 开始，正式开场时间是 09:47。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-282",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-282\n创作彩排 的执行摘要显示：主协调人 罗承远，协同人 沈静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 09:07 开始，正式开场时间是 09:47。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_03_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "answer": [
+        "平板车"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"平板车\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_03_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-936",
+          "score": 0.1117,
+          "text": "活动备忘｜G04-936\n创作彩排 的执行摘要显示：主协调人 邵意宁，协同人 宋知夏，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 15:25 开始，正式开场时间是 15:05。\n\n附录说明 936：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 邵意宁 和 宋知夏 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-012",
+          "score": 0.1115,
+          "text": "活动备忘｜G04-012\n创作彩排 的执行摘要显示：主协调人 杜承远，协同人 苏静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 11:37 开始，正式开场时间是 11:17。\n\n附录说明 12：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 杜承远 和 苏静姝 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-870",
+          "score": 0.1115,
+          "text": "活动备忘｜G04-870\n创作彩排 的执行摘要显示：主协调人 陈叙言，协同人 梁清和，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:43 开始，正式开场时间是 13:23。\n\n附录说明 870：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈叙言 和 梁清和 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-474",
+          "score": 0.1109,
+          "text": "活动备忘｜G04-474\n创作彩排 的执行摘要显示：主协调人 姜景初，协同人 任清朗，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 09:31 开始，正式开场时间是 09:11。\n\n附录说明 474：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 姜景初 和 任清朗 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-408",
+          "score": 0.1108,
+          "text": "活动备忘｜G04-408\n创作彩排 的执行摘要显示：主协调人 裴安禾，协同人 许知衡，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 15:49 开始，正式开场时间是 15:29。\n\n附录说明 408：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴安禾 和 许知衡 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1206",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-1206\n创作彩排 的执行摘要显示：主协调人 温意宁，协同人 许知夏，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:55 开始，正式开场时间是 13:35。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1122",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-1122\n创作彩排 的执行摘要显示：主协调人 江承远，协同人 唐静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 09:07 开始，正式开场时间是 09:47。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-282",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-282\n创作彩排 的执行摘要显示：主协调人 罗承远，协同人 沈静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 09:07 开始，正式开场时间是 09:47。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_03_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "answer": [
+        "平板车"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"平板车\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_03_04",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-936",
+          "score": 0.1117,
+          "text": "活动备忘｜G04-936\n创作彩排 的执行摘要显示：主协调人 邵意宁，协同人 宋知夏，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 15:25 开始，正式开场时间是 15:05。\n\n附录说明 936：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 邵意宁 和 宋知夏 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-012",
+          "score": 0.1115,
+          "text": "活动备忘｜G04-012\n创作彩排 的执行摘要显示：主协调人 杜承远，协同人 苏静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 11:37 开始，正式开场时间是 11:17。\n\n附录说明 12：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 杜承远 和 苏静姝 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-870",
+          "score": 0.1115,
+          "text": "活动备忘｜G04-870\n创作彩排 的执行摘要显示：主协调人 陈叙言，协同人 梁清和，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:43 开始，正式开场时间是 13:23。\n\n附录说明 870：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈叙言 和 梁清和 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-474",
+          "score": 0.1109,
+          "text": "活动备忘｜G04-474\n创作彩排 的执行摘要显示：主协调人 姜景初，协同人 任清朗，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 09:31 开始，正式开场时间是 09:11。\n\n附录说明 474：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 姜景初 和 任清朗 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-408",
+          "score": 0.1108,
+          "text": "活动备忘｜G04-408\n创作彩排 的执行摘要显示：主协调人 裴安禾，协同人 许知衡，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 15:49 开始，正式开场时间是 15:29。\n\n附录说明 408：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴安禾 和 许知衡 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1206",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-1206\n创作彩排 的执行摘要显示：主协调人 温意宁，协同人 许知夏，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:55 开始，正式开场时间是 13:35。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1122",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-1122\n创作彩排 的执行摘要显示：主协调人 江承远，协同人 唐静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 09:07 开始，正式开场时间是 09:47。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-282",
+          "score": 0.1024,
+          "text": "活动备忘｜G04-282\n创作彩排 的执行摘要显示：主协调人 罗承远，协同人 沈静姝，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，燕麦饼 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 09:07 开始，正式开场时间是 09:47。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_03_04",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

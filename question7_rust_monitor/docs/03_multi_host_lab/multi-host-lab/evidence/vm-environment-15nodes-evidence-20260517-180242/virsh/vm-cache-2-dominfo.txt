@@ -1,0 +1,16 @@
+Id:             10
+Name:           vm-cache-2
+UUID:           a338489e-c254-42fa-bda1-efeb98d05f2a
+OS Type:        hvm
+State:          running
+CPU(s):         2
+CPU time:       38.8s
+Max memory:     6291456 KiB
+Used memory:    6291456 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-a338489e-c254-42fa-bda1-efeb98d05f2a (enforcing)
+

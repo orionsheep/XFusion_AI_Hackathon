@@ -1,0 +1,12 @@
+Official OpenClaw source snapshot
+
+Downloaded from:
+https://github.com/openclaw/openclaw/archive/refs/heads/main.zip
+
+Local extracted repository:
+vendor/openclaw-official/main
+
+The live demo UI in vendor/openclaw/ui is synchronized from:
+vendor/openclaw-official/main/ui
+
+Industrial board changes are layered on top of that official Vite + Lit Control UI.

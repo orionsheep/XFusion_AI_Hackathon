@@ -1,0 +1,16 @@
+   104 ../baseline_logs/grep_CPU.txt
+    11 ../baseline_logs/grep_DISK_MONITOR.txt
+     0 ../baseline_logs/grep_MEMORY.txt
+    29 ../baseline_logs/grep_PROCESS_MONITOR.txt
+     1 ../baseline_logs/grep_file_nr.txt
+    92 ../baseline_logs/grep_inode.txt
+    31 ../baseline_logs/grep_inotify.txt
+     5 ../baseline_logs/grep_netlink.txt
+   297 ../baseline_logs/grep_proc.txt
+  1222 ../baseline_logs/grep_sysfs.txt
+    56 ../baseline_logs/grep_syslog.txt
+   156 ../baseline_logs/grep_zombie.txt
+    29 ../baseline_logs/build_files.txt
+    30 ../baseline_logs/config_service_files.txt
+    97 ../baseline_logs/source_tree.txt
+  2160 total

@@ -1,0 +1,26 @@
+# Hermes / competition model API configuration.
+# Do not put the real API key in this file. Export HERMES_API_KEY before running.
+
+provider: custom
+api_mode: chat_completions
+base_url: http://218.28.9.108:50053/v1
+
+# The API guide marks this as the slower flagship reasoning model.
+# kimi-k2.6 is "综合性能最佳", but may hit quota limits on some accounts.
+model: qwen3.6-max-preview
+
+auth:
+  api_key_env: HERMES_API_KEY
+
+runtime:
+  timeout_seconds: 180
+  max_retries: 2
+  parse_retries: 1
+  stream: false
+  top_k: 8
+  max_context_chars: 18000
+
+fallback_models:
+  - kimi-k2.6
+  - glm-5.1
+  - deepseek-v4-pro

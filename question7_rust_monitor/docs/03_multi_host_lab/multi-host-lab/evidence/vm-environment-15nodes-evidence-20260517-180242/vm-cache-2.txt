@@ -1,0 +1,7 @@
+host_id=vm-cache-2
+role=cache-replica
+ip=192.168.150.18
+mac=52:54:00:50:00:18
+vcpus=2
+memory_mb=6144
+disk_gb=40

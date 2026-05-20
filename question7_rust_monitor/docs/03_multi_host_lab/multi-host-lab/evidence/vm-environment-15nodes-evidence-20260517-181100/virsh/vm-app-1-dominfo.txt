@@ -1,0 +1,16 @@
+Id:             5
+Name:           vm-app-1
+UUID:           139b2880-d36c-4dee-97d5-ba2e3a2ccd6f
+OS Type:        hvm
+State:          running
+CPU(s):         3
+CPU time:       42.3s
+Max memory:     6291456 KiB
+Used memory:    6291456 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-139b2880-d36c-4dee-97d5-ba2e3a2ccd6f (enforcing)
+

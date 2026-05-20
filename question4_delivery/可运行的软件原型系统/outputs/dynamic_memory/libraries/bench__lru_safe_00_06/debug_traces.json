@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_00_06",
+      "answer": [
+        "Most confusion comes from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Most confusion comes from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-811",
+          "score": 0.19,
+          "text": "Handbook chapter | G101-811\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Hayes and Liam Hughes keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, be",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-406",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-406\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Isaac Ellis and Hazel Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-316",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-316\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ella Ellis and Adrian Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-891",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-891\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-891 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-711",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-711\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-711 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-651",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-651\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-651 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-561",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-561\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-531",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-531\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-531 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_06",
+      "answer": [
+        "Most confusion comes from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Most confusion comes from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-811",
+          "score": 0.19,
+          "text": "Handbook chapter | G101-811\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Hayes and Liam Hughes keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, be",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-406",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-406\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Isaac Ellis and Hazel Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-316",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-316\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ella Ellis and Adrian Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-891",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-891\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-891 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-711",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-711\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-711 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-651",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-651\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-651 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-561",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-561\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-531",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-531\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-531 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_06",
+      "answer": [
+        "Most confusion comes from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Most confusion comes from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-811",
+          "score": 0.19,
+          "text": "Handbook chapter | G101-811\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Hayes and Liam Hughes keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, be",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-406",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-406\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Isaac Ellis and Hazel Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-316",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-316\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ella Ellis and Adrian Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-891",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-891\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-891 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-711",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-711\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-711 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-651",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-651\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-651 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-561",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-561\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-531",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-531\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-531 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_06",
+      "answer": [
+        "Most confusion comes from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Most confusion comes from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-811",
+          "score": 0.19,
+          "text": "Handbook chapter | G101-811\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Hayes and Liam Hughes keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, be",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-406",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-406\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Isaac Ellis and Hazel Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-316",
+          "score": 0.1747,
+          "text": "Handbook chapter | G101-316\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ella Ellis and Adrian Brooks keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-891",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-891\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-891 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-711",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-711\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-711 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-651",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-651\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-651 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-561",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-561\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-561 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-531",
+          "score": 0.1736,
+          "text": "Long-form guide | G101-531\nThe guide for orientation clinic is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using Maple Room, Maple Desk, camera kit, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-531 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the p",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

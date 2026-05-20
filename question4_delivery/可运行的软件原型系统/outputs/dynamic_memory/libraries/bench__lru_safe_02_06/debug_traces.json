@@ -1,0 +1,500 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_02_06",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-746",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-746\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ivy Ross and Nina Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-866",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-866\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Ross and Ava Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temp",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-236",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-236\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Liam Ross and Owen Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-191",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-191\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Foster and Ruby Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-341",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-341\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucas Foster and Henry Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-251",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-251\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucy Foster and Hannah Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-851",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-851\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Sofia Foster and Clara Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-131",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-131\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Foster and Lucy Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_06",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-746",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-746\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ivy Ross and Nina Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-866",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-866\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Ross and Ava Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temp",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-236",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-236\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Liam Ross and Owen Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-191",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-191\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Foster and Ruby Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-341",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-341\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucas Foster and Henry Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-251",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-251\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucy Foster and Hannah Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-851",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-851\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Sofia Foster and Clara Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-131",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-131\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Foster and Lucy Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_06",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-746",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-746\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ivy Ross and Nina Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-866",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-866\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Ross and Ava Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temp",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-236",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-236\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Liam Ross and Owen Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-191",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-191\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Foster and Ruby Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-341",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-341\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucas Foster and Henry Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-251",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-251\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucy Foster and Hannah Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-851",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-851\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Sofia Foster and Clara Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-131",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-131\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Foster and Lucy Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_06",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-746",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-746\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Ivy Ross and Nina Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-866",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-866\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Ross and Ava Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temp",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-236",
+          "score": 0.1216,
+          "text": "Handbook chapter | G103-236\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Liam Ross and Owen Moore keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding tem",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-191",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-191\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Grace Foster and Ruby Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-341",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-341\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucas Foster and Henry Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-251",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-251\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Lucy Foster and Hannah Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-851",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-851\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Sofia Foster and Clara Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-131",
+          "score": 0.1215,
+          "text": "Handbook chapter | G103-131\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Foster and Lucy Parker keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of seed bars, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

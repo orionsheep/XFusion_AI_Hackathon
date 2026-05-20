@@ -1,0 +1,2 @@
+http://39.107.221.247:18080/control-center
+http://39.107.221.247:18080/control-center/ai-chat

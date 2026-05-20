@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_01_03",
+      "answer": [
+        "welcome board"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"welcome board\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_01_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1150",
+          "score": 0.1967,
+          "text": "Archive notice | G52-1150\nOriginal notice: orientation clinic in Maple Room at 13:03 using the camera kit.\nReplacement notice: final active plan is North Studio at 14:03 using the welcome board. The earlier values are retired.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note on why superseded values remain visible. The point is not to invite reuse of the old line, bu",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-361",
+          "score": 0.1053,
+          "text": "Archive notice | G52-361\nOriginal notice: community reading lab in River Lab at 08:00 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:00 using the camera kit. The earlier values are retired.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-361 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Leo Collins's setup pass as a concrete example instead of treating those items as unrelated details.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1021",
+          "score": 0.1053,
+          "text": "Archive notice | G52-1021\nOriginal notice: community reading lab in River Lab at 12:00 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:00 using the camera kit. The earlier values are retired.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-1021 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Liam Collins's setup pass as a concrete example instead of treating those items as unrelated detai",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-621",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-621\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 621: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-291",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-291\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 291: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-351",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-351\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 351: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1101",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-1101\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 1101: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-711",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-711\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 711: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_01_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_01_03",
+      "answer": [
+        "welcome board"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"welcome board\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_01_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1150",
+          "score": 0.1967,
+          "text": "Archive notice | G52-1150\nOriginal notice: orientation clinic in Maple Room at 13:03 using the camera kit.\nReplacement notice: final active plan is North Studio at 14:03 using the welcome board. The earlier values are retired.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note on why superseded values remain visible. The point is not to invite reuse of the old line, bu",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-361",
+          "score": 0.1053,
+          "text": "Archive notice | G52-361\nOriginal notice: community reading lab in River Lab at 08:00 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:00 using the camera kit. The earlier values are retired.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-361 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Leo Collins's setup pass as a concrete example instead of treating those items as unrelated details.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1021",
+          "score": 0.1053,
+          "text": "Archive notice | G52-1021\nOriginal notice: community reading lab in River Lab at 12:00 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:00 using the camera kit. The earlier values are retired.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-1021 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Liam Collins's setup pass as a concrete example instead of treating those items as unrelated detai",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-621",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-621\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 621: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-291",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-291\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 291: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-351",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-351\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 351: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1101",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-1101\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 1101: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-711",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-711\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 711: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_01_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_01_03",
+      "answer": [
+        "welcome board"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"welcome board\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_01_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1150",
+          "score": 0.1967,
+          "text": "Archive notice | G52-1150\nOriginal notice: orientation clinic in Maple Room at 13:03 using the camera kit.\nReplacement notice: final active plan is North Studio at 14:03 using the welcome board. The earlier values are retired.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note on why superseded values remain visible. The point is not to invite reuse of the old line, bu",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-361",
+          "score": 0.1053,
+          "text": "Archive notice | G52-361\nOriginal notice: community reading lab in River Lab at 08:00 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:00 using the camera kit. The earlier values are retired.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-361 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Leo Collins's setup pass as a concrete example instead of treating those items as unrelated details.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1021",
+          "score": 0.1053,
+          "text": "Archive notice | G52-1021\nOriginal notice: community reading lab in River Lab at 12:00 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:00 using the camera kit. The earlier values are retired.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-1021 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Liam Collins's setup pass as a concrete example instead of treating those items as unrelated detai",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-621",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-621\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 621: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-291",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-291\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 291: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-351",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-351\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 351: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-1101",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-1101\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 1101: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 1,
+          "chunk_id": "G52-711",
+          "score": 0.0991,
+          "text": "Meeting minutes | G52-711\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 711: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, th",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_01_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

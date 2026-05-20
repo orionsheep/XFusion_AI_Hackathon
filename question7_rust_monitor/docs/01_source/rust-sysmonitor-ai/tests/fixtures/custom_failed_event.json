@@ -1,0 +1,26 @@
+{
+  "id": "fixture-custom-failed",
+  "source": "custom",
+  "event_type": "custom_monitor_failed",
+  "severity": "Warning",
+  "message": "Custom monitor custom_check_demo completed with exit code 1",
+  "metrics": [
+    {
+      "name": "custom.exit_code",
+      "value": 1.0,
+      "unit": "code",
+      "labels": {
+        "item": "custom_check_demo"
+      },
+      "timestamp": 1779000010
+    }
+  ],
+  "evidence": [
+    "command=/bin/test",
+    "args=-e /tmp/sysmonitor-custom-fail",
+    "expected_exit_code=0",
+    "actual_exit_code=1",
+    "stderr=missing /tmp/sysmonitor-custom-fail"
+  ],
+  "timestamp": 1779000010
+}

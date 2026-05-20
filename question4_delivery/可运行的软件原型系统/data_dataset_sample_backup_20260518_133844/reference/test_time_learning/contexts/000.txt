@@ -1,0 +1,976 @@
+TTL dossier 1 / reference
+This archive is fully synthetic and stays inside a closed-world learning-operations setting. Every name, room, asset, and rule is fictional and designed only for memory evaluation. Each document stays in a single language.
+
+
+Labeled case | G151-001
+Request summary: Henry Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-001 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Henry Hayes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 1: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Henry Hayes and Ruby Cooper used as the local reference point.
+
+Routing example | G151-002
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-003
+Lucas Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-004
+Request summary: Aiden Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-005
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-006
+Nathan Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-007
+Request summary: Emily Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-008
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-009
+Miles Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-009 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Miles Parker's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-010
+Request summary: Lucy Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-011
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-012
+Violet Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-013
+Request summary: Mia Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-014
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Appendix note 14: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Noah Ward and Lucy Price used as the local reference point.
+
+Training memo | G151-015
+Ava Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-016
+Request summary: Leo Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-017
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-017 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Owen Foster's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-018
+Ivy Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-019
+Request summary: Liam Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-020
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-021
+Ruby Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-022
+Request summary: Ethan Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-023
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-024
+Julian Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-025
+Request summary: Clara Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-025 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Clara Watson's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-026
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-027
+Lucas Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Appendix note 27: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucas Scott and Grace Hayes used as the local reference point.
+
+Labeled case | G151-028
+Request summary: Hazel Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-029
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-030
+Nathan Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-031
+Request summary: Emily Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-032
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-033
+Hannah Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G151-033 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Hannah Murray's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-034
+Request summary: Lucy Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-035
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-036
+Violet Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-037
+Request summary: Isaac Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-038
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-039
+Ava Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-040
+Request summary: Leo Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color amber remain contextual only.
+
+Appendix note 40: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Leo Morgan and Violet Ward used as the local reference point.
+
+Routing example | G151-041
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G151-041 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Nina Rivera's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-042
+Owen Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-043
+Request summary: Liam Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-044
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-045
+Mason Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-046
+Request summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-047
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-048
+Julian Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-049
+Request summary: Clara Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-049 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Clara Perry's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-050
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-051
+Lucas Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-052
+Request summary: Hazel Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-053
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Appendix note 53: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Aiden Adams and Clara Scott used as the local reference point.
+
+Training memo | G151-054
+Chloe Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-055
+Request summary: Nathan Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-056
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-057
+Hannah Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G151-057 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Hannah Scott's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-058
+Request summary: Miles Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-059
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-060
+Violet Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-061
+Request summary: Isaac Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-062
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-063
+Noah Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-064
+Request summary: Leo Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-065
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-065 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Nina Cooper's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-066
+Owen Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Appendix note 66: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Owen Bell and Mia Morgan used as the local reference point.
+
+Labeled case | G151-067
+Request summary: Ivy Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-068
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-069
+Mason Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-070
+Request summary: Ruby Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-071
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-072
+Grace Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-073
+Request summary: Clara Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color teal remain contextual only.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-073 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Clara Turner's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-074
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-075
+Sofia Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-076
+Request summary: Lucas Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-077
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-078
+Chloe Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-079
+Request summary: Nathan Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.
+
+Appendix note 79: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Nathan Perry and Sofia Adams used as the local reference point.
+
+Routing example | G151-080
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-081
+Hannah Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-081 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Hannah Bennett's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-082
+Request summary: Miles Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-083
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-084
+Adrian Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-085
+Request summary: Violet Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-086
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-087
+Noah Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-088
+Request summary: Ava Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-089
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-089 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Leo Powell's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-090
+Owen Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-091
+Request summary: Ivy Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-092
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Appendix note 92: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Liam Ross and Ava Bell used as the local reference point.
+
+Training memo | G151-093
+Ella Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-094
+Request summary: Ruby Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-095
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-096
+Grace Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-097
+Request summary: Julian Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-097 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Julian Sanders's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-098
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-099
+Sofia Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-100
+Request summary: Lucas Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-101
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-102
+Aiden Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-103
+Request summary: Nathan Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-104
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-105
+Caleb Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-105 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Hughes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 105: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Caleb Hughes and Hazel Perry used as the local reference point.
+
+Labeled case | G151-106
+Request summary: Hannah Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-107
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-108
+Adrian Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-109
+Request summary: Violet Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-110
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-111
+Noah Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-112
+Request summary: Ava Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-113
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-113 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Leo Adams's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-114
+Nina Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-115
+Request summary: Owen Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-116
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-117
+Ella Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-118
+Request summary: Mason Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color green remain contextual only.
+
+Appendix note 118: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Mason Evans and Nina Ross used as the local reference point.
+
+Routing example | G151-119
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-120
+Grace Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-121
+Request summary: Julian Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G151-121 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Julian Hayes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-122
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-123
+Henry Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-124
+Request summary: Lucas Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-125
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-126
+Aiden Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-127
+Request summary: Chloe Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-128
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-129
+Caleb Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-129 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Parker's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-130
+Request summary: Hannah Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-131
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Appendix note 131: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Miles Rivera and Chloe Hughes used as the local reference point.
+
+Training memo | G151-132
+Lucy Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-133
+Request summary: Violet Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-134
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-135
+Mia Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-136
+Request summary: Noah Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-137
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G151-137 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Leo Foster's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-138
+Nina Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-139
+Request summary: Owen Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-140
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-141
+Ella Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-142
+Request summary: Mason Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-143
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-144
+Ethan Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Appendix note 144: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Ethan Moore and Ivy Evans used as the local reference point.
+
+Labeled case | G151-145
+Request summary: Grace Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G151-145 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Grace Watson's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-146
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-147
+Henry Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-148
+Request summary: Sofia Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-149
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-150
+Aiden Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-151
+Request summary: Chloe Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-152
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-153
+Emily Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-153 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Murray's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-154
+Request summary: Hannah Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-155
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-156
+Lucy Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-157
+Request summary: Adrian Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color teal remain contextual only.
+
+Appendix note 157: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Adrian Sanders and Emily Rivera used as the local reference point.
+
+Routing example | G151-158
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-159
+Mia Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-160
+Request summary: Noah Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-161
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-161 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Ava Rivera's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-162
+Leo Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-163
+Request summary: Owen Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-164
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-165
+Liam Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-166
+Request summary: Ella Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-167
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-168
+Ethan Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-169
+Request summary: Grace Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-169 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Grace Perry's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-170
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Appendix note 170: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Julian Bailey and Ella Moore used as the local reference point.
+
+Training memo | G151-171
+Henry Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-172
+Request summary: Sofia Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-173
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-174
+Hazel Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-175
+Request summary: Aiden Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-176
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-177
+Emily Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-177 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Scott's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-178
+Request summary: Caleb Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-179
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-180
+Lucy Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-181
+Request summary: Adrian Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-182
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-183
+Isaac Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Appendix note 183: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Isaac Murray and Hannah Sanders used as the local reference point.
+
+Labeled case | G151-184
+Request summary: Noah Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-185
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-185 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Ava Cooper's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-186
+Leo Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-187
+Request summary: Nina Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-188
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-189
+Liam Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-190
+Request summary: Ella Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-191
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-192
+Ruby Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-193
+Request summary: Grace Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-193 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Grace Turner's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-194
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-195
+Clara Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-196
+Request summary: Henry Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.
+
+Appendix note 196: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Henry Ellis and Ruby Bailey used as the local reference point.
+
+Routing example | G151-197
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-198
+Hazel Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-199
+Request summary: Aiden Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-200
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-201
+Emily Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-201 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Emily Bennett's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-202
+Request summary: Caleb Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-203
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-204
+Miles Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-205
+Request summary: Lucy Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-206
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-207
+Isaac Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-208
+Request summary: Mia Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-209
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-209 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Noah Powell's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 209: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Noah Powell and Lucy Murray used as the local reference point.
+
+Training memo | G151-210
+Leo Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-211
+Request summary: Nina Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-212
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-213
+Ivy Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-214
+Request summary: Ella Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-215
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-216
+Ruby Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-217
+Request summary: Ethan Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-217 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Ethan Sanders's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-218
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-219
+Clara Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-220
+Request summary: Henry Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color teal remain contextual only.
+
+Routing example | G151-221
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-222
+Lucas Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Appendix note 222: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucas Grant and Grace Ellis used as the local reference point.
+
+Labeled case | G151-223
+Request summary: Aiden Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-224
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-225
+Nathan Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G151-225 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Nathan Hughes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-226
+Request summary: Emily Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-227
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-228
+Miles Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-229
+Request summary: Lucy Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-230
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-231
+Isaac Bennett sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-232
+Request summary: Mia Reed mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-233
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G151-233 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Noah Adams's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-234
+Ava Moore sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-235
+Request summary: Leo Watson mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.
+
+Appendix note 235: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Leo Watson and Violet Powell used as the local reference point.
+
+Routing example | G151-236
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-237
+Ivy Scott sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-238
+Request summary: Liam Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-239
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-240
+Ruby Brooks sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-241
+Request summary: Ethan Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color teal remain contextual only.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G151-241 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Ethan Hayes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Routing example | G151-242
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-243
+Julian Murray sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-244
+Request summary: Henry Collins mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color green remain contextual only.
+
+Routing example | G151-245
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-246
+Lucas Bell sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-247
+Request summary: Hazel Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.
+
+Routing example | G151-248
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Appendix note 248: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Chloe Carter and Clara Grant used as the local reference point.
+
+Training memo | G151-249
+Nathan Parker sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G151-249 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Nathan Parker's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Labeled case | G151-250
+Request summary: Emily Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color amber remain contextual only.
+
+Routing example | G151-251
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Training memo | G151-252
+Hannah Grant sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-253
+Request summary: Lucy Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.
+
+Routing example | G151-254
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.
+
+Training memo | G151-255
+Violet Hughes sends a request tied to the maker rehearsal. The core issue sits with North Studio and River Desk, the support clue is tablet cart, and the correct outcome is label schedule-change routed through route-schedule-change.
+
+Labeled case | G151-256
+Request summary: Isaac Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.
+Gold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.
+
+Routing example | G151-257
+When a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; seed bars is incidental. Recommended route: route-catering; expected label: catering-request.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G151-257 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Noah Foster's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Training memo | G151-258
+Ava Price sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label wayfinding-update routed through route-wayfinding.
+
+Labeled case | G151-259
+Request summary: Leo Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.
+Gold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.
+
+Routing example | G151-260
+When a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.

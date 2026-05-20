@@ -1,0 +1,21 @@
+#cloud-config
+preserve_hostname: false
+hostname: vm-edge-3
+fqdn: vm-edge-3.sysmonitor.local
+manage_etc_hosts: true
+ssh_pwauth: false
+disable_root: true
+users:
+  - name: xfusion
+    gecos: rust sysmonitor lab user
+    groups: [adm, sudo]
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    shell: /bin/bash
+    lock_passwd: true
+    ssh_authorized_keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAZQTmInOkHk4s9orsVOfeOaMqUhFc4PsGVXHMISEiNs rust-sysmonitor-ai-multi-host-lab
+package_update: false
+package_upgrade: false
+runcmd:
+  - [bash, -lc, "systemctl enable --now ssh || systemctl enable --now sshd || true"]
+  - [bash, -lc, "systemctl enable --now qemu-guest-agent || true"]

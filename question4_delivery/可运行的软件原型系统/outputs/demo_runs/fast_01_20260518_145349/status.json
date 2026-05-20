@@ -1,0 +1,75 @@
+{
+  "state": "running",
+  "stage": "三次独立 Agent 作答",
+  "stage_index": 3,
+  "message": "高并发补跑：run_01 已完成 400/400，总进度 400/400",
+  "progress": {
+    "answered": 400,
+    "total": 400,
+    "percent": 100.0,
+    "current_run": "run_01",
+    "run_answered": 400,
+    "run_total": 400
+  },
+  "run_id": "fast_01_20260518_145349",
+  "total_stages": 7,
+  "stages": [
+    "检查模型与官方 Judge",
+    "读取官方题包",
+    "从零构建独立记忆库",
+    "三次独立 Agent 作答",
+    "生成三份 submission",
+    "官方 Benchmark 汇总评分",
+    "审计与交付"
+  ],
+  "mode": "hermes",
+  "isolation": "question",
+  "llm_judge": true,
+  "no_fallback": true,
+  "current_question": {
+    "run_name": "run_01",
+    "run_number": 1,
+    "index": 400,
+    "global_index": 400,
+    "total": 400,
+    "global_total": 400,
+    "qa_pair_id": "cr_safe_02_02",
+    "task": "conflict_resolution",
+    "task_label": "冲突消解",
+    "context_index": 2,
+    "question": "导览台演练 更新完成后，当前开始时间应该记成多少？",
+    "library_id": "bench::cr_safe_02_02",
+    "strategy": "hermes_llm_memory_agent",
+    "answer": [
+      "09:00",
+      "13:00",
+      "15:30"
+    ],
+    "answer_preview": "09:00；13:00；15:30",
+    "evidence_count": 8,
+    "evidence": [
+      {
+        "chunk_id": "G53-901",
+        "source_path": "reference/conflict_resolution/contexts/002.txt",
+        "score": 0.1221,
+        "text": "修订单｜G53-901 导览台演练 的旧记录包含 书湾厅、12:00、便携音箱 三个初始字段。审批后，系统将最终字段覆盖为 晨光室、13:00、标签机。 执行说明写明：服务点仍为 工坊台，旧值不得再作为当前方案引用。 参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G53-901 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 …"
+      },
+      {
+        "chunk_id": "G53-991",
+        "source_path": "reference/conflict_resolution/contexts/002.txt",
+        "score": 0.1221,
+        "text": "修订单｜G53-991 导览台演练 的旧记录包含 书湾厅、14:30、便携音箱 三个初始字段。审批后，系统将最终字段覆盖为 晨光室、15:30、标签机。 执行说明写明：服务点仍为 工坊台，旧值不得再作为当前方案引用。 参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G53-991 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 …"
+      },
+      {
+        "chunk_id": "G53-001",
+        "source_path": "reference/conflict_resolution/contexts/002.txt",
+        "score": 0.1221,
+        "text": "修订单｜G53-001 导览台演练 的旧记录包含 书湾厅、08:00、便携音箱 三个初始字段。审批后，系统将最终字段覆盖为 晨光室、09:00、标签机。 执行说明写明：服务点仍为 工坊台，旧值不得再作为当前方案引用。 参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 导览台演练 这类场景中，像 G53-001 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 …"
+      }
+    ],
+    "isolation_pass": true,
+    "solve_seconds": 56.161,
+    "fast_runner": true,
+    "direction": "back_to_front"
+  }
+}

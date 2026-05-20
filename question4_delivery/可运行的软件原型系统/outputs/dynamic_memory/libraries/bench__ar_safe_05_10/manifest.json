@@ -1,0 +1,24 @@
+{
+  "library_id": "bench::ar_safe_05_10",
+  "scope_type": "benchmark_question",
+  "qa_pair_id": "ar_safe_05_10",
+  "task": "accurate_retrieval",
+  "context_index": 5,
+  "title": "ar_safe_05_10 isolated memory",
+  "source_paths": [
+    "reference/accurate_retrieval/contexts/005.txt"
+  ],
+  "source_hashes": {
+    "reference/accurate_retrieval/contexts/005.txt": "60244177d33f657f22bece87560ba5e99ff0454bc11a8d86d38ed0810f3680c6"
+  },
+  "chunk_count": 1250,
+  "index_stats": {
+    "chunks": 1250,
+    "documents": 1,
+    "unique_tokens": 2729,
+    "posting_lists": 2729
+  },
+  "created_at": "2026-05-18 14:12:26",
+  "updated_at": "2026-05-18 14:12:26",
+  "path": "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/dynamic_memory/libraries/bench__ar_safe_05_10"
+}

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>15 个虚拟机创建依据与模拟场景说明</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --ink: #172033;
+      --muted: #647085;
+      --line: #dbe2ee;
+      --blue: #2364d2;
+      --green: #14865c;
+      --amber: #a96800;
+      --red: #b73535;
+      --code: #0f172a;
+      --soft-blue: #eaf1ff;
+      --soft-green: #eaf8f1;
+      --soft-amber: #fff4df;
+      --soft-red: #fff0f0;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+
+    header {
+      background: #101827;
+      color: #fff;
+      padding: 38px 48px 34px;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      letter-spacing: 0;
+    }
+
+    header p {
+      margin: 0;
+      color: #c8d2e3;
+      max-width: 1080px;
+      font-size: 15px;
+    }
+
+    main {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 28px 24px 56px;
+    }
+
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      margin: 18px 0;
+      padding: 22px 24px;
+      box-shadow: 0 10px 26px rgba(23, 32, 51, 0.05);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 16px;
+    }
+
+    p { margin: 8px 0; }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #eef4ff;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      background: rgba(255,255,255,0.08);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .stat {
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    .stat .label {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .stat .value {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 22px;
+      margin-top: 4px;
+    }
+
+    .source-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    code {
+      color: var(--code);
+      background: #eef2f7;
+      border-radius: 4px;
+      padding: 2px 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 13px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 11px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #eef3fb;
+      color: #21314d;
+      white-space: nowrap;
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) td { background: #fbfcfe; }
+
+    .role {
+      display: inline-block;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .control { background: var(--soft-blue); color: var(--blue); }
+    .web { background: var(--soft-green); color: var(--green); }
+    .app { background: #eef0ff; color: #4c51bf; }
+    .db { background: var(--soft-red); color: var(--red); }
+    .cache { background: #edfdfd; color: #087f83; }
+    .queue { background: #f4edff; color: #6b39aa; }
+    .ops { background: var(--soft-amber); color: var(--amber); }
+    .edge { background: #edf2f7; color: #475569; }
+
+    .note {
+      border-left: 4px solid var(--blue);
+      padding: 10px 12px;
+      background: var(--soft-blue);
+      color: #24364f;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .compact-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+
+    .compact-list li { margin: 4px 0; }
+
+    @media (max-width: 900px) {
+      header { padding: 28px 22px; }
+      main { padding: 18px 12px 42px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      table { display: block; overflow-x: auto; white-space: nowrap; }
+      th, td { white-space: normal; min-width: 140px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>15 个虚拟机创建依据与模拟场景说明</h1>
+    <p>
+      这 15 个 VM 是为 Rust SysMonitor AI Fleet 多主机监控演示创建的固定实验拓扑：
+      1 个 Controller 控制面加 14 个被管 Agent 节点，用来证明注册、心跳、指标采集、事件上报、
+      跨主机关联分析和 remediation dry-run 能在多角色 Fleet 中工作。
+    </p>
+    <div class="meta">
+      <span class="pill">生成日期：2026-05-18</span>
+      <span class="pill">网络：sysmonitor-net / virbr150</span>
+      <span class="pill">网段：192.168.150.0/24</span>
+      <span class="pill">规模：15 VM</span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>一、这 15 台 VM 是根据什么创建的</h2>
+      <p>
+        创建依据不是简单复制机器，而是根据 <strong>多主机 Fleet 控制中心</strong> 的演示目标设计：
+        需要覆盖控制面、Web 层、应用层、数据库主从、缓存主从、消息队列、运维故障注入节点和边缘节点。
+        这样前端控制中心能够展示按角色分组的健康状态，而不是只有单机或少量节点。
+      </p>
+      <p class="note">
+        原 6 节点实验只能证明小规模多主机可运行；扩展到 15 节点，是为了模拟 VPS / Fleet 控制平面，
+        让 Controller 可以展示多 Agent 注册、心跳聚合、跨角色告警关联、AI 根因归纳和安全处置 dry-run。
+      </p>
+      <h3>本页引用的本地依据文件</h3>
+      <ul class="source-list">
+        <li><code>/home/xfusion/rust-sysmonitor-work/multi-host-lab/inventory/vm_plan.toml</code>：15 台 VM 的静态规划、IP、MAC、CPU、内存、磁盘。</li>
+        <li><code>/home/xfusion/rust-sysmonitor-work/multi-host-lab/inventory/hosts.toml</code>：Fleet 主机清单、角色、服务标签、Agent 端口。</li>
+        <li><code>/home/xfusion/rust-sysmonitor-work/multi-host-lab/docs/vm_environment_setup.md</code>：为什么从 6 台扩到 15 台、创建流程、资源规划。</li>
+        <li><code>/home/xfusion/rust-sysmonitor-work/multi-host-lab/docs/multi_host_architecture.md</code>：控制面和各业务层的架构说明。</li>
+        <li><code>/home/xfusion/rust-sysmonitor-work/multi-host-lab/docs/fleet_scenario_matrix.md</code>：每类节点对应的演示场景矩阵。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>二、创建方式和基础环境</h2>
+      <div class="grid">
+        <div class="stat">
+          <div class="label">虚拟化方式</div>
+          <div class="value">KVM/libvirt</div>
+        </div>
+        <div class="stat">
+          <div class="label">创建命令</div>
+          <div class="value">virt-install</div>
+        </div>
+        <div class="stat">
+          <div class="label">固定网段</div>
+          <div class="value">192.168.150.0/24</div>
+        </div>
+        <div class="stat">
+          <div class="label">Agent 端口</div>
+          <div class="value">9100</div>
+        </div>
+      </div>
+      <ul class="compact-list">
+        <li>使用 <code>sysmonitor-net</code> 这个 libvirt NAT 网络，桥接名为 <code>virbr150</code>，不会改动物理网卡。</li>
+        <li>IP 固定分配在 <code>192.168.150.10</code> 到 <code>192.168.150.24</code>，Controller 固定为 <code>192.168.150.10</code>。</li>
+        <li>通过 cloud-init 生成每台 VM 的主机名、网络配置和 SSH 登录能力。</li>
+        <li>Ubuntu Cloud Image 根据宿主机架构选择，当前证据记录为 <code>cloud_image_arch=arm64</code>。</li>
+        <li>VM 创建后会安装基础工具、写入角色标记，并创建 <code>base-ready</code> 快照，便于回滚复现实验。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>三、总资源规划</h2>
+      <div class="grid">
+        <div class="stat">
+          <div class="label">Fleet 总规模</div>
+          <div class="value">15</div>
+        </div>
+        <div class="stat">
+          <div class="label">总 vCPU</div>
+          <div class="value">35</div>
+        </div>
+        <div class="stat">
+          <div class="label">总内存</div>
+          <div class="value">87040 MB</div>
+        </div>
+        <div class="stat">
+          <div class="label">总虚拟磁盘</div>
+          <div class="value">585 GB</div>
+        </div>
+      </div>
+      <p>
+        资源不是平均分配，而是按角色权重分配：Controller、数据库主库、缓存主节点给更多内存或 CPU；
+        Edge 节点资源较小，用来扩展 Fleet 规模和模拟边缘离线，不承担核心业务压力。
+      </p>
+    </section>
+
+    <section>
+      <h2>四、15 台 VM 分别负责模拟什么</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>VM</th>
+            <th>IP</th>
+            <th>角色</th>
+            <th>资源</th>
+            <th>创建目的</th>
+            <th>负责模拟的执行情况</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>controller</code></td>
+            <td>192.168.150.10</td>
+            <td><span class="role control">control-plane</span></td>
+            <td>4 vCPU / 10240 MB / 60 GB</td>
+            <td>控制面、Dashboard、AI orchestration、Fleet 聚合入口。</td>
+            <td>接收 14 个 Agent 注册和心跳；聚合指标和事件；生成跨主机事件视图；进行 AI-lite 根因归纳；生成 remediation dry-run 计划；验证 Controller 重启后 Agent 自动恢复连接。</td>
+          </tr>
+          <tr>
+            <td><code>vm-web-1</code></td>
+            <td>192.168.150.11</td>
+            <td><span class="role web">web</span></td>
+            <td>2 vCPU / 4096 MB / 30 GB</td>
+            <td>第一台 Web / nginx 入口节点。</td>
+            <td>模拟 Web 层 CPU 突增、nginx 或入口服务异常、Web 层重复告警；用于证明控制台能把同类 Web 节点压力归组显示。</td>
+          </tr>
+          <tr>
+            <td><code>vm-web-2</code></td>
+            <td>192.168.150.12</td>
+            <td><span class="role web">web</span></td>
+            <td>2 vCPU / 4096 MB / 30 GB</td>
+            <td>第二台 Web 节点，用来形成横向扩展对照。</td>
+            <td>模拟多 Web 节点同时或分批出现 CPU 压力、服务异常、连接突增；用于观察 Fleet 视图是否能识别“同一业务层重复异常”。</td>
+          </tr>
+          <tr>
+            <td><code>vm-app-1</code></td>
+            <td>192.168.150.13</td>
+            <td><span class="role app">app-api</span></td>
+            <td>3 vCPU / 6144 MB / 40 GB</td>
+            <td>API 服务节点。</td>
+            <td>模拟应用 API 层的基础资源采集、进程状态、线程数量、CPU/内存波动；用于区分入口层 Web 异常和应用层 API 异常。</td>
+          </tr>
+          <tr>
+            <td><code>vm-app-2</code></td>
+            <td>192.168.150.14</td>
+            <td><span class="role app">app-worker</span></td>
+            <td>3 vCPU / 6144 MB / 40 GB</td>
+            <td>后台 Worker 节点。</td>
+            <td>模拟 Worker 进程消失、FD leak、后台任务异常；用于验证文件描述符告警、进程 watch down、服务 restart dry-run 和审计记录。</td>
+          </tr>
+          <tr>
+            <td><code>vm-db-1</code></td>
+            <td>192.168.150.15</td>
+            <td><span class="role db">database-primary</span></td>
+            <td>4 vCPU / 12288 MB / 80 GB</td>
+            <td>数据库主库，资源配置最高。</td>
+            <td>模拟主库磁盘使用率升高、磁盘写满风险、I/O delay、主库服务影响面；用于验证主库异常在控制台中被标为更高风险，并生成清理类 dry-run 处置计划。</td>
+          </tr>
+          <tr>
+            <td><code>vm-db-2</code></td>
+            <td>192.168.150.16</td>
+            <td><span class="role db">database-replica</span></td>
+            <td>3 vCPU / 8192 MB / 60 GB</td>
+            <td>数据库从库。</td>
+            <td>模拟 replica 延迟、从库服务退出或降级；用于证明从库异常不会直接等同于主库不可用，同时仍会被 Fleet 风险聚合捕获。</td>
+          </tr>
+          <tr>
+            <td><code>vm-cache-1</code></td>
+            <td>192.168.150.17</td>
+            <td><span class="role cache">cache-primary</span></td>
+            <td>3 vCPU / 8192 MB / 40 GB</td>
+            <td>Redis / Cache 主节点。</td>
+            <td>模拟缓存主节点内存压力、缓存可用性风险；用于验证 memory collector、缓存角色分组和主从缓存风险区分。</td>
+          </tr>
+          <tr>
+            <td><code>vm-cache-2</code></td>
+            <td>192.168.150.18</td>
+            <td><span class="role cache">cache-replica</span></td>
+            <td>2 vCPU / 6144 MB / 40 GB</td>
+            <td>Redis / Cache 从节点。</td>
+            <td>模拟缓存副本状态、缓存层降级和横向可用性对照；用于证明主缓存与副本缓存的状态可以分开展示。</td>
+          </tr>
+          <tr>
+            <td><code>vm-queue-1</code></td>
+            <td>192.168.150.19</td>
+            <td><span class="role queue">message-queue</span></td>
+            <td>2 vCPU / 4096 MB / 30 GB</td>
+            <td>消息队列 / broker 节点。</td>
+            <td>模拟队列服务节点的心跳、资源基线、进程与 FD 变化；用于覆盖异步链路节点，避免 Fleet 只有 Web/App/DB/Cache。</td>
+          </tr>
+          <tr>
+            <td><code>vm-ops-1</code></td>
+            <td>192.168.150.20</td>
+            <td><span class="role ops">ops-chaos</span></td>
+            <td>2 vCPU / 4096 MB / 30 GB</td>
+            <td>运维故障注入节点。</td>
+            <td>模拟 FD 异常、僵尸进程、文件创建/修改/重命名/删除、自定义检查失败；用于验证 zombie、file event、custom monitor、FD 相关 collector 和 AI-lite 事件解释。</td>
+          </tr>
+          <tr>
+            <td><code>vm-ops-2</code></td>
+            <td>192.168.150.21</td>
+            <td><span class="role ops">ops-network-io</span></td>
+            <td>2 vCPU / 4096 MB / 30 GB</td>
+            <td>网络和 I/O 演练节点。</td>
+            <td>模拟 dummy 网卡 down、网络接口异常、I/O delay、磁盘忙碌；用于验证不触碰物理网卡的网络故障演练和 I/O 延迟告警。</td>
+          </tr>
+          <tr>
+            <td><code>vm-edge-1</code></td>
+            <td>192.168.150.22</td>
+            <td><span class="role edge">edge-node</span></td>
+            <td>1 vCPU / 3072 MB / 25 GB</td>
+            <td>边缘节点，用来扩展 Fleet 规模。</td>
+            <td>模拟边缘节点在线/离线、低资源节点心跳、非核心节点异常；用于证明 Edge 离线不会影响核心 Web/App/DB/Cache 状态判断。</td>
+          </tr>
+          <tr>
+            <td><code>vm-edge-2</code></td>
+            <td>192.168.150.23</td>
+            <td><span class="role edge">edge-node</span></td>
+            <td>1 vCPU / 3072 MB / 25 GB</td>
+            <td>第二台边缘节点，提供边缘层横向规模。</td>
+            <td>模拟边缘节点批量心跳和批量配置下发；用于观察 Controller 对多个低规格边缘节点的稳定性和聚合展示。</td>
+          </tr>
+          <tr>
+            <td><code>vm-edge-3</code></td>
+            <td>192.168.150.24</td>
+            <td><span class="role edge">edge-node</span></td>
+            <td>1 vCPU / 3072 MB / 25 GB</td>
+            <td>第三台边缘节点，补齐 15 节点规模。</td>
+            <td>模拟 Edge 节点文件监控、离线、批量状态波动；用于证明控制中心可以在 15 节点规模下持续刷新事件和指标。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>五、这些节点合起来验证哪些能力</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>验证能力</th>
+            <th>目标节点</th>
+            <th>预期展示效果</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>15 Agent 注册和心跳</td>
+            <td>controller + 14 个被管节点</td>
+            <td>Controller 主机清单显示 15 台，在线心跳持续更新，离线节点可见。</td>
+          </tr>
+          <tr>
+            <td>按业务角色聚合指标</td>
+            <td>Web、App、DB、Cache、Queue、Ops、Edge</td>
+            <td>控制台不只是平铺主机，而是能按角色聚合 CPU、Memory、Disk、Process、Network、Service 状态。</td>
+          </tr>
+          <tr>
+            <td>跨主机关联 Incident</td>
+            <td>Web、DB、Cache、Ops、Edge 多层节点</td>
+            <td>同类异常能合并成 Fleet 事件，例如 Web 多节点 CPU 压力、DB 主库磁盘风险、Ops 僵尸进程。</td>
+          </tr>
+          <tr>
+            <td>AI-lite 根因归纳</td>
+            <td>controller</td>
+            <td>从多个主机的症状总结可能根因，按角色和服务依赖给出解释。</td>
+          </tr>
+          <tr>
+            <td>安全处置 dry-run</td>
+            <td>异常节点或 allowlist 节点</td>
+            <td>生成将要执行的命令和安全检查，但不真正删除文件、不杀未知进程、不修改网络。</td>
+          </tr>
+          <tr>
+            <td>15 节点稳定性</td>
+            <td>全部节点</td>
+            <td>长时间心跳、collector 和事件上传保持稳定，证明不是单机 demo。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>六、讲解时可以直接这样概括</h2>
+      <p>
+        “这 15 台虚拟机是按真实运维 Fleet 的层次创建的：一台 Controller 负责控制面，其他 14 台模拟 Web、
+        API、Worker、数据库主从、缓存主从、消息队列、运维故障注入和边缘节点。每台 VM 都有固定 IP、
+        固定角色、独立 Agent 和独立事件流。这样我们可以证明系统不只是采集单机指标，而是能在多主机场景下完成注册、
+        心跳、指标聚合、事件关联、AI 根因分析和安全处置 dry-run。”
+      </p>
+    </section>
+  </main>
+</body>
+</html>

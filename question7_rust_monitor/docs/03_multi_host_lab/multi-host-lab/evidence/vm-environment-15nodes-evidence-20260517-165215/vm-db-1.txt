@@ -1,0 +1,7 @@
+host_id=vm-db-1
+role=database-primary
+ip=192.168.150.15
+mac=52:54:00:50:00:15
+vcpus=4
+memory_mb=12288
+disk_gb=80

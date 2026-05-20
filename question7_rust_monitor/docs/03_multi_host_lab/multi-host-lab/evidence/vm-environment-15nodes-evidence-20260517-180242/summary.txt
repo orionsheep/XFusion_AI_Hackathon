@@ -1,0 +1,13 @@
+generated_at=20260517-180242
+network=sysmonitor-net
+bridge=virbr150
+cidr=192.168.150.0/24
+gateway=192.168.150.1
+fleet_size=15
+total_vcpus=35
+total_memory_mb=87040
+total_disk_gb=585
+host_machine=aarch64
+cloud_image_arch=arm64
+libvirt_image_root=/var/lib/libvirt/images/sysmonitor-lab
+virsh_available=1

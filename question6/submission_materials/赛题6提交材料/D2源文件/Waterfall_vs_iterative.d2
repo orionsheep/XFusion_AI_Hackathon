@@ -1,0 +1,35 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+    theme-id: 101
+  }
+}
+direction: right
+title: "瀑布式与敏捷迭代模型对比"
+
+Waterfall: "瀑布式项目管理模型" {
+direction: down
+Req: "需求分析"
+Design: "系统设计"
+Dev: "开发实现"
+Test: "测试验证"
+Maintain: "运行与维护"
+Req -> Design -> Dev -> Test -> Maintain
+}
+
+Agile: "敏捷迭代生命周期" {
+Initial: "初始规划"
+Planning: "规划"
+Requirements: "需求"
+AnalysisDesign: "分析与设计"
+Implementation: "开发"
+Testing: "测试"
+Evaluation: "评估"
+Deployment: "部署"
+Initial -> Planning
+Planning -> Requirements -> AnalysisDesign -> Implementation -> Testing -> Evaluation
+Evaluation -> Planning: "反馈"
+Testing -> Deployment: "增量发布"
+}
+
+Waterfall -> Agile: "线性管控 vs 循环迭代"

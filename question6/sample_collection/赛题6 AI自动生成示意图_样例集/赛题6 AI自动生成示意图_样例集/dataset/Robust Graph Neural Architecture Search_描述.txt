@@ -1,0 +1,178 @@
+Robust Graph Neural Architecture Search
+\label{sec:method}
+In this section, we first formulate the problem of graph robust NAS.
+Then, we introduce our novel and expressive search space with defensive operation candidates, namely graph structure masks.
+Based on the designed search space, we build a supernet containing all possible architectures and train it in a single-path one-shot way.
+Finally, we introduce our proposed robustness metric and describe the search process exploiting the evolutionary algorithm.
+
+\subsection{Problem formulation}
+Given a search space $\mathcal{O}$, we aim to find the optimal architecture $\bm{\alpha}^* \in \mathcal{O}$ with both high prediction accuracy and high adversarial robustness.
+We formulate the problem of robust neural architecture search for GNNs as:
+\begin{align}
+\bm{\alpha}^* = \mathop{\arg\max}\limits_{\bm{\alpha} \in \mathcal{O}} \operatorname{ACC}_{val}(\bm{\alpha}) + \lambda \mathcal{R}(\bm{\alpha}),
+\end{align}
+where $\mathcal{R}(\cdot)$ is the robustness metric, and $\lambda$ is a hyper-parameter balancing the model accuracy and robustness.
+
+\subsection{Search Space for Robust GNNs}
+We design a fine-grained search space following the message-passing paradigm. In total, there are six adjustable components in our GNN architecture: the graph structure mask, the nodes correlation coefficient, the neighbor aggregator, the combine function, the skip connection, and the layer aggregator. The first four components belong to the intra-layer operations, while the rest two components are inter-layer operations.
+\xhdr{Intra-layer Operations}
+Inside the $l$-th message-passing layer, the defensive operation $\mathcal{D} \in \mathcal{O}\mathcal{D}$ is firstly adopted to construct a graph structure mask and reconstruct the graph structure:
+\begin{equation}
+\mathbf{M}^{(l)} = \mathcal{D}(\mathbf{A}^{(l-1)}), \
+\mathbf{A}^{(l)} = \mathbf{A} \odot \mathbf{M}^{(l)}
+\end{equation}
+where $\mathbf{M}^{(l)}={m{ij}}$ is the graph structure mask matrix and $\mathbf{A}^{(l)}$ denotes the graph structure in the $l$-th layer.
+$\odot$ is the Hadamard product and $\mathbf{A}^{(0)} = \mathbf{A}$.
+Each element $m_{ij} \in [0,1]$ is the mask score between node $i$ and node $j$ where $m_{ij}=0$ indicates a complete edge pruning and $m_{ij}=1$ means no modification to the original edge.
+The defensive operation aims to assign fewer weights to potential perturbed edges.
+\begin{table}[t]
+\centering
+\caption{Graph structure mask operations $O_{\mathcal{D}}$. \revision{The detailed denotation is introduced in~\cref{app:denotation}.}}
+\label{table: robust operations}
+\begin{tabular}{l|l}
+\toprule
+$\mathcal{O}{\mathcal{D}}$ & \textbf{Formula} \
+\midrule
+\textit{Identity} & $\mathbf{M}^{(l)}=\mathbf{A}^{(l-1)}$\
+\midrule
+\multirow{2}{*}{\textit{LRA}} &
+$\mathbf{A}^{(l-1)}=\mathbf{U}^{(l-1)} \mathbf{S}^{(l-1)} (\mathbf{V}^{(l-1)})^T,$ \
+& $\mathbf{M}^{(l)}=\mathbf{U}r^{(l-1)} \mathbf{S}r^{(l-1)} (\mathbf{V}r^{(l-1)})^T$
+\
+\midrule
+\textit{NFS} & $m{ij}^{(l)} = \left{
+\begin{aligned}
+0,\quad & if \ a{ij}^{(l-1)} > 0 \ and \ J{ij}< \tau \
+a{ij}^{(l-1)}, \quad &otherwise
+\end{aligned}
+\right.$ \
+\midrule
+\textit{NIE} & $m_{ij}^{(l)} = \beta m_{ij}^{(l-1)} + (1-\beta) \hat{\alpha}{ij}^{(l)} $ \
+\midrule
+\textit{VPO} & $\mathbf{M}^{(l)} = \sum{v=1}^V \theta_v (\mathbf{A}^{(l-1)})^v$\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Inspired by the success of current defensive approaches~\cite{sun2018adversarial}, we conclude the properties of operations on graph structure for robustness and
+design representative defensive operations in our search space accordingly.
+In this way, we can choose the most appropriate defensive strategies when confronting perturbed graphs. To our best knowledge, this is the first time the search space to be designed with a specific purpose to enhance the robustness of GNNs.
+Specifically, we include five graph structure mask operations in the search space.
+\textit{Identity} keeps the same graph structure as the previous layer.
+\textit{L}ow \textit{R}ank \textit{A}pproximation (\textit{LRA}) reconstructs the adjacency matrix in the $l$-th layer from the top-$r$ components of singular value decomposition from adjacency matrix in the previous layer.
+\textit{N}ode \textit{F}eature \textit{S}imilarity (\textit{NFS}) deletes edges that have small Jaccard similarities among node features.
+\textit{N}eighbor \textit{I}mportance \textit{E}stimation (\textit{NIE}) updates mask values with a pruning strategy based on quantifying the relevance among nodes.
+\textit{V}ariable \textit{P}ower \textit{O}perator (\textit{VPO})
+forms a variable power graph from the original adjacency matrix weighted by the parameters of influence strengths.
+
+Moreover, more operations like graph structure learning\cite{GSL_survey} could be integrated into the graph structure mask operations.
+The formula for mask operations is shown in\cref{table: robust operations}.
+We limit \textit{LRA} and \textit{NFS} in the first layer (only for pre-processing) and exploit the other three operations for all layers.
+It is worth mentioning that the graph structure mask candidates could be easily extended to other methods that deal with the graph structure, like denoising methods.
+Mask operations will not occlude the later message-passing process. They could be seen as orthogonal operations to other operations like the correlation coefficient.
+
+\begin{table}[htbp]
+\centering
+\caption{The six components in search space and corresponding candidate operations.}
+\label{table: search space}
+\begin{tabular}{l|l}
+\toprule
+\textbf{Component} & \multicolumn{1}{l}{\textbf{Candidate Operations}} \
+\midrule
+$\mathcal{O_D}$ & \begin{tabular}[c]{@{}l@{}}
+\textit{Identity, LRA, NFS, VPO}, \textit{NIE}\end{tabular} \
+\midrule
+$\mathcal{O}e$ & \begin{tabular}[c]{@{}l@{}}\textit{Identity, GCN, GAT, GAT-Sym, Cos}, \ \textit{Linear, Gene-Linear}\end{tabular} \
+\midrule
+$\mathcal{O}{aggr}$ & \textit{Sum, Mean, Max} \
+\midrule
+$\mathcal{O}{comb} $ & \textit{Identity, GIN, SAGE} \
+\midrule
+$\mathcal{O}{skip}$ & \textit{Identity, Zero} \
+\midrule
+$\mathcal{O}_{layer}$ & \textit{Concat, Max, LSTM} \
+\bottomrule
+\end{tabular}
+\end{table}
+
+Based on the masked graph structure $\mathbf{A}^{(l)}$ and correlation coefficients ${e_{ij}^{(l)}}$, a neighbor aggregator $\operatorname{Aggr} \in \mathcal{O}{aggr}$ is used to aggregate neighborhood representations.
+Afterwards, a combine function $\operatorname{Comb} \in \mathcal{O}{comb}$ merges self- and neighbor-message.
+Here, we explore two typical approaches to combine self-representation and neighbor-message, namely \textit{GraphSAGE}\cite{Hamilton2017Inductive} and \textit{GIN}\cite{xu2019how}.
+\textit{GraphSAGE} conducts different feature transformations for node representation and neighborhood information. \textit{GIN} first performs weighted sum for self- and neighbor-message, then uses multi-layer perceptron to improve GNN's expressive power.
+After combining messages, the activation function $\sigma(\cdot)$ is applied.
+Overall, the hidden representation for node $i$ in the $l$-th layer is calculated as
+
+\begin{footnotesize}
+\begin{equation}
+\mathbf{h}i^{(l)} =\sigma \left(
+\mathbf{W}^{(l)} \operatorname{Comb} \left(\mathbf{h}i^{(l-1)}, \operatorname{Aggr}(m{ij}^{(l)}e{ij}^{(l)}\mathbf{h}_j^{(l-1)}, j\in \tilde{\mathcal{N}}(i))\right)
+\right).
+\end{equation}
+\end{footnotesize}
+The node representation is initialized as node features, i.e., $\mathbf{h}^{(0)}=\mathbf{X}$.
+
+\xhdr{Inter-layer Operations}
+Following the idea of JK-Net\cite{Xu2018Representation} and SANE\cite{SANE}, we aggregate node representations in intermediate layers via the layer aggregator $\operatorname{Layer_Aggr} \in \mathcal{O}{layer}$. The skip operation $\operatorname{Skip} \in \mathcal{O}{skip}$ decides the skip connection to the final layer aggregator.
+\begin{align}
+\mathbf{z}{i}=\text { Layer_Aggr }\left(
+\text{Skip}(\mathbf{h}{i}^{(1)}),...,\text{Skip}( \mathbf{h}_{i}^{(L)})
+\right),
+\end{align}
+where $L$ is the maximum number of message-passing layers.
+With the JK-Net backbone, we choose the optimal model depth by setting a maximal depth.
+For example, if we set $L=4$ and the skip operations are [\textit{Idenity, Zero, Idenity, Zero}], then the selected optimal number of message-passing layers is 3.
+After obtaining the final node representations, we add several fully connected layers to conduct classification.
+We summarize all components and their candidate operations in~\cref{table: search space}.
+Our search space is expressive and, more importantly, has improved defense capability.
+
+\xhdr{Supenet Training}
+With the proposed search space, we construct a supernet and train it in a single-path one-shot way\cite{guo2020single}.
+The supernet we built contains all possible architectures based on our search space, also called the one-shot model. In the supernet, each architecture behaves as a single path.
+Unlike graph NAS methods such as GNAS\cite{Cai_2021_CVPR} or DSS\cite{DBLP:conf/aaai/LiW0021} that use continuous relaxation for architecture parameters, we train the supernet via uniform single path sampling\cite{guo2020single}.
+During the training process, we uniformly sample one path to update weights each time. Afterward, we search for optimal architectures through the evolutionary algorithm without further training steps.
+\subsection{Measuring Robustness}
+This part will introduce how to measure the architecture's robustness and the specific search process using the evolutionary algorithm with our robustness metric.
+
+Intuitively, the performance of a robust GNN should not deteriorate too much when confronting various perturbed graph data.
+Let $\mathcal{T}\Delta$ denote the attacker of the graph data with perturbation budgets $\Delta$. We define the robustness metric as
+\begin{small}
+\begin{equation}
+\label{eq:robustmetric}
+\mathcal{R}(\mathbf{A},f) = -\mathbb{E}{\mathbf{A}'} \left[\frac{1}{N}\sum_{i=1}^N D_{KL}\left( f(\mathbf{A})i||f(\mathbf{A}')i\right) \right],
+\mathbf{A}' = \mathcal{T}{\Delta}(\mathbf{A}),
+\end{equation}
+\end{small}
+where $f$ indicates the GNN, $f(\mathbf{A})i$ is the probability prediction vector for node $i$ and $D{KL}(p||q) = \sum_i p_i \log \frac{p_i}{q_i}$ denotes the Kullback-Leibler (KL) divergence between two distribution $p$ and $q$.
+Here, we use KL distance to measure the prediction difference given clean and perturbed data.
+The choice of our attack proxy $\mathcal{T}$ varies from simple random attack\cite{dai2018adversarial} or DICE\cite{zugner_adversarial_2019} to advanced attack methods like Mettack\cite{zugner_adversarial_2019} or Nettack\cite{zugner2018adversarial}.
+Within the same perturbation budgets $\Delta$, our attack proxy generates $T$ perturbed graph structure ${\mathbf{A}'t}{t=1}^T$.
+Eq.~\eqref{eq:robustmetric} could be approximately computed as
+\begin{align}
+\mathcal{R}(\mathbf{A},f) \approx -\frac{1}{TN}\sum{t=1}^{T}\sum_{i=1}^{N} \left(D_{KL}( f(\mathbf{A})_i||f(\mathbf{A}_t')_i) \right).
+\end{align}
+A larger $\mathcal{R}(\mathbf{A},f)$ indicates a smaller distance between the prediction of clean data and the perturbed data, and consequently, more robust GNN architectures.
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[b]{0.47\linewidth}
+\centering
+\includegraphics[width=1\textwidth]{pics/hist_R.pdf}
+\caption{}\label{fig:hist}
+\end{subfigure}
+\begin{subfigure}[b]{0.47\linewidth}
+\centering
+\includegraphics[width=1\textwidth]{pics/robustmetric.pdf}
+\caption{}
+\label{fig:rob}
+\end{subfigure}
+\caption{Evaluation of the robustness metric $\mathcal{R}$. (a) A histogram for the robustness metric in log scale. (b) The relationship between the robustness metric and accuracy decreases (%) under attacks.}
+\end{figure}
+
+In order to illustrate the effectiveness of the proposed robustness metric, we randomly choose 300 architectures and calculate their robustness metric value and evaluate their performance decrease after 5% structural perturbations in the Cora dataset (the experimental details are described in \cref{exp: rob}). \cref{fig:hist} displays the distribution of $\mathcal{R}$ in log scale while \cref{fig:rob} shows the mean accuracy decrease for different $\mathcal{R}$ intervals. The accuracy decrease could be regarded as a ground-truth measurement of the actual robustness.
+From \cref{fig:rob}, we could see that the mean accuracy decrease has a negative correlation with respect to the robustness metric.
+When the robustness metric is relatively small, the accuracy may be reduced by as large as 10%.
+However, when the robustness metric is large, the accuracy decrease shrinks to about 3.5%. This phenomenon indicates that our robustness metric could successfully filter robust architectures.
+
+\xhdr{Evolutionary Search Algorithm}
+In our work, we adopt an evolutionary algorithm to search for optimal robust graph architectures with the proposed robustness metric.
+Instead of training each candidate architecture from scratch, we leverage the evolutionary algorithm only for inference and search. The weights for all architectures are fixed as those learned in the supernet training phase.
+In one search epoch, we select top-$k$ robust candidates via the fitness function $\operatorname{ACC}_{val}(\bm{\alpha}) + \lambda \mathcal{R}(\bm{\alpha})$. Crossover and mutation are followed to generate children architectures from population candidates.

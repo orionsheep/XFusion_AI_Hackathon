@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rust SysMonitor AI Fleet</title>
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Rust SysMonitor AI Fleet</h1>
+        <p>Controller dashboard for Linux host registry, alerts, incidents, and recent events.</p>
+      </div>
+      <div class="status-pill" id="refresh-status">Loading</div>
+    </header>
+
+    <main>
+      <section class="overview">
+        <h2>Fleet Overview</h2>
+        <div class="metric-grid">
+          <div class="metric"><span>Total Hosts</span><strong id="total-hosts">0</strong></div>
+          <div class="metric"><span>Online</span><strong id="online-hosts">0</strong></div>
+          <div class="metric"><span>Offline</span><strong id="offline-hosts">0</strong></div>
+          <div class="metric"><span>Warnings</span><strong id="warning-count">0</strong></div>
+          <div class="metric"><span>Critical</span><strong id="critical-count">0</strong></div>
+          <div class="metric"><span>Recent Events</span><strong id="event-count">0</strong></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Host Table</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Host</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Risk</th>
+                <th>Last Heartbeat</th>
+                <th>Events</th>
+                <th>Warning</th>
+                <th>Critical</th>
+              </tr>
+            </thead>
+            <tbody id="hosts-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Recent Events</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Host</th>
+                <th>Event Type</th>
+                <th>Severity</th>
+                <th>Risk</th>
+                <th>Message</th>
+              </tr>
+            </thead>
+            <tbody id="events-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Incidents</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Incident</th>
+                <th>Title</th>
+                <th>Risk</th>
+                <th>Affected Hosts</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="incidents-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/assets/app.js"></script>
+  </body>
+</html>

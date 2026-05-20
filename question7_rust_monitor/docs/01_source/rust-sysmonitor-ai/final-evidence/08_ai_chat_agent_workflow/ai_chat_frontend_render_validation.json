@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "root_cause": "AIChat was remounted every 3 seconds because App used key `${page}:${dataVersion}` on the main content container; pending AI responses were lost when live data refresh dispatched sysmon:data-updated.",
+  "fix": "Use key={page} so navigation still remounts pages, but live data refresh only re-renders and preserves AIChat loading/response state.",
+  "browser_validation": {
+    "tool": "Firefox headless via geckodriver",
+    "url": "http://127.0.0.1:18080/control-center/ai-chat",
+    "answer_len": 741,
+    "evidence_dom_items": 24,
+    "has_used_context": true,
+    "waited_after_answer_ms": 4500,
+    "auto_refresh_interval_ms": 3000,
+    "console_errors": []
+  },
+  "screenshot": "final-evidence/08_ai_chat_agent_workflow/ai_chat_frontend_after.png"
+}

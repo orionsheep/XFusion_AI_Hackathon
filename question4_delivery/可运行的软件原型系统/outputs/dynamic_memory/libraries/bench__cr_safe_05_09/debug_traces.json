@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_05_09",
+      "answer": [
+        "No"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"No\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_05_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-1150",
+          "score": 0.2288,
+          "text": "Revision sheet | G56-1150\nThe earlier line for navigation desk drill carried Sun Court, 13:03, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:03, and label printer.\nService point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-911",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-911\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 911: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-521",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-521\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 521: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-941",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-941\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 941: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-431",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-431\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 431: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-701",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-701\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 701: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-641",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-641\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 641: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-191",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-191\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 191: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_05_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_05_09",
+      "answer": [
+        "No"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"No\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_05_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-1150",
+          "score": 0.2288,
+          "text": "Revision sheet | G56-1150\nThe earlier line for navigation desk drill carried Sun Court, 13:03, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:03, and label printer.\nService point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-911",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-911\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 911: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-521",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-521\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 521: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-941",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-941\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 941: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-431",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-431\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 431: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-701",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-701\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 701: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-641",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-641\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 641: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-191",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-191\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 191: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_05_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_05_09",
+      "answer": [
+        "No"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"No\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_05_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-1150",
+          "score": 0.2288,
+          "text": "Revision sheet | G56-1150\nThe earlier line for navigation desk drill carried Sun Court, 13:03, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:03, and label printer.\nService point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-911",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-911\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 911: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-521",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-521\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 521: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-941",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-941\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 941: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-431",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-431\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 431: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-701",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-701\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 701: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-641",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-641\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 641: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-191",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-191\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 191: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_05_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_05_09",
+      "answer": [
+        "No"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"No\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_05_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-1150",
+          "score": 0.2288,
+          "text": "Revision sheet | G56-1150\nThe earlier line for navigation desk drill carried Sun Court, 13:03, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:03, and label printer.\nService point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.\n\nArchive margin note: Review teams also keep a short note ",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-911",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-911\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 911: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-521",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-521\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 521: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-941",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-941\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 941: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-431",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-431\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 431: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-701",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-701\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 701: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-641",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-641\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:40, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:40, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 641: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 5,
+          "chunk_id": "G56-191",
+          "score": 0.1644,
+          "text": "Meeting minutes | G56-191\nTopic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:10, and training binder as the active values.\nDuring review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:10, and tablet cart as the final active values.\nThe minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.\n\nAppendix note 191: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the exhibit setup review, that m",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_05_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

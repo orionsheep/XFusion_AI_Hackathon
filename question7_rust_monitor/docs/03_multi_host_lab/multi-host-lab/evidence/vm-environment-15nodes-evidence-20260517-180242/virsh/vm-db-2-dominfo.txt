@@ -1,0 +1,16 @@
+Id:             8
+Name:           vm-db-2
+UUID:           51116823-e421-4d08-82b1-8ab65e3d2354
+OS Type:        hvm
+State:          running
+CPU(s):         3
+CPU time:       42.0s
+Max memory:     8388608 KiB
+Used memory:    8388608 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-51116823-e421-4d08-82b1-8ab65e3d2354 (enforcing)
+

@@ -1,0 +1,24 @@
+{
+  "library_id": "bench::ttl_safe_00_04",
+  "scope_type": "benchmark_question",
+  "qa_pair_id": "ttl_safe_00_04",
+  "task": "test_time_learning",
+  "context_index": 0,
+  "title": "ttl_safe_00_04 isolated memory",
+  "source_paths": [
+    "reference/test_time_learning/contexts/000.txt"
+  ],
+  "source_hashes": {
+    "reference/test_time_learning/contexts/000.txt": "6d0a466df299d857461ab51576944b9581a6cf2bbe6a277fb9de21cc6627faf8"
+  },
+  "chunk_count": 1300,
+  "index_stats": {
+    "chunks": 1300,
+    "documents": 1,
+    "unique_tokens": 1782,
+    "posting_lists": 1782
+  },
+  "created_at": "2026-05-18 14:12:33",
+  "updated_at": "2026-05-18 14:12:33",
+  "path": "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/dynamic_memory/libraries/bench__ttl_safe_00_04"
+}

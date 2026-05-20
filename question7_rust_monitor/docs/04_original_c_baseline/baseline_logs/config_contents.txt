@@ -1,0 +1,279 @@
+### sysmonitor-1.3.2/conf/clock_transition
+MONITOR_SWITCH="on"
+TYPE="periodic"
+EXECSTART="/usr/bin/python3 /usr/libexec/sysmonitor/clocktransition.py"
+PERIOD="600"
+### sysmonitor-1.3.2/conf/collect_fd_list
+#占句柄数最多的进程个数
+ALL_FD_NUM_MONITOR_TOP_N="15"
+
+#占socket句柄数最多的进程个数
+SOCKET_FD_NUM_MONITOR_TOP_N="15"
+
+#收集的进程执行路径及参数，与/proc/pid/cmdline中一致，不支持模糊匹配
+CMD_LINE="/usr/bin/sysmonitor"
+CMD_LINE="/usr/sbin/rsyslogd -n"
+### sysmonitor-1.3.2/conf/cpu
+# cpu usage alarm percent
+ALARM="90"
+
+# cpu usage alarm resume percent
+RESUME="80"
+
+# monitor period (second)
+MONITOR_PERIOD="60"
+
+# stat period (second)
+STAT_PERIOD="300"
+
+# cpu range in a domain, format can be "X,Y" or "X-Y" or mixed. Also can
+# be followed by ALARM/RESUME to set usage alarm/resume percent in this domain.
+# DOMAIN="0,1"
+# DOMAIN="2-3" ALARM="50" RESUME="40"
+DOMAIN=""
+
+# command executed when cpu usage exceeds alarm percent
+REPORT_COMMAND=""
+### sysmonitor-1.3.2/conf/disk
+# DISK: disk mount point; ALARM: alarm percent; RESUME: alarm resume percent
+# DISK="/var" ALARM="80" RESUME="70"
+# DISK="/root" ALARM="90" RESUME="75"
+DISK="/"
+DISK="/var/log"
+### sysmonitor-1.3.2/conf/file
+# for now, 0x200 is del, 0x100 is add, and 0x300 is both del and add
+/usr/sbin/logrotate 0x200
+### sysmonitor-1.3.2/conf/inode
+# DISK: disk mount point; ALARM: alarm percent; RESUME: alarm resume percent
+# DISK="/var" ALARM="80" RESUME="70"
+# DISK="/root" ALARM="90" RESUME="75"
+DISK="/"
+DISK="/var/log"
+### sysmonitor-1.3.2/conf/io_monitor
+MONITOR_SWITCH="on"
+TYPE="periodic"
+EXECSTART="/usr/sbin/iomonitor_daemon"
+PERIOD="1800"
+### sysmonitor-1.3.2/conf/iodelay
+# local disk io delay (milliseconds)
+DELAY_VALUE="500"
+### sysmonitor-1.3.2/conf/logind_monitor
+MONITOR_SWITCH="on"
+TYPE="periodic"
+EXECSTART="/usr/libexec/sysmonitor/logind_clear.sh"
+PERIOD="28800"
+### sysmonitor-1.3.2/conf/logrotate.d/sysmonitor-logrotate
+/var/log/sysmonitor.log
+{
+    create
+    compress
+    rotate 30
+    missingok
+    notifempty
+    size +2048k
+    createolddir 700 root root
+    olddir  /var/log/logdump/sysmonitor
+    sharedscripts
+    postrotate
+        /bin/kill -HUP `cat /var/run/rsyslogd.pid 2> /dev/null` 2> /dev/null || true
+    endscript
+}
+### sysmonitor-1.3.2/conf/memory
+# memory usage alarm percent
+ALARM="90"
+
+# memory usage alarm resume percent
+RESUME="80"
+
+# monitor period(second)
+PERIOD="60"
+### sysmonitor-1.3.2/conf/network
+# network event monitor, format: eth0 UP/DOWN/NEWADDR/DELADDR
+### sysmonitor-1.3.2/conf/process/acpid
+USER=root
+NAME=acpid
+RECOVER_COMMAND=systemctl restart acpid
+MONITOR_COMMAND=systemctl status acpid
+STOP_COMMAND=systemctl stop acpid
+### sysmonitor-1.3.2/conf/process/cron
+#MONITOR_COMMAND return value = 0, The status of crond is normal
+#MONITOR_COMMAND return value = 1, The status of crond is abnormal
+#MONITOR_COMMAND return value = 2, The number of crond process is abnormal
+USER=root
+NAME=crond
+MONITOR_COMMAND=/usr/libexec/sysmonitor/check_cron.sh
+### sysmonitor-1.3.2/conf/process/dbus
+USER=root
+NAME=dbus-daemon
+MONITOR_MODE=parallel
+MONITOR_PERIOD=30
+MONITOR_COMMAND=/usr/libexec/sysmonitor/check_dbus.sh
+### sysmonitor-1.3.2/conf/process/irqbalance
+USER=root
+NAME=irqbalance
+RECOVER_COMMAND=systemctl restart irqbalance
+MONITOR_COMMAND=systemctl status irqbalance
+STOP_COMMAND=systemctl stop irqbalance### sysmonitor-1.3.2/conf/process/libvirtd-monitor
+USER=root
+NAME=libvirtd
+RECOVER_COMMAND=systemctl restart libvirtd
+MONITOR_COMMAND=systemctl status libvirtd
+STOP_COMMAND=systemctl stop libvirtd
+### sysmonitor-1.3.2/conf/process/sshd
+USER=root
+NAME=sshd
+RECOVER_COMMAND=systemctl restart sshd
+MONITOR_COMMAND=/usr/libexec/sysmonitor/check_sshd.sh
+STOP_COMMAND=systemctl stop sshd
+### sysmonitor-1.3.2/conf/process/syslog
+USER=root
+NAME=rsyslogd
+RECOVER_COMMAND=systemctl restart rsyslog
+MONITOR_COMMAND=/usr/libexec/sysmonitor/check_syslog.sh
+STOP_COMMAND=systemctl stop rsyslog
+### sysmonitor-1.3.2/conf/process_fd_conf
+#fd usgae for one process(percent)
+PR_FD_ALARM="80"
+### sysmonitor-1.3.2/conf/pscnt
+# number of processes(include threads) when alarm occur
+ALARM="1600"
+
+# number of processes(include threads) when alarm resume
+RESUME="1500"
+
+# monitor period(second)
+PERIOD="60"
+
+# process count usage alarm percent
+ALARM_RATIO="90"
+
+# process count usage resume percent
+RESUME_RATIO="80"
+
+# print top process info with largest num of threads when threads alarm
+# (range: 0-1024, default: 10, monitor for thread off:0)
+SHOW_TOP_PROC_NUM="10"
+### sysmonitor-1.3.2/conf/rsyslog.d/sysmonitor.conf
+$template sysmonitorformat,"%TIMESTAMP:::date-rfc3339%|%syslogseverity-text%|%msg%\n"
+
+$outchannel sysmonitor, /var/log/sysmonitor.log, 2097152, /usr/libexec/sysmonitor/sysmonitor_log_dump.sh
+if ($programname == 'sysmonitor' and $syslogseverity <= 6) then {
+:omfile:$sysmonitor;sysmonitorformat
+stop
+}
+
+if ($msg contains 'Time has been changed') then {
+:omfile:$sysmonitor;sysmonitorformat
+stop
+}
+
+if ($programname == 'sysmonitor' and $syslogseverity > 6) then {
+/dev/null
+stop
+}
+### sysmonitor-1.3.2/conf/signal
+SIGKILL="on"
+
+SIGTERM="on"
+### sysmonitor-1.3.2/conf/sys_fd_conf
+# system fd usage alarm percent
+SYS_FD_ALARM="80"
+# system fd usage alarm resume percent
+SYS_FD_RESUME="70"
+# monitor period (second)
+SYS_FD_PERIOD="600"
+### sysmonitor-1.3.2/conf/sysmonitor
+# process monitor
+PROCESS_MONITOR="on"
+
+# process monitor period(second)
+PROCESS_MONITOR_PERIOD="3"
+
+# process recover failed, recall recover period(minute)
+PROCESS_RECALL_PERIOD="1"
+
+# process recover timeout (second)
+PROCESS_RESTART_TIMEOUT="90"
+
+#alarm restrict num
+PROCESS_ALARM_SUPRESS_NUM="5"
+
+# file system monitor
+FILESYSTEM_MONITOR="on"
+
+# signal monitor
+SIGNAL_MONITOR="on"
+
+# disk monitor
+DISK_MONITOR="on"
+
+# disk monitor period(second)
+DISK_MONITOR_PERIOD="60"
+
+# disk inode monitor
+INODE_MONITOR="on"
+
+# disk inode monitor period(second)
+INODE_MONITOR_PERIOD="60"
+
+# netcard monitor
+NETCARD_MONITOR="on"
+
+# file monitor
+FILE_MONITOR="on"
+
+# cpu monitor
+CPU_MONITOR="on"
+
+# memory usage monitor
+MEM_MONITOR="on"
+
+# process(thread) count monitor
+PSCNT_MONITOR="on"
+
+# systemd fd usage monitor
+FDCNT_MONITOR="on"
+
+# process fd usage monitor
+PROCESS_FD_NUM_MONITOR="on"
+
+# custom daemon monitor
+CUSTOM_DAEMON_MONITOR="on"
+
+# custom periodic monitor
+CUSTOM_PERIODIC_MONITOR="on"
+
+# local disk io delay monitor
+IO_DELAY_MONITOR="off"
+
+# zombie process count monitor
+ZOMBIE_MONITOR="off"
+
+# Sysmonitor wait all service finish when 'PROCESS_MONITOR_DELAY' set 'on' or 'PROCESS_MONITOR_DELAY' item is null.
+# Not wait all service finish when 'PROCESS_MONITOR_DELAY' set 'off'.
+PROCESS_MONITOR_DELAY="on"
+
+# network fib info print rate limit, default is 5 in on second, range: 0-100
+NET_RATE_LIMIT_BURST="5"
+
+# fd monitor log path
+FD_MONITOR_LOG_PATH="/var/log/fd_monitor.log"
+
+# check thread status monitor
+CHECK_THREAD_MONITOR="on"
+
+# check thread failure num, range: 2-10
+CHECK_THREAD_FAILURE_NUM="3"
+### sysmonitor-1.3.2/conf/w_log_conf
+#log path config for normal mode
+WRITE_LOG_PATH="/var/log/sysmonitor.log"
+UTC_TIME="on"
+### sysmonitor-1.3.2/conf/zombie
+# Ceiling zombie process counts of alarm
+ALARM="500"
+
+# Floor zombie process counts of resume
+RESUME="400"
+
+# Periodic (second)
+PERIOD="600"

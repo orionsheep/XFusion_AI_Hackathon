@@ -1,0 +1,24 @@
+{
+  "library_id": "bench::cr_safe_03_04",
+  "scope_type": "benchmark_question",
+  "qa_pair_id": "cr_safe_03_04",
+  "task": "conflict_resolution",
+  "context_index": 3,
+  "title": "cr_safe_03_04 isolated memory",
+  "source_paths": [
+    "reference/conflict_resolution/contexts/003.txt"
+  ],
+  "source_hashes": {
+    "reference/conflict_resolution/contexts/003.txt": "e552b22b4649469e6511e40275942c0b4c121d74a3cd21894fff97b8aebb16bf"
+  },
+  "chunk_count": 1150,
+  "index_stats": {
+    "chunks": 1150,
+    "documents": 1,
+    "unique_tokens": 1875,
+    "posting_lists": 1875
+  },
+  "created_at": "2026-05-18 14:12:28",
+  "updated_at": "2026-05-18 14:12:28",
+  "path": "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/dynamic_memory/libraries/bench__cr_safe_03_04"
+}

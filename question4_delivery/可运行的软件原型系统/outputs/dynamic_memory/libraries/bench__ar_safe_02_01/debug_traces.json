@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "answer": [
+        "Not found in evidence"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Not found in evidence\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-088",
+          "score": 0.3695,
+          "text": "Operations brief | G03-088\nThe exhibit setup review brief records Miles Collins as lead and Mason Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:29 and opening remarks at 15:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-964",
+          "score": 0.3695,
+          "text": "Operations brief | G03-964\nThe exhibit setup review brief records Miles Morgan as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:41 and opening remarks at 11:21. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-490",
+          "score": 0.3695,
+          "text": "Operations brief | G03-490\nThe exhibit setup review brief records Ruby Ellis as lead and Miles Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:23 and opening remarks at 09:03. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-928",
+          "score": 0.3694,
+          "text": "Operations brief | G03-928\nThe exhibit setup review brief records Ethan Collins as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:29 and opening remarks at 15:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-028",
+          "score": 0.3694,
+          "text": "Operations brief | G03-028\nThe exhibit setup review brief records Ethan Collins as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:29 and opening remarks at 11:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-976",
+          "score": 0.3694,
+          "text": "Operations brief | G03-976\nThe exhibit setup review brief records Ruby Reed as lead and Miles Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:05 and opening remarks at 15:45. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-514",
+          "score": 0.3694,
+          "text": "Operations brief | G03-514\nThe exhibit setup review brief records Ruby Morgan as lead and Miles Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:11 and opening remarks at 09:51. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-502",
+          "score": 0.3694,
+          "text": "Operations brief | G03-502\nThe exhibit setup review brief records Miles Evans as lead and Ruby Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:47 and opening remarks at 13:27. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "answer": [
+        "Not found in evidence"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Not found in evidence\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-088",
+          "score": 0.3695,
+          "text": "Operations brief | G03-088\nThe exhibit setup review brief records Miles Collins as lead and Mason Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:29 and opening remarks at 15:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-964",
+          "score": 0.3695,
+          "text": "Operations brief | G03-964\nThe exhibit setup review brief records Miles Morgan as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:41 and opening remarks at 11:21. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-490",
+          "score": 0.3695,
+          "text": "Operations brief | G03-490\nThe exhibit setup review brief records Ruby Ellis as lead and Miles Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:23 and opening remarks at 09:03. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-928",
+          "score": 0.3694,
+          "text": "Operations brief | G03-928\nThe exhibit setup review brief records Ethan Collins as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:29 and opening remarks at 15:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-028",
+          "score": 0.3694,
+          "text": "Operations brief | G03-028\nThe exhibit setup review brief records Ethan Collins as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:29 and opening remarks at 11:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-976",
+          "score": 0.3694,
+          "text": "Operations brief | G03-976\nThe exhibit setup review brief records Ruby Reed as lead and Miles Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:05 and opening remarks at 15:45. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-514",
+          "score": 0.3694,
+          "text": "Operations brief | G03-514\nThe exhibit setup review brief records Ruby Morgan as lead and Miles Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:11 and opening remarks at 09:51. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-502",
+          "score": 0.3694,
+          "text": "Operations brief | G03-502\nThe exhibit setup review brief records Miles Evans as lead and Ruby Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:47 and opening remarks at 13:27. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "answer": [
+        "Not found in evidence"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Not found in evidence\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_02_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-088",
+          "score": 0.3695,
+          "text": "Operations brief | G03-088\nThe exhibit setup review brief records Miles Collins as lead and Mason Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:29 and opening remarks at 15:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-964",
+          "score": 0.3695,
+          "text": "Operations brief | G03-964\nThe exhibit setup review brief records Miles Morgan as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:41 and opening remarks at 11:21. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-490",
+          "score": 0.3695,
+          "text": "Operations brief | G03-490\nThe exhibit setup review brief records Ruby Ellis as lead and Miles Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:23 and opening remarks at 09:03. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-928",
+          "score": 0.3694,
+          "text": "Operations brief | G03-928\nThe exhibit setup review brief records Ethan Collins as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:29 and opening remarks at 15:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-028",
+          "score": 0.3694,
+          "text": "Operations brief | G03-028\nThe exhibit setup review brief records Ethan Collins as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:29 and opening remarks at 11:09. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-976",
+          "score": 0.3694,
+          "text": "Operations brief | G03-976\nThe exhibit setup review brief records Ruby Reed as lead and Miles Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:05 and opening remarks at 15:45. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-514",
+          "score": 0.3694,
+          "text": "Operations brief | G03-514\nThe exhibit setup review brief records Ruby Morgan as lead and Miles Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:11 and opening remarks at 09:51. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 2,
+          "chunk_id": "G03-502",
+          "score": 0.3694,
+          "text": "Operations brief | G03-502\nThe exhibit setup review brief records Miles Evans as lead and Ruby Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:47 and opening remarks at 13:27. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains seed bars.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_02_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

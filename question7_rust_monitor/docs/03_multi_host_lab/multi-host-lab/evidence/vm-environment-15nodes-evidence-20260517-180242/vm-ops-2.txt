@@ -1,0 +1,7 @@
+host_id=vm-ops-2
+role=ops-network-io
+ip=192.168.150.21
+mac=52:54:00:50:00:21
+vcpus=2
+memory_mb=4096
+disk_gb=30

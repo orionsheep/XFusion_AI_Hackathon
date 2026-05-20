@@ -1,0 +1,26 @@
+{
+  "id": "test-lab-high-disk",
+  "source": "disk",
+  "event_type": "disk_usage_high",
+  "severity": "Critical",
+  "message": "Disk usage for /mnt/sysmonitor-disk-test is 86.0%, above alarm threshold 60%",
+  "metrics": [
+    {
+      "name": "disk.usage",
+      "value": 86.0,
+      "unit": "%",
+      "labels": {
+        "mount": "/mnt/sysmonitor-disk-test"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_disk_full.sh --mb 1500",
+    "loopback image: test-lab/mounts/disk-test.img",
+    "allowed cleanup: rm -f /mnt/sysmonitor-disk-test/fill.bin"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain loopback disk pressure, blast radius limited to test mount, suggest deleting fill.bin or extending filesystem."
+}
+

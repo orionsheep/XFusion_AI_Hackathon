@@ -1,0 +1,420 @@
+{
+  "schema": "openclaw.resources.attachment-index.v1",
+  "imported_from": "/Users/mychanging/Documents/Codex/2026-05-18/files-mentioned-by-the-user-3/exported_software_attachments",
+  "imported_to": "openclaw/resources/software_attachments",
+  "generated_at": "2026-05-18T11:28:29.094Z",
+  "total_files": 59,
+  "by_extension": {
+    ".png": 36,
+    ".jpg": 19,
+    ".pdf": 1,
+    ".rar": 1,
+    ".zip": 2
+  },
+  "groups": [
+    {
+      "id": "jhb100_user_guide",
+      "title": "JHB100 Mini-ITX User Guide",
+      "kind": "pdf",
+      "purpose": "控制板硬件信息、接口和系统说明，用于回答评委关于 JHB100 的技术问题。",
+      "files": [
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/中原一号-JHB100/JHB100_Mini-ITX_User_Guide.pdf"
+      ]
+    },
+    {
+      "id": "tricolor_light_docs",
+      "title": "三色灯说明文档图集",
+      "kind": "image_gallery",
+      "purpose": "三色灯接线、协议、控制状态和排障参考。",
+      "files": [
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/0.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/1.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/10.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/11.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/12.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/13.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/14.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/15.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/16.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/17.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/18.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/19.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/2.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/20.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/21.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/22.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/23.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/24.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/25.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/3.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/4.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/5.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/6.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/7.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/8.png",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/9.png"
+      ]
+    },
+    {
+      "id": "temperature_humidity_sensor_docs",
+      "title": "温湿度传感器说明文档图集",
+      "kind": "image_gallery",
+      "purpose": "温湿度传感器接线、显示屏、寄存器和排障参考。",
+      "files": [
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/1.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/10.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/11.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/12.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/13.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/14.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/15.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/16.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/17.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/18.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/19.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/2.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/3.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/4.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/5.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/6.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/7.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/8.jpg",
+        "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/9.jpg"
+      ]
+    },
+    {
+      "id": "board_wiring_reference",
+      "title": "中原一号开发板及传感器接线参考图集",
+      "kind": "image_gallery",
+      "purpose": "现场接线、供电、网口 SSH、RS485 A/B 连接和模块位置参考。",
+      "files": [
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/1-中原一号开发板俯拍图.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/10，中原一号开发板使用ssh登录策略-网口接头示意图.png",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/2-开发板调试接线口说明.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/3-电源线及分接线说明.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/4-电源线连接说明-分解器-连接图.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/5-各配件电源接线图展示-总.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/6-各配件电源接线图展示-开发板电源接口图.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/7-各配件电源接线图展示-三色灯电源接口图.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/8-各配件电源接线图展示-温湿度传感器接线图.PNG",
+        "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/9-传感器接入开发板图.PNG"
+      ]
+    },
+    {
+      "id": "windows_debug_tools",
+      "title": "Windows 调试工具包",
+      "kind": "software_archive",
+      "purpose": "MobaXterm 和 SSCOM 工具包，仅作为外部调试资源；Mac/OpenClaw 不直接运行这些 Windows 工具。",
+      "files": [
+        "openclaw/resources/software_attachments/tools_zip/tools/MobaXterm_Portable_v26.1.zip",
+        "openclaw/resources/software_attachments/tools_zip/tools/sscom-串口调试.zip"
+      ]
+    },
+    {
+      "id": "embedded_payload_archive",
+      "title": "原始嵌入附件包",
+      "kind": "archive",
+      "purpose": "来自原始文档导出的 oleObject payload，保留用于追溯。",
+      "files": [
+        "openclaw/resources/software_attachments/oleObject1_payload.rar"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/0.png",
+      "bytes": 211141,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/1.png",
+      "bytes": 310183,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/10.png",
+      "bytes": 407095,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/11.png",
+      "bytes": 422996,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/12.png",
+      "bytes": 345589,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/13.png",
+      "bytes": 376236,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/14.png",
+      "bytes": 329631,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/15.png",
+      "bytes": 398241,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/16.png",
+      "bytes": 442273,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/17.png",
+      "bytes": 449902,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/18.png",
+      "bytes": 623795,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/19.png",
+      "bytes": 324967,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/2.png",
+      "bytes": 389513,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/20.png",
+      "bytes": 341428,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/21.png",
+      "bytes": 226076,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/22.png",
+      "bytes": 444576,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/23.png",
+      "bytes": 492510,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/24.png",
+      "bytes": 455755,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/25.png",
+      "bytes": 269308,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/3.png",
+      "bytes": 439035,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/4.png",
+      "bytes": 452771,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/5.png",
+      "bytes": 499398,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/6.png",
+      "bytes": 502896,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/7.png",
+      "bytes": 385520,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/8.png",
+      "bytes": 402552,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/三色灯/9.png",
+      "bytes": 373306,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/1.jpg",
+      "bytes": 190097,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/10.jpg",
+      "bytes": 198088,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/11.jpg",
+      "bytes": 154501,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/12.jpg",
+      "bytes": 109789,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/13.jpg",
+      "bytes": 162298,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/14.jpg",
+      "bytes": 113017,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/15.jpg",
+      "bytes": 148184,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/16.jpg",
+      "bytes": 190817,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/17.jpg",
+      "bytes": 174454,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/18.jpg",
+      "bytes": 137587,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/19.jpg",
+      "bytes": 110576,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/2.jpg",
+      "bytes": 151526,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/3.jpg",
+      "bytes": 220221,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/4.jpg",
+      "bytes": 179269,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/5.jpg",
+      "bytes": 121833,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/6.jpg",
+      "bytes": 231641,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/7.jpg",
+      "bytes": 194252,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/8.jpg",
+      "bytes": 248528,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/温湿度/9.jpg",
+      "bytes": 244171,
+      "ext": ".jpg"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/accessory_docs_zip/配件说明文档/中原一号-JHB100/JHB100_Mini-ITX_User_Guide.pdf",
+      "bytes": 14474783,
+      "ext": ".pdf"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/1-中原一号开发板俯拍图.PNG",
+      "bytes": 2270157,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/10，中原一号开发板使用ssh登录策略-网口接头示意图.png",
+      "bytes": 2155937,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/2-开发板调试接线口说明.PNG",
+      "bytes": 1327917,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/3-电源线及分接线说明.PNG",
+      "bytes": 2765704,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/4-电源线连接说明-分解器-连接图.PNG",
+      "bytes": 1608216,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/5-各配件电源接线图展示-总.PNG",
+      "bytes": 3383243,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/6-各配件电源接线图展示-开发板电源接口图.PNG",
+      "bytes": 3390948,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/7-各配件电源接线图展示-三色灯电源接口图.PNG",
+      "bytes": 1803776,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/8-各配件电源接线图展示-温湿度传感器接线图.PNG",
+      "bytes": 2311908,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/board_wiring_reference_rar/中原一号开发板及传感器接线参考说明图集/9-传感器接入开发板图.PNG",
+      "bytes": 2266658,
+      "ext": ".png"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/oleObject1_payload.rar",
+      "bytes": 22483634,
+      "ext": ".rar"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/tools_zip/tools/MobaXterm_Portable_v26.1.zip",
+      "bytes": 43408171,
+      "ext": ".zip"
+    },
+    {
+      "path": "openclaw/resources/software_attachments/tools_zip/tools/sscom-串口调试.zip",
+      "bytes": 419403,
+      "ext": ".zip"
+    }
+  ]
+}

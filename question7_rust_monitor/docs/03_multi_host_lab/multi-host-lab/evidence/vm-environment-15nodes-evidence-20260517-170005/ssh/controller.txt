@@ -1,0 +1,1 @@
+skipped: virsh missing, SSH evidence not attempted

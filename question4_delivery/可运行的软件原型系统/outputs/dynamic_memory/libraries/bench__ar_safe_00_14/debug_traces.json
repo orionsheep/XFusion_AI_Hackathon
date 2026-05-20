@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "answer": [
+        "seed bars"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"seed bars\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-122",
+          "score": 0.254,
+          "text": "Desk ledger | G01-122\nProgram: catalog workshop. Lead: Isaac Ross. Support: Nina Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:27; start 09:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 122: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars shoul",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1112",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-1112\nProgram: catalog workshop. Lead: Chloe Ross. Support: Miles Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:57; start 15:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1112: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-452",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-452\nProgram: catalog workshop. Lead: Sofia Ross. Support: Nathan Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:57; start 11:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 452: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-254",
+          "score": 0.2418,
+          "text": "Desk ledger | G01-254\nProgram: catalog workshop. Lead: Grace Ward. Support: Lucas Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:51; start 13:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 254: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-584",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-584\nProgram: catalog workshop. Lead: Isaac Ward. Support: Nina Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:21; start 15:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 584: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-056",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-056\nProgram: catalog workshop. Lead: Ella Sullivan. Support: Julian Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:45; start 15:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 56: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars sho",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1244",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-1244\nProgram: catalog workshop. Lead: Leo Ward. Support: Ella Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:21; start 11:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1244: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-386",
+          "score": 0.2416,
+          "text": "Desk ledger | G01-386\nProgram: catalog workshop. Lead: Miles Sullivan. Support: Mia Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:15; start 09:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-386 keeps returning to the relationship between Harbor Hall, North Desk, the label ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "answer": [
+        "seed bars"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"seed bars\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-122",
+          "score": 0.254,
+          "text": "Desk ledger | G01-122\nProgram: catalog workshop. Lead: Isaac Ross. Support: Nina Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:27; start 09:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 122: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars shoul",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1112",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-1112\nProgram: catalog workshop. Lead: Chloe Ross. Support: Miles Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:57; start 15:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1112: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-452",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-452\nProgram: catalog workshop. Lead: Sofia Ross. Support: Nathan Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:57; start 11:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 452: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-254",
+          "score": 0.2418,
+          "text": "Desk ledger | G01-254\nProgram: catalog workshop. Lead: Grace Ward. Support: Lucas Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:51; start 13:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 254: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-584",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-584\nProgram: catalog workshop. Lead: Isaac Ward. Support: Nina Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:21; start 15:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 584: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-056",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-056\nProgram: catalog workshop. Lead: Ella Sullivan. Support: Julian Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:45; start 15:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 56: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars sho",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1244",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-1244\nProgram: catalog workshop. Lead: Leo Ward. Support: Ella Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:21; start 11:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1244: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-386",
+          "score": 0.2416,
+          "text": "Desk ledger | G01-386\nProgram: catalog workshop. Lead: Miles Sullivan. Support: Mia Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:15; start 09:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-386 keeps returning to the relationship between Harbor Hall, North Desk, the label ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "answer": [
+        "seed bars"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"seed bars\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-122",
+          "score": 0.254,
+          "text": "Desk ledger | G01-122\nProgram: catalog workshop. Lead: Isaac Ross. Support: Nina Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:27; start 09:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 122: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars shoul",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1112",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-1112\nProgram: catalog workshop. Lead: Chloe Ross. Support: Miles Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:57; start 15:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1112: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-452",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-452\nProgram: catalog workshop. Lead: Sofia Ross. Support: Nathan Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:57; start 11:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 452: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-254",
+          "score": 0.2418,
+          "text": "Desk ledger | G01-254\nProgram: catalog workshop. Lead: Grace Ward. Support: Lucas Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:51; start 13:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 254: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-584",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-584\nProgram: catalog workshop. Lead: Isaac Ward. Support: Nina Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:21; start 15:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 584: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-056",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-056\nProgram: catalog workshop. Lead: Ella Sullivan. Support: Julian Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:45; start 15:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 56: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars sho",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1244",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-1244\nProgram: catalog workshop. Lead: Leo Ward. Support: Ella Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:21; start 11:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1244: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-386",
+          "score": 0.2416,
+          "text": "Desk ledger | G01-386\nProgram: catalog workshop. Lead: Miles Sullivan. Support: Mia Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:15; start 09:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-386 keeps returning to the relationship between Harbor Hall, North Desk, the label ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "answer": [
+        "seed bars"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"seed bars\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-122",
+          "score": 0.254,
+          "text": "Desk ledger | G01-122\nProgram: catalog workshop. Lead: Isaac Ross. Support: Nina Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:27; start 09:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 122: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars shoul",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1112",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-1112\nProgram: catalog workshop. Lead: Chloe Ross. Support: Miles Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:57; start 15:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 1112: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-452",
+          "score": 0.2419,
+          "text": "Desk ledger | G01-452\nProgram: catalog workshop. Lead: Sofia Ross. Support: Nathan Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:57; start 11:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.\n\nAppendix note 452: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-254",
+          "score": 0.2418,
+          "text": "Desk ledger | G01-254\nProgram: catalog workshop. Lead: Grace Ward. Support: Lucas Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:51; start 13:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 254: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-584",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-584\nProgram: catalog workshop. Lead: Isaac Ward. Support: Nina Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:21; start 15:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color blue; note color gold. All values on this row are current.\n\nAppendix note 584: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-056",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-056\nProgram: catalog workshop. Lead: Ella Sullivan. Support: Julian Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:45; start 15:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 56: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars sho",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1244",
+          "score": 0.2417,
+          "text": "Desk ledger | G01-1244\nProgram: catalog workshop. Lead: Leo Ward. Support: Ella Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:21; start 11:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.\n\nAppendix note 1244: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-386",
+          "score": 0.2416,
+          "text": "Desk ledger | G01-386\nProgram: catalog workshop. Lead: Miles Sullivan. Support: Mia Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:15; start 09:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color amber; note color coral. All values on this row are current.\n\nReference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-386 keeps returning to the relationship between Harbor Hall, North Desk, the label ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

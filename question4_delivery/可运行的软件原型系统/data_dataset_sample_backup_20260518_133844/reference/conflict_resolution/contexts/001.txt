@@ -1,0 +1,982 @@
+CR dossier 2 / reference
+This archive is fully synthetic and stays inside a closed-world learning-operations setting. Every name, room, asset, and rule is fictional and designed only for memory evaluation. Each document stays in a single language.
+
+
+Archive notice | G52-001
+Original notice: community reading lab in River Lab at 08:00 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:00 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-001 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Mason Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 1: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Mason Collins and Miles Ross used as the local reference point.
+
+Revision sheet | G52-002
+The earlier line for navigation desk drill carried Sun Court, 09:07, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:07, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-003
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:14, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:14, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-004
+Original notice: orientation clinic in Maple Room at 11:21 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:21 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-005
+The earlier line for catalog workshop carried Harbor Hall, 12:28, and label printer. After approval, the active fields were replaced with River Lab, 13:28, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-006
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:35, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:35, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-007
+Original notice: community reading lab in River Lab at 14:42 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:42 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-007 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Sofia Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-008
+The earlier line for navigation desk drill carried Sun Court, 15:49, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:49, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-009
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:56, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:56, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-010
+Original notice: orientation clinic in Maple Room at 09:03 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:03 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-011
+The earlier line for catalog workshop carried Harbor Hall, 10:10, and label printer. After approval, the active fields were replaced with River Lab, 11:10, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 11: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Nathan Ward and Liam Grant used as the local reference point.
+
+Meeting minutes | G52-012
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:17, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:17, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-013
+Original notice: community reading lab in River Lab at 12:24 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:24 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-013 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Caleb Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-014
+The earlier line for navigation desk drill carried Sun Court, 13:31, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:31, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-015
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:38, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:38, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-016
+Original notice: orientation clinic in Maple Room at 15:45 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:45 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-017
+The earlier line for catalog workshop carried Harbor Hall, 08:52, and label printer. After approval, the active fields were replaced with River Lab, 09:52, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-018
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:59, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:59, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-019
+Original notice: community reading lab in River Lab at 10:06 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:06 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-019 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Noah Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-020
+The earlier line for navigation desk drill carried Sun Court, 11:13, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:13, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-021
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Appendix note 21: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Leo Moore and Chloe Reed used as the local reference point.
+
+Archive notice | G52-022
+Original notice: orientation clinic in Maple Room at 13:27 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:27 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-023
+The earlier line for catalog workshop carried Harbor Hall, 14:34, and label printer. After approval, the active fields were replaced with River Lab, 15:34, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-024
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:41, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:41, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-025
+Original notice: community reading lab in River Lab at 08:48 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:48 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-025 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Ella Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-026
+The earlier line for navigation desk drill carried Sun Court, 09:55, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:55, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-027
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:02, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:02, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-028
+Original notice: orientation clinic in Maple Room at 11:09 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:09 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-029
+The earlier line for catalog workshop carried Harbor Hall, 12:16, and label printer. After approval, the active fields were replaced with River Lab, 13:16, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-030
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:23, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:23, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-031
+Original notice: community reading lab in River Lab at 14:30 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:30 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-031 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Sofia Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 31: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Sofia Collins and Ava Ross used as the local reference point.
+
+Revision sheet | G52-032
+The earlier line for navigation desk drill carried Sun Court, 15:37, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:37, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-033
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:44, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:44, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-034
+Original notice: orientation clinic in Maple Room at 09:51 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:51 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-035
+The earlier line for catalog workshop carried Harbor Hall, 10:58, and label printer. After approval, the active fields were replaced with River Lab, 11:58, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-036
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:05, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:05, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-037
+Original notice: community reading lab in River Lab at 12:12 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:12 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-037 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Caleb Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-038
+The earlier line for navigation desk drill carried Sun Court, 13:19, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:19, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-039
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:26, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:26, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-040
+Original notice: orientation clinic in Maple Room at 15:33 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:33 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-041
+The earlier line for catalog workshop carried Harbor Hall, 08:40, and label printer. After approval, the active fields were replaced with River Lab, 09:40, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 41: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Violet Ward and Clara Grant used as the local reference point.
+
+Meeting minutes | G52-042
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:47, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:47, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-043
+Original notice: community reading lab in River Lab at 10:54 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:54 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-043 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Mia Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-044
+The earlier line for navigation desk drill carried Sun Court, 11:01, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:01, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-045
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:08, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:08, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-046
+Original notice: orientation clinic in Maple Room at 13:15 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:15 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-047
+The earlier line for catalog workshop carried Harbor Hall, 14:22, and label printer. After approval, the active fields were replaced with River Lab, 15:22, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-048
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:29, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:29, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-049
+Original notice: community reading lab in River Lab at 08:36 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:36 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-049 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Ella Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-050
+The earlier line for navigation desk drill carried Sun Court, 09:43, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:43, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-051
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:50, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:50, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Appendix note 51: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Ruby Moore and Adrian Reed used as the local reference point.
+
+Archive notice | G52-052
+Original notice: orientation clinic in Maple Room at 11:57 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:57 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-053
+The earlier line for catalog workshop carried Harbor Hall, 12:04, and label printer. After approval, the active fields were replaced with River Lab, 13:04, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-054
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:11, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:11, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-055
+Original notice: community reading lab in River Lab at 14:18 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:18 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-055 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Henry Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-056
+The earlier line for navigation desk drill carried Sun Court, 15:25, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:25, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-057
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:32, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:32, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-058
+Original notice: orientation clinic in Maple Room at 09:39 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:39 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-059
+The earlier line for catalog workshop carried Harbor Hall, 10:46, and label printer. After approval, the active fields were replaced with River Lab, 11:46, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-060
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:53, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:53, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-061
+Original notice: community reading lab in River Lab at 12:00 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:00 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-061 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Caleb Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 61: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Caleb Collins and Mason Ross used as the local reference point.
+
+Revision sheet | G52-062
+The earlier line for navigation desk drill carried Sun Court, 13:07, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:07, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-063
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:14, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:14, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-064
+Original notice: orientation clinic in Maple Room at 15:21 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:21 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-065
+The earlier line for catalog workshop carried Harbor Hall, 08:28, and label printer. After approval, the active fields were replaced with River Lab, 09:28, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-066
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:35, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:35, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-067
+Original notice: community reading lab in River Lab at 10:42 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:42 using the camera kit. The earlier values are retired.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G52-067 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Mia Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-068
+The earlier line for navigation desk drill carried Sun Court, 11:49, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:49, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-069
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:56, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:56, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-070
+Original notice: orientation clinic in Maple Room at 13:03 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:03 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-071
+The earlier line for catalog workshop carried Harbor Hall, 14:10, and label printer. After approval, the active fields were replaced with River Lab, 15:10, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 71: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Owen Ward and Nathan Grant used as the local reference point.
+
+Meeting minutes | G52-072
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:17, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:17, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-073
+Original notice: community reading lab in River Lab at 08:24 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:24 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-073 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Liam Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-074
+The earlier line for navigation desk drill carried Sun Court, 09:31, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:31, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-075
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:38, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:38, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-076
+Original notice: orientation clinic in Maple Room at 11:45 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:45 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-077
+The earlier line for catalog workshop carried Harbor Hall, 12:52, and label printer. After approval, the active fields were replaced with River Lab, 13:52, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-078
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:59, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:59, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-079
+Original notice: community reading lab in River Lab at 14:06 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:06 using the camera kit. The earlier values are retired.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G52-079 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Henry Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-080
+The earlier line for navigation desk drill carried Sun Court, 15:13, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:13, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-081
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:20, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:20, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Appendix note 81: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucas Moore and Nina Reed used as the local reference point.
+
+Archive notice | G52-082
+Original notice: orientation clinic in Maple Room at 09:27 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:27 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-083
+The earlier line for catalog workshop carried Harbor Hall, 10:34, and label printer. After approval, the active fields were replaced with River Lab, 11:34, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-084
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:41, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:41, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-085
+Original notice: community reading lab in River Lab at 12:48 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:48 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-085 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Emily Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-086
+The earlier line for navigation desk drill carried Sun Court, 13:55, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:55, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-087
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:02, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:02, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-088
+Original notice: orientation clinic in Maple Room at 15:09 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:09 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-089
+The earlier line for catalog workshop carried Harbor Hall, 08:16, and label printer. After approval, the active fields were replaced with River Lab, 09:16, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-090
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:23, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:23, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-091
+Original notice: community reading lab in River Lab at 10:30 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:30 using the camera kit. The earlier values are retired.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G52-091 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Mia Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 91: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Mia Collins and Sofia Ross used as the local reference point.
+
+Revision sheet | G52-092
+The earlier line for navigation desk drill carried Sun Court, 11:37, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:37, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-093
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:44, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:44, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-094
+Original notice: orientation clinic in Maple Room at 13:51 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:51 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-095
+The earlier line for catalog workshop carried Harbor Hall, 14:58, and label printer. After approval, the active fields were replaced with River Lab, 15:58, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-096
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:05, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:05, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-097
+Original notice: community reading lab in River Lab at 08:12 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:12 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-097 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Liam Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-098
+The earlier line for navigation desk drill carried Sun Court, 09:19, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:19, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-099
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:26, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:26, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-100
+Original notice: orientation clinic in Maple Room at 11:33 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:33 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-101
+The earlier line for catalog workshop carried Harbor Hall, 12:40, and label printer. After approval, the active fields were replaced with River Lab, 13:40, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 101: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Grace Ward and Violet Grant used as the local reference point.
+
+Meeting minutes | G52-102
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:47, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:47, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-103
+Original notice: community reading lab in River Lab at 14:54 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:54 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-103 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Clara Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-104
+The earlier line for navigation desk drill carried Sun Court, 15:01, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:01, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-105
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:08, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:08, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-106
+Original notice: orientation clinic in Maple Room at 09:15 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:15 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-107
+The earlier line for catalog workshop carried Harbor Hall, 10:22, and label printer. After approval, the active fields were replaced with River Lab, 11:22, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-108
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:29, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:29, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-109
+Original notice: community reading lab in River Lab at 12:36 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:36 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-109 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Emily Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-110
+The earlier line for navigation desk drill carried Sun Court, 13:43, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:43, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-111
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:50, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:50, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Appendix note 111: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Hannah Moore and Ethan Reed used as the local reference point.
+
+Archive notice | G52-112
+Original notice: orientation clinic in Maple Room at 15:57 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:57 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-113
+The earlier line for catalog workshop carried Harbor Hall, 08:04, and label printer. After approval, the active fields were replaced with River Lab, 09:04, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-114
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:11, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:11, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-115
+Original notice: community reading lab in River Lab at 10:18 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:18 using the camera kit. The earlier values are retired.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G52-115 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Isaac Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-116
+The earlier line for navigation desk drill carried Sun Court, 11:25, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:25, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-117
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:32, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:32, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-118
+Original notice: orientation clinic in Maple Room at 13:39 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:39 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-119
+The earlier line for catalog workshop carried Harbor Hall, 14:46, and label printer. After approval, the active fields were replaced with River Lab, 15:46, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-120
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:53, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:53, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-121
+Original notice: community reading lab in River Lab at 08:00 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:00 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-121 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Liam Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 121: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Liam Collins and Caleb Ross used as the local reference point.
+
+Revision sheet | G52-122
+The earlier line for navigation desk drill carried Sun Court, 09:07, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:07, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-123
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:14, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:14, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-124
+Original notice: orientation clinic in Maple Room at 11:21 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:21 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-125
+The earlier line for catalog workshop carried Harbor Hall, 12:28, and label printer. After approval, the active fields were replaced with River Lab, 13:28, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-126
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:35, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:35, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-127
+Original notice: community reading lab in River Lab at 14:42 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:42 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-127 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Clara Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-128
+The earlier line for navigation desk drill carried Sun Court, 15:49, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:49, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-129
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:56, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:56, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-130
+Original notice: orientation clinic in Maple Room at 09:03 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:03 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-131
+The earlier line for catalog workshop carried Harbor Hall, 10:10, and label printer. After approval, the active fields were replaced with River Lab, 11:10, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 131: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Aiden Ward and Owen Grant used as the local reference point.
+
+Meeting minutes | G52-132
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:17, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:17, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-133
+Original notice: community reading lab in River Lab at 12:24 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:24 using the camera kit. The earlier values are retired.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G52-133 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Nathan Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-134
+The earlier line for navigation desk drill carried Sun Court, 13:31, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:31, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-135
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:38, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:38, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-136
+Original notice: orientation clinic in Maple Room at 15:45 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:45 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-137
+The earlier line for catalog workshop carried Harbor Hall, 08:52, and label printer. After approval, the active fields were replaced with River Lab, 09:52, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-138
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:59, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:59, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-139
+Original notice: community reading lab in River Lab at 10:06 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:06 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-139 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Isaac Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-140
+The earlier line for navigation desk drill carried Sun Court, 11:13, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:13, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-141
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:20, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:20, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Appendix note 141: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Noah Moore and Hazel Reed used as the local reference point.
+
+Archive notice | G52-142
+Original notice: orientation clinic in Maple Room at 13:27 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:27 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-143
+The earlier line for catalog workshop carried Harbor Hall, 14:34, and label printer. After approval, the active fields were replaced with River Lab, 15:34, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-144
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:41, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:41, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-145
+Original notice: community reading lab in River Lab at 08:48 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:48 using the camera kit. The earlier values are retired.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G52-145 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Ivy Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-146
+The earlier line for navigation desk drill carried Sun Court, 09:55, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:55, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-147
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:02, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:02, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-148
+Original notice: orientation clinic in Maple Room at 11:09 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:09 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-149
+The earlier line for catalog workshop carried Harbor Hall, 12:16, and label printer. After approval, the active fields were replaced with River Lab, 13:16, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-150
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:23, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:23, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-151
+Original notice: community reading lab in River Lab at 14:30 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:30 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-151 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Clara Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 151: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Clara Collins and Mia Ross used as the local reference point.
+
+Revision sheet | G52-152
+The earlier line for navigation desk drill carried Sun Court, 15:37, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:37, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-153
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:44, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:44, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-154
+Original notice: orientation clinic in Maple Room at 09:51 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:51 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-155
+The earlier line for catalog workshop carried Harbor Hall, 10:58, and label printer. After approval, the active fields were replaced with River Lab, 11:58, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-156
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:05, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:05, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-157
+Original notice: community reading lab in River Lab at 12:12 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:12 using the camera kit. The earlier values are retired.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G52-157 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Nathan Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-158
+The earlier line for navigation desk drill carried Sun Court, 13:19, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:19, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-159
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:26, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:26, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-160
+Original notice: orientation clinic in Maple Room at 15:33 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:33 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-161
+The earlier line for catalog workshop carried Harbor Hall, 08:40, and label printer. After approval, the active fields were replaced with River Lab, 09:40, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 161: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Lucy Ward and Grace Grant used as the local reference point.
+
+Meeting minutes | G52-162
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:47, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:47, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-163
+Original notice: community reading lab in River Lab at 10:54 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:54 using the camera kit. The earlier values are retired.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G52-163 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Violet Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-164
+The earlier line for navigation desk drill carried Sun Court, 11:01, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:01, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-165
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:08, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:08, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-166
+Original notice: orientation clinic in Maple Room at 13:15 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:15 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-167
+The earlier line for catalog workshop carried Harbor Hall, 14:22, and label printer. After approval, the active fields were replaced with River Lab, 15:22, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-168
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:29, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:29, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-169
+Original notice: community reading lab in River Lab at 08:36 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:36 using the camera kit. The earlier values are retired.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G52-169 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Ivy Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-170
+The earlier line for navigation desk drill carried Sun Court, 09:43, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:43, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-171
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:50, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:50, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Appendix note 171: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Ella Moore and Miles Reed used as the local reference point.
+
+Archive notice | G52-172
+Original notice: orientation clinic in Maple Room at 11:57 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:57 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-173
+The earlier line for catalog workshop carried Harbor Hall, 12:04, and label printer. After approval, the active fields were replaced with River Lab, 13:04, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-174
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:11, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:11, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-175
+Original notice: community reading lab in River Lab at 14:18 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:18 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-175 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Julian Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-176
+The earlier line for navigation desk drill carried Sun Court, 15:25, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:25, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-177
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 08:32, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 09:32, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-178
+Original notice: orientation clinic in Maple Room at 09:39 using the camera kit.
+Replacement notice: final active plan is North Studio at 10:39 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-179
+The earlier line for catalog workshop carried Harbor Hall, 10:46, and label printer. After approval, the active fields were replaced with River Lab, 11:46, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-180
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 11:53, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 12:53, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-181
+Original notice: community reading lab in River Lab at 12:00 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 13:00 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-181 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Nathan Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 181: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and milk crackers should appear as related signals rather than as isolated nouns, with the sequence between Nathan Collins and Liam Ross used as the local reference point.
+
+Revision sheet | G52-182
+The earlier line for navigation desk drill carried Sun Court, 13:07, and portable speaker. After approval, the active fields were replaced with Maple Room, 14:07, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-183
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 14:14, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 15:14, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-184
+Original notice: orientation clinic in Maple Room at 15:21 using the camera kit.
+Replacement notice: final active plan is North Studio at 16:21 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-185
+The earlier line for catalog workshop carried Harbor Hall, 08:28, and label printer. After approval, the active fields were replaced with River Lab, 09:28, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-186
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 09:35, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 10:35, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-187
+Original notice: community reading lab in River Lab at 10:42 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 11:42 using the camera kit. The earlier values are retired.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G52-187 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Violet Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-188
+The earlier line for navigation desk drill carried Sun Court, 11:49, and portable speaker. After approval, the active fields were replaced with Maple Room, 12:49, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-189
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 12:56, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 13:56, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-190
+Original notice: orientation clinic in Maple Room at 13:03 using the camera kit.
+Replacement notice: final active plan is North Studio at 14:03 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-191
+The earlier line for catalog workshop carried Harbor Hall, 14:10, and label printer. After approval, the active fields were replaced with River Lab, 15:10, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Appendix note 191: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and rice bites should appear as related signals rather than as isolated nouns, with the sequence between Leo Ward and Aiden Grant used as the local reference point.
+
+Meeting minutes | G52-192
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 15:17, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 16:17, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-193
+Original notice: community reading lab in River Lab at 08:24 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 09:24 using the camera kit. The earlier values are retired.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G52-193 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Owen Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-194
+The earlier line for navigation desk drill carried Sun Court, 09:31, and portable speaker. After approval, the active fields were replaced with Maple Room, 10:31, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-195
+Topic: adjustments for the exhibit setup review. The opening draft listed Pine Loft, 10:38, and training binder as the active values.
+During review, the team considered Harbor Hall and tablet cart as fallback options. The decision line settled on Harbor Hall, 11:38, and tablet cart as the final active values.
+The minutes repeat that the earlier room Pine Loft and equipment training binder remain archive-only.
+
+Archive notice | G52-196
+Original notice: orientation clinic in Maple Room at 11:45 using the camera kit.
+Replacement notice: final active plan is North Studio at 12:45 using the welcome board. The earlier values are retired.
+
+Revision sheet | G52-197
+The earlier line for catalog workshop carried Harbor Hall, 12:52, and label printer. After approval, the active fields were replaced with River Lab, 13:52, and portable speaker.
+Service point remains North Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Meeting minutes | G52-198
+Topic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:59, and tablet cart as the active values.
+During review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:59, and training binder as the final active values.
+The minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.
+
+Archive notice | G52-199
+Original notice: community reading lab in River Lab at 14:06 using the welcome board.
+Replacement notice: final active plan is Pine Loft at 15:06 using the camera kit. The earlier values are retired.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G52-199 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of milk crackers, using Julian Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Revision sheet | G52-200
+The earlier line for navigation desk drill carried Sun Court, 15:13, and portable speaker. After approval, the active fields were replaced with Maple Room, 16:13, and label printer.
+Service point remains Studio Desk, and the sheet explicitly tells readers to answer with the final values only.
+
+Cross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but stops functioning as an answer key for current coordination.
+
+Archive margin note: Review teams also keep a short note on why superseded values remain visible. The point is not to invite reuse of the old line, but to help readers reconstruct how the decision moved from draft state to current state without treating the archive trail as a second active plan.
+

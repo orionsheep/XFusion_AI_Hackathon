@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-05-18T16:23:56.409Z",
+  "endpoint": "http://localhost:4184/api/generate-diagram",
+  "datasetDir": "E:\\赛题6\\赛题6 AI自动生成示意图_样例集\\赛题6 AI自动生成示意图_样例集\\dataset",
+  "durationMs": 182787,
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "jsonReport": "E:\\赛题6\\赛题6提交材料\\图形化系统界面\\reports\\benchmark-samples.json",
+    "markdownReport": "E:\\赛题6\\赛题6提交材料\\图形化系统界面\\reports\\benchmark-samples.md"
+  },
+  "results": [
+    {
+      "sample": "5G核心网与MEC融合架构",
+      "status": "pass",
+      "source": "ai",
+      "elapsedMs": 27677,
+      "svgOk": true,
+      "nodeCount": 18,
+      "edgeCount": 17,
+      "coveragePercent": 100,
+      "missingTerms": [],
+      "error": "",
+      "httpStatus": 200,
+      "sourceFile": "E:\\赛题6\\赛题6 AI自动生成示意图_样例集\\赛题6 AI自动生成示意图_样例集\\dataset\\5G核心网与MEC融合架构_描述.txt",
+      "responseError": ""
+    },
+    {
+      "sample": "OODA.Boyd",
+      "status": "pass",
+      "source": "ai",
+      "elapsedMs": 18166,
+      "svgOk": true,
+      "nodeCount": 10,
+      "edgeCount": 9,
+      "coveragePercent": 100,
+      "missingTerms": [],
+      "error": "",
+      "httpStatus": 200,
+      "sourceFile": "E:\\赛题6\\赛题6 AI自动生成示意图_样例集\\赛题6 AI自动生成示意图_样例集\\dataset\\OODA.Boyd_描述.txt",
+      "responseError": ""
+    },
+    {
+      "sample": "Robust Graph Neural Architecture Search",
+      "status": "pass",
+      "source": "ai",
+      "elapsedMs": 97839,
+      "svgOk": true,
+      "nodeCount": 18,
+      "edgeCount": 16,
+      "coveragePercent": 100,
+      "missingTerms": [],
+      "error": "",
+      "httpStatus": 200,
+      "sourceFile": "E:\\赛题6\\赛题6 AI自动生成示意图_样例集\\赛题6 AI自动生成示意图_样例集\\dataset\\Robust Graph Neural Architecture Search_描述.txt",
+      "responseError": ""
+    },
+    {
+      "sample": "Waterfall_vs_iterative",
+      "status": "pass",
+      "source": "fallback",
+      "elapsedMs": 39092,
+      "svgOk": true,
+      "nodeCount": 16,
+      "edgeCount": 15,
+      "coveragePercent": 88,
+      "missingTerms": [
+        "需求分析",
+        "阶段封闭"
+      ],
+      "error": "",
+      "httpStatus": 200,
+      "sourceFile": "E:\\赛题6\\赛题6 AI自动生成示意图_样例集\\赛题6 AI自动生成示意图_样例集\\dataset\\Waterfall_vs_iterative_描述.txt",
+      "responseError": ""
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[sysmonitor] open '/etc/sysmonitor/w_log_conf' failed, errno [2]
+[sysmonitor] parse '/etc/sysmonitor/w_log_conf' failed, default log path '/var/log/sysmonitor.log' will be used
+[sysmonitor] open '/var/log/sysmonitor.log' failed, process will exit.errno[13]

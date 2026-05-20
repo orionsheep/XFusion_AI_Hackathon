@@ -1,0 +1,16 @@
+Id:             9
+Name:           vm-cache-1
+UUID:           caa1bbde-40a7-4a77-a4e1-30dda292e5f1
+OS Type:        hvm
+State:          running
+CPU(s):         3
+CPU time:       42.6s
+Max memory:     8388608 KiB
+Used memory:    8388608 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-caa1bbde-40a7-4a77-a4e1-30dda292e5f1 (enforcing)
+

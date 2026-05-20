@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_00_11",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-571",
+          "score": 0.3284,
+          "text": "Labeled case | G151-571\nRequest summary: Violet Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-547",
+          "score": 0.2964,
+          "text": "Labeled case | G151-547\nRequest summary: Violet Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.\n\nAppendix note 547: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1171",
+          "score": 0.2932,
+          "text": "Labeled case | G151-1171\nRequest summary: Hazel Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.\n\nAppendix note 1171: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-391",
+          "score": 0.2932,
+          "text": "Labeled case | G151-391\nRequest summary: Sofia Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.\n\nAppendix note 391: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-781",
+          "score": 0.2928,
+          "text": "Labeled case | G151-781\nRequest summary: Lucas Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 781: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-109",
+          "score": 0.2876,
+          "text": "Labeled case | G151-109\nRequest summary: Violet Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-061",
+          "score": 0.2868,
+          "text": "Labeled case | G151-061\nRequest summary: Isaac Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-133",
+          "score": 0.2865,
+          "text": "Labeled case | G151-133\nRequest summary: Violet Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_11",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-571",
+          "score": 0.3284,
+          "text": "Labeled case | G151-571\nRequest summary: Violet Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-547",
+          "score": 0.2964,
+          "text": "Labeled case | G151-547\nRequest summary: Violet Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.\n\nAppendix note 547: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1171",
+          "score": 0.2932,
+          "text": "Labeled case | G151-1171\nRequest summary: Hazel Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.\n\nAppendix note 1171: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-391",
+          "score": 0.2932,
+          "text": "Labeled case | G151-391\nRequest summary: Sofia Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.\n\nAppendix note 391: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-781",
+          "score": 0.2928,
+          "text": "Labeled case | G151-781\nRequest summary: Lucas Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 781: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-109",
+          "score": 0.2876,
+          "text": "Labeled case | G151-109\nRequest summary: Violet Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-061",
+          "score": 0.2868,
+          "text": "Labeled case | G151-061\nRequest summary: Isaac Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-133",
+          "score": 0.2865,
+          "text": "Labeled case | G151-133\nRequest summary: Violet Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_11",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-571",
+          "score": 0.3284,
+          "text": "Labeled case | G151-571\nRequest summary: Violet Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-547",
+          "score": 0.2964,
+          "text": "Labeled case | G151-547\nRequest summary: Violet Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.\n\nAppendix note 547: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1171",
+          "score": 0.2932,
+          "text": "Labeled case | G151-1171\nRequest summary: Hazel Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.\n\nAppendix note 1171: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-391",
+          "score": 0.2932,
+          "text": "Labeled case | G151-391\nRequest summary: Sofia Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.\n\nAppendix note 391: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-781",
+          "score": 0.2928,
+          "text": "Labeled case | G151-781\nRequest summary: Lucas Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 781: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-109",
+          "score": 0.2876,
+          "text": "Labeled case | G151-109\nRequest summary: Violet Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-061",
+          "score": 0.2868,
+          "text": "Labeled case | G151-061\nRequest summary: Isaac Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-133",
+          "score": 0.2865,
+          "text": "Labeled case | G151-133\nRequest summary: Violet Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_11",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-571",
+          "score": 0.3284,
+          "text": "Labeled case | G151-571\nRequest summary: Violet Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-547",
+          "score": 0.2964,
+          "text": "Labeled case | G151-547\nRequest summary: Violet Sanders mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color silver remain contextual only.\n\nAppendix note 547: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1171",
+          "score": 0.2932,
+          "text": "Labeled case | G151-1171\nRequest summary: Hazel Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color coral remain contextual only.\n\nAppendix note 1171: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-391",
+          "score": 0.2932,
+          "text": "Labeled case | G151-391\nRequest summary: Sofia Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color green remain contextual only.\n\nAppendix note 391: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than a",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-781",
+          "score": 0.2928,
+          "text": "Labeled case | G151-781\nRequest summary: Lucas Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 781: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-109",
+          "score": 0.2876,
+          "text": "Labeled case | G151-109\nRequest summary: Violet Perry mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-061",
+          "score": 0.2868,
+          "text": "Labeled case | G151-061\nRequest summary: Isaac Hayes mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-133",
+          "score": 0.2865,
+          "text": "Labeled case | G151-133\nRequest summary: Violet Turner mentions the orientation clinic; the main action concerns Maple Room and Maple Desk, with a secondary question about the placement of the camera kit.\nGold label: room-booking. Route: route-room-booking. Details such as apple chips and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

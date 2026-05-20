@@ -1,0 +1,116 @@
+{
+  "contest": {
+    "name": "基于AI自动实现工业控制板嵌入式开发",
+    "board": "JHB100",
+    "language": "TypeScript",
+    "principle": "控制代码由 AI Agent 根据自然语言任务生成；本配置只提供硬件知识和验收约束。"
+  },
+  "sensor": {
+    "model": "WS105 / WS115 RS485 屏显温湿度传感器",
+    "protocol": "Modbus RTU",
+    "default_baud": 9600,
+    "serial": {
+      "interface": "RS485",
+      "format": "8N1",
+      "parity": "none",
+      "stop_bits": 1,
+      "data_bits": 8
+    },
+    "default_addresses": ["0x11", "0x01"],
+    "wiring": {
+      "red": "VIN/VCC",
+      "black": "GND",
+      "yellow": "485A",
+      "white": "485B"
+    },
+    "registers": {
+      "standard": {
+        "start": "0x0000",
+        "count": 3,
+        "status": "0x0000",
+        "temperature": "0x0001",
+        "humidity": "0x0002",
+        "temperature_scale": "int16 / 10",
+        "humidity_scale": "raw %RH"
+      },
+      "power_industry_fallback": {
+        "start": "0x04D9",
+        "count": 3,
+        "temperature": "0x04D9",
+        "humidity": "0x04DA",
+        "status": "0x04DB",
+        "temperature_scale": "(raw - 400) / 10",
+        "humidity_scale": "raw / 10"
+      }
+    },
+    "read_functions": ["0x03", "0x04"],
+    "acceptance": {
+      "temperature_error_c_lt": 1,
+      "humidity_error_rh_lt": 5
+    }
+  },
+  "tricolor_light": {
+    "model": "YX75R-RYG 声光报警器",
+    "protocol": "Modbus RTU",
+    "default_baud": 9600,
+    "default_address": "0x01",
+    "broadcast_address": "0xFF",
+    "serial": {
+      "interface": "RS485",
+      "format": "8N1"
+    },
+    "wiring": {
+      "power": "DC 6-30V",
+      "rs485_a": "485A",
+      "rs485_b": "485B"
+    },
+    "control_register": "0x00C2",
+    "sound_alarm": {
+      "has_independent_buzzer": true,
+      "play_physical_track_command": "0x03",
+      "set_volume_command": "0x06",
+      "set_playback_device_command": "0x09",
+      "play_file_command": "0x0F",
+      "stop_command": "0x16",
+      "default_method": "physical_index",
+      "default_volume": 12,
+      "default_device": "FLASH",
+      "sound_only_frame": "Addr 06 60 0F folder track CRC_L CRC_H",
+      "sound_only_physical_frame": "Addr 06 60 03 00 track CRC_L CRC_H",
+      "sound_with_red_flash_frame": "Addr 06 31 0F folder track CRC_L CRC_H",
+      "default_folder": "0x01",
+      "default_track": "0x01",
+      "note": "手册 4.1.9：寄存器地址高字节 0x60 表示单独控制声警报且警灯不亮；0x03 按物理顺序播放曲目，0x0F 按文件夹/文件名播放，0x16 停止播放。现场默认先设置音量 12（原 30 的 40%）、播放设备 FLASH，再播放物理顺序第 1 曲。"
+    },
+    "commands": {
+      "red": {
+        "steady": "0x0011",
+        "slow_blink": "0x0021",
+        "flash": "0x0031"
+      },
+      "yellow": {
+        "steady": "0x0012",
+        "slow_blink": "0x0022",
+        "flash": "0x0032"
+      },
+      "green": {
+        "steady": "0x0013",
+        "slow_blink": "0x0023",
+        "flash": "0x0033"
+      },
+      "off": "0x0060"
+    }
+  },
+  "demo": {
+    "recommended_port": "AUTO",
+    "fallback_port": "SIM",
+    "video_steps": [
+      "读取当前温湿度",
+      "三色灯变红",
+      "绿色闪烁 5 次",
+      "三色灯变黄",
+      "温度超过当前温度下方 1°C 时变红并报警，否则变绿",
+      "评委现场自由指令"
+    ]
+  }
+}

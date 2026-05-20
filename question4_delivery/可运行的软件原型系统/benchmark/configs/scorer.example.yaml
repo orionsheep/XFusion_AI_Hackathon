@@ -1,0 +1,105 @@
+output_dir: ../dataset/scoring_results
+write_pretty_json: true
+scoring:
+  # Task weights are normalized when computing the team summary.
+  # You may use either fractions that sum to 1.0 or point weights.
+  task_weights:
+    Accurate_Retrieval: 0.30
+    Conflict_Resolution: 0.25
+    Long_Range_Understanding: 0.25
+    Test_Time_Learning: 0.20
+  # Metric weights are normalized over the metrics that actually appear in a
+  # task report. Keep rule metrics as the backbone, then add judge weight only
+  # for metric groups that truly require semantic judgment.
+  metric_weights:
+    Accurate_Retrieval:
+      exact_match: 0.35
+      f1: 0.25
+      substring_exact_match: 0.10
+      element_recall: 0.20
+      llm_judge_qa: 0.45
+    Conflict_Resolution:
+      exact_match: 0.25
+      f1: 0.25
+      substring_exact_match: 0.10
+      llm_judge_qa: 0.50
+    Long_Range_Understanding:
+      f1: 0.15
+      substring_exact_match: 0.10
+      summary_fact_f1: 0.15
+      rougeL_recall: 0.05
+      llm_judge_qa: 0.75
+      llm_judge_summary: 0.80
+    Test_Time_Learning:
+      exact_match: 0.55
+      f1: 0.45
+      recall@3: 0.70
+      recall@5: 0.20
+      recall@10: 0.10
+  # Metric-group weights are the primary aggregation unit for this benchmark.
+  # Each query first gets a query_score under its metric_group, then task_score
+  # is the average query_score. This avoids mixed tasks (notably LRU) being
+  # skewed by metrics that only apply to a subset of questions.
+  metric_group_weights:
+    ar_factoid_short:
+      exact_match: 0.50
+      f1: 0.35
+      substring_exact_match: 0.15
+    ar_factoid_open:
+      llm_judge_qa: 0.75
+      f1: 0.15
+      substring_exact_match: 0.10
+    ar_event_sequence:
+      element_recall: 0.50
+      f1: 0.30
+      substring_exact_match: 0.20
+    ar_span_set:
+      element_recall: 1.00
+    cr_final_value:
+      exact_match: 0.35
+      f1: 0.40
+      substring_exact_match: 0.25
+    cr_resolution_open:
+      llm_judge_qa: 0.75
+      f1: 0.15
+      substring_exact_match: 0.10
+    lru_summary_open:
+      llm_judge_summary: 0.80
+      summary_fact_f1: 0.15
+      rougeL_recall: 0.05
+    lru_fact_open:
+      llm_judge_qa: 0.75
+      f1: 0.15
+      substring_exact_match: 0.10
+    ttl_icl_classification:
+      exact_match: 0.60
+      f1: 0.40
+    ttl_recsys_rank:
+      recall@3: 0.70
+      recall@5: 0.20
+      recall@10: 0.10
+  # LLM Judge 路由按 judge metric -> task_type -> metric_group 列表配置。
+  # 建议把题目分到稳定的评分策略分组，例如：
+  # - ar_factoid_short / ar_factoid_open
+  # - cr_final_value / cr_resolution_open
+  # - lru_summary_open
+  # - ttl_icl_classification / ttl_recsys_rank
+  #
+  # 公开题包默认只让真正开放式、难静态判分的分组触发 Judge。
+  # 引入新数据时，优先复用这些 metric_group；只有出现新评分模式时再新增分组。
+  judge_metrics:
+    llm_judge_qa:
+      Accurate_Retrieval:
+        - ar_factoid_open
+      Conflict_Resolution:
+        - cr_resolution_open
+      Long_Range_Understanding:
+        - lru_fact_open
+    llm_judge_summary:
+      Long_Range_Understanding:
+        - lru_summary_open
+validation:
+  duplicate_answer_ratio_threshold: 0.1
+  min_average_answer_length: 2
+judge:
+  config_path: configs/llm_api.yaml

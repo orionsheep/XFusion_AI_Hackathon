@@ -1,0 +1,18 @@
+[
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "custom_monitor_failed",
+    "severity": "Warning",
+    "timestamp": 1779019931,
+    "message": "Custom monitor custom_fail_file_absent completed with exit code 1",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "custom_monitor_failed",
+    "severity": "Warning",
+    "timestamp": 1779019926,
+    "message": "Custom monitor custom_fail_file_absent completed with exit code 1",
+    "has_ai": true
+  }
+]

@@ -1,0 +1,7 @@
+host_id=vm-queue-1
+role=message-queue
+ip=192.168.150.19
+mac=52:54:00:50:00:19
+vcpus=2
+memory_mb=4096
+disk_gb=30

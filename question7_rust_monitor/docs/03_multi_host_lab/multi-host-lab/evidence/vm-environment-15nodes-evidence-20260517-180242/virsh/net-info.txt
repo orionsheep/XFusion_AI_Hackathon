@@ -1,0 +1,7 @@
+Name:           sysmonitor-net
+UUID:           37d94955-b9ed-48f1-8e0a-275ae3eacd7c
+Active:         yes
+Persistent:     yes
+Autostart:      yes
+Bridge:         virbr150
+

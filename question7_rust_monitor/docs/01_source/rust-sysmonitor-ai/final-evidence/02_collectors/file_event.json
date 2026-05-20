@@ -1,0 +1,24 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor once --collector file_event --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "file_event-file_watch_ready-1779027860",
+    "source": "file_event",
+    "event_type": "file_watch_ready",
+    "severity": "Info",
+    "message": "File event watcher is ready",
+    "metrics": [
+      {
+        "name": "file.watch_count",
+        "value": 1.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      }
+    ],
+    "evidence": [
+      "watch_root=/tmp/sysmonitor-demo events=create,delete,modify,rename"
+    ],
+    "timestamp": 1779027860
+  }
+]

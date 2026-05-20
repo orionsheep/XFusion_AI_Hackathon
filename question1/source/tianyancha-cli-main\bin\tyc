@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Thin wrapper: invoke `python3 -m tyc` using the project root's package.
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$DIR"
+exec python3 -m tyc "$@"

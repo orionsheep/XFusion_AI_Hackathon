@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-588",
+          "score": 0.2626,
+          "text": "Operations brief | G01-588\nThe exhibit setup review brief records Nina Price as lead and Mason Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-738",
+          "score": 0.2495,
+          "text": "Operations brief | G01-738\nThe exhibit setup review brief records Mason Price as lead and Clara Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 738: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more wo",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.233,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-408",
+          "score": 0.2314,
+          "text": "Operations brief | G01-408\nThe exhibit setup review brief records Emily Price as lead and Adrian Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:49 and opening remarks at 15:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation c",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1068",
+          "score": 0.2313,
+          "text": "Operations brief | G01-1068\nThe exhibit setup review brief records Lucy Price as lead and Noah Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-078",
+          "score": 0.2198,
+          "text": "Operations brief | G01-078\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-978",
+          "score": 0.2106,
+          "text": "Operations brief | G01-978\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-228",
+          "score": 0.2105,
+          "text": "Operations brief | G01-228\nThe exhibit setup review brief records Ruby Price as lead and Henry Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-588",
+          "score": 0.2626,
+          "text": "Operations brief | G01-588\nThe exhibit setup review brief records Nina Price as lead and Mason Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-738",
+          "score": 0.2495,
+          "text": "Operations brief | G01-738\nThe exhibit setup review brief records Mason Price as lead and Clara Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 738: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more wo",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.233,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-408",
+          "score": 0.2314,
+          "text": "Operations brief | G01-408\nThe exhibit setup review brief records Emily Price as lead and Adrian Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:49 and opening remarks at 15:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation c",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1068",
+          "score": 0.2313,
+          "text": "Operations brief | G01-1068\nThe exhibit setup review brief records Lucy Price as lead and Noah Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-078",
+          "score": 0.2198,
+          "text": "Operations brief | G01-078\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-978",
+          "score": 0.2106,
+          "text": "Operations brief | G01-978\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-228",
+          "score": 0.2105,
+          "text": "Operations brief | G01-228\nThe exhibit setup review brief records Ruby Price as lead and Henry Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-588",
+          "score": 0.2626,
+          "text": "Operations brief | G01-588\nThe exhibit setup review brief records Nina Price as lead and Mason Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-738",
+          "score": 0.2495,
+          "text": "Operations brief | G01-738\nThe exhibit setup review brief records Mason Price as lead and Clara Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 738: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more wo",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.233,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-408",
+          "score": 0.2314,
+          "text": "Operations brief | G01-408\nThe exhibit setup review brief records Emily Price as lead and Adrian Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:49 and opening remarks at 15:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation c",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1068",
+          "score": 0.2313,
+          "text": "Operations brief | G01-1068\nThe exhibit setup review brief records Lucy Price as lead and Noah Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-078",
+          "score": 0.2198,
+          "text": "Operations brief | G01-078\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-978",
+          "score": 0.2106,
+          "text": "Operations brief | G01-978\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-228",
+          "score": 0.2105,
+          "text": "Operations brief | G01-228\nThe exhibit setup review brief records Ruby Price as lead and Henry Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "answer": [
+        "Pine Loft"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Pine Loft\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-588",
+          "score": 0.2626,
+          "text": "Operations brief | G01-588\nThe exhibit setup review brief records Nina Price as lead and Mason Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-738",
+          "score": 0.2495,
+          "text": "Operations brief | G01-738\nThe exhibit setup review brief records Mason Price as lead and Clara Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 738: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more wo",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.233,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-408",
+          "score": 0.2314,
+          "text": "Operations brief | G01-408\nThe exhibit setup review brief records Emily Price as lead and Adrian Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:49 and opening remarks at 15:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.\n\nAppendix note 408: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation c",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1068",
+          "score": 0.2313,
+          "text": "Operations brief | G01-1068\nThe exhibit setup review brief records Lucy Price as lead and Noah Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 1068: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-078",
+          "score": 0.2198,
+          "text": "Operations brief | G01-078\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a recor",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-978",
+          "score": 0.2106,
+          "text": "Operations brief | G01-978\nThe exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-228",
+          "score": 0.2105,
+          "text": "Operations brief | G01-228\nThe exhibit setup review brief records Ruby Price as lead and Henry Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

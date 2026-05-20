@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+lxml
+python-docx
+APScheduler
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
+SQLAlchemy
+jionlp==1.5.28

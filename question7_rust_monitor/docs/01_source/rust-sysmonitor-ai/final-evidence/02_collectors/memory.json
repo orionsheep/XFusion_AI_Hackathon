@@ -1,0 +1,66 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/rust-sysmonitor once --collector memory --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "memory-memory_usage-1779027859",
+    "source": "memory",
+    "event_type": "memory_usage",
+    "severity": "Info",
+    "message": "Memory usage is 27.13% and window average is 27.13%",
+    "metrics": [
+      {
+        "name": "memory.usage",
+        "value": 27.131121267775526,
+        "unit": "%",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "memory.avg_usage",
+        "value": 27.131121267775526,
+        "unit": "%",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "memory.used_kb",
+        "value": 34033552.0,
+        "unit": "KB",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "memory.total_kb",
+        "value": 125441008.0,
+        "unit": "KB",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "memory.available_kb",
+        "value": 91407456.0,
+        "unit": "KB",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "swap.usage",
+        "value": 0.0,
+        "unit": "%",
+        "labels": {},
+        "timestamp": 1779027859
+      }
+    ],
+    "evidence": [
+      "/proc/meminfo sampled",
+      "MemTotal: 125441008 KB",
+      "MemAvailable: 91407456 KB",
+      "SwapTotal: 16777212 KB",
+      "SwapFree: 16777212 KB",
+      "window size: 3",
+      "alarm threshold: 90.00%",
+      "resume threshold: 80.00%"
+    ],
+    "timestamp": 1779027859
+  }
+]

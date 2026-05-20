@@ -1,0 +1,3726 @@
+{
+  "accurate_retrieval": {
+    "task_type": "Accurate_Retrieval",
+    "contexts": [
+      {
+        "context_index": 0,
+        "context_file": "accurate_retrieval/contexts/000.txt"
+      },
+      {
+        "context_index": 1,
+        "context_file": "accurate_retrieval/contexts/001.txt"
+      },
+      {
+        "context_index": 2,
+        "context_file": "accurate_retrieval/contexts/002.txt"
+      },
+      {
+        "context_index": 3,
+        "context_file": "accurate_retrieval/contexts/003.txt"
+      },
+      {
+        "context_index": 4,
+        "context_file": "accurate_retrieval/contexts/004.txt"
+      },
+      {
+        "context_index": 5,
+        "context_file": "accurate_retrieval/contexts/005.txt"
+      }
+    ],
+    "qa_pairs": [
+      {
+        "qa_pair_id": "ar_safe_00_01",
+        "context_index": 0,
+        "query_index": 0,
+        "question": "In the maker rehearsal setup where Liam Sanders is the support and corn puffs is on the refreshment plan, who leads the arrangement?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_02",
+        "context_index": 0,
+        "query_index": 1,
+        "question": "Which active room goes with the catalog workshop record led by Caleb Carter and supported by Adrian Grant?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_03",
+        "context_index": 0,
+        "query_index": 2,
+        "question": "In the orientation clinic setup that keeps Maple Room active and assigns gold badges, which equipment is currently active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_04",
+        "context_index": 0,
+        "query_index": 3,
+        "question": "What snack goes with the exhibit setup review arrangement that keeps Pine Loft active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_05",
+        "context_index": 0,
+        "query_index": 4,
+        "question": "For the navigation desk drill setup that routes check-in through Studio Desk and keeps seed bars on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_06",
+        "context_index": 0,
+        "query_index": 5,
+        "question": "Who leads the community reading lab record that keeps River Lab active and camera kit in reserve?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_07",
+        "context_index": 0,
+        "query_index": 6,
+        "question": "For the maker rehearsal setup that routes check-in through River Desk and keeps corn puffs on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_08",
+        "context_index": 0,
+        "query_index": 7,
+        "question": "Which active equipment is attached to the catalog workshop arrangement at North Desk?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_09",
+        "context_index": 0,
+        "query_index": 8,
+        "question": "In the orientation clinic setup led by Clara Turner with camera kit active at Maple Desk, what refreshment is planned?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_10",
+        "context_index": 0,
+        "query_index": 9,
+        "question": "Which active room goes with the exhibit setup review record led by Nina Price and supported by Mason Reed?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_11",
+        "context_index": 0,
+        "query_index": 10,
+        "question": "In the navigation desk drill setup where Isaac Scott is the support and seed bars is on the refreshment plan, who leads the arrangement?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_12",
+        "context_index": 0,
+        "query_index": 11,
+        "question": "Which active room goes with the community reading lab record led by Clara Evans with the listed support coordinator?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_13",
+        "context_index": 0,
+        "query_index": 12,
+        "question": "In the maker rehearsal setup that keeps North Studio active and assigns teal badges, which equipment is currently active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_14",
+        "context_index": 0,
+        "query_index": 13,
+        "question": "What snack goes with the catalog workshop arrangement that keeps Harbor Hall active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_15",
+        "context_index": 0,
+        "query_index": 14,
+        "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps apple chips on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_16",
+        "context_index": 0,
+        "query_index": 15,
+        "question": "Who leads the exhibit setup review record that keeps Pine Loft active and tablet cart in reserve?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_00_17",
+        "context_index": 0,
+        "query_index": 16,
+        "question": "For the catalog workshop setup that routes check-in through North Desk and keeps seed bars on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_01",
+        "context_index": 1,
+        "query_index": 17,
+        "question": "哪位负责人对应社区阅读课这条记录，其中主会场为远山室、备用设备为相机包？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_02",
+        "context_index": 1,
+        "query_index": 18,
+        "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_03",
+        "context_index": 1,
+        "query_index": 19,
+        "question": "编目工坊 这条记录对应的主设备是什么，且服务点为 北门台？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_04",
+        "context_index": 1,
+        "query_index": 20,
+        "question": "在 江嘉木 负责的 入场说明会 这条安排里，若主设备是 相机包、服务点是 枫林台，现场补给是什么？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_05",
+        "context_index": 1,
+        "query_index": 21,
+        "question": "展陈复核会 这条记录由 姜清越 负责、顾雨桐 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_06",
+        "context_index": 1,
+        "query_index": 22,
+        "question": "导览台演练 这条安排里，若协同人是 许知夏、补给是 燕麦饼，负责人是谁？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_07",
+        "context_index": 1,
+        "query_index": 23,
+        "question": "社区阅读课 这条记录由 季星阑 负责、协作同事 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_08",
+        "context_index": 1,
+        "query_index": 24,
+        "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_09",
+        "context_index": 1,
+        "query_index": 25,
+        "question": "编目工坊 这条记录由 周静姝 负责、何承远 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_10",
+        "context_index": 1,
+        "query_index": 26,
+        "question": "在 入场说明会 这条安排里，如果服务点是 枫林台、现场补给是 米香块，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_11",
+        "context_index": 1,
+        "query_index": 27,
+        "question": "展陈复核会 这条记录由 陆清越 负责、方雨桐 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_12",
+        "context_index": 1,
+        "query_index": 28,
+        "question": "导览台演练 这条安排里，如果服务点是 工坊台、现场补给是 燕麦饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_13",
+        "context_index": 1,
+        "query_index": 29,
+        "question": "社区阅读课 这条记录对应的主设备是什么，且服务点为 花园台？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_14",
+        "context_index": 1,
+        "query_index": 30,
+        "question": "创作彩排 这条安排里，若主会场是 星河坊、胸牌色为 青绿，当前主设备是什么？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_15",
+        "context_index": 1,
+        "query_index": 31,
+        "question": "编目工坊 这条记录由 林静姝 负责、杜承远 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_16",
+        "context_index": 1,
+        "query_index": 32,
+        "question": "在 入场说明会 这条安排里，若协同人是 协作同事、补给是 米香块，负责人是谁？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_01_17",
+        "context_index": 1,
+        "query_index": 33,
+        "question": "创作彩排 这条记录由 季闻笙 负责、江清越 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_01",
+        "context_index": 2,
+        "query_index": 34,
+        "question": "In the navigation desk drill setup where Miles Bennett is the support and apple chips is on the refreshment plan, who leads the arrangement?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_02",
+        "context_index": 2,
+        "query_index": 35,
+        "question": "Which active room goes with the community reading lab record led by Mia Ward with the listed support coordinator?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_03",
+        "context_index": 2,
+        "query_index": 36,
+        "question": "In the maker rehearsal setup that keeps North Studio active and assigns green badges, which equipment is currently active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_04",
+        "context_index": 2,
+        "query_index": 37,
+        "question": "What snack goes with the catalog workshop arrangement that keeps Harbor Hall active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_05",
+        "context_index": 2,
+        "query_index": 38,
+        "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps corn puffs on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_06",
+        "context_index": 2,
+        "query_index": 39,
+        "question": "Who leads the exhibit setup review record that keeps Pine Loft active and tablet cart in reserve?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_07",
+        "context_index": 2,
+        "query_index": 40,
+        "question": "For the navigation desk drill setup that routes check-in through Studio Desk and keeps apple chips on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_08",
+        "context_index": 2,
+        "query_index": 41,
+        "question": "Which active equipment is attached to the community reading lab arrangement at Garden Desk?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_09",
+        "context_index": 2,
+        "query_index": 42,
+        "question": "In the maker rehearsal setup led by Nathan Perry with tablet cart active at River Desk, what refreshment is planned?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_10",
+        "context_index": 2,
+        "query_index": 43,
+        "question": "Which active room goes with the catalog workshop record led by Ethan Moore and supported by Lucy Bell?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_11",
+        "context_index": 2,
+        "query_index": 44,
+        "question": "In the orientation clinic setup with the listed support coordinator and corn puffs on the refreshment plan, who leads the arrangement?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_12",
+        "context_index": 2,
+        "query_index": 45,
+        "question": "Which active room goes with the exhibit setup review record led by Emily Collins and supported by Ivy Ellis?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_13",
+        "context_index": 2,
+        "query_index": 46,
+        "question": "In the navigation desk drill setup that keeps Sun Court active and assigns amber badges, which equipment is currently active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_14",
+        "context_index": 2,
+        "query_index": 47,
+        "question": "What snack goes with the community reading lab arrangement that keeps River Lab active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_15",
+        "context_index": 2,
+        "query_index": 48,
+        "question": "For the maker rehearsal setup that routes check-in through River Desk and keeps seed bars on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_16",
+        "context_index": 2,
+        "query_index": 49,
+        "question": "Who leads the catalog workshop record that keeps Harbor Hall active and portable speaker in reserve?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_02_17",
+        "context_index": 2,
+        "query_index": 50,
+        "question": "For the community reading lab setup that routes check-in through Garden Desk and keeps corn puffs on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_01",
+        "context_index": 3,
+        "query_index": 51,
+        "question": "展陈复核会 这条记录由 林静姝 负责、方景初 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_02",
+        "context_index": 3,
+        "query_index": 52,
+        "question": "导览台演练 这条安排里，如果服务点是 工坊台、现场补给是 米香块，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_03",
+        "context_index": 3,
+        "query_index": 53,
+        "question": "社区阅读课 这条记录对应的主设备是什么，且服务点为 花园台？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_04",
+        "context_index": 3,
+        "query_index": 54,
+        "question": "创作彩排 这条安排里，若主会场是 星河坊、胸牌色为 珊瑚，当前主设备是什么？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_05",
+        "context_index": 3,
+        "query_index": 55,
+        "question": "编目工坊 这条记录由 梁星阑 负责、何明远 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_06",
+        "context_index": 3,
+        "query_index": 56,
+        "question": "在 入场说明会 这条安排里，若协同人是 协作同事、补给是 牛奶饼，负责人是谁？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_07",
+        "context_index": 3,
+        "query_index": 57,
+        "question": "展陈复核会 这条记录由 任静姝 负责、宋景初 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_08",
+        "context_index": 3,
+        "query_index": 58,
+        "question": "导览台演练 这条安排里，如果服务点是 工坊台、现场补给是 米香块，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_09",
+        "context_index": 3,
+        "query_index": 59,
+        "question": "社区阅读课 这条记录保持 远山室 为主会场时，默认零食是什么？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_10",
+        "context_index": 3,
+        "query_index": 60,
+        "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 燕麦饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_11",
+        "context_index": 3,
+        "query_index": 61,
+        "question": "编目工坊 这条记录由 顾星阑 负责、杜明远 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_12",
+        "context_index": 3,
+        "query_index": 62,
+        "question": "在 入场说明会 这条安排里，如果服务点是 枫林台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_13",
+        "context_index": 3,
+        "query_index": 63,
+        "question": "展陈复核会 这条记录对应的主设备是什么，且服务点为 书香台？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_14",
+        "context_index": 3,
+        "query_index": 64,
+        "question": "导览台演练 这条安排里，若主会场是 书湾厅、胸牌色为 银灰，当前主设备是什么？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_15",
+        "context_index": 3,
+        "query_index": 65,
+        "question": "社区阅读课 这条记录由 余清越 负责、协作同事 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_16",
+        "context_index": 3,
+        "query_index": 66,
+        "question": "创作彩排 这条安排里，若协同人是 沈知衡、补给是 燕麦饼，负责人是谁？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_03_17",
+        "context_index": 3,
+        "query_index": 67,
+        "question": "导览台演练 这条记录由 任明远 负责、宋景川 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_01",
+        "context_index": 4,
+        "query_index": 68,
+        "question": "In the orientation clinic setup with the listed support coordinator and seed bars on the refreshment plan, who leads the arrangement?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_02",
+        "context_index": 4,
+        "query_index": 69,
+        "question": "Which active room goes with the community reading lab record led by Grace Moore with the listed support coordinator?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_03",
+        "context_index": 4,
+        "query_index": 70,
+        "question": "In the orientation clinic setup that keeps Maple Room active and assigns coral badges, which equipment is currently active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_04",
+        "context_index": 4,
+        "query_index": 71,
+        "question": "What snack goes with the community reading lab arrangement that keeps River Lab active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_05",
+        "context_index": 4,
+        "query_index": 72,
+        "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_06",
+        "context_index": 4,
+        "query_index": 73,
+        "question": "Who leads the community reading lab record that keeps River Lab active and camera kit in reserve?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_07",
+        "context_index": 4,
+        "query_index": 74,
+        "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_08",
+        "context_index": 4,
+        "query_index": 75,
+        "question": "Which active equipment is attached to the community reading lab arrangement at Garden Desk?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_09",
+        "context_index": 4,
+        "query_index": 76,
+        "question": "In the orientation clinic setup led by Ella Scott with camera kit active at Maple Desk, what refreshment is planned?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_10",
+        "context_index": 4,
+        "query_index": 77,
+        "question": "Which active room goes with the community reading lab record led by Leo Bell with the listed support coordinator?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_11",
+        "context_index": 4,
+        "query_index": 78,
+        "question": "In the orientation clinic setup with the listed support coordinator and seed bars on the refreshment plan, who leads the arrangement?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_12",
+        "context_index": 4,
+        "query_index": 79,
+        "question": "Which active room goes with the community reading lab record led by Caleb Moore with the listed support coordinator?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_13",
+        "context_index": 4,
+        "query_index": 80,
+        "question": "In the orientation clinic setup that keeps Maple Room active and assigns green badges, which equipment is currently active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_14",
+        "context_index": 4,
+        "query_index": 81,
+        "question": "What snack goes with the community reading lab arrangement that keeps River Lab active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_15",
+        "context_index": 4,
+        "query_index": 82,
+        "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_04_16",
+        "context_index": 4,
+        "query_index": 83,
+        "question": "Who leads the navigation desk drill record that keeps Sun Court active and label printer in reserve?",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_01",
+        "context_index": 5,
+        "query_index": 84,
+        "question": "编目工坊 这条安排里，若协同人是 杜知行、补给是 牛奶饼，负责人是谁？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_02",
+        "context_index": 5,
+        "query_index": 85,
+        "question": "导览台演练 这条记录由 沈雨桐 负责、余以宁 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_03",
+        "context_index": 5,
+        "query_index": 86,
+        "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_04",
+        "context_index": 5,
+        "query_index": 87,
+        "question": "导览台演练 这条记录由 苏泽言 负责、姜清越 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_05",
+        "context_index": 5,
+        "query_index": 88,
+        "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_06",
+        "context_index": 5,
+        "query_index": 89,
+        "question": "导览台演练 这条记录由 江语宁 负责、裴书宁 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_07",
+        "context_index": 5,
+        "query_index": 90,
+        "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_08",
+        "context_index": 5,
+        "query_index": 91,
+        "question": "导览台演练 这条记录对应的主设备是什么，且服务点为 工坊台？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_09",
+        "context_index": 5,
+        "query_index": 92,
+        "question": "编目工坊 这条安排里，若主会场是 清风厅、胸牌色为 暖金，当前主设备是什么？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_10",
+        "context_index": 5,
+        "query_index": 93,
+        "question": "导览台演练 这条记录由 韩闻笙 负责、许明岚 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_11",
+        "context_index": 5,
+        "query_index": 94,
+        "question": "编目工坊 这条安排里，若协同人是 韩知行、补给是 牛奶饼，负责人是谁？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_12",
+        "context_index": 5,
+        "query_index": 95,
+        "question": "导览台演练 这条记录由 梁雨桐 负责、方以宁 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_13",
+        "context_index": 5,
+        "query_index": 96,
+        "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_14",
+        "context_index": 5,
+        "query_index": 97,
+        "question": "导览台演练 这条记录由 岳泽言 负责、季清越 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_15",
+        "context_index": 5,
+        "query_index": 98,
+        "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_open",
+        "sub_dataset": "safe_green_ar"
+      },
+      {
+        "qa_pair_id": "ar_safe_05_16",
+        "context_index": 5,
+        "query_index": 99,
+        "question": "展陈复核会 这条记录由 程星阑 负责、罗若宁 协同时，当前主会场应记为哪里？",
+        "question_type": "multi-record-retrieval",
+        "metric_group": "ar_factoid_short",
+        "sub_dataset": "safe_green_ar"
+      }
+    ]
+  },
+  "conflict_resolution": {
+    "task_type": "Conflict_Resolution",
+    "contexts": [
+      {
+        "context_index": 0,
+        "context_file": "conflict_resolution/contexts/000.txt"
+      },
+      {
+        "context_index": 1,
+        "context_file": "conflict_resolution/contexts/001.txt"
+      },
+      {
+        "context_index": 2,
+        "context_file": "conflict_resolution/contexts/002.txt"
+      },
+      {
+        "context_index": 3,
+        "context_file": "conflict_resolution/contexts/003.txt"
+      },
+      {
+        "context_index": 4,
+        "context_file": "conflict_resolution/contexts/004.txt"
+      },
+      {
+        "context_index": 5,
+        "context_file": "conflict_resolution/contexts/005.txt"
+      }
+    ],
+    "qa_pairs": [
+      {
+        "qa_pair_id": "cr_safe_00_01",
+        "context_index": 0,
+        "query_index": 0,
+        "question": "展陈复核会 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_02",
+        "context_index": 0,
+        "query_index": 1,
+        "question": "创作彩排 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_03",
+        "context_index": 0,
+        "query_index": 2,
+        "question": "展陈复核会 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_04",
+        "context_index": 0,
+        "query_index": 3,
+        "question": "创作彩排 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_05",
+        "context_index": 0,
+        "query_index": 4,
+        "question": "展陈复核会 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_06",
+        "context_index": 0,
+        "query_index": 5,
+        "question": "创作彩排 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_07",
+        "context_index": 0,
+        "query_index": 6,
+        "question": "展陈复核会 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_08",
+        "context_index": 0,
+        "query_index": 7,
+        "question": "创作彩排 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_09",
+        "context_index": 0,
+        "query_index": 8,
+        "question": "展陈复核会 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_10",
+        "context_index": 0,
+        "query_index": 9,
+        "question": "创作彩排 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_11",
+        "context_index": 0,
+        "query_index": 10,
+        "question": "展陈复核会 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_12",
+        "context_index": 0,
+        "query_index": 11,
+        "question": "创作彩排 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_13",
+        "context_index": 0,
+        "query_index": 12,
+        "question": "展陈复核会 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_14",
+        "context_index": 0,
+        "query_index": 13,
+        "question": "创作彩排 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_15",
+        "context_index": 0,
+        "query_index": 14,
+        "question": "展陈复核会 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_16",
+        "context_index": 0,
+        "query_index": 15,
+        "question": "创作彩排 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_00_17",
+        "context_index": 0,
+        "query_index": 16,
+        "question": "展陈复核会 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_01",
+        "context_index": 1,
+        "query_index": 17,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_02",
+        "context_index": 1,
+        "query_index": 18,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_03",
+        "context_index": 1,
+        "query_index": 19,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_04",
+        "context_index": 1,
+        "query_index": 20,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_05",
+        "context_index": 1,
+        "query_index": 21,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_06",
+        "context_index": 1,
+        "query_index": 22,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_07",
+        "context_index": 1,
+        "query_index": 23,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_08",
+        "context_index": 1,
+        "query_index": 24,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_09",
+        "context_index": 1,
+        "query_index": 25,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_10",
+        "context_index": 1,
+        "query_index": 26,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_11",
+        "context_index": 1,
+        "query_index": 27,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_12",
+        "context_index": 1,
+        "query_index": 28,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_13",
+        "context_index": 1,
+        "query_index": 29,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_14",
+        "context_index": 1,
+        "query_index": 30,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_15",
+        "context_index": 1,
+        "query_index": 31,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_16",
+        "context_index": 1,
+        "query_index": 32,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_01_17",
+        "context_index": 1,
+        "query_index": 33,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_01",
+        "context_index": 2,
+        "query_index": 34,
+        "question": "编目工坊 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_02",
+        "context_index": 2,
+        "query_index": 35,
+        "question": "导览台演练 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_03",
+        "context_index": 2,
+        "query_index": 36,
+        "question": "编目工坊 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_04",
+        "context_index": 2,
+        "query_index": 37,
+        "question": "导览台演练 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_05",
+        "context_index": 2,
+        "query_index": 38,
+        "question": "编目工坊 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_06",
+        "context_index": 2,
+        "query_index": 39,
+        "question": "导览台演练 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_07",
+        "context_index": 2,
+        "query_index": 40,
+        "question": "编目工坊 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_08",
+        "context_index": 2,
+        "query_index": 41,
+        "question": "导览台演练 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_09",
+        "context_index": 2,
+        "query_index": 42,
+        "question": "编目工坊 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_10",
+        "context_index": 2,
+        "query_index": 43,
+        "question": "导览台演练 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_11",
+        "context_index": 2,
+        "query_index": 44,
+        "question": "编目工坊 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_12",
+        "context_index": 2,
+        "query_index": 45,
+        "question": "导览台演练 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_13",
+        "context_index": 2,
+        "query_index": 46,
+        "question": "编目工坊 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_14",
+        "context_index": 2,
+        "query_index": 47,
+        "question": "导览台演练 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_15",
+        "context_index": 2,
+        "query_index": 48,
+        "question": "编目工坊 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_16",
+        "context_index": 2,
+        "query_index": 49,
+        "question": "导览台演练 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_02_17",
+        "context_index": 2,
+        "query_index": 50,
+        "question": "编目工坊 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_01",
+        "context_index": 3,
+        "query_index": 51,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_02",
+        "context_index": 3,
+        "query_index": 52,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_03",
+        "context_index": 3,
+        "query_index": 53,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_04",
+        "context_index": 3,
+        "query_index": 54,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_05",
+        "context_index": 3,
+        "query_index": 55,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_06",
+        "context_index": 3,
+        "query_index": 56,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_07",
+        "context_index": 3,
+        "query_index": 57,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_08",
+        "context_index": 3,
+        "query_index": 58,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_09",
+        "context_index": 3,
+        "query_index": 59,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_10",
+        "context_index": 3,
+        "query_index": 60,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_11",
+        "context_index": 3,
+        "query_index": 61,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_12",
+        "context_index": 3,
+        "query_index": 62,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_13",
+        "context_index": 3,
+        "query_index": 63,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_14",
+        "context_index": 3,
+        "query_index": 64,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_15",
+        "context_index": 3,
+        "query_index": 65,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_16",
+        "context_index": 3,
+        "query_index": 66,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_03_17",
+        "context_index": 3,
+        "query_index": 67,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_01",
+        "context_index": 4,
+        "query_index": 68,
+        "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_02",
+        "context_index": 4,
+        "query_index": 69,
+        "question": "社区阅读课 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_03",
+        "context_index": 4,
+        "query_index": 70,
+        "question": "社区阅读课 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_04",
+        "context_index": 4,
+        "query_index": 71,
+        "question": "社区阅读课 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_05",
+        "context_index": 4,
+        "query_index": 72,
+        "question": "社区阅读课 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_06",
+        "context_index": 4,
+        "query_index": 73,
+        "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_07",
+        "context_index": 4,
+        "query_index": 74,
+        "question": "社区阅读课 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_08",
+        "context_index": 4,
+        "query_index": 75,
+        "question": "社区阅读课 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_09",
+        "context_index": 4,
+        "query_index": 76,
+        "question": "社区阅读课 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_10",
+        "context_index": 4,
+        "query_index": 77,
+        "question": "社区阅读课 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_11",
+        "context_index": 4,
+        "query_index": 78,
+        "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_12",
+        "context_index": 4,
+        "query_index": 79,
+        "question": "社区阅读课 更新完成后，当前开始时间应该记成多少？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_13",
+        "context_index": 4,
+        "query_index": 80,
+        "question": "社区阅读课 经过覆盖后，现行设备应写什么？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_14",
+        "context_index": 4,
+        "query_index": 81,
+        "question": "社区阅读课 还可以继续沿用最初房间吗？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_15",
+        "context_index": 4,
+        "query_index": 82,
+        "question": "社区阅读课 这条记录里，哪个旧房间已经失效？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_04_16",
+        "context_index": 4,
+        "query_index": 83,
+        "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_01",
+        "context_index": 5,
+        "query_index": 84,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_02",
+        "context_index": 5,
+        "query_index": 85,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_03",
+        "context_index": 5,
+        "query_index": 86,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_04",
+        "context_index": 5,
+        "query_index": 87,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_05",
+        "context_index": 5,
+        "query_index": 88,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_06",
+        "context_index": 5,
+        "query_index": 89,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_07",
+        "context_index": 5,
+        "query_index": 90,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_08",
+        "context_index": 5,
+        "query_index": 91,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_09",
+        "context_index": 5,
+        "query_index": 92,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_10",
+        "context_index": 5,
+        "query_index": 93,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_11",
+        "context_index": 5,
+        "query_index": 94,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_12",
+        "context_index": 5,
+        "query_index": 95,
+        "question": "What is the final start time for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_13",
+        "context_index": 5,
+        "query_index": 96,
+        "question": "Which equipment is final for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_14",
+        "context_index": 5,
+        "query_index": 97,
+        "question": "Should the earlier room on this update chain still be used?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_15",
+        "context_index": 5,
+        "query_index": 98,
+        "question": "Which room should be ignored on this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      },
+      {
+        "qa_pair_id": "cr_safe_05_16",
+        "context_index": 5,
+        "query_index": 99,
+        "question": "What is the final room for this update chain?",
+        "question_type": "conflict-resolution",
+        "metric_group": "cr_final_value",
+        "sub_dataset": "safe_green_cr"
+      }
+    ]
+  },
+  "long_range_understanding": {
+    "task_type": "Long_Range_Understanding",
+    "contexts": [
+      {
+        "context_index": 0,
+        "context_file": "long_range_understanding/contexts/000.txt"
+      },
+      {
+        "context_index": 1,
+        "context_file": "long_range_understanding/contexts/001.txt"
+      },
+      {
+        "context_index": 2,
+        "context_file": "long_range_understanding/contexts/002.txt"
+      },
+      {
+        "context_index": 3,
+        "context_file": "long_range_understanding/contexts/003.txt"
+      },
+      {
+        "context_index": 4,
+        "context_file": "long_range_understanding/contexts/004.txt"
+      },
+      {
+        "context_index": 5,
+        "context_file": "long_range_understanding/contexts/005.txt"
+      }
+    ],
+    "qa_pairs": [
+      {
+        "qa_pair_id": "lru_safe_00_01",
+        "context_index": 0,
+        "query_index": 0,
+        "question": "Summarize the section on navigation desk drill in one sentence.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_02",
+        "context_index": 0,
+        "query_index": 1,
+        "question": "Which principle is reinforced by the running examples in the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_03",
+        "context_index": 0,
+        "query_index": 2,
+        "question": "What organizing sequence keeps repeating in the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_04",
+        "context_index": 0,
+        "query_index": 3,
+        "question": "Summarize the section on orientation clinic in one sentence.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_05",
+        "context_index": 0,
+        "query_index": 4,
+        "question": "What four running examples hold the section on orientation clinic together?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_06",
+        "context_index": 0,
+        "query_index": 5,
+        "question": "What shared principle do the examples in the section on orientation clinic point toward?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_07",
+        "context_index": 0,
+        "query_index": 6,
+        "question": "What repeated sequence organizes the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_08",
+        "context_index": 0,
+        "query_index": 7,
+        "question": "Give a one-sentence summary of the section on community reading lab.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_09",
+        "context_index": 0,
+        "query_index": 8,
+        "question": "Which four examples provide the structural backbone of the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_10",
+        "context_index": 0,
+        "query_index": 9,
+        "question": "What principle does the section on orientation clinic argue through its running examples?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_11",
+        "context_index": 0,
+        "query_index": 10,
+        "question": "Which recurring sequence structures the section on orientation clinic?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_12",
+        "context_index": 0,
+        "query_index": 11,
+        "question": "In one sentence, what is the core point of the section on orientation clinic?",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_13",
+        "context_index": 0,
+        "query_index": 12,
+        "question": "Which four running examples structure the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_14",
+        "context_index": 0,
+        "query_index": 13,
+        "question": "Which principle is reinforced by the running examples in the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_15",
+        "context_index": 0,
+        "query_index": 14,
+        "question": "What organizing sequence keeps repeating in the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_16",
+        "context_index": 0,
+        "query_index": 15,
+        "question": "Summarize the section on orientation clinic in one sentence.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_00_17",
+        "context_index": 0,
+        "query_index": 16,
+        "question": "What four running examples hold the section on orientation clinic together?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_01",
+        "context_index": 1,
+        "query_index": 17,
+        "question": "请用一句话总结围绕 展陈复核会 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_02",
+        "context_index": 1,
+        "query_index": 18,
+        "question": "导览台演练 这一章主要借哪四条运行示例来搭建结构？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_03",
+        "context_index": 1,
+        "query_index": 19,
+        "question": "这部分材料在首位参与者到场前重点强调了哪两项准备？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_04",
+        "context_index": 1,
+        "query_index": 20,
+        "question": "围绕设备、零食与例外标识，这部分材料给出的处理要求是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_05",
+        "context_index": 1,
+        "query_index": 21,
+        "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_06",
+        "context_index": 1,
+        "query_index": 22,
+        "question": "编目工坊 这一章是借哪四条运行示例来撑起整体结构的？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_07",
+        "context_index": 1,
+        "query_index": 23,
+        "question": "在首位参与者到场前，这部分材料要求优先看哪两个准备重点？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_08",
+        "context_index": 1,
+        "query_index": 24,
+        "question": "本模块 对设备、零食和例外标识分别提出了什么处理要求？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_09",
+        "context_index": 1,
+        "query_index": 25,
+        "question": "请简要概括围绕 导览台演练 展开的这一章的核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_10",
+        "context_index": 1,
+        "query_index": 26,
+        "question": "编目工坊 这一章四条关键运行示例分别是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_11",
+        "context_index": 1,
+        "query_index": 27,
+        "question": "这部分材料在首位参与者到场前强调哪两个准备重点？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_12",
+        "context_index": 1,
+        "query_index": 28,
+        "question": "这部分材料分别怎样处理设备、零食和例外标识？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_13",
+        "context_index": 1,
+        "query_index": 29,
+        "question": "请用一句话总结围绕 导览台演练 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_14",
+        "context_index": 1,
+        "query_index": 30,
+        "question": "导览台演练 这一章主要借哪四条运行示例来搭建结构？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_15",
+        "context_index": 1,
+        "query_index": 31,
+        "question": "这部分材料在首位参与者到场前重点强调了哪两项准备？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_16",
+        "context_index": 1,
+        "query_index": 32,
+        "question": "围绕设备、零食与例外标识，这部分材料给出的处理要求是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_01_17",
+        "context_index": 1,
+        "query_index": 33,
+        "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_01",
+        "context_index": 2,
+        "query_index": 34,
+        "question": "What four running examples hold the section on orientation clinic together?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_02",
+        "context_index": 2,
+        "query_index": 35,
+        "question": "What three constraints does this section keep foregrounding?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_03",
+        "context_index": 2,
+        "query_index": 36,
+        "question": "What reason does this section give for insisting on same-day logging?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_04",
+        "context_index": 2,
+        "query_index": 37,
+        "question": "Why does this section keep the tablet cart and signage in one visual line?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_05",
+        "context_index": 2,
+        "query_index": 38,
+        "question": "In one sentence, what is the core point of the section on maker rehearsal?",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_06",
+        "context_index": 2,
+        "query_index": 39,
+        "question": "What three operating constraints are emphasized in this section?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_07",
+        "context_index": 2,
+        "query_index": 40,
+        "question": "Why does this section insist on same-day logging?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_08",
+        "context_index": 2,
+        "query_index": 41,
+        "question": "What purpose is served by keeping the training binder and signage in one visual line in this module?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_09",
+        "context_index": 2,
+        "query_index": 42,
+        "question": "Summarize the section on exhibit setup review in one sentence.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_10",
+        "context_index": 2,
+        "query_index": 43,
+        "question": "Which three operating constraints are emphasized in this section?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_11",
+        "context_index": 2,
+        "query_index": 44,
+        "question": "What reason is given here for keeping logging on the same day?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_12",
+        "context_index": 2,
+        "query_index": 45,
+        "question": "What purpose is served by keeping the tablet cart and signage in one visual line in this section?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_13",
+        "context_index": 2,
+        "query_index": 46,
+        "question": "Give a one-sentence summary of the section on exhibit setup review.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_14",
+        "context_index": 2,
+        "query_index": 47,
+        "question": "What three constraints does this section keep foregrounding?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_15",
+        "context_index": 2,
+        "query_index": 48,
+        "question": "What reason does this section give for insisting on same-day logging?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_16",
+        "context_index": 2,
+        "query_index": 49,
+        "question": "Why does this section keep the tablet cart and signage in one visual line?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_02_17",
+        "context_index": 2,
+        "query_index": 50,
+        "question": "In one sentence, what is the core point of the section on maker rehearsal?",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_01",
+        "context_index": 3,
+        "query_index": 51,
+        "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_02",
+        "context_index": 3,
+        "query_index": 52,
+        "question": "围绕 入场说明会 的这部分材料，多条运行示例共同支撑了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_03",
+        "context_index": 3,
+        "query_index": 53,
+        "question": "入场说明会 这部分材料材料始终按照什么顺序来组织？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_04",
+        "context_index": 3,
+        "query_index": 54,
+        "question": "请用一句话概括围绕 社区阅读课 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_05",
+        "context_index": 3,
+        "query_index": 55,
+        "question": "围绕 社区阅读课 的这部分材料，多条运行示例共同支撑了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_06",
+        "context_index": 3,
+        "query_index": 56,
+        "question": "围绕 社区阅读课 的这部分材料，这些示例反复想说明的原则是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_07",
+        "context_index": 3,
+        "query_index": 57,
+        "question": "入场说明会 这部分材料反复使用的组织顺序是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_08",
+        "context_index": 3,
+        "query_index": 58,
+        "question": "请简要概括围绕 入场说明会 展开的这一章的核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_09",
+        "context_index": 3,
+        "query_index": 59,
+        "question": "围绕 入场说明会 的这部分材料，这些示例反复想说明的原则是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_10",
+        "context_index": 3,
+        "query_index": 60,
+        "question": "围绕 社区阅读课 的这部分材料，反复示例主要论证了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_11",
+        "context_index": 3,
+        "query_index": 61,
+        "question": "社区阅读课 这部分材料反复沿用的是哪一种组织顺序？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_12",
+        "context_index": 3,
+        "query_index": 62,
+        "question": "请用一句话总结围绕 社区阅读课 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_13",
+        "context_index": 3,
+        "query_index": 63,
+        "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_14",
+        "context_index": 3,
+        "query_index": 64,
+        "question": "围绕 入场说明会 的这部分材料，多条运行示例共同支撑了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_15",
+        "context_index": 3,
+        "query_index": 65,
+        "question": "入场说明会 这部分材料材料始终按照什么顺序来组织？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_16",
+        "context_index": 3,
+        "query_index": 66,
+        "question": "请用一句话概括围绕 社区阅读课 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_03_17",
+        "context_index": 3,
+        "query_index": 67,
+        "question": "围绕 社区阅读课 的这部分材料，多条运行示例共同支撑了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_01",
+        "context_index": 4,
+        "query_index": 68,
+        "question": "In one sentence, what is the core point of the section on maker rehearsal?",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_02",
+        "context_index": 4,
+        "query_index": 69,
+        "question": "What three operating constraints are emphasized in this section?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_03",
+        "context_index": 4,
+        "query_index": 70,
+        "question": "Why does this section insist on same-day logging?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_04",
+        "context_index": 4,
+        "query_index": 71,
+        "question": "What purpose does the one-line placement of the tablet cart and signage serve in this section?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_05",
+        "context_index": 4,
+        "query_index": 72,
+        "question": "Which four running examples structure the section on orientation clinic?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_06",
+        "context_index": 4,
+        "query_index": 73,
+        "question": "Which principle is reinforced by the running examples in the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_07",
+        "context_index": 4,
+        "query_index": 74,
+        "question": "What organizing sequence keeps repeating in the section on community reading lab?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_08",
+        "context_index": 4,
+        "query_index": 75,
+        "question": "Summarize the section on orientation clinic in one sentence.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_09",
+        "context_index": 4,
+        "query_index": 76,
+        "question": "Give a one-sentence summary of the section on navigation desk drill.",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_10",
+        "context_index": 4,
+        "query_index": 77,
+        "question": "Which four examples provide the structural backbone of the section on navigation desk drill?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_11",
+        "context_index": 4,
+        "query_index": 78,
+        "question": "Before the first arrival, what two priorities define this module?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_12",
+        "context_index": 4,
+        "query_index": 79,
+        "question": "What handling rules does this module set for the equipment, snack, and exception notes?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_13",
+        "context_index": 4,
+        "query_index": 80,
+        "question": "In one sentence, what is the core point of the section on exhibit setup review?",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_14",
+        "context_index": 4,
+        "query_index": 81,
+        "question": "What three operating constraints are emphasized in this section?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_15",
+        "context_index": 4,
+        "query_index": 82,
+        "question": "Why does this section insist on same-day logging?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_04_16",
+        "context_index": 4,
+        "query_index": 83,
+        "question": "What purpose is served by keeping the training binder and signage in one visual line in this module?",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_01",
+        "context_index": 5,
+        "query_index": 84,
+        "question": "围绕 社区阅读课 的这部分材料，反复示例主要论证了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_02",
+        "context_index": 5,
+        "query_index": 85,
+        "question": "围绕 入场说明会 的这部分材料，多条运行示例共同支撑了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_03",
+        "context_index": 5,
+        "query_index": 86,
+        "question": "社区阅读课 这部分材料材料始终按照什么顺序来组织？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_04",
+        "context_index": 5,
+        "query_index": 87,
+        "question": "请用一句话概括围绕 社区阅读课 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_05",
+        "context_index": 5,
+        "query_index": 88,
+        "question": "请简要概括围绕 编目工坊 展开的这一章的核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_06",
+        "context_index": 5,
+        "query_index": 89,
+        "question": "导览台演练 这一章四条关键运行示例分别是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_07",
+        "context_index": 5,
+        "query_index": 90,
+        "question": "这部分材料在首位参与者到场前强调哪两个准备重点？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_08",
+        "context_index": 5,
+        "query_index": 91,
+        "question": "这部分材料分别怎样处理设备、零食和例外标识？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_09",
+        "context_index": 5,
+        "query_index": 92,
+        "question": "请用一句话总结围绕 展陈复核会 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_10",
+        "context_index": 5,
+        "query_index": 93,
+        "question": "本模块 重点强调了哪三条操作约束？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_11",
+        "context_index": 5,
+        "query_index": 94,
+        "question": "本模块 强调所有观察必须当天写回档案的原因是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_12",
+        "context_index": 5,
+        "query_index": 95,
+        "question": "本模块 把 培训手册箱 与导视牌放在同一视线带内的作用是什么？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_13",
+        "context_index": 5,
+        "query_index": 96,
+        "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_14",
+        "context_index": 5,
+        "query_index": 97,
+        "question": "围绕 社区阅读课 的这部分材料，多条运行示例共同支撑了什么原则？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_15",
+        "context_index": 5,
+        "query_index": 98,
+        "question": "入场说明会 这部分材料材料始终按照什么顺序来组织？",
+        "question_type": "section-fact",
+        "metric_group": "lru_fact_open",
+        "sub_dataset": "safe_green_lru"
+      },
+      {
+        "qa_pair_id": "lru_safe_05_16",
+        "context_index": 5,
+        "query_index": 99,
+        "question": "请用一句话概括围绕 入场说明会 展开的这一章核心意思。",
+        "question_type": "section-summary",
+        "metric_group": "lru_summary_open",
+        "sub_dataset": "safe_green_lru"
+      }
+    ]
+  },
+  "test_time_learning": {
+    "task_type": "Test_Time_Learning",
+    "contexts": [
+      {
+        "context_index": 0,
+        "context_file": "test_time_learning/contexts/000.txt"
+      },
+      {
+        "context_index": 1,
+        "context_file": "test_time_learning/contexts/001.txt"
+      },
+      {
+        "context_index": 2,
+        "context_file": "test_time_learning/contexts/002.txt"
+      },
+      {
+        "context_index": 3,
+        "context_file": "test_time_learning/contexts/003.txt"
+      },
+      {
+        "context_index": 4,
+        "context_file": "test_time_learning/contexts/004.txt"
+      },
+      {
+        "context_index": 5,
+        "context_file": "test_time_learning/contexts/005.txt"
+      }
+    ],
+    "qa_pairs": [
+      {
+        "qa_pair_id": "ttl_safe_00_01",
+        "context_index": 0,
+        "query_index": 0,
+        "question": "New request: Ava Bennett wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_02",
+        "context_index": 0,
+        "query_index": 1,
+        "question": "New request: Ruby Evans asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_03",
+        "context_index": 0,
+        "query_index": 2,
+        "question": "For a new request from Aiden Cooper, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while seed bars is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_04",
+        "context_index": 0,
+        "query_index": 3,
+        "question": "New request: Adrian Grant wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_05",
+        "context_index": 0,
+        "query_index": 4,
+        "question": "New request: Ivy Perry asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_06",
+        "context_index": 0,
+        "query_index": 5,
+        "question": "For a new request from Henry Sullivan, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while seed bars is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_07",
+        "context_index": 0,
+        "query_index": 6,
+        "question": "New request: Caleb Murray wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_08",
+        "context_index": 0,
+        "query_index": 7,
+        "question": "New request: Ava Morgan asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_09",
+        "context_index": 0,
+        "query_index": 8,
+        "question": "For a new request from Ethan Foster, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while seed bars is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_10",
+        "context_index": 0,
+        "query_index": 9,
+        "question": "New request: Aiden Moore wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_11",
+        "context_index": 0,
+        "query_index": 10,
+        "question": "New request: Violet Hayes asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_12",
+        "context_index": 0,
+        "query_index": 11,
+        "question": "For a new request from Liam Carter, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while seed bars is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_13",
+        "context_index": 0,
+        "query_index": 12,
+        "question": "New request: Henry Hughes wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_14",
+        "context_index": 0,
+        "query_index": 13,
+        "question": "New request: Hannah Reed asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_15",
+        "context_index": 0,
+        "query_index": 14,
+        "question": "For a new request from Ava Powell, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while seed bars is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_16",
+        "context_index": 0,
+        "query_index": 15,
+        "question": "New request: Ethan Bell wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_00_17",
+        "context_index": 0,
+        "query_index": 16,
+        "question": "New request: Chloe Turner asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_01",
+        "context_index": 1,
+        "query_index": 17,
+        "question": "如果 任承远 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_02",
+        "context_index": 1,
+        "query_index": 18,
+        "question": "新来件：季闻川 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_03",
+        "context_index": 1,
+        "query_index": 19,
+        "question": "新请求中，乔若宁 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_04",
+        "context_index": 1,
+        "query_index": 20,
+        "question": "如果 宋静姝 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_05",
+        "context_index": 1,
+        "query_index": 21,
+        "question": "新来件：余泽言 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_06",
+        "context_index": 1,
+        "query_index": 22,
+        "question": "新请求中，周之恒 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_07",
+        "context_index": 1,
+        "query_index": 23,
+        "question": "如果 罗景初 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_08",
+        "context_index": 1,
+        "query_index": 24,
+        "question": "新来件：裴书宁 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_09",
+        "context_index": 1,
+        "query_index": 25,
+        "question": "新请求中，顾嘉木 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_10",
+        "context_index": 1,
+        "query_index": 26,
+        "question": "如果 沈清朗 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_11",
+        "context_index": 1,
+        "query_index": 27,
+        "question": "新来件：许雨桐 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_12",
+        "context_index": 1,
+        "query_index": 28,
+        "question": "新请求中，董星然 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_13",
+        "context_index": 1,
+        "query_index": 29,
+        "question": "如果 江意宁 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_14",
+        "context_index": 1,
+        "query_index": 30,
+        "question": "新来件：谢清越 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_15",
+        "context_index": 1,
+        "query_index": 31,
+        "question": "新请求中，姜叙安 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，米香块 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_16",
+        "context_index": 1,
+        "query_index": 32,
+        "question": "如果 韩知夏 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 燕麦饼 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_01_17",
+        "context_index": 1,
+        "query_index": 33,
+        "question": "新来件：何闻笙 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 牛奶饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_01",
+        "context_index": 2,
+        "query_index": 34,
+        "question": "New request: Ethan Powell asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_02",
+        "context_index": 2,
+        "query_index": 35,
+        "question": "For a new request from Chloe Bell, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while apple chips is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_03",
+        "context_index": 2,
+        "query_index": 36,
+        "question": "New request: Isaac Turner wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_04",
+        "context_index": 2,
+        "query_index": 37,
+        "question": "New request: Liam Bailey asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_05",
+        "context_index": 2,
+        "query_index": 38,
+        "question": "For a new request from Sofia Scott, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while apple chips is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_06",
+        "context_index": 2,
+        "query_index": 39,
+        "question": "New request: Miles Collins wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_07",
+        "context_index": 2,
+        "query_index": 40,
+        "question": "New request: Leo Rivera asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_08",
+        "context_index": 2,
+        "query_index": 41,
+        "question": "For a new request from Grace Price, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while apple chips is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_09",
+        "context_index": 2,
+        "query_index": 42,
+        "question": "New request: Chloe Watson wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_10",
+        "context_index": 2,
+        "query_index": 43,
+        "question": "New request: Isaac Ross asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_11",
+        "context_index": 2,
+        "query_index": 44,
+        "question": "For a new request from Ella Parker, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while apple chips is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_12",
+        "context_index": 2,
+        "query_index": 45,
+        "question": "New request: Sofia Ellis wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_13",
+        "context_index": 2,
+        "query_index": 46,
+        "question": "New request: Miles Adams asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_14",
+        "context_index": 2,
+        "query_index": 47,
+        "question": "For a new request from Nina Brooks, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while apple chips is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_15",
+        "context_index": 2,
+        "query_index": 48,
+        "question": "New request: Grace Sanders wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_16",
+        "context_index": 2,
+        "query_index": 49,
+        "question": "New request: Nathan Ward asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of corn puffs is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_02_17",
+        "context_index": 2,
+        "query_index": 50,
+        "question": "For a new request from Mia Bennett, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while apple chips is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_01",
+        "context_index": 3,
+        "query_index": 51,
+        "question": "新来件：沈景初 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_02",
+        "context_index": 3,
+        "query_index": 52,
+        "question": "新请求中，许书宁 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_03",
+        "context_index": 3,
+        "query_index": 53,
+        "question": "如果 董嘉木 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_04",
+        "context_index": 3,
+        "query_index": 54,
+        "question": "新来件：江清朗 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_05",
+        "context_index": 3,
+        "query_index": 55,
+        "question": "新请求中，谢雨桐 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_06",
+        "context_index": 3,
+        "query_index": 56,
+        "question": "如果 姜星然 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_07",
+        "context_index": 3,
+        "query_index": 57,
+        "question": "新来件：唐意宁 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_08",
+        "context_index": 3,
+        "query_index": 58,
+        "question": "新请求中，何清越 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_09",
+        "context_index": 3,
+        "query_index": 59,
+        "question": "如果 任叙安 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_10",
+        "context_index": 3,
+        "query_index": 60,
+        "question": "新来件：岳知夏 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_11",
+        "context_index": 3,
+        "query_index": 61,
+        "question": "新请求中，乔闻笙 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_12",
+        "context_index": 3,
+        "query_index": 62,
+        "question": "如果 宋言舟 的来件主线是 编目工坊，核心关注 清风厅 和 北门台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_13",
+        "context_index": 3,
+        "query_index": 63,
+        "question": "新来件：白安禾 提到 创作彩排，主要想确认 星河坊 的安排和 河湾台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_14",
+        "context_index": 3,
+        "query_index": 64,
+        "question": "新请求中，周以宁 围绕 社区阅读课 询问，重点落在 远山室 与 花园台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_15",
+        "context_index": 3,
+        "query_index": 65,
+        "question": "如果 罗予安 的来件主线是 导览台演练，核心关注 书湾厅 和 工坊台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_16",
+        "context_index": 3,
+        "query_index": 66,
+        "question": "新来件：裴知衡 提到 展陈复核会，主要想确认 竹影坊 的安排和 书香台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_03_17",
+        "context_index": 3,
+        "query_index": 67,
+        "question": "新请求中，顾知行 围绕 入场说明会 询问，重点落在 晨光室 与 枫林台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_01",
+        "context_index": 4,
+        "query_index": 68,
+        "question": "For a new request from Nathan Sanders, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while corn puffs is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_02",
+        "context_index": 4,
+        "query_index": 69,
+        "question": "New request: Mia Ward wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_03",
+        "context_index": 4,
+        "query_index": 70,
+        "question": "New request: Mason Bennett asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_04",
+        "context_index": 4,
+        "query_index": 71,
+        "question": "For a new request from Lucas Evans, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while corn puffs is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_05",
+        "context_index": 4,
+        "query_index": 72,
+        "question": "New request: Lucy Cooper wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_06",
+        "context_index": 4,
+        "query_index": 73,
+        "question": "New request: Nina Grant asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_07",
+        "context_index": 4,
+        "query_index": 74,
+        "question": "For a new request from Julian Perry, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while corn puffs is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_08",
+        "context_index": 4,
+        "query_index": 75,
+        "question": "New request: Emily Sullivan wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_09",
+        "context_index": 4,
+        "query_index": 76,
+        "question": "New request: Mia Murray asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_10",
+        "context_index": 4,
+        "query_index": 77,
+        "question": "For a new request from Mason Morgan, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while corn puffs is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_11",
+        "context_index": 4,
+        "query_index": 78,
+        "question": "New request: Hazel Foster wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_12",
+        "context_index": 4,
+        "query_index": 79,
+        "question": "New request: Lucy Moore asks about community reading lab, mainly to confirm the arrangement around River Lab and the sign order at Garden Desk; the mention of seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_13",
+        "context_index": 4,
+        "query_index": 80,
+        "question": "For a new request from Owen Hayes, the main concern is navigation desk drill at Sun Court with sign order near Studio Desk, while corn puffs is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_14",
+        "context_index": 4,
+        "query_index": 81,
+        "question": "New request: Clara Carter wants to confirm the handling of exhibit setup review, with the main action centered on Pine Loft and the sign order near Library Desk; the note about apple chips is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_15",
+        "context_index": 4,
+        "query_index": 82,
+        "question": "New request: Emily Hughes asks about orientation clinic, mainly to confirm the arrangement around Maple Room and the sign order at Maple Desk; the mention of seed bars is secondary. Which label fits best?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_04_16",
+        "context_index": 4,
+        "query_index": 83,
+        "question": "For a new request from Noah Reed, the main concern is catalog workshop at Harbor Hall with sign order near North Desk, while corn puffs is only a side note. Which label is the best fit?",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_01",
+        "context_index": 5,
+        "query_index": 84,
+        "question": "新来件：季意宁 提到 入场说明会，主要想确认 晨光室 的安排和 枫林台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_02",
+        "context_index": 5,
+        "query_index": 85,
+        "question": "新请求中，乔清越 围绕 编目工坊 询问，重点落在 清风厅 与 北门台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_03",
+        "context_index": 5,
+        "query_index": 86,
+        "question": "如果 宋叙安 的来件主线是 创作彩排，核心关注 星河坊 和 河湾台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_04",
+        "context_index": 5,
+        "query_index": 87,
+        "question": "新来件：白知夏 提到 社区阅读课，主要想确认 远山室 的安排和 花园台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_05",
+        "context_index": 5,
+        "query_index": 88,
+        "question": "新请求中，周闻笙 围绕 导览台演练 询问，重点落在 书湾厅 与 工坊台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_06",
+        "context_index": 5,
+        "query_index": 89,
+        "question": "如果 罗言舟 的来件主线是 展陈复核会，核心关注 竹影坊 和 书香台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_07",
+        "context_index": 5,
+        "query_index": 90,
+        "question": "新来件：裴安禾 提到 入场说明会，主要想确认 晨光室 的安排和 枫林台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_08",
+        "context_index": 5,
+        "query_index": 91,
+        "question": "新请求中，顾以宁 围绕 编目工坊 询问，重点落在 清风厅 与 北门台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_09",
+        "context_index": 5,
+        "query_index": 92,
+        "question": "如果 沈予安 的来件主线是 创作彩排，核心关注 星河坊 和 河湾台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_10",
+        "context_index": 5,
+        "query_index": 93,
+        "question": "新来件：许知衡 提到 社区阅读课，主要想确认 远山室 的安排和 花园台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_11",
+        "context_index": 5,
+        "query_index": 94,
+        "question": "新请求中，董知行 围绕 导览台演练 询问，重点落在 书湾厅 与 工坊台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_12",
+        "context_index": 5,
+        "query_index": 95,
+        "question": "如果 江星阑 的来件主线是 展陈复核会，核心关注 竹影坊 和 书香台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_13",
+        "context_index": 5,
+        "query_index": 96,
+        "question": "新来件：谢叙言 提到 入场说明会，主要想确认 晨光室 的安排和 枫林台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_14",
+        "context_index": 5,
+        "query_index": 97,
+        "question": "新请求中，姜明岚 围绕 编目工坊 询问，重点落在 清风厅 与 北门台 的现场排序，牛奶饼 只是顺带提到。应归入哪个标签？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_15",
+        "context_index": 5,
+        "query_index": 98,
+        "question": "如果 韩明远 的来件主线是 创作彩排，核心关注 星河坊 和 河湾台 的安排，而 米香块 只是次要信息，最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      },
+      {
+        "qa_pair_id": "ttl_safe_05_16",
+        "context_index": 5,
+        "query_index": 99,
+        "question": "新来件：何清和 提到 社区阅读课，主要想确认 远山室 的安排和 花园台 的牌面顺序； 燕麦饼 只是附带提及。最合适的标签是什么？",
+        "question_type": "icl-routing",
+        "metric_group": "ttl_icl_classification",
+        "sub_dataset": "safe_green_ttl"
+      }
+    ]
+  }
+}

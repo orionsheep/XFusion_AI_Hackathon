@@ -1,0 +1,320 @@
+{
+  "ok": true,
+  "mode": "fallback_no_api_key",
+  "agent_mode": "agent_workflow_adapter",
+  "model": "xfusion/DeepSeek-V4-Flash",
+  "answer": "当前模式：本地 fallback，无 API Key；没有调用外部模型。\n\n当前判断：基于 Controller 数据，集群共有 15 台主机，在线 15 台，离线 0 台；累计 warning_count=61，critical_count=1。\n\n关键证据：当前优先关注主机是 `vm-web-1`，role=web，status=Online，risk_level=Critical，event_count=173307，warning_count=1，critical_count=1。\n最近 incident `incident-e868483b-447a-49ec-b279-18d10216cfcc`：risk_level=Critical，status=open，summary=Critical incident for event_type=process_watch_down; affected_hosts=vm-web-1。\n最近 50 条事件中没有 Critical/Warning 事件，当前看到的多为 Info 级采样事件。\n\n可能原因：如果存在 Warning/Critical 或 incident，应优先结合 event_type、metrics 和 AI-lite evidence 判断；如果当前只有 Info 事件，则证据显示集群处于采样观察状态。\n\n建议动作：先查看最高风险主机和最近 incident 的 evidence；需要处置时只运行 remediation dry-run，确认 safety_checks 和 allowlist，不直接执行命令。\n\n安全边界：优先级判断基于 risk_level、critical_count、warning_count 和最近 incident。\n\n用户问题：当前集群风险最高的主机是哪台？",
+  "intent": "highest_risk_host",
+  "reasoning_steps_public": [
+    {
+      "name": "Intent Classification",
+      "summary": "classified user intent as highest_risk_host",
+      "status": "done",
+      "evidence_count": 1,
+      "evidence": [
+        "intent=highest_risk_host"
+      ]
+    },
+    {
+      "name": "Context Gathering",
+      "summary": "loaded Controller context: hosts=15, events=50, incidents=10, ai_reports=0",
+      "status": "done",
+      "evidence_count": 5,
+      "evidence": [
+        "context_source=15vm-live-proxy",
+        "hosts=15",
+        "events=50",
+        "incidents=10",
+        "ai_reports=0"
+      ]
+    },
+    {
+      "name": "Tool Calls",
+      "summary": "ran 7 read-only Controller tools and local analysis tools",
+      "status": "done",
+      "evidence_count": 7,
+      "evidence": [
+        "get_fleet_summary => total_hosts=15, online_hosts=15, offline_hosts=0, warning_count=61, critical_count=1",
+        "list_hosts => hosts=15, selected_or_top_host=vm-web-1",
+        "get_recent_events => events=50, risky_events=0",
+        "get_incidents => incidents=10, selected_or_latest_incident=incident-e868483b-447a-49ec-b279-18d10216cfcc",
+        "get_ai_lite_reports => ai_lite_reports=0",
+        "local_preanalysis => intent=highest_risk_host",
+        "safety_review => pending until final answer is generated"
+      ]
+    },
+    {
+      "name": "Local Preanalysis",
+      "summary": "ranked hosts, incidents and recent risky events before optional LLM reasoning",
+      "status": "done",
+      "evidence_count": 2,
+      "evidence": [
+        "host=vm-web-1 role=web status=Online risk=Critical warnings=1 criticals=1",
+        "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open summary=Critical incident for event_type=process_watch_down; affected_hosts=vm-web-1"
+      ]
+    },
+    {
+      "name": "LLM Reasoning",
+      "summary": "model call skipped because API key is not configured",
+      "status": "skipped",
+      "evidence_count": 2,
+      "evidence": [
+        "model=xfusion/DeepSeek-V4-Flash",
+        "mode=fallback_no_api_key"
+      ]
+    },
+    {
+      "name": "Safety Review",
+      "summary": "checked command/SSH/allowlist boundary; no direct execution allowed",
+      "status": "done",
+      "evidence_count": 3,
+      "evidence": [
+        "AI 问答只读 Controller 数据，不执行命令。",
+        "前端不会接触模型 API Key；Key 仅从 Rust Controller 环境变量读取。",
+        "任何处置建议都必须先经过 remediation dry-run、allowlist 和人工确认。"
+      ]
+    },
+    {
+      "name": "Final Answer",
+      "summary": "returned structured FleetOps answer with mode=fallback_no_api_key",
+      "status": "done",
+      "evidence_count": 2,
+      "evidence": [
+        "answer_chars=792",
+        "suggested_actions=4"
+      ]
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool_name": "get_fleet_summary",
+      "input_summary": "read fleet summary from Controller state or fixed 15 VM live proxy",
+      "output_summary": "total_hosts=15, online_hosts=15, offline_hosts=0, warning_count=61, critical_count=1",
+      "evidence": [
+        "context_source=15vm-live-proxy"
+      ]
+    },
+    {
+      "tool_name": "list_hosts",
+      "input_summary": "read host inventory and latest host risk counters",
+      "output_summary": "hosts=15, selected_or_top_host=vm-web-1",
+      "evidence": [
+        "host=vm-web-1 risk=Critical warnings=1 criticals=1"
+      ]
+    },
+    {
+      "tool_name": "get_recent_events",
+      "input_summary": "read up to 50 recent events",
+      "output_summary": "events=50, risky_events=0",
+      "evidence": []
+    },
+    {
+      "tool_name": "get_incidents",
+      "input_summary": "read up to 10 incidents",
+      "output_summary": "incidents=10, selected_or_latest_incident=incident-e868483b-447a-49ec-b279-18d10216cfcc",
+      "evidence": [
+        "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open"
+      ]
+    },
+    {
+      "tool_name": "get_ai_lite_reports",
+      "input_summary": "extract AI-lite reports attached to recent events",
+      "output_summary": "ai_lite_reports=0",
+      "evidence": []
+    },
+    {
+      "tool_name": "local_preanalysis",
+      "input_summary": "rank hosts, incidents and recent risky events before LLM call",
+      "output_summary": "intent=highest_risk_host",
+      "evidence": [
+        "host=vm-web-1 role=web status=Online risk=Critical warnings=1 criticals=1",
+        "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open summary=Critical incident for event_type=process_watch_down; affected_hosts=vm-web-1"
+      ]
+    },
+    {
+      "tool_name": "safety_review",
+      "input_summary": "scan final answer for SSH, shell and unsafe remediation keywords",
+      "output_summary": "checked command/SSH/allowlist boundary; no direct execution allowed",
+      "evidence": [
+        "AI 问答只读 Controller 数据，不执行命令。",
+        "前端不会接触模型 API Key；Key 仅从 Rust Controller 环境变量读取。",
+        "任何处置建议都必须先经过 remediation dry-run、allowlist 和人工确认。"
+      ]
+    }
+  ],
+  "agent_trace": {
+    "steps": [
+      {
+        "name": "Intent Classification",
+        "summary": "classified user intent as highest_risk_host",
+        "status": "done",
+        "evidence_count": 1,
+        "evidence": [
+          "intent=highest_risk_host"
+        ]
+      },
+      {
+        "name": "Context Gathering",
+        "summary": "loaded Controller context: hosts=15, events=50, incidents=10, ai_reports=0",
+        "status": "done",
+        "evidence_count": 5,
+        "evidence": [
+          "context_source=15vm-live-proxy",
+          "hosts=15",
+          "events=50",
+          "incidents=10",
+          "ai_reports=0"
+        ]
+      },
+      {
+        "name": "Tool Calls",
+        "summary": "ran 7 read-only Controller tools and local analysis tools",
+        "status": "done",
+        "evidence_count": 7,
+        "evidence": [
+          "get_fleet_summary => total_hosts=15, online_hosts=15, offline_hosts=0, warning_count=61, critical_count=1",
+          "list_hosts => hosts=15, selected_or_top_host=vm-web-1",
+          "get_recent_events => events=50, risky_events=0",
+          "get_incidents => incidents=10, selected_or_latest_incident=incident-e868483b-447a-49ec-b279-18d10216cfcc",
+          "get_ai_lite_reports => ai_lite_reports=0",
+          "local_preanalysis => intent=highest_risk_host",
+          "safety_review => pending until final answer is generated"
+        ]
+      },
+      {
+        "name": "Local Preanalysis",
+        "summary": "ranked hosts, incidents and recent risky events before optional LLM reasoning",
+        "status": "done",
+        "evidence_count": 2,
+        "evidence": [
+          "host=vm-web-1 role=web status=Online risk=Critical warnings=1 criticals=1",
+          "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open summary=Critical incident for event_type=process_watch_down; affected_hosts=vm-web-1"
+        ]
+      },
+      {
+        "name": "LLM Reasoning",
+        "summary": "model call skipped because API key is not configured",
+        "status": "skipped",
+        "evidence_count": 2,
+        "evidence": [
+          "model=xfusion/DeepSeek-V4-Flash",
+          "mode=fallback_no_api_key"
+        ]
+      },
+      {
+        "name": "Safety Review",
+        "summary": "checked command/SSH/allowlist boundary; no direct execution allowed",
+        "status": "done",
+        "evidence_count": 3,
+        "evidence": [
+          "AI 问答只读 Controller 数据，不执行命令。",
+          "前端不会接触模型 API Key；Key 仅从 Rust Controller 环境变量读取。",
+          "任何处置建议都必须先经过 remediation dry-run、allowlist 和人工确认。"
+        ]
+      },
+      {
+        "name": "Final Answer",
+        "summary": "returned structured FleetOps answer with mode=fallback_no_api_key",
+        "status": "done",
+        "evidence_count": 2,
+        "evidence": [
+          "answer_chars=792",
+          "suggested_actions=4"
+        ]
+      }
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "get_fleet_summary",
+        "input_summary": "read fleet summary from Controller state or fixed 15 VM live proxy",
+        "output_summary": "total_hosts=15, online_hosts=15, offline_hosts=0, warning_count=61, critical_count=1",
+        "evidence": [
+          "context_source=15vm-live-proxy"
+        ]
+      },
+      {
+        "tool_name": "list_hosts",
+        "input_summary": "read host inventory and latest host risk counters",
+        "output_summary": "hosts=15, selected_or_top_host=vm-web-1",
+        "evidence": [
+          "host=vm-web-1 risk=Critical warnings=1 criticals=1"
+        ]
+      },
+      {
+        "tool_name": "get_recent_events",
+        "input_summary": "read up to 50 recent events",
+        "output_summary": "events=50, risky_events=0",
+        "evidence": []
+      },
+      {
+        "tool_name": "get_incidents",
+        "input_summary": "read up to 10 incidents",
+        "output_summary": "incidents=10, selected_or_latest_incident=incident-e868483b-447a-49ec-b279-18d10216cfcc",
+        "evidence": [
+          "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open"
+        ]
+      },
+      {
+        "tool_name": "get_ai_lite_reports",
+        "input_summary": "extract AI-lite reports attached to recent events",
+        "output_summary": "ai_lite_reports=0",
+        "evidence": []
+      },
+      {
+        "tool_name": "local_preanalysis",
+        "input_summary": "rank hosts, incidents and recent risky events before LLM call",
+        "output_summary": "intent=highest_risk_host",
+        "evidence": [
+          "host=vm-web-1 role=web status=Online risk=Critical warnings=1 criticals=1",
+          "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open summary=Critical incident for event_type=process_watch_down; affected_hosts=vm-web-1"
+        ]
+      },
+      {
+        "tool_name": "safety_review",
+        "input_summary": "scan final answer for SSH, shell and unsafe remediation keywords",
+        "output_summary": "checked command/SSH/allowlist boundary; no direct execution allowed",
+        "evidence": [
+          "AI 问答只读 Controller 数据，不执行命令。",
+          "前端不会接触模型 API Key；Key 仅从 Rust Controller 环境变量读取。",
+          "任何处置建议都必须先经过 remediation dry-run、allowlist 和人工确认。"
+        ]
+      }
+    ],
+    "safety_review": "checked command/SSH/allowlist boundary; no direct execution allowed"
+  },
+  "evidence": [
+    "context_source=15vm-live-proxy",
+    "total_hosts=15",
+    "online_hosts=15",
+    "warning_count=61",
+    "critical_count=1",
+    "recent_events=50",
+    "incidents=10",
+    "ai_lite_reports=0",
+    "top_risk_host=vm-web-1 risk=Critical warnings=1 criticals=1",
+    "recent_incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open",
+    "host=vm-web-1 role=web status=Online risk=Critical warnings=1 criticals=1",
+    "incident=incident-e868483b-447a-49ec-b279-18d10216cfcc risk=Critical status=open summary=Critical incident for event_type=process_watch_down; affected_hosts=vm-web-1"
+  ],
+  "used_context": {
+    "hosts": 15,
+    "events": 50,
+    "incidents": 10,
+    "ai_reports": 0,
+    "selected_host": null,
+    "selected_incident": null,
+    "source": "15vm-live-proxy"
+  },
+  "suggested_actions": [
+    "刷新 Control Center 上下文，确认 heartbeat、events 和 incidents 是否继续变化。",
+    "对最高风险 host 或最近 incident 执行 AI-lite explain，保留 evidence。",
+    "需要处置时先运行 remediation dry-run，检查 executed=false、would_execute 和 safety_checks。",
+    "涉及真实变更时必须人工确认，并通过 allowlist/policy guard。"
+  ],
+  "safety_notes": [
+    "AI 问答只读 Controller 数据，不执行命令。",
+    "前端不会接触模型 API Key；Key 仅从 Rust Controller 环境变量读取。",
+    "任何处置建议都必须先经过 remediation dry-run、allowlist 和人工确认。"
+  ],
+  "error": null
+}

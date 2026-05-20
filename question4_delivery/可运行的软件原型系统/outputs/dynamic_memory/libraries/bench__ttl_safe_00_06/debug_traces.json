@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_00_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-716",
+          "score": 0.3095,
+          "text": "Routing example | G151-716\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 716: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-326",
+          "score": 0.3095,
+          "text": "Routing example | G151-326\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 326: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1106",
+          "score": 0.2805,
+          "text": "Routing example | G151-1106\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1106: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appea",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-950",
+          "score": 0.2715,
+          "text": "Routing example | G151-950\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 950: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-482",
+          "score": 0.2692,
+          "text": "Routing example | G151-482\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 482: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-794",
+          "score": 0.2669,
+          "text": "Routing example | G151-794\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 794: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1028",
+          "score": 0.2667,
+          "text": "Routing example | G151-1028\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1028: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather tha",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-638",
+          "score": 0.2634,
+          "text": "Routing example | G151-638\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 638: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-716",
+          "score": 0.3095,
+          "text": "Routing example | G151-716\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 716: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-326",
+          "score": 0.3095,
+          "text": "Routing example | G151-326\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 326: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1106",
+          "score": 0.2805,
+          "text": "Routing example | G151-1106\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1106: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appea",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-950",
+          "score": 0.2715,
+          "text": "Routing example | G151-950\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 950: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-482",
+          "score": 0.2692,
+          "text": "Routing example | G151-482\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 482: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-794",
+          "score": 0.2669,
+          "text": "Routing example | G151-794\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 794: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1028",
+          "score": 0.2667,
+          "text": "Routing example | G151-1028\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1028: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather tha",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-638",
+          "score": 0.2634,
+          "text": "Routing example | G151-638\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 638: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-716",
+          "score": 0.3095,
+          "text": "Routing example | G151-716\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 716: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-326",
+          "score": 0.3095,
+          "text": "Routing example | G151-326\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 326: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1106",
+          "score": 0.2805,
+          "text": "Routing example | G151-1106\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1106: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appea",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-950",
+          "score": 0.2715,
+          "text": "Routing example | G151-950\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 950: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-482",
+          "score": 0.2692,
+          "text": "Routing example | G151-482\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 482: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-794",
+          "score": 0.2669,
+          "text": "Routing example | G151-794\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 794: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1028",
+          "score": 0.2667,
+          "text": "Routing example | G151-1028\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1028: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather tha",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-638",
+          "score": 0.2634,
+          "text": "Routing example | G151-638\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 638: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_06",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-716",
+          "score": 0.3095,
+          "text": "Routing example | G151-716\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 716: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-326",
+          "score": 0.3095,
+          "text": "Routing example | G151-326\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 326: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1106",
+          "score": 0.2805,
+          "text": "Routing example | G151-1106\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1106: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appea",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-950",
+          "score": 0.2715,
+          "text": "Routing example | G151-950\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 950: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-482",
+          "score": 0.2692,
+          "text": "Routing example | G151-482\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 482: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should app",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-794",
+          "score": 0.2669,
+          "text": "Routing example | G151-794\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 794: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1028",
+          "score": 0.2667,
+          "text": "Routing example | G151-1028\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 1028: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather tha",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-638",
+          "score": 0.2634,
+          "text": "Routing example | G151-638\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; seed bars is incidental. Recommended route: route-equipment-loan; expected label: equipment-loan.\n\nAppendix note 638: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

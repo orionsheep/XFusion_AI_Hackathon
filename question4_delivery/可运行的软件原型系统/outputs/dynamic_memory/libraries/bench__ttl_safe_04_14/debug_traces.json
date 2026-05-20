@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_04_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-596",
+          "score": 0.3145,
+          "text": "Training memo | G155-596\nClara Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-716",
+          "score": 0.3033,
+          "text": "Training memo | G155-716\nGrace Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 716: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Grace Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-326",
+          "score": 0.3032,
+          "text": "Training memo | G155-326\nEthan Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 326: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Ethan Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-560",
+          "score": 0.2905,
+          "text": "Training memo | G155-560\nIsaac Ross sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 560: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Isaac Ross and Clara Reed used as the local referenc",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1106",
+          "score": 0.2776,
+          "text": "Training memo | G155-1106\nJulian Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 1106: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Julian Carter ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-572",
+          "score": 0.2713,
+          "text": "Training memo | G155-572\nClara Ward sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-548",
+          "score": 0.2713,
+          "text": "Training memo | G155-548\nClara Bailey sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1034",
+          "score": 0.2713,
+          "text": "Training memo | G155-1034\nClara Sullivan sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-596",
+          "score": 0.3145,
+          "text": "Training memo | G155-596\nClara Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-716",
+          "score": 0.3033,
+          "text": "Training memo | G155-716\nGrace Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 716: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Grace Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-326",
+          "score": 0.3032,
+          "text": "Training memo | G155-326\nEthan Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 326: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Ethan Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-560",
+          "score": 0.2905,
+          "text": "Training memo | G155-560\nIsaac Ross sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 560: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Isaac Ross and Clara Reed used as the local referenc",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1106",
+          "score": 0.2776,
+          "text": "Training memo | G155-1106\nJulian Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 1106: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Julian Carter ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-572",
+          "score": 0.2713,
+          "text": "Training memo | G155-572\nClara Ward sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-548",
+          "score": 0.2713,
+          "text": "Training memo | G155-548\nClara Bailey sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1034",
+          "score": 0.2713,
+          "text": "Training memo | G155-1034\nClara Sullivan sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-596",
+          "score": 0.3145,
+          "text": "Training memo | G155-596\nClara Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-716",
+          "score": 0.3033,
+          "text": "Training memo | G155-716\nGrace Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 716: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Grace Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-326",
+          "score": 0.3032,
+          "text": "Training memo | G155-326\nEthan Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 326: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Ethan Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-560",
+          "score": 0.2905,
+          "text": "Training memo | G155-560\nIsaac Ross sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 560: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Isaac Ross and Clara Reed used as the local referenc",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1106",
+          "score": 0.2776,
+          "text": "Training memo | G155-1106\nJulian Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 1106: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Julian Carter ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-572",
+          "score": 0.2713,
+          "text": "Training memo | G155-572\nClara Ward sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-548",
+          "score": 0.2713,
+          "text": "Training memo | G155-548\nClara Bailey sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1034",
+          "score": 0.2713,
+          "text": "Training memo | G155-1034\nClara Sullivan sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-596",
+          "score": 0.3145,
+          "text": "Training memo | G155-596\nClara Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-716",
+          "score": 0.3033,
+          "text": "Training memo | G155-716\nGrace Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 716: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Grace Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-326",
+          "score": 0.3032,
+          "text": "Training memo | G155-326\nEthan Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 326: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Ethan Carter an",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-560",
+          "score": 0.2905,
+          "text": "Training memo | G155-560\nIsaac Ross sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 560: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Isaac Ross and Clara Reed used as the local referenc",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1106",
+          "score": 0.2776,
+          "text": "Training memo | G155-1106\nJulian Carter sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.\n\nAppendix note 1106: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Julian Carter ",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-572",
+          "score": 0.2713,
+          "text": "Training memo | G155-572\nClara Ward sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-548",
+          "score": 0.2713,
+          "text": "Training memo | G155-548\nClara Bailey sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1034",
+          "score": 0.2713,
+          "text": "Training memo | G155-1034\nClara Sullivan sends a request tied to the exhibit setup review. The core issue sits with Pine Loft and Library Desk, the support clue is training binder, and the correct outcome is label front-desk-support routed through route-front-desk.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

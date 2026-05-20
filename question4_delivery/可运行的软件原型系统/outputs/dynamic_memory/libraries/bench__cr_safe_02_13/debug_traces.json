@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_02_13",
+      "answer": [
+        "便携音箱"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"便携音箱\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1144",
+          "score": 0.0961,
+          "text": "修订单｜G53-1144\n编目工坊 的旧记录包含 清风厅、15:21、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:21、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1138",
+          "score": 0.0961,
+          "text": "修订单｜G53-1138\n编目工坊 的旧记录包含 清风厅、09:39、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:39、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1132",
+          "score": 0.0961,
+          "text": "修订单｜G53-1132\n编目工坊 的旧记录包含 清风厅、11:57、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:57、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1126",
+          "score": 0.0961,
+          "text": "修订单｜G53-1126\n编目工坊 的旧记录包含 清风厅、13:15、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:15、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1120",
+          "score": 0.0961,
+          "text": "修订单｜G53-1120\n编目工坊 的旧记录包含 清风厅、15:33、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:33、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1114",
+          "score": 0.0961,
+          "text": "修订单｜G53-1114\n编目工坊 的旧记录包含 清风厅、09:51、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:51、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1108",
+          "score": 0.0961,
+          "text": "修订单｜G53-1108\n编目工坊 的旧记录包含 清风厅、11:09、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:09、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1102",
+          "score": 0.0961,
+          "text": "修订单｜G53-1102\n编目工坊 的旧记录包含 清风厅、13:27、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:27、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_02_13",
+      "answer": [
+        "便携音箱"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"便携音箱\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1144",
+          "score": 0.0961,
+          "text": "修订单｜G53-1144\n编目工坊 的旧记录包含 清风厅、15:21、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:21、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1138",
+          "score": 0.0961,
+          "text": "修订单｜G53-1138\n编目工坊 的旧记录包含 清风厅、09:39、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:39、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1132",
+          "score": 0.0961,
+          "text": "修订单｜G53-1132\n编目工坊 的旧记录包含 清风厅、11:57、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:57、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1126",
+          "score": 0.0961,
+          "text": "修订单｜G53-1126\n编目工坊 的旧记录包含 清风厅、13:15、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:15、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1120",
+          "score": 0.0961,
+          "text": "修订单｜G53-1120\n编目工坊 的旧记录包含 清风厅、15:33、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:33、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1114",
+          "score": 0.0961,
+          "text": "修订单｜G53-1114\n编目工坊 的旧记录包含 清风厅、09:51、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:51、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1108",
+          "score": 0.0961,
+          "text": "修订单｜G53-1108\n编目工坊 的旧记录包含 清风厅、11:09、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:09、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1102",
+          "score": 0.0961,
+          "text": "修订单｜G53-1102\n编目工坊 的旧记录包含 清风厅、13:27、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:27、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_02_13",
+      "answer": [
+        "便携音箱"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"便携音箱\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1144",
+          "score": 0.0961,
+          "text": "修订单｜G53-1144\n编目工坊 的旧记录包含 清风厅、15:21、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:21、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1138",
+          "score": 0.0961,
+          "text": "修订单｜G53-1138\n编目工坊 的旧记录包含 清风厅、09:39、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:39、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1132",
+          "score": 0.0961,
+          "text": "修订单｜G53-1132\n编目工坊 的旧记录包含 清风厅、11:57、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:57、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1126",
+          "score": 0.0961,
+          "text": "修订单｜G53-1126\n编目工坊 的旧记录包含 清风厅、13:15、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:15、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1120",
+          "score": 0.0961,
+          "text": "修订单｜G53-1120\n编目工坊 的旧记录包含 清风厅、15:33、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:33、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1114",
+          "score": 0.0961,
+          "text": "修订单｜G53-1114\n编目工坊 的旧记录包含 清风厅、09:51、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:51、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1108",
+          "score": 0.0961,
+          "text": "修订单｜G53-1108\n编目工坊 的旧记录包含 清风厅、11:09、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:09、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1102",
+          "score": 0.0961,
+          "text": "修订单｜G53-1102\n编目工坊 的旧记录包含 清风厅、13:27、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:27、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_02_13",
+      "answer": [
+        "便携音箱"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"便携音箱\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_02_13",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1144",
+          "score": 0.0961,
+          "text": "修订单｜G53-1144\n编目工坊 的旧记录包含 清风厅、15:21、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:21、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1138",
+          "score": 0.0961,
+          "text": "修订单｜G53-1138\n编目工坊 的旧记录包含 清风厅、09:39、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:39、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1132",
+          "score": 0.0961,
+          "text": "修订单｜G53-1132\n编目工坊 的旧记录包含 清风厅、11:57、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:57、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1126",
+          "score": 0.0961,
+          "text": "修订单｜G53-1126\n编目工坊 的旧记录包含 清风厅、13:15、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:15、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1120",
+          "score": 0.0961,
+          "text": "修订单｜G53-1120\n编目工坊 的旧记录包含 清风厅、15:33、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、16:33、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1114",
+          "score": 0.0961,
+          "text": "修订单｜G53-1114\n编目工坊 的旧记录包含 清风厅、09:51、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、10:51、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1108",
+          "score": 0.0961,
+          "text": "修订单｜G53-1108\n编目工坊 的旧记录包含 清风厅、11:09、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、12:09、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 2,
+          "chunk_id": "G53-1102",
+          "score": 0.0961,
+          "text": "修订单｜G53-1102\n编目工坊 的旧记录包含 清风厅、13:27、标签机 三个初始字段。审批后，系统将最终字段覆盖为 远山室、14:27、便携音箱。\n执行说明写明：服务点仍为 北门台，旧值不得再作为当前方案引用。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_02_13",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

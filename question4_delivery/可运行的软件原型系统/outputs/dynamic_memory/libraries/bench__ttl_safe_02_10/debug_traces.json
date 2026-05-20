@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_02_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-566",
+          "score": 0.3454,
+          "text": "Labeled case | G153-566\nRequest summary: Isaac Ross mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1028",
+          "score": 0.3081,
+          "text": "Labeled case | G153-1028\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.\n\nAppendix note 1028: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and corn puffs should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1052",
+          "score": 0.3067,
+          "text": "Labeled case | G153-1052\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-128",
+          "score": 0.3067,
+          "text": "Labeled case | G153-128\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-590",
+          "score": 0.3066,
+          "text": "Labeled case | G153-590\nRequest summary: Isaac Sullivan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1004",
+          "score": 0.3056,
+          "text": "Labeled case | G153-1004\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-152",
+          "score": 0.3056,
+          "text": "Labeled case | G153-152\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-104",
+          "score": 0.3056,
+          "text": "Labeled case | G153-104\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-566",
+          "score": 0.3454,
+          "text": "Labeled case | G153-566\nRequest summary: Isaac Ross mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1028",
+          "score": 0.3081,
+          "text": "Labeled case | G153-1028\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.\n\nAppendix note 1028: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and corn puffs should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1052",
+          "score": 0.3067,
+          "text": "Labeled case | G153-1052\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-128",
+          "score": 0.3067,
+          "text": "Labeled case | G153-128\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-590",
+          "score": 0.3066,
+          "text": "Labeled case | G153-590\nRequest summary: Isaac Sullivan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1004",
+          "score": 0.3056,
+          "text": "Labeled case | G153-1004\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-152",
+          "score": 0.3056,
+          "text": "Labeled case | G153-152\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-104",
+          "score": 0.3056,
+          "text": "Labeled case | G153-104\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-566",
+          "score": 0.3454,
+          "text": "Labeled case | G153-566\nRequest summary: Isaac Ross mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1028",
+          "score": 0.3081,
+          "text": "Labeled case | G153-1028\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.\n\nAppendix note 1028: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and corn puffs should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1052",
+          "score": 0.3067,
+          "text": "Labeled case | G153-1052\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-128",
+          "score": 0.3067,
+          "text": "Labeled case | G153-128\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-590",
+          "score": 0.3066,
+          "text": "Labeled case | G153-590\nRequest summary: Isaac Sullivan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1004",
+          "score": 0.3056,
+          "text": "Labeled case | G153-1004\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-152",
+          "score": 0.3056,
+          "text": "Labeled case | G153-152\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-104",
+          "score": 0.3056,
+          "text": "Labeled case | G153-104\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_10",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_10",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-566",
+          "score": 0.3454,
+          "text": "Labeled case | G153-566\nRequest summary: Isaac Ross mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1028",
+          "score": 0.3081,
+          "text": "Labeled case | G153-1028\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.\n\nAppendix note 1028: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and corn puffs should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1052",
+          "score": 0.3067,
+          "text": "Labeled case | G153-1052\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-128",
+          "score": 0.3067,
+          "text": "Labeled case | G153-128\nRequest summary: Isaac Ward mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-590",
+          "score": 0.3066,
+          "text": "Labeled case | G153-590\nRequest summary: Isaac Sullivan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1004",
+          "score": 0.3056,
+          "text": "Labeled case | G153-1004\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color amber remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-152",
+          "score": 0.3056,
+          "text": "Labeled case | G153-152\nRequest summary: Isaac Carter mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color blue remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-104",
+          "score": 0.3056,
+          "text": "Labeled case | G153-104\nRequest summary: Isaac Bailey mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: wayfinding-update. Route: route-wayfinding. Details such as corn puffs and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_10",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

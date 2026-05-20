@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memoryagent-scorer"
+version = "0.1.0"
+description = "Independent scorer for answer-to-answer evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "MemoryAgent Team" }
+]
+dependencies = [
+  "PyYAML>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+judge = []
+
+[project.scripts]
+scorer = "scorer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scorer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

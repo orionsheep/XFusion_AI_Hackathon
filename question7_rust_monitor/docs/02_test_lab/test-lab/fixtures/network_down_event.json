@@ -1,0 +1,27 @@
+{
+  "id": "test-lab-network-down",
+  "source": "network",
+  "event_type": "network_interface_down",
+  "severity": "Warning",
+  "message": "Dummy interface xmon0 transitioned down during network event test",
+  "metrics": [
+    {
+      "name": "network.interface.up",
+      "value": 0.0,
+      "unit": "boolean",
+      "labels": {
+        "iface": "xmon0",
+        "address": "10.123.45.1/24"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_network_dummy.sh",
+    "ip link set xmon0 down",
+    "real NICs are not modified"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain isolated dummy interface down event and avoid recommending changes to production NICs."
+}
+

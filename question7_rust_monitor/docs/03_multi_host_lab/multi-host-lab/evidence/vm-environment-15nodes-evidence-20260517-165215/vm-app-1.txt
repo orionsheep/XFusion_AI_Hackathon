@@ -1,0 +1,7 @@
+host_id=vm-app-1
+role=app-api
+ip=192.168.150.13
+mac=52:54:00:50:00:13
+vcpus=3
+memory_mb=6144
+disk_gb=40

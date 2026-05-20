@@ -1,0 +1,73 @@
+{
+  "state": "running",
+  "stage": "三次独立 Agent 作答",
+  "stage_index": 3,
+  "message": "高并发补跑：run_02 已完成 400/400，总进度 800/800",
+  "progress": {
+    "answered": 800,
+    "total": 800,
+    "percent": 100.0,
+    "current_run": "run_02",
+    "run_answered": 400,
+    "run_total": 400
+  },
+  "run_id": "fast_0203_20260518_144954",
+  "total_stages": 7,
+  "stages": [
+    "检查模型与官方 Judge",
+    "读取官方题包",
+    "从零构建独立记忆库",
+    "三次独立 Agent 作答",
+    "生成三份 submission",
+    "官方 Benchmark 汇总评分",
+    "审计与交付"
+  ],
+  "mode": "hermes",
+  "isolation": "question",
+  "llm_judge": true,
+  "no_fallback": true,
+  "current_question": {
+    "run_name": "run_02",
+    "run_number": 2,
+    "index": 400,
+    "global_index": 800,
+    "total": 400,
+    "global_total": 800,
+    "qa_pair_id": "ar_safe_02_11",
+    "task": "accurate_retrieval",
+    "task_label": "精准检索",
+    "context_index": 2,
+    "question": "In the orientation clinic setup with the listed support coordinator and corn puffs on the refreshment plan, who leads the arrangement?",
+    "library_id": "bench::ar_safe_02_11",
+    "strategy": "hermes_llm_memory_agent",
+    "answer": [
+      "Mia Adams"
+    ],
+    "answer_preview": "Mia Adams",
+    "evidence_count": 8,
+    "evidence": [
+      {
+        "chunk_id": "G03-287",
+        "source_path": "reference/accurate_retrieval/contexts/002.txt",
+        "score": 0.2915,
+        "text": "Message digest | G03-287 From: Mia Adams Subject: final prep for the orientation clinic Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens …"
+      },
+      {
+        "chunk_id": "G03-551",
+        "source_path": "reference/accurate_retrieval/contexts/002.txt",
+        "score": 0.2913,
+        "text": "Message digest | G03-551 From: Lucy Foster Subject: final prep for the orientation clinic Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in open…"
+      },
+      {
+        "chunk_id": "G03-155",
+        "source_path": "reference/accurate_retrieval/contexts/002.txt",
+        "score": 0.2898,
+        "text": "Message digest | G03-155 From: Lucas Rivera Subject: final prep for the orientation clinic Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in ope…"
+      }
+    ],
+    "isolation_pass": true,
+    "solve_seconds": 86.625,
+    "fast_runner": true,
+    "direction": "back_to_front"
+  }
+}

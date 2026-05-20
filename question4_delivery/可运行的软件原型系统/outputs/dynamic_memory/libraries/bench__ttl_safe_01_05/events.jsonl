@@ -1,0 +1,1 @@
+{"time": "2026-05-18 14:12:33", "event": "benchmark_library_built", "library_id": "bench::ttl_safe_01_05", "payload": {"qa_pair_id": "ttl_safe_01_05", "task": "test_time_learning", "context_index": 1, "source_path": "reference/test_time_learning/contexts/001.txt", "chunk_count": 1564}}

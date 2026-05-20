@@ -1,0 +1,22 @@
+{
+  "id": "fixture-memory-high",
+  "source": "memory",
+  "event_type": "memory_usage_high",
+  "severity": "Warning",
+  "message": "Memory usage is 94.00%",
+  "metrics": [
+    {
+      "name": "memory.usage",
+      "value": 94.0,
+      "unit": "%",
+      "labels": {},
+      "timestamp": 1779000001
+    }
+  ],
+  "evidence": [
+    "/proc/meminfo sampled",
+    "top RSS process: pid=100 name=demo-worker rss=2048MB",
+    "alarm threshold: 90.00%"
+  ],
+  "timestamp": 1779000001
+}

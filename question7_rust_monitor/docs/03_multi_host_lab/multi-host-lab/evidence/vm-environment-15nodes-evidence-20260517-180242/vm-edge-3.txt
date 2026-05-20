@@ -1,0 +1,7 @@
+host_id=vm-edge-3
+role=edge-node
+ip=192.168.150.24
+mac=52:54:00:50:00:24
+vcpus=1
+memory_mb=3072
+disk_gb=25

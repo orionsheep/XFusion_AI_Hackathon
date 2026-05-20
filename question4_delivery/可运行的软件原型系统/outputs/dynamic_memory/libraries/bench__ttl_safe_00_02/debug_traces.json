@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-508",
+          "score": 0.3471,
+          "text": "Labeled case | G151-508\nRequest summary: Ruby Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, wit",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1288",
+          "score": 0.3059,
+          "text": "Labeled case | G151-1288\nRequest summary: Grace Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.\n\nAppendix note 1288: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related sign",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-046",
+          "score": 0.304,
+          "text": "Labeled case | G151-046\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-946",
+          "score": 0.3029,
+          "text": "Labeled case | G151-946\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-298",
+          "score": 0.3,
+          "text": "Labeled case | G151-298\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-718",
+          "score": 0.2997,
+          "text": "Labeled case | G151-718\nRequest summary: Isaac Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-970",
+          "score": 0.2994,
+          "text": "Labeled case | G151-970\nRequest summary: Ruby Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1198",
+          "score": 0.2989,
+          "text": "Labeled case | G151-1198\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-508",
+          "score": 0.3471,
+          "text": "Labeled case | G151-508\nRequest summary: Ruby Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, wit",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1288",
+          "score": 0.3059,
+          "text": "Labeled case | G151-1288\nRequest summary: Grace Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.\n\nAppendix note 1288: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related sign",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-046",
+          "score": 0.304,
+          "text": "Labeled case | G151-046\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-946",
+          "score": 0.3029,
+          "text": "Labeled case | G151-946\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-298",
+          "score": 0.3,
+          "text": "Labeled case | G151-298\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-718",
+          "score": 0.2997,
+          "text": "Labeled case | G151-718\nRequest summary: Isaac Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-970",
+          "score": 0.2994,
+          "text": "Labeled case | G151-970\nRequest summary: Ruby Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1198",
+          "score": 0.2989,
+          "text": "Labeled case | G151-1198\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-508",
+          "score": 0.3471,
+          "text": "Labeled case | G151-508\nRequest summary: Ruby Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, wit",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1288",
+          "score": 0.3059,
+          "text": "Labeled case | G151-1288\nRequest summary: Grace Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.\n\nAppendix note 1288: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related sign",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-046",
+          "score": 0.304,
+          "text": "Labeled case | G151-046\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-946",
+          "score": 0.3029,
+          "text": "Labeled case | G151-946\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-298",
+          "score": 0.3,
+          "text": "Labeled case | G151-298\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-718",
+          "score": 0.2997,
+          "text": "Labeled case | G151-718\nRequest summary: Isaac Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-970",
+          "score": 0.2994,
+          "text": "Labeled case | G151-970\nRequest summary: Ruby Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1198",
+          "score": 0.2989,
+          "text": "Labeled case | G151-1198\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-508",
+          "score": 0.3471,
+          "text": "Labeled case | G151-508\nRequest summary: Ruby Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, wit",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1288",
+          "score": 0.3059,
+          "text": "Labeled case | G151-1288\nRequest summary: Grace Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color blue remain contextual only.\n\nAppendix note 1288: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related sign",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-046",
+          "score": 0.304,
+          "text": "Labeled case | G151-046\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-946",
+          "score": 0.3029,
+          "text": "Labeled case | G151-946\nRequest summary: Ruby Ellis mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-298",
+          "score": 0.3,
+          "text": "Labeled case | G151-298\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-718",
+          "score": 0.2997,
+          "text": "Labeled case | G151-718\nRequest summary: Isaac Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-970",
+          "score": 0.2994,
+          "text": "Labeled case | G151-970\nRequest summary: Ruby Morgan mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color gold remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 0,
+          "chunk_id": "G151-1198",
+          "score": 0.2989,
+          "text": "Labeled case | G151-1198\nRequest summary: Nathan Evans mentions the community reading lab; the main action concerns River Lab and Garden Desk, with a secondary question about the placement of the welcome board.\nGold label: front-desk-support. Route: route-front-desk. Details such as apple chips and badge color silver remain contextual only.",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

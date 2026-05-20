@@ -1,0 +1,279 @@
+{
+  "schema": "openclaw.tools.catalog.v1",
+  "agent": "openclaw-industrial-control-agent",
+  "displayName": "OpenClaw 工控板工具集",
+  "description": "把赛题附件、硬件资料和当前项目的可执行控制能力统一导入为 OpenClaw 可发现、可调用、可追溯的工具。",
+  "sourceResources": {
+    "attachmentIndex": "openclaw/resources/attachment-index.json",
+    "softwareAttachments": "openclaw/resources/software_attachments",
+    "hardwareConfig": "config/hardware.json",
+    "systemPrompt": "openclaw/system-prompt.md",
+    "skill": "skills/industrial-control-board/SKILL.md"
+  },
+  "profiles": [
+    {
+      "id": "industrial-board-full",
+      "label": "Industrial Board Full",
+      "description": "比赛演示推荐配置：允许硬件控制、状态诊断、日志证据和附件资料检索。",
+      "allow": [
+        "read_temperature_humidity",
+        "set_rgb_light",
+        "blink_rgb_light",
+        "trigger_alarm",
+        "temperature_condition_control",
+        "board_doctor",
+        "serial_doctor",
+        "hardware_acceptance",
+        "export_dialogue_history",
+        "hardware_knowledge_lookup",
+        "open_attachment_resource"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "industrial_control",
+      "label": "工业控制执行工具",
+      "description": "这些工具会通过当前项目的 OpenClaw Agent 链路执行，结果写入 logs/dialogue.jsonl。",
+      "tools": [
+        {
+          "id": "read_temperature_humidity",
+          "label": "读取当前温湿度",
+          "source": "workspace",
+          "description": "读取 WS105/WS115 RS485 温湿度传感器，真实硬件使用 JHB100 /dev/ttyUSB1，sim 模式返回明确标注的模拟数据。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "hardware": {
+                "type": "string",
+                "enum": ["auto", "remote", "local", "sim"],
+                "default": "auto"
+              }
+            }
+          },
+          "commandTemplates": {
+            "auto": "npm run openclaw:chat -- --hardware auto --instruction \"读取当前温湿度\"",
+            "remote": "npm run openclaw:chat -- --hardware remote --instruction \"读取当前温湿度\"",
+            "sim": "npm run openclaw:chat -- --hardware sim --instruction \"读取当前温湿度\""
+          },
+          "returns": ["temperature_c", "humidity_rh", "port", "address", "attempts", "ok"]
+        },
+        {
+          "id": "set_rgb_light",
+          "label": "设置三色灯颜色",
+          "source": "workspace",
+          "description": "控制 YX75R-RYG 三色声光报警器红、黄、绿、关闭。当前真实硬件文档与代码支持 red/yellow/green/off，不声称支持不存在的蓝灯。",
+          "inputSchema": {
+            "type": "object",
+            "required": ["color"],
+            "properties": {
+              "color": {
+                "type": "string",
+                "enum": ["red", "yellow", "green", "off"]
+              },
+              "hardware": {
+                "type": "string",
+                "enum": ["auto", "remote", "local", "sim"],
+                "default": "auto"
+              }
+            }
+          },
+          "commandTemplates": {
+            "red": "npm run openclaw:chat -- --hardware remote --instruction \"三色灯变红\"",
+            "yellow": "npm run openclaw:chat -- --hardware remote --instruction \"三色灯变黄\"",
+            "green": "npm run openclaw:chat -- --hardware remote --instruction \"三色灯变绿\"",
+            "off": "npm run openclaw:chat -- --hardware remote --instruction \"关闭三色灯\""
+          },
+          "returns": ["light", "mode", "port", "address", "frames", "responses", "ok"]
+        },
+        {
+          "id": "blink_rgb_light",
+          "label": "三色灯闪烁 N 次",
+          "source": "workspace",
+          "description": "让红/黄/绿三色灯按指定次数闪烁，默认比赛演示为绿色闪烁 5 次。",
+          "inputSchema": {
+            "type": "object",
+            "required": ["color", "times"],
+            "properties": {
+              "color": {
+                "type": "string",
+                "enum": ["red", "yellow", "green"]
+              },
+              "times": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 5
+              },
+              "hardware": {
+                "type": "string",
+                "enum": ["auto", "remote", "local", "sim"],
+                "default": "auto"
+              }
+            }
+          },
+          "commandTemplates": {
+            "green_5": "npm run openclaw:chat -- --hardware remote --instruction \"绿色闪烁 5 次\"",
+            "red_3": "npm run openclaw:chat -- --hardware remote --instruction \"红色闪烁 3 次\""
+          },
+          "returns": ["light", "mode", "count", "elapsed_sec", "ok"]
+        },
+        {
+          "id": "trigger_alarm",
+          "label": "触发独立蜂鸣/声警报",
+          "source": "workspace",
+          "description": "触发 YX75R-RYG 独立声警报/蜂鸣器播放通道。现场默认先设音量 12（原 30 的 40%）、选择 FLASH，再用 Addr 06 60 03 00 NN 按物理顺序播放指定曲目且警灯不亮；声光报警使用红灯爆闪 + 声音。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "duration": {
+                "type": "number",
+                "default": 1
+              },
+              "track": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 2
+              },
+              "hardware": {
+                "type": "string",
+                "enum": ["auto", "remote", "local", "sim"],
+                "default": "auto"
+              }
+            }
+          },
+          "commandTemplates": {
+            "remote": "npm run openclaw:chat -- --hardware remote --instruction \"让警报的声音响1s\"",
+            "remote_track_2": "npm run openclaw:chat -- --hardware remote --instruction \"让第2首警报声响2s\"",
+            "sim": "npm run openclaw:chat -- --hardware sim --instruction \"让警报的声音响1s\"",
+            "sound_light": "npm run openclaw:chat -- --hardware remote --instruction \"红灯声光报警1s\""
+          },
+          "returns": ["sound", "buzzer", "duration_sec", "alarm", "light", "mode", "ok"]
+        },
+        {
+          "id": "temperature_condition_control",
+          "label": "温度阈值联动",
+          "source": "workspace",
+          "description": "读取当前温度，判断阈值，超过则红灯报警，否则绿灯，并返回完整判断过程。",
+          "inputSchema": {
+            "type": "object",
+            "required": ["operator", "threshold"],
+            "properties": {
+              "operator": {
+                "type": "string",
+                "enum": [">", "<", ">=", "<="],
+                "default": ">"
+              },
+              "threshold": {
+                "type": "number",
+                "default": 25
+              },
+              "true_actions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": ["set_light_red", "trigger_alarm"]
+              },
+              "false_actions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": ["set_light_green"]
+              },
+              "hardware": {
+                "type": "string",
+                "enum": ["auto", "remote", "local", "sim"],
+                "default": "auto"
+              }
+            }
+          },
+          "commandTemplates": {
+            "remote": "npm run openclaw:chat -- --hardware remote --instruction \"温度超过 25°C 时三色灯变红并触发警报，否则变绿\"",
+            "sim": "npm run openclaw:chat -- --hardware sim --instruction \"温度超过 25°C 时三色灯变红并触发警报，否则变绿\""
+          },
+          "returns": ["temperature_c", "threshold_c", "light", "alarm", "sensor", "light_result", "ok"]
+        }
+      ]
+    },
+    {
+      "id": "diagnostics_and_evidence",
+      "label": "诊断与证据工具",
+      "description": "用于现场排障、串口识别、OpenClaw 执行证据导出。",
+      "tools": [
+        {
+          "id": "board_doctor",
+          "label": "JHB100 连接诊断",
+          "source": "workspace",
+          "description": "检查 JHB100 网口、SSH、远程执行条件。",
+          "commandTemplates": {
+            "default": "npm run board -- --host 192.168.1.101 --user root"
+          }
+        },
+        {
+          "id": "serial_doctor",
+          "label": "串口识别诊断",
+          "source": "workspace",
+          "description": "列出当前系统可见串口，用于判断 USB/RS485 设备是否被系统识别。",
+          "commandTemplates": {
+            "default": "npm run serial"
+          }
+        },
+        {
+          "id": "hardware_acceptance",
+          "label": "真实硬件全量验收",
+          "source": "workspace",
+          "description": "顺序调用温湿度、红黄绿灯、闪烁、关灯、独立声警报和阈值联动，输出 JSON 证据。",
+          "commandTemplates": {
+            "remote": "npm run hardware:acceptance -- --hardware remote --alarm-track 2 --alarm-seconds 2",
+            "sim": "npm run hardware:acceptance -- --hardware sim"
+          },
+          "returns": ["checked_tools", "passed_tools", "results", "ok"]
+        },
+        {
+          "id": "export_dialogue_history",
+          "label": "导出对话与执行历史",
+          "source": "workspace",
+          "description": "把 logs/dialogue.jsonl 导出为 HTML 证据报告，默认保存到桌面 HTML报告 目录。",
+          "commandTemplates": {
+            "default": "npm run export-history"
+          }
+        }
+      ]
+    },
+    {
+      "id": "attachment_resources",
+      "label": "附件资料检索工具",
+      "description": "这些工具把赛题附件导入为 OpenClaw 可引用资源，供 Agent 回答硬件、接线和排障问题。",
+      "tools": [
+        {
+          "id": "hardware_knowledge_lookup",
+          "label": "硬件知识检索",
+          "source": "resource",
+          "description": "读取 config/hardware.json、system-prompt、skill 和附件索引，回答硬件能力、协议和接线问题。",
+          "resources": [
+            "config/hardware.json",
+            "openclaw/system-prompt.md",
+            "skills/industrial-control-board/SKILL.md",
+            "openclaw/resources/attachment-index.json"
+          ]
+        },
+        {
+          "id": "open_attachment_resource",
+          "label": "打开附件资源",
+          "source": "resource",
+          "description": "按资源组打开 JHB100 PDF、温湿度图集、三色灯图集、接线图集、Windows 调试工具包。",
+          "resourceGroups": [
+            "jhb100_user_guide",
+            "tricolor_light_docs",
+            "temperature_humidity_sensor_docs",
+            "board_wiring_reference",
+            "windows_debug_tools",
+            "embedded_payload_archive"
+          ],
+          "index": "openclaw/resources/attachment-index.json"
+        }
+      ]
+    }
+  ]
+}

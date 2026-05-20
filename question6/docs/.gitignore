@@ -1,0 +1,15 @@
+.omx/
+**/node_modules/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Local secrets. API keys should be supplied through the GUI or environment variables.
+.env
+.env.*
+!.env.example

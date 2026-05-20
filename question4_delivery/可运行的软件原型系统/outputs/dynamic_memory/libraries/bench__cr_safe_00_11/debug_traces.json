@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_00_11",
+      "answer": [
+        "清风厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"清风厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1144",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1144\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 15:21，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 16:21，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1138",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1138\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 09:39，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 10:39，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1132",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1132\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 11:57，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 12:57，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1126",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1126\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 13:15，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 14:15，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1120",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1120\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 15:33，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 16:33，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1114",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1114\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 09:51，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 10:51，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1108",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1108\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 11:09，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 12:09，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1102",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1102\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 13:27，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 14:27，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_00_11",
+      "answer": [
+        "清风厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"清风厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1144",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1144\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 15:21，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 16:21，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1138",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1138\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 09:39，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 10:39，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1132",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1132\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 11:57，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 12:57，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1126",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1126\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 13:15，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 14:15，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1120",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1120\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 15:33，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 16:33，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1114",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1114\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 09:51，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 10:51，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1108",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1108\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 11:09，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 12:09，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1102",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1102\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 13:27，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 14:27，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_00_11",
+      "answer": [
+        "清风厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"清风厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 2116,
+          "posting_lists": 2116
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1144",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1144\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 15:21，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 16:21，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1138",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1138\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 09:39，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 10:39，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1132",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1132\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 11:57，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 12:57，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1126",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1126\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 13:15，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 14:15，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1120",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1120\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 15:33，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 16:33，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1114",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1114\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 09:51，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 10:51，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1108",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1108\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 11:09，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 12:09，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 0,
+          "chunk_id": "G51-1102",
+          "score": 0.1146,
+          "text": "会议纪要｜G51-1102\n议题：展陈复核会 调整事项。最初草案将场地写为 竹影坊，开始时间写为 13:27，主设备写为 培训手册箱。\n讨论阶段补充了 清风厅 与 平板车 两项备选方案。决议栏最终确认：活动改到 清风厅，开始时间改为 14:27，现行设备改为 平板车。 纪要附注强调：旧房间 竹影坊 与旧设备 培训手册箱 仅作历史留档。",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

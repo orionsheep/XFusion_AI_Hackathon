@@ -1,0 +1,169 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor once --collector iodelay --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "iodelay-iodelay_summary-nvme0n1-1779027861",
+    "source": "iodelay",
+    "event_type": "iodelay_summary",
+    "severity": "Info",
+    "message": "I/O delay estimate for nvme0n1: busy 0.00%, ops/s 0.00, await 0.00 ms",
+    "metrics": [
+      {
+        "name": "iodelay.busy_percent",
+        "value": 0.0,
+        "unit": "%",
+        "labels": {
+          "device": "nvme0n1"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.ops_per_sec",
+        "value": 0.0,
+        "unit": "ops/s",
+        "labels": {
+          "device": "nvme0n1"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.await_approx_ms",
+        "value": 0.0,
+        "unit": "ms",
+        "labels": {
+          "device": "nvme0n1"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.io_in_progress",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {
+          "device": "nvme0n1"
+        },
+        "timestamp": 1779027861
+      }
+    ],
+    "evidence": [
+      "/proc/diskstats delta sampled",
+      "device=nvme0n1",
+      "busy alarm threshold: 80.00%",
+      "busy resume threshold: 60.00%",
+      "read/write ops alarm threshold: 10000 ops/s",
+      "reads/writes delta: 0",
+      "calculation method: delta(io_ms) / elapsed_ms, delta(read_ms + write_ms) / delta_ops"
+    ],
+    "timestamp": 1779027861
+  },
+  {
+    "id": "iodelay-iodelay_summary-nvme0n1p1-1779027861",
+    "source": "iodelay",
+    "event_type": "iodelay_summary",
+    "severity": "Info",
+    "message": "I/O delay estimate for nvme0n1p1: busy 0.00%, ops/s 0.00, await 0.00 ms",
+    "metrics": [
+      {
+        "name": "iodelay.busy_percent",
+        "value": 0.0,
+        "unit": "%",
+        "labels": {
+          "device": "nvme0n1p1"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.ops_per_sec",
+        "value": 0.0,
+        "unit": "ops/s",
+        "labels": {
+          "device": "nvme0n1p1"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.await_approx_ms",
+        "value": 0.0,
+        "unit": "ms",
+        "labels": {
+          "device": "nvme0n1p1"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.io_in_progress",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {
+          "device": "nvme0n1p1"
+        },
+        "timestamp": 1779027861
+      }
+    ],
+    "evidence": [
+      "/proc/diskstats delta sampled",
+      "device=nvme0n1p1",
+      "busy alarm threshold: 80.00%",
+      "busy resume threshold: 60.00%",
+      "read/write ops alarm threshold: 10000 ops/s",
+      "reads/writes delta: 0",
+      "calculation method: delta(io_ms) / elapsed_ms, delta(read_ms + write_ms) / delta_ops"
+    ],
+    "timestamp": 1779027861
+  },
+  {
+    "id": "iodelay-iodelay_summary-nvme0n1p2-1779027861",
+    "source": "iodelay",
+    "event_type": "iodelay_summary",
+    "severity": "Info",
+    "message": "I/O delay estimate for nvme0n1p2: busy 0.00%, ops/s 0.00, await 0.00 ms",
+    "metrics": [
+      {
+        "name": "iodelay.busy_percent",
+        "value": 0.0,
+        "unit": "%",
+        "labels": {
+          "device": "nvme0n1p2"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.ops_per_sec",
+        "value": 0.0,
+        "unit": "ops/s",
+        "labels": {
+          "device": "nvme0n1p2"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.await_approx_ms",
+        "value": 0.0,
+        "unit": "ms",
+        "labels": {
+          "device": "nvme0n1p2"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "iodelay.io_in_progress",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {
+          "device": "nvme0n1p2"
+        },
+        "timestamp": 1779027861
+      }
+    ],
+    "evidence": [
+      "/proc/diskstats delta sampled",
+      "device=nvme0n1p2",
+      "busy alarm threshold: 80.00%",
+      "busy resume threshold: 60.00%",
+      "read/write ops alarm threshold: 10000 ops/s",
+      "reads/writes delta: 0",
+      "calculation method: delta(io_ms) / elapsed_ms, delta(read_ms + write_ms) / delta_ops"
+    ],
+    "timestamp": 1779027861
+  }
+]

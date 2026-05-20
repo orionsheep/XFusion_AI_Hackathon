@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "model_configured": false,
+  "base_url": "http://218.28.9.108:50053/v1",
+  "model": "xfusion/DeepSeek-V4-Flash",
+  "agent_mode": "agent_workflow_adapter",
+  "mode": "fallback_no_api_key",
+  "note": "API key is loaded from environment and never exposed"
+}

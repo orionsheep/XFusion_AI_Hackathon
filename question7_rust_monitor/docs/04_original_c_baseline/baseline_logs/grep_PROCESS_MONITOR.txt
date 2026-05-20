@@ -1,0 +1,29 @@
+./sysmonitor-1.3.2/test/process/process_llt.c:731:    ret = parse_process_monitor_delay("PROCESS_MONITOR_DELAY", "off");
+./sysmonitor-1.3.2/test/process/process_llt.c:733:    ret = parse_process_monitor_delay("PROCESS_MONITOR_DELAY", "on");
+./sysmonitor-1.3.2/test/process/process_llt.c:735:    ret = parse_process_monitor_delay("PROCESS_MONITOR_DELAY", "ON");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:73:    (void)exec_cmd_test("echo 'PROCESS_MONITOR=\"test\"' > /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:74:    (void)exec_cmd_test("echo 'PROCESS_MONITOR_PERIOD=\"-1\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:86:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'PROCESS_MONITOR set error'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:88:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'PROCESS_MONITOR_PERIOD set error'");
+./sysmonitor-1.3.2/test/common/common_llt.c:344:    CU_ASSERT(parse_value_bool("PROCESS_MONITOR", "ON", &result) == true);
+./sysmonitor-1.3.2/test/common/common_llt.c:346:    CU_ASSERT(parse_value_bool("PROCESS_MONITOR", "on", &result) == true);
+./sysmonitor-1.3.2/test/common/common_llt.c:348:    CU_ASSERT(parse_value_bool("PROCESS_MONITOR", "OFF", &result) == true);
+./sysmonitor-1.3.2/test/common/common_llt.c:350:    CU_ASSERT(parse_value_bool("PROCESS_MONITOR", "off", &result) == true);
+./sysmonitor-1.3.2/test/common/common_llt.c:353:    CU_ASSERT(parse_value_bool("PROCESS_MONITOR", "Off", &result) == false);
+./sysmonitor-1.3.2/src/sysmonitor.c:527:        log_printf(LOG_INFO, "PROCESS_MONITOR_PERIOD set error");
+./sysmonitor-1.3.2/src/sysmonitor.c:661:    { "PROCESS_MONITOR", _parse__process_monitor },
+./sysmonitor-1.3.2/src/sysmonitor.c:662:    { "PROCESS_MONITOR_PERIOD", _parse__process_monitor_period },
+./sysmonitor-1.3.2/src/sysmonitor.c:664:    { "PROCESS_MONITOR_DELAY", _parse_process_monitor_delay },
+./sysmonitor-1.3.2/conf/sysmonitor:2:PROCESS_MONITOR="on"
+./sysmonitor-1.3.2/conf/sysmonitor:5:PROCESS_MONITOR_PERIOD="3"
+./sysmonitor-1.3.2/conf/sysmonitor:67:# Sysmonitor wait all service finish when 'PROCESS_MONITOR_DELAY' set 'on' or 'PROCESS_MONITOR_DELAY' item is null.
+./sysmonitor-1.3.2/conf/sysmonitor:68:# Not wait all service finish when 'PROCESS_MONITOR_DELAY' set 'off'.
+./sysmonitor-1.3.2/conf/sysmonitor:69:PROCESS_MONITOR_DELAY="on"
+./docs/en/sysmonitor_user_guide.md:17:Configuration file **/etc/sysconfig/sysmonitor** of sysmonitor defines the monitoring period of each monitoring item and specifies whether to enable monitoring. Spaces are not allowed between the configuration item, equal sign (=), and configuration value, for example, **PROCESS_MONITOR="on"**.
+./docs/en/sysmonitor_user_guide.md:23:| PROCESS_MONITOR           | Whether to enable key process monitoring. The value can be **on** or **off**.               | No      | on                                   |
+./docs/en/sysmonitor_user_guide.md:24:| PROCESS_MONITOR_PERIOD    | Monitoring period on key processes, in seconds.                              | No      | 3                                     |
+./docs/en/sysmonitor_user_guide.md:43:| PROCESS_MONITOR_DELAY     | Whether to wait until all monitoring items are normal when sysmonitor is started. The value can be **on** (wait) or **off** (do not wait).| No      | on                                   |
+./docs/zh/sysmonitor_user_guide.md:19:sysmonitor 有一个主配置文件(`/etc/sysconfig/sysmonitor`)，用于配置各监控项的监控周期、是否需要监控。配置项的=和"之间不能有空格,如`PROCESS_MONITOR="on"`。
+./docs/zh/sysmonitor_user_guide.md:25:| PROCESS_MONITOR           | 设定是否开启关键进程监控，on为开启，off为关闭                | 否       | on                                   |
+./docs/zh/sysmonitor_user_guide.md:26:| PROCESS_MONITOR_PERIOD    | 设置关键进程监控的周期，单位秒                               | 否       | 3s                                     |
+./docs/zh/sysmonitor_user_guide.md:45:| PROCESS_MONITOR_DELAY     | sysmonitor 启动时，是否等待所有的监控项都正常，on为等待，off为不等待 | 否       | on                                   |

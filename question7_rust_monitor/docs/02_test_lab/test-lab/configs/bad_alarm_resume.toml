@@ -1,0 +1,18 @@
+[runtime]
+tick_secs = 5
+
+[cpu]
+enabled = true
+alarm = 50.0
+resume = 60.0
+period_secs = 10
+
+[disk]
+enabled = true
+period_secs = 30
+
+[[disk.mounts]]
+path = "/"
+alarm = 90.0
+resume = 80.0
+

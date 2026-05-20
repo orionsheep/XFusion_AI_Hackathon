@@ -1,0 +1,24 @@
+[runtime]
+tick_secs = 5
+
+[cpu]
+enabled = true
+alarm = 90.0
+resume = 80.0
+period_secs = 10
+
+[disk]
+enabled = true
+period_secs = 5
+
+[[disk.mounts]]
+path = "/mnt/sysmonitor-missing-mount"
+alarm = 60.0
+resume = 45.0
+
+[inode]
+enabled = true
+alarm = 60.0
+resume = 45.0
+period_secs = 5
+

@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_02_17",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-105",
+          "score": 0.3132,
+          "text": "Routing example | G153-105\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-105 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-963",
+          "score": 0.2996,
+          "text": "Routing example | G153-963\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 963: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1275",
+          "score": 0.2799,
+          "text": "Routing example | G153-1275\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 1275: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips shou",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-825",
+          "score": 0.2767,
+          "text": "Routing example | G153-825\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-825 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-573",
+          "score": 0.2749,
+          "text": "Routing example | G153-573\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-495",
+          "score": 0.2748,
+          "text": "Routing example | G153-495\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 495: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-885",
+          "score": 0.2748,
+          "text": "Routing example | G153-885\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 885: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-183",
+          "score": 0.2748,
+          "text": "Routing example | G153-183\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 183: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_17",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-105",
+          "score": 0.3132,
+          "text": "Routing example | G153-105\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-105 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-963",
+          "score": 0.2996,
+          "text": "Routing example | G153-963\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 963: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1275",
+          "score": 0.2799,
+          "text": "Routing example | G153-1275\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 1275: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips shou",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-825",
+          "score": 0.2767,
+          "text": "Routing example | G153-825\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-825 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-573",
+          "score": 0.2749,
+          "text": "Routing example | G153-573\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-495",
+          "score": 0.2748,
+          "text": "Routing example | G153-495\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 495: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-885",
+          "score": 0.2748,
+          "text": "Routing example | G153-885\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 885: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-183",
+          "score": 0.2748,
+          "text": "Routing example | G153-183\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 183: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_17",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-105",
+          "score": 0.3132,
+          "text": "Routing example | G153-105\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-105 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-963",
+          "score": 0.2996,
+          "text": "Routing example | G153-963\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 963: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1275",
+          "score": 0.2799,
+          "text": "Routing example | G153-1275\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 1275: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips shou",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-825",
+          "score": 0.2767,
+          "text": "Routing example | G153-825\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-825 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-573",
+          "score": 0.2749,
+          "text": "Routing example | G153-573\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-495",
+          "score": 0.2748,
+          "text": "Routing example | G153-495\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 495: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-885",
+          "score": 0.2748,
+          "text": "Routing example | G153-885\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 885: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-183",
+          "score": 0.2748,
+          "text": "Routing example | G153-183\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 183: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_17",
+      "answer": [
+        "room-booking"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"room-booking\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_02_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-105",
+          "score": 0.3132,
+          "text": "Routing example | G153-105\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-105 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-963",
+          "score": 0.2996,
+          "text": "Routing example | G153-963\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 963: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips should appear as related signal",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-1275",
+          "score": 0.2799,
+          "text": "Routing example | G153-1275\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 1275: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chips shou",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-825",
+          "score": 0.2767,
+          "text": "Routing example | G153-825\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G153-825 keeps returning to the relationship between Sun Court, Studio Desk, the portable s",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-573",
+          "score": 0.2749,
+          "text": "Routing example | G153-573\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-495",
+          "score": 0.2748,
+          "text": "Routing example | G153-495\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 495: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-885",
+          "score": 0.2748,
+          "text": "Routing example | G153-885\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 885: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 2,
+          "chunk_id": "G153-183",
+          "score": 0.2748,
+          "text": "Routing example | G153-183\nWhen a request about the navigation desk drill is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Sun Court, Studio Desk, and portable speaker; apple chips is incidental. Recommended route: route-room-booking; expected label: room-booking.\n\nAppendix note 183: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and apple chip",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_02_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

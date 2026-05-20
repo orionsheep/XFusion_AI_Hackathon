@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_03_17",
+      "answer": [
+        "书湾厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"书湾厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_03_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1004",
+          "score": 0.298,
+          "text": "服务台流水｜G04-1004\n导览台演练 当班负责人 任明远，复核人 宋景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:21，开场 11:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-104",
+          "score": 0.2977,
+          "text": "服务台流水｜G04-104\n导览台演练 当班负责人 任明远，复核人 宋景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 15:21，开场 15:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-125",
+          "score": 0.1256,
+          "text": "服务台流水｜G04-125\n编目工坊 当班负责人 宋景川，复核人 罗若宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:48，开场 12:28。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-983",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-983\n编目工坊 当班负责人 陆星阑，复核人 任明远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 14:54，开场 14:34。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-083",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-083\n编目工坊 当班负责人 陆星阑，复核人 任明远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:54，开场 10:34。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1025",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-1025\n编目工坊 当班负责人 宋景川，复核人 罗若宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 08:48，开场 08:28。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1142",
+          "score": 0.0915,
+          "text": "服务台流水｜G04-1142\n导览台演练 当班负责人 陈予安，复核人 梁星阑。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 13:27，开场 13:07。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 导览台演练 这类场景中，像 G04-1142 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 米香块 的相对顺序， 并以 陈予安 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-764",
+          "score": 0.091,
+          "text": "服务台流水｜G04-764\n导览台演练 当班负责人 温明远，复核人 陈景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:21，开场 11:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 导览台演练 这类场景中，像 G04-764 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 米香块 的相对顺序， 并以 温明远 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_03_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_03_17",
+      "answer": [
+        "书湾厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"书湾厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_03_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1004",
+          "score": 0.298,
+          "text": "服务台流水｜G04-1004\n导览台演练 当班负责人 任明远，复核人 宋景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:21，开场 11:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-104",
+          "score": 0.2977,
+          "text": "服务台流水｜G04-104\n导览台演练 当班负责人 任明远，复核人 宋景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 15:21，开场 15:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-125",
+          "score": 0.1256,
+          "text": "服务台流水｜G04-125\n编目工坊 当班负责人 宋景川，复核人 罗若宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:48，开场 12:28。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-983",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-983\n编目工坊 当班负责人 陆星阑，复核人 任明远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 14:54，开场 14:34。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-083",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-083\n编目工坊 当班负责人 陆星阑，复核人 任明远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:54，开场 10:34。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1025",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-1025\n编目工坊 当班负责人 宋景川，复核人 罗若宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 08:48，开场 08:28。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1142",
+          "score": 0.0915,
+          "text": "服务台流水｜G04-1142\n导览台演练 当班负责人 陈予安，复核人 梁星阑。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 13:27，开场 13:07。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 导览台演练 这类场景中，像 G04-1142 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 米香块 的相对顺序， 并以 陈予安 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-764",
+          "score": 0.091,
+          "text": "服务台流水｜G04-764\n导览台演练 当班负责人 温明远，复核人 陈景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:21，开场 11:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 导览台演练 这类场景中，像 G04-764 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 米香块 的相对顺序， 并以 温明远 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_03_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_03_17",
+      "answer": [
+        "书湾厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"书湾厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_03_17",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1004",
+          "score": 0.298,
+          "text": "服务台流水｜G04-1004\n导览台演练 当班负责人 任明远，复核人 宋景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:21，开场 11:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-104",
+          "score": 0.2977,
+          "text": "服务台流水｜G04-104\n导览台演练 当班负责人 任明远，复核人 宋景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 15:21，开场 15:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-125",
+          "score": 0.1256,
+          "text": "服务台流水｜G04-125\n编目工坊 当班负责人 宋景川，复核人 罗若宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:48，开场 12:28。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-983",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-983\n编目工坊 当班负责人 陆星阑，复核人 任明远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 14:54，开场 14:34。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-083",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-083\n编目工坊 当班负责人 陆星阑，复核人 任明远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:54，开场 10:34。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1025",
+          "score": 0.1255,
+          "text": "服务台流水｜G04-1025\n编目工坊 当班负责人 宋景川，复核人 罗若宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 08:48，开场 08:28。物资栏：主设备 标签机，备用设备 便携音箱，零食 米香块。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-1142",
+          "score": 0.0915,
+          "text": "服务台流水｜G04-1142\n导览台演练 当班负责人 陈予安，复核人 梁星阑。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 13:27，开场 13:07。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 导览台演练 这类场景中，像 G04-1142 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 米香块 的相对顺序， 并以 陈予安 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 3,
+          "chunk_id": "G04-764",
+          "score": 0.091,
+          "text": "服务台流水｜G04-764\n导览台演练 当班负责人 温明远，复核人 陈景川。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:21，开场 11:01。物资栏：主设备 便携音箱，备用设备 标签机，零食 米香块。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 导览台演练 这类场景中，像 G04-764 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 米香块 的相对顺序， 并以 温明远 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_03_17",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

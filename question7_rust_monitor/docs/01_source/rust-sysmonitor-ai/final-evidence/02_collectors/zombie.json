@@ -1,0 +1,66 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor once --collector zombie --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "zombie-zombie_process_summary-1779027860",
+    "source": "zombie",
+    "event_type": "zombie_process_summary",
+    "severity": "Info",
+    "message": "Zombie process count is 1",
+    "metrics": [
+      {
+        "name": "zombie.count",
+        "value": 1.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "process.skipped",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      }
+    ],
+    "evidence": [
+      "/proc scanned for zombie processes",
+      "skipped pid count: 0",
+      "alarm threshold: 1",
+      "resume threshold: 0",
+      "zombie process: pid=427450 ppid=427258 name=firefox cmd=<empty>"
+    ],
+    "timestamp": 1779027860
+  },
+  {
+    "id": "zombie-zombie_process_high-1779027860",
+    "source": "zombie",
+    "event_type": "zombie_process_high",
+    "severity": "Warning",
+    "message": "Zombie process count is 1",
+    "metrics": [
+      {
+        "name": "zombie.count",
+        "value": 1.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "process.skipped",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      }
+    ],
+    "evidence": [
+      "/proc scanned for zombie processes",
+      "skipped pid count: 0",
+      "alarm threshold: 1",
+      "resume threshold: 0",
+      "zombie process: pid=427450 ppid=427258 name=firefox cmd=<empty>"
+    ],
+    "timestamp": 1779027860
+  }
+]

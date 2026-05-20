@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-968",
+          "score": 0.2485,
+          "text": "Desk ledger | G01-968\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-068",
+          "score": 0.2483,
+          "text": "Desk ledger | G01-068\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2143,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-188",
+          "score": 0.2117,
+          "text": "Desk ledger | G01-188\nProgram: catalog workshop. Lead: Nathan Carter. Support: Miles Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 188: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-518",
+          "score": 0.2115,
+          "text": "Desk ledger | G01-518\nProgram: catalog workshop. Lead: Ella Carter. Support: Grace Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:39; start 13:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 518: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-728",
+          "score": 0.2088,
+          "text": "Desk ledger | G01-728\nProgram: catalog workshop. Lead: Adrian Carter. Support: Noah Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1208",
+          "score": 0.2084,
+          "text": "Desk ledger | G01-1208\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-308",
+          "score": 0.2082,
+          "text": "Desk ledger | G01-308\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-968",
+          "score": 0.2485,
+          "text": "Desk ledger | G01-968\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-068",
+          "score": 0.2483,
+          "text": "Desk ledger | G01-068\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2143,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-188",
+          "score": 0.2117,
+          "text": "Desk ledger | G01-188\nProgram: catalog workshop. Lead: Nathan Carter. Support: Miles Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 188: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-518",
+          "score": 0.2115,
+          "text": "Desk ledger | G01-518\nProgram: catalog workshop. Lead: Ella Carter. Support: Grace Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:39; start 13:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 518: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-728",
+          "score": 0.2088,
+          "text": "Desk ledger | G01-728\nProgram: catalog workshop. Lead: Adrian Carter. Support: Noah Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1208",
+          "score": 0.2084,
+          "text": "Desk ledger | G01-1208\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-308",
+          "score": 0.2082,
+          "text": "Desk ledger | G01-308\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-968",
+          "score": 0.2485,
+          "text": "Desk ledger | G01-968\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-068",
+          "score": 0.2483,
+          "text": "Desk ledger | G01-068\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2143,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-188",
+          "score": 0.2117,
+          "text": "Desk ledger | G01-188\nProgram: catalog workshop. Lead: Nathan Carter. Support: Miles Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 188: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-518",
+          "score": 0.2115,
+          "text": "Desk ledger | G01-518\nProgram: catalog workshop. Lead: Ella Carter. Support: Grace Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:39; start 13:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 518: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-728",
+          "score": 0.2088,
+          "text": "Desk ledger | G01-728\nProgram: catalog workshop. Lead: Adrian Carter. Support: Noah Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1208",
+          "score": 0.2084,
+          "text": "Desk ledger | G01-1208\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-308",
+          "score": 0.2082,
+          "text": "Desk ledger | G01-308\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Harbor Hall\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-968",
+          "score": 0.2485,
+          "text": "Desk ledger | G01-968\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-068",
+          "score": 0.2483,
+          "text": "Desk ledger | G01-068\nProgram: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color coral; note color green. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1178",
+          "score": 0.2143,
+          "text": "Desk ledger | G01-1178\nProgram: catalog workshop. Lead: Grace Carter. Support: Sofia Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color green; note color teal. All values on this row are current.\n\nAppendix note 1178: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-188",
+          "score": 0.2117,
+          "text": "Desk ledger | G01-188\nProgram: catalog workshop. Lead: Nathan Carter. Support: Miles Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color teal; note color blue. All values on this row are current.\n\nAppendix note 188: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-518",
+          "score": 0.2115,
+          "text": "Desk ledger | G01-518\nProgram: catalog workshop. Lead: Ella Carter. Support: Grace Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 13:39; start 13:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.\n\nAppendix note 518: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-728",
+          "score": 0.2088,
+          "text": "Desk ledger | G01-728\nProgram: catalog workshop. Lead: Adrian Carter. Support: Noah Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1208",
+          "score": 0.2084,
+          "text": "Desk ledger | G01-1208\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color silver; note color amber. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-308",
+          "score": 0.2082,
+          "text": "Desk ledger | G01-308\nProgram: catalog workshop. Lead: Aiden Carter. Support: Caleb Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.\nSchedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.\nVisual line: badge color gold; note color silver. All values on this row are current.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

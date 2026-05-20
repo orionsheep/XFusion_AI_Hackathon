@@ -1,0 +1,1231 @@
+{
+  "task_type": "Conflict_Resolution",
+  "contexts": [
+    {
+      "context_index": 0,
+      "context_file": "contexts/000.txt"
+    },
+    {
+      "context_index": 1,
+      "context_file": "contexts/001.txt"
+    },
+    {
+      "context_index": 2,
+      "context_file": "contexts/002.txt"
+    },
+    {
+      "context_index": 3,
+      "context_file": "contexts/003.txt"
+    },
+    {
+      "context_index": 4,
+      "context_file": "contexts/004.txt"
+    },
+    {
+      "context_index": 5,
+      "context_file": "contexts/005.txt"
+    }
+  ],
+  "qa_pairs": [
+    {
+      "qa_pair_id": "cr_safe_00_01",
+      "context_index": 0,
+      "query_index": 0,
+      "question": "展陈复核会 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "清风厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_02",
+      "context_index": 0,
+      "query_index": 1,
+      "question": "创作彩排 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "13:00"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_03",
+      "context_index": 0,
+      "query_index": 2,
+      "question": "展陈复核会 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "平板车"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_04",
+      "context_index": 0,
+      "query_index": 3,
+      "question": "创作彩排 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_05",
+      "context_index": 0,
+      "query_index": 4,
+      "question": "展陈复核会 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_06",
+      "context_index": 0,
+      "query_index": 5,
+      "question": "创作彩排 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_07",
+      "context_index": 0,
+      "query_index": 6,
+      "question": "展陈复核会 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "10:15"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_08",
+      "context_index": 0,
+      "query_index": 7,
+      "question": "创作彩排 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "培训手册箱"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_09",
+      "context_index": 0,
+      "query_index": 8,
+      "question": "展陈复核会 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_10",
+      "context_index": 0,
+      "query_index": 9,
+      "question": "创作彩排 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "星河坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_11",
+      "context_index": 0,
+      "query_index": 10,
+      "question": "展陈复核会 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "清风厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_12",
+      "context_index": 0,
+      "query_index": 11,
+      "question": "创作彩排 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "15:30"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_13",
+      "context_index": 0,
+      "query_index": 12,
+      "question": "展陈复核会 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "平板车"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_14",
+      "context_index": 0,
+      "query_index": 13,
+      "question": "创作彩排 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_15",
+      "context_index": 0,
+      "query_index": 14,
+      "question": "展陈复核会 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_16",
+      "context_index": 0,
+      "query_index": 15,
+      "question": "创作彩排 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_00_17",
+      "context_index": 0,
+      "query_index": 16,
+      "question": "展陈复核会 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "12:45"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_01",
+      "context_index": 1,
+      "query_index": 17,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "North Studio"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_02",
+      "context_index": 1,
+      "query_index": 18,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "13:00"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_03",
+      "context_index": 1,
+      "query_index": 19,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "welcome board"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_04",
+      "context_index": 1,
+      "query_index": 20,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_05",
+      "context_index": 1,
+      "query_index": 21,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_06",
+      "context_index": 1,
+      "query_index": 22,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Pine Loft"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_07",
+      "context_index": 1,
+      "query_index": 23,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "10:15"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_08",
+      "context_index": 1,
+      "query_index": 24,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "camera kit"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_09",
+      "context_index": 1,
+      "query_index": 25,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_10",
+      "context_index": 1,
+      "query_index": 26,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "River Lab"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_11",
+      "context_index": 1,
+      "query_index": 27,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "North Studio"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_12",
+      "context_index": 1,
+      "query_index": 28,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "15:30"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_13",
+      "context_index": 1,
+      "query_index": 29,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "welcome board"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_14",
+      "context_index": 1,
+      "query_index": 30,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_15",
+      "context_index": 1,
+      "query_index": 31,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_16",
+      "context_index": 1,
+      "query_index": 32,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Pine Loft"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_01_17",
+      "context_index": 1,
+      "query_index": 33,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "12:45"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_01",
+      "context_index": 2,
+      "query_index": 34,
+      "question": "编目工坊 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "远山室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_02",
+      "context_index": 2,
+      "query_index": 35,
+      "question": "导览台演练 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "13:00"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_03",
+      "context_index": 2,
+      "query_index": 36,
+      "question": "编目工坊 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "便携音箱"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_04",
+      "context_index": 2,
+      "query_index": 37,
+      "question": "导览台演练 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_05",
+      "context_index": 2,
+      "query_index": 38,
+      "question": "编目工坊 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "清风厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_06",
+      "context_index": 2,
+      "query_index": 39,
+      "question": "导览台演练 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "晨光室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_07",
+      "context_index": 2,
+      "query_index": 40,
+      "question": "编目工坊 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "10:15"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_08",
+      "context_index": 2,
+      "query_index": 41,
+      "question": "导览台演练 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "标签机"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_09",
+      "context_index": 2,
+      "query_index": 42,
+      "question": "编目工坊 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_10",
+      "context_index": 2,
+      "query_index": 43,
+      "question": "导览台演练 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_11",
+      "context_index": 2,
+      "query_index": 44,
+      "question": "编目工坊 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "远山室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_12",
+      "context_index": 2,
+      "query_index": 45,
+      "question": "导览台演练 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "15:30"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_13",
+      "context_index": 2,
+      "query_index": 46,
+      "question": "编目工坊 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "便携音箱"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_14",
+      "context_index": 2,
+      "query_index": 47,
+      "question": "导览台演练 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_15",
+      "context_index": 2,
+      "query_index": 48,
+      "question": "编目工坊 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "清风厅"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_16",
+      "context_index": 2,
+      "query_index": 49,
+      "question": "导览台演练 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "晨光室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_02_17",
+      "context_index": 2,
+      "query_index": 50,
+      "question": "编目工坊 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "12:45"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_01",
+      "context_index": 3,
+      "query_index": 51,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_02",
+      "context_index": 3,
+      "query_index": 52,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "13:00"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_03",
+      "context_index": 3,
+      "query_index": 53,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "training binder"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_04",
+      "context_index": 3,
+      "query_index": 54,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "context_index": 3,
+      "query_index": 55,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "North Studio"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_06",
+      "context_index": 3,
+      "query_index": 56,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_07",
+      "context_index": 3,
+      "query_index": 57,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "10:15"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_08",
+      "context_index": 3,
+      "query_index": 58,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "tablet cart"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_09",
+      "context_index": 3,
+      "query_index": 59,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_10",
+      "context_index": 3,
+      "query_index": 60,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "Pine Loft"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_11",
+      "context_index": 3,
+      "query_index": 61,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_12",
+      "context_index": 3,
+      "query_index": 62,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "15:30"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_13",
+      "context_index": 3,
+      "query_index": 63,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "training binder"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_14",
+      "context_index": 3,
+      "query_index": 64,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_15",
+      "context_index": 3,
+      "query_index": 65,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "North Studio"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_16",
+      "context_index": 3,
+      "query_index": 66,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_03_17",
+      "context_index": 3,
+      "query_index": 67,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "12:45"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_01",
+      "context_index": 4,
+      "query_index": 68,
+      "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_02",
+      "context_index": 4,
+      "query_index": 69,
+      "question": "社区阅读课 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "16:21"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_03",
+      "context_index": 4,
+      "query_index": 70,
+      "question": "社区阅读课 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "相机包"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_04",
+      "context_index": 4,
+      "query_index": 71,
+      "question": "社区阅读课 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_05",
+      "context_index": 4,
+      "query_index": 72,
+      "question": "社区阅读课 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "远山室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_06",
+      "context_index": 4,
+      "query_index": 73,
+      "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_07",
+      "context_index": 4,
+      "query_index": 74,
+      "question": "社区阅读课 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "12:21"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_08",
+      "context_index": 4,
+      "query_index": 75,
+      "question": "社区阅读课 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "相机包"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_09",
+      "context_index": 4,
+      "query_index": 76,
+      "question": "社区阅读课 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_10",
+      "context_index": 4,
+      "query_index": 77,
+      "question": "社区阅读课 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "远山室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_11",
+      "context_index": 4,
+      "query_index": 78,
+      "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_12",
+      "context_index": 4,
+      "query_index": 79,
+      "question": "社区阅读课 更新完成后，当前开始时间应该记成多少？",
+      "answer": [
+        "16:21"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_13",
+      "context_index": 4,
+      "query_index": 80,
+      "question": "社区阅读课 经过覆盖后，现行设备应写什么？",
+      "answer": [
+        "相机包"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_14",
+      "context_index": 4,
+      "query_index": 81,
+      "question": "社区阅读课 还可以继续沿用最初房间吗？",
+      "answer": [
+        "不能"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_15",
+      "context_index": 4,
+      "query_index": 82,
+      "question": "社区阅读课 这条记录里，哪个旧房间已经失效？",
+      "answer": [
+        "远山室"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_04_16",
+      "context_index": 4,
+      "query_index": 83,
+      "question": "社区阅读课 这条调整链最后应采用哪个房间？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_01",
+      "context_index": 5,
+      "query_index": 84,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_02",
+      "context_index": 5,
+      "query_index": 85,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "16:21"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_03",
+      "context_index": 5,
+      "query_index": 86,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "label printer"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_04",
+      "context_index": 5,
+      "query_index": 87,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_05",
+      "context_index": 5,
+      "query_index": 88,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_06",
+      "context_index": 5,
+      "query_index": 89,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_07",
+      "context_index": 5,
+      "query_index": 90,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "12:21"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_08",
+      "context_index": 5,
+      "query_index": 91,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "label printer"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_09",
+      "context_index": 5,
+      "query_index": 92,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_10",
+      "context_index": 5,
+      "query_index": 93,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_11",
+      "context_index": 5,
+      "query_index": 94,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_12",
+      "context_index": 5,
+      "query_index": 95,
+      "question": "What is the final start time for this update chain?",
+      "answer": [
+        "16:21"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_13",
+      "context_index": 5,
+      "query_index": 96,
+      "question": "Which equipment is final for this update chain?",
+      "answer": [
+        "label printer"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_14",
+      "context_index": 5,
+      "query_index": 97,
+      "question": "Should the earlier room on this update chain still be used?",
+      "answer": [
+        "No"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_15",
+      "context_index": 5,
+      "query_index": 98,
+      "question": "Which room should be ignored on this update chain?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    },
+    {
+      "qa_pair_id": "cr_safe_05_16",
+      "context_index": 5,
+      "query_index": 99,
+      "question": "What is the final room for this update chain?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "conflict-resolution",
+      "metric_group": "cr_final_value",
+      "sub_dataset": "safe_green_cr"
+    }
+  ]
+}

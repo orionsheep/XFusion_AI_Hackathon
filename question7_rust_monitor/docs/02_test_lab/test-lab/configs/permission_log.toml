@@ -1,0 +1,20 @@
+[runtime]
+pid_file = "/tmp/rust-sysmonitor-permission-test.pid"
+log_file = "/root/sysmonitor/permission-test.log"
+tick_secs = 5
+
+[cpu]
+enabled = true
+alarm = 90.0
+resume = 80.0
+period_secs = 10
+
+[disk]
+enabled = true
+period_secs = 30
+
+[[disk.mounts]]
+path = "/"
+alarm = 90.0
+resume = 80.0
+

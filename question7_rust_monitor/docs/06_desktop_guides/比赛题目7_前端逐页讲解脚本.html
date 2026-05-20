@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>比赛题目7 - 前端逐页讲解脚本</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --paper: #ffffff;
+      --ink: #151922;
+      --muted: #5d6777;
+      --line: #d9e0ea;
+      --blue: #225cff;
+      --green: #0f8a55;
+      --amber: #9a6700;
+      --red: #bb2b2b;
+      --soft-blue: #edf3ff;
+      --soft-green: #eaf8f0;
+      --soft-amber: #fff5df;
+      --soft-red: #fff0f0;
+      --code: #111827;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.62;
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 36px));
+      margin: 24px auto 56px;
+    }
+
+    header,
+    section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 10px 26px rgba(29, 42, 62, 0.06);
+    }
+
+    header {
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 23px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+
+    p { margin: 8px 0; }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-weight: 750;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .sub {
+      margin: 12px 0 0;
+      max-width: 920px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .pill,
+    button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 6px;
+      padding: 7px 11px;
+      color: #243043;
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    button { cursor: pointer; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    aside {
+      position: sticky;
+      top: 14px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 13px;
+    }
+
+    aside a {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 6px;
+      color: #28364c;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    aside a:hover {
+      background: var(--soft-blue);
+      color: var(--blue);
+    }
+
+    section {
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    .lead {
+      font-size: 18px;
+      color: #273348;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fff;
+    }
+
+    .card h3 { margin-top: 0; }
+
+    .ok { background: var(--soft-green); border-color: #bfe8d2; }
+    .warn { background: var(--soft-amber); border-color: #f0d7a3; }
+    .risk { background: var(--soft-red); border-color: #efc3c3; }
+    .info { background: var(--soft-blue); border-color: #cbd9ff; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef2f8;
+      text-align: left;
+    }
+
+    ul,
+    ol {
+      margin: 8px 0 12px 22px;
+      padding: 0;
+    }
+
+    li { margin: 5px 0; }
+
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      background: #eef1f5;
+      border: 1px solid #dde3ec;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 0.92em;
+    }
+
+    pre {
+      background: var(--code);
+      color: #eff6ff;
+      border-radius: 8px;
+      padding: 13px 14px;
+      overflow: auto;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 8px;
+      margin: 2px 4px 2px 0;
+      font-size: 12px;
+      font-weight: 650;
+      color: #2d3b51;
+      background: #fff;
+    }
+
+    .step-title {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .time {
+      color: #fff;
+      background: var(--blue);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .where {
+      color: var(--blue);
+      font-weight: 750;
+    }
+
+    .point {
+      color: var(--red);
+      font-weight: 750;
+    }
+
+    .say {
+      border-left: 4px solid var(--blue);
+      background: var(--soft-blue);
+      padding: 11px 13px;
+      border-radius: 0 8px 8px 0;
+      margin: 10px 0;
+      color: #172957;
+      font-weight: 650;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .route {
+      display: grid;
+      grid-template-columns: 120px 180px 1fr;
+      gap: 10px;
+      align-items: start;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      margin: 10px 0;
+      background: #fff;
+    }
+
+    .route .page-name {
+      font-weight: 750;
+      color: #22314a;
+    }
+
+    .route .mouse {
+      color: var(--red);
+      font-weight: 750;
+    }
+
+    .route .script {
+      color: #263241;
+    }
+
+    @media (max-width: 900px) {
+      .wrap { width: min(100% - 24px, 1180px); margin-top: 12px; }
+      header { padding: 22px; }
+      h1 { font-size: 28px; }
+      .layout { grid-template-columns: 1fr; }
+      aside { position: static; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .route { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .wrap { width: auto; margin: 0; }
+      aside, .top-actions { display: none; }
+      .layout { display: block; }
+      header, section { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">比赛题目7 · 前端讲解用</p>
+      <h1>Rust SysMonitor AI Fleet 前端逐页讲解脚本</h1>
+      <p class="sub">
+        这份脚本用于最后答辩时直接对着 Control Center 前端讲。每一步都写明：
+        应该切到哪个页面、鼠标指向哪个区域、要说什么、如果评委追问该补充什么。
+      </p>
+      <div class="top-actions">
+        <button onclick="window.print()">打印 / 导出 PDF</button>
+        <a class="pill" href="http://39.107.221.247:18080/control-center">打开前端 Control Center</a>
+        <span class="pill">建议讲解：6-8 分钟</span>
+        <span class="pill">核心讲法：前端是证据入口，后端是 Rust 重构主体</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside>
+        <a href="#principle">讲解原则</a>
+        <a href="#timeline">总时间线</a>
+        <a href="#open">0. 打开页面</a>
+        <a href="#fleet">1. 集群总览</a>
+        <a href="#hosts">2. 主机列表</a>
+        <a href="#metrics">3. 指标监控</a>
+        <a href="#incidents">4. 事件中心 / AI 分析</a>
+        <a href="#ai-chat">5. AI 问答</a>
+        <a href="#remediation">6. 处置建议</a>
+        <a href="#tasks">7. 远程任务</a>
+        <a href="#audit">8. 审计日志</a>
+        <a href="#demo-panel">9. 最终 Demo 验证面板</a>
+        <a href="#collector-explain">Collector 解释</a>
+        <a href="#closing">收尾话术</a>
+      </aside>
+
+      <main>
+        <section id="principle">
+          <h2>讲解原则</h2>
+          <div class="grid-2">
+            <div class="card ok">
+              <h3>要反复强调</h3>
+              <ul>
+                <li>这是赛题 7：Rust 重构操作系统智能监控模块。</li>
+                <li>前端只是展示入口，背后是 Rust collector、Controller、Agent、AI-lite 和 dry-run 处置。</li>
+                <li>页面里的主机、事件、指标来自真实 Controller API，不是静态 mock。</li>
+                <li>AI 只做分析建议，处置默认 dry-run，不直接执行危险命令。</li>
+              </ul>
+            </div>
+            <div class="card warn">
+              <h3>不要把重点讲偏</h3>
+              <ul>
+                <li>不要把它讲成“做了一个好看的 dashboard”。</li>
+                <li>不要主动强调复杂部署平台、Danger Mode、任意 SSH。</li>
+                <li>不要说 AI 会自动修复服务器。</li>
+                <li>不要展示或说出 API Key。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="say">
+            总主线：我先用 Rust 重构 sysmonitor 的核心监控能力，再用 Controller/Agent 把它扩展到 15 台 VM，最后用这个前端把监控、异常、AI 分析和安全处置闭环展示出来。
+          </div>
+        </section>
+
+        <section id="timeline">
+          <h2>总时间线</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>前端页面</th>
+                <th>鼠标指向</th>
+                <th>讲解目标</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>0:00-0:30</td>
+                <td>打开首页</td>
+                <td>左上角 Rust SysMonitor、Topbar 的 Controller / Nodes / Permission</td>
+                <td>建立项目定位：Rust 重构 + 多主机智能监控。</td>
+              </tr>
+              <tr>
+                <td>0:30-1:40</td>
+                <td>集群总览</td>
+                <td>总主机数、在线节点、集群拓扑、最近 Incidents</td>
+                <td>证明 15 VM Fleet 是真实联动。</td>
+              </tr>
+              <tr>
+                <td>1:40-2:50</td>
+                <td>主机列表</td>
+                <td>CPU / Memory / Disk / FD / Zombie / 事件/分钟</td>
+                <td>解释核心 collector 采集了什么。</td>
+              </tr>
+              <tr>
+                <td>2:50-3:40</td>
+                <td>指标监控</td>
+                <td>CPU 曲线、内存曲线、I/O 状态、事件速率</td>
+                <td>说明指标来自事件快照，支持趋势观察。</td>
+              </tr>
+              <tr>
+                <td>3:40-4:50</td>
+                <td>事件中心 / AI 分析</td>
+                <td>Pipeline、Incident 列表、AI-lite Diagnosis、Root Cause、Evidence</td>
+                <td>说明本地 AI-lite 可解释分析闭环。</td>
+              </tr>
+              <tr>
+                <td>4:50-5:40</td>
+                <td>AI 问答</td>
+                <td>问题输入框、mode/model、Evidence、Used Context、Safety Notes</td>
+                <td>说明自然语言分析只读 Controller 上下文。</td>
+              </tr>
+              <tr>
+                <td>5:40-6:40</td>
+                <td>处置建议 / 远程任务 / 审计</td>
+                <td>Safe、Dry-run、executed=false、Rejected、Audit ID</td>
+                <td>证明系统有安全边界和审计闭环。</td>
+              </tr>
+              <tr>
+                <td>6:40-结束</td>
+                <td>最终 Demo 验证面板</td>
+                <td>Collector、AI-lite Explain、Remediation Dry-run、Safe Fault Injection</td>
+                <td>用固定安全动作做最终验证。</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="open">
+          <h2>0. 打开页面</h2>
+          <pre>http://39.107.221.247:18080/control-center</pre>
+          <div class="route">
+            <div class="page-name">页面位置</div>
+            <div class="mouse">鼠标指向</div>
+            <div class="script">讲解话术</div>
+            <div>浏览器地址栏</div>
+            <div>URL <code>/control-center</code></div>
+            <div>这里是最终演示入口。它不是单独的静态页面，而是由 Rust Controller 服务出来的 Control Center 前端。</div>
+            <div>左侧顶部</div>
+            <div>Rust SysMonitor / AI Fleet</div>
+            <div>项目名说明了两个核心：Rust 重构，以及多主机 AI Fleet 管理能力。</div>
+            <div>顶部状态栏</div>
+            <div>Permission · Safe、Controller、Nodes、Last sync、刷新按钮</div>
+            <div>这里先说明系统默认是 Safe 权限，不提供任意命令输入。Controller 和 Nodes 显示前端正在连接真实控制面数据。</div>
+          </div>
+        </section>
+
+        <section id="fleet">
+          <h2>1. 集群总览</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>集群总览</code>，或访问 <code>/control-center</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>页面标题</div>
+            <div>“集群总览 / Fleet Overview / last sync”</div>
+            <div>这里先证明页面不是静态截图，last sync 会跟随刷新更新，数据源来自 Controller 或 live proxy。</div>
+            <div>顶部按钮</div>
+            <div>“刷新”按钮</div>
+            <div>这个按钮会真实调用后端 API 重新拉取 fleet、hosts、events、incidents，不是只做前端动画。</div>
+            <div>Summary cards</div>
+            <div>总主机数、在线节点、AI 报告、处置模式</div>
+            <div>这里讲 15 台 VM Agent 已注册到 Controller，页面展示的是多主机状态汇总。处置模式显示 Dry-run only，说明默认不做真实危险操作。</div>
+            <div>集群拓扑</div>
+            <div>控制面、WEB、应用、数据库、缓存、消息队列、演练节点、边缘节点</div>
+            <div>这里解释角色分组：role 如果缺失，会按 host_id pattern 做展示归一化，例如 vm-web、vm-db、vm-cache，但不会伪造 CPU/Memory/Disk 指标。</div>
+            <div>右侧 Incidents</div>
+            <div>最近 Incidents 列表和风险颜色</div>
+            <div>这里从监控数据过渡到异常管理：Controller 不只是收集指标，还会把 Warning/Critical 事件聚合成 incident。</div>
+          </div>
+          <div class="say">
+            建议原话：这一页我主要展示系统已经从单机 sysmonitor 扩展为 15 台 VM 的 Fleet。左侧拓扑说明主机角色，右侧 incidents 说明监控事件已经被控制面聚合，顶部 Safe / Dry-run 说明系统默认保守安全。
+          </div>
+        </section>
+
+        <section id="hosts">
+          <h2>2. 主机列表</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>主机列表</code>，路径 <code>/control-center/hosts</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>筛选条</div>
+            <div>所有、Critical、Warning、Healthy、控制面、WEB、数据库等 filter chip</div>
+            <div>这里说明分组是按真实 host role 和 host_id 归一化出来的，评委可以看到未分类应该为 0，说明角色映射已经稳定。</div>
+            <div>表格主机列</div>
+            <div>主机名、IP</div>
+            <div>每一行代表一台 Agent 主机。hostname 缺失时前端会用 host_id 展示，不会大量显示 unknown。</div>
+            <div>角色列</div>
+            <div>role badge</div>
+            <div>角色用于区分控制面、WEB、应用、数据库、缓存等，方便评委理解 15 VM 的拓扑。</div>
+            <div>风险列</div>
+            <div>RiskBadge</div>
+            <div>风险不是前端随便染色，它来自事件严重级别、critical/warning 统计和 incident 聚合。</div>
+            <div>CPU / Memory / Disk</div>
+            <div>三个进度条</div>
+            <div>这里重点讲真实 collector：CPU 来自 /proc/stat，Memory 来自 /proc/meminfo，Disk 来自文件系统 statvfs 或挂载点统计。</div>
+            <div>FD / Zombie</div>
+            <div>FD 数值、Zombie 数值</div>
+            <div>FD 表示文件描述符，用于发现连接或文件句柄泄漏；Zombie 表示僵尸进程，用于发现父进程没有回收子进程的问题。</div>
+            <div>事件/分钟</div>
+            <div>events/min 数字和小 sparkline</div>
+            <div>这里强调已经修复：events/min 只统计最近 60 秒事件，不再拿累计 event_count 伪装速率。</div>
+            <div>Agent 列</div>
+            <div>Agent online / version</div>
+            <div>这里说明 Agent 在线状态来自 heartbeat；如果版本缺失但在线，会显示 Agent online，而不是误导性的 unknown。</div>
+          </div>
+
+          <h3>在主机列表里讲 collector</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>前端列/指标</th>
+                <th>背后 collector</th>
+                <th>一句话解释</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>CPU</td><td>CPU collector</td><td>监控 CPU 使用率和负载，用于发现计算资源过载。</td></tr>
+              <tr><td>Memory</td><td>Memory collector</td><td>监控内存使用率、已用和可用内存，用于发现内存压力和 OOM 风险。</td></tr>
+              <tr><td>Disk</td><td>Disk collector</td><td>监控磁盘空间使用率，用于发现日志或数据目录即将写满。</td></tr>
+              <tr><td>FD</td><td>FD collector</td><td>监控文件描述符数量，用于发现连接泄漏或句柄耗尽。</td></tr>
+              <tr><td>Zombie</td><td>Zombie collector</td><td>监控僵尸进程数量，用于发现进程回收异常。</td></tr>
+              <tr><td>事件/分钟</td><td>Event aggregation</td><td>统计最近 60 秒上报事件，反映当前活跃异常和采样频率。</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="metrics">
+          <h2>3. 指标监控</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>指标监控</code>，路径 <code>/control-center/metrics</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>CPU 使用率图</div>
+            <div>折线图区域</div>
+            <div>这里说明图表来自 recent events 的 cpu.usage metric snapshots，用于观察 fleet 层面的 CPU 趋势。</div>
+            <div>内存使用率图</div>
+            <div>折线图区域</div>
+            <div>Memory collector 会持续上报 memory.usage，页面把这些事件快照聚合成曲线。</div>
+            <div>I/O 状态图</div>
+            <div>busy / await 曲线</div>
+            <div>I/O Delay 用于发现磁盘响应慢、数据库写入阻塞或日志写入卡顿。</div>
+            <div>事件速率图</div>
+            <div>events/min</div>
+            <div>这个图辅助判断最近事件是否突然增多，能快速定位异常爆发时段。</div>
+            <div>主机指标快照表</div>
+            <div>CPU 趋势、磁盘趋势、事件、Zombie、FD</div>
+            <div>这是 Host List 的指标补充视图，适合横向对比 15 台主机哪台资源更紧张。</div>
+          </div>
+        </section>
+
+        <section id="incidents">
+          <h2>4. 事件中心 / AI 分析</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>事件中心</code> 或 <code>AI 分析</code>。这两个入口当前都进入 Incident Center。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>页面标题</div>
+            <div>“事件中心 · AI 分析”</div>
+            <div>这里开始讲智能分析闭环：事件不是只展示日志，而是进入 AI-lite 分析流程。</div>
+            <div>Pipeline</div>
+            <div>Analyze、Explain、Plan 等流程节点</div>
+            <div>这条 pipeline 表示从事件聚合到根因摘要，再到处置计划生成的流程。</div>
+            <div>左侧 Incidents</div>
+            <div>incident 列表、critical/high/medium filter</div>
+            <div>这里选一个 Critical 或 High 事件，说明事件包含主机、年龄、风险等级。</div>
+            <div>中间 AI-lite Diagnosis</div>
+            <div>Diagnosis、Root Cause、Evidence、Suggested Actions</div>
+            <div>这里是重点：AI-lite 是本地规则、趋势和证据链推理，不依赖外部模型。每个结论都带 evidence。</div>
+            <div>生成 AI 报告按钮</div>
+            <div>右上角“生成 AI 报告”</div>
+            <div>这个按钮调用 Rust Controller 的 /api/demo/generate-ai-report，从事件生成本地 AI-lite report。</div>
+            <div>右侧受影响主机/处置计划</div>
+            <div>主机卡片和处置计划区域</div>
+            <div>这里把分析和处置连接起来：先 explain，再生成 dry-run 计划，不直接执行真实危险动作。</div>
+          </div>
+          <div class="say">
+            建议原话：AI-lite 的价值不是“看起来像 AI”，而是每个诊断都能回到事件、指标、主机和规则证据。评委问原因时，我可以指出 Root Cause 和 Evidence 区域。
+          </div>
+        </section>
+
+        <section id="ai-chat">
+          <h2>5. AI 问答</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>AI 问答</code>，路径 <code>/control-center/ai-chat</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>页面标题</div>
+            <div>Chat with Controller context / no key in browser</div>
+            <div>这里说明 AI 问答只调用 Rust Controller 的 /api/ai-chat，浏览器不会直连模型 API，也不会暴露 API Key。</div>
+            <div>右上角 badge</div>
+            <div>“只读分析”和“刷新上下文”</div>
+            <div>只读分析是安全边界：AI 可以分析 fleet 风险，但不能执行命令、不能 SSH、不能绕过 allowlist。</div>
+            <div>左侧问题框</div>
+            <div>textarea 和预设问题按钮</div>
+            <div>可以点击“哪台主机风险最高？为什么？”这个预设问题，让系统基于当前 Controller 数据回答。</div>
+            <div>status 行</div>
+            <div>mode、model、configured</div>
+            <div>如果有 API Key，会显示模型可用；没有 key 或模型异常，会 fallback，但仍然基于本地 Controller 数据回答。</div>
+            <div>右侧回答卡</div>
+            <div>mode badge、model、answer</div>
+            <div>这里说明 mode=llm 时是模型分析，fallback_no_api_key 或 fallback_api_error 时是本地 fallback。</div>
+            <div>Evidence</div>
+            <div>Evidence 列表</div>
+            <div>评委最关心“凭什么这么说”，这里就展示 host_id、event_type、risk_level、incident_id 等证据。</div>
+            <div>Used Context</div>
+            <div>hosts/events/incidents 计数</div>
+            <div>这里证明回答不是凭空生成，而是读取当前 Controller 上下文。</div>
+            <div>Safety Notes</div>
+            <div>安全说明列表</div>
+            <div>这里强调 AI 只给建议，处置必须通过 remediation dry-run 和 allowlist。</div>
+          </div>
+          <pre>推荐现场问题：
+1. 当前集群总体状态如何？
+2. 哪台主机风险最高？为什么？
+3. 这些处置建议是否会真实执行？</pre>
+        </section>
+
+        <section id="remediation">
+          <h2>6. 处置建议</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>处置建议</code>，路径 <code>/control-center/remediation</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>页面标题</div>
+            <div>Remediation · 默认 dry-run only</div>
+            <div>这页讲安全处置。系统默认不自动执行真实修改，先生成计划，展示将要执行什么。</div>
+            <div>Permission badge</div>
+            <div>当前 Permission · Safe</div>
+            <div>这里强调 Safe Mode 是默认模式，适合比赛演示和生产安全边界。</div>
+            <div>Dry-run 验证卡片</div>
+            <div>fixture 下拉框和 Run Remediation Dry-run 按钮</div>
+            <div>可以选择 high_disk_event，点击 dry-run，返回 JSON 中要重点指出 executed=false。</div>
+            <div>Summary cards</div>
+            <div>待处置、已 Dry-run、Allowlist 命中、拒绝任务、自动执行</div>
+            <div>这里说明 allowlist 是处置安全的核心：命中的动作可 dry-run，危险或未知动作会被拒绝。</div>
+            <div>处置计划卡片</div>
+            <div>触发事件、目标主机、动作、自动执行、命令预览、安全检查清单</div>
+            <div>鼠标指向命令预览时强调：这是 would_execute，不代表已经执行；真实执行需要人工确认和策略允许。</div>
+          </div>
+        </section>
+
+        <section id="tasks">
+          <h2>7. 远程任务</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>远程任务</code>，路径 <code>/control-center/tasks</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>页面标题</div>
+            <div>Tasks · Controller → Agents · 默认 dry-run · allowlist guarded</div>
+            <div>这页不是 Web Terminal，也不是任意命令执行，而是展示受控任务和策略结果。</div>
+            <div>顶部 Safe badge</div>
+            <div>Safe</div>
+            <div>继续强调默认安全模式，和赛题主线保持一致。</div>
+            <div>统计卡片</div>
+            <div>Pending / Running / Success / Failed / Rejected</div>
+            <div>特别指 Rejected：危险或不符合 allowlist 的任务会被拒绝，不会静默执行。</div>
+            <div>任务表格</div>
+            <div>Task ID、主机、动作、Executor、Permission、Mode、状态、Audit</div>
+            <div>这里说明每个任务都有权限模式、dry-run 模式和 audit id，便于追踪。</div>
+            <div>点击任务行</div>
+            <div>右侧 Drawer 详情</div>
+            <div>如果打开详情，指出任务的 safety checks、执行结果和审计字段。</div>
+          </div>
+        </section>
+
+        <section id="audit">
+          <h2>8. 审计日志</h2>
+          <p><span class="where">切到：</span>左侧菜单 <code>审计日志</code>，路径 <code>/control-center/audit</code>。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>页面标题</div>
+            <div>Audit Logs · 每次执行 / 拒绝都会记录</div>
+            <div>这页用于回答“系统出问题后怎么追溯”。无论允许还是拒绝，都应该有审计记录。</div>
+            <div>表格列</div>
+            <div>Audit ID、Host、Action、Permission、Dry-run、Allowed、Reason</div>
+            <div>鼠标按列逐个指：谁发起、对哪台主机、做什么动作、是否 dry-run、为什么允许或拒绝。</div>
+            <div>Rejected 记录</div>
+            <div>allowed=false 或 reason</div>
+            <div>这里强调安全不是口头说，而是策略判断和审计日志能落地。</div>
+          </div>
+        </section>
+
+        <section id="demo-panel">
+          <h2>9. 最终 Demo 验证面板</h2>
+          <p>这个面板通常在页面底部，所有主页面下方都会出现。</p>
+          <div class="route">
+            <div class="page-name">前端区域</div>
+            <div class="mouse">鼠标指哪里</div>
+            <div class="script">讲什么</div>
+            <div>面板标题</div>
+            <div>最终 Demo 验证面板</div>
+            <div>这是为了答辩现场准备的固定安全验证入口，只暴露固定动作，不提供任意命令输入。</div>
+            <div>Collector</div>
+            <div>collector 下拉框和 Run</div>
+            <div>可以选择 cpu、memory、disk、fd、zombie 等，运行后返回 collector JSON，证明后端能真实采集。</div>
+            <div>AI-lite Explain</div>
+            <div>fixture 下拉框和 Explain 按钮</div>
+            <div>选择 high_disk_event 后点击 Explain，展示 risk、diagnosis、root_cause、evidence、suggested_actions。</div>
+            <div>Remediation Dry-run</div>
+            <div>fixture 下拉框和 Dry-run 按钮</div>
+            <div>点击后指向结果 JSON 的 executed=false、would_execute、safety_checks。</div>
+            <div>Safe Fault Injection</div>
+            <div>File Event、CPU Stress、Custom Fail、Recover</div>
+            <div>这些是固定安全触发器，用来产生演示事件。强调没有 Web Terminal，没有任意命令输入。</div>
+            <div>Result JSON</div>
+            <div>面板底部 JSON 输出</div>
+            <div>前端所有动作都能回到后端 JSON 结果，便于评委判断不是纯展示页面。</div>
+          </div>
+        </section>
+
+        <section id="collector-explain">
+          <h2>Collector 逐项解释</h2>
+          <p>如果你在主机列表或 Demo 面板里讲到 collector，可以用下面这段解释。</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Collector</th>
+                <th>它干什么</th>
+                <th>在前端哪里讲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>CPU</td><td>监控 CPU 使用率和负载，发现计算资源过载。</td><td>主机列表 CPU 列、指标监控 CPU 图、Demo 面板 Collector 下拉框。</td></tr>
+              <tr><td>Memory</td><td>监控内存总量、已用内存、可用内存、使用率，发现内存压力和 OOM 风险。</td><td>主机列表 Memory 列、指标监控内存图。</td></tr>
+              <tr><td>Disk</td><td>监控磁盘空间使用率，发现日志或数据目录写满。</td><td>主机列表 Disk 列、指标监控磁盘趋势、high_disk_event。</td></tr>
+              <tr><td>Inode</td><td>监控 inode 使用情况，发现大量小文件导致无法创建新文件的问题。</td><td>Demo 面板 Collector 下拉框、collector evidence。</td></tr>
+              <tr><td>Process</td><td>监控关键进程是否存在、进程数量和状态。</td><td>process_down_event、处置建议页。</td></tr>
+              <tr><td>Thread</td><td>监控线程数量，发现线程泄漏或并发异常。</td><td>主机 latest metrics、事件详情或 collector 输出。</td></tr>
+              <tr><td>FD</td><td>监控文件描述符数量，发现连接泄漏、句柄耗尽。</td><td>主机列表 FD 列、指标监控快照表。</td></tr>
+              <tr><td>Zombie</td><td>监控僵尸进程数量，发现父进程未回收子进程的问题。</td><td>主机列表 Zombie 列、指标监控快照表。</td></tr>
+              <tr><td>File Event</td><td>监控文件创建、删除、修改、重命名。</td><td>Demo 面板 Safe Fault Injection 的 File Event、事件中心。</td></tr>
+              <tr><td>Network</td><td>监控网卡状态、流量、错误包、丢包等。</td><td>network_down_event、collector demo。</td></tr>
+              <tr><td>I/O Delay</td><td>监控磁盘 I/O 繁忙和延迟，发现数据库或日志写入卡顿。</td><td>指标监控 I/O 状态图、iodelay_high_event。</td></tr>
+              <tr><td>Custom</td><td>自定义业务检查，例如端口、HTTP 健康检查、固定命令结果。</td><td>Demo 面板 Custom Fail / Recover、custom_failed_event。</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="closing">
+          <h2>收尾话术</h2>
+          <div class="say">
+            最后总结一下：这个前端不是独立的展示页，而是 Rust 重构 sysmonitor 后的统一验证入口。它把 15 台 VM 的 Agent 状态、真实 collector 指标、事件聚合、AI-lite 根因分析、AI 问答、安全 dry-run 处置和审计日志串成了一个闭环。整个系统默认 Safe 和 dry-run，既能展示智能监控能力，也能避免自动执行危险动作。
+          </div>
+          <h3>最后强调三点</h3>
+          <ol>
+            <li><strong>真实性：</strong>指标来自真实 Linux collector 和 Controller API，不是静态 mock。</li>
+            <li><strong>智能性：</strong>AI-lite 和 AI 问答都基于 evidence 和 Controller 上下文。</li>
+            <li><strong>安全性：</strong>默认 Safe、dry-run、allowlist、audit，不提供任意命令入口。</li>
+          </ol>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

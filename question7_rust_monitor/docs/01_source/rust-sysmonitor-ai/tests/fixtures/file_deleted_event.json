@@ -1,0 +1,25 @@
+{
+  "id": "fixture-file-deleted",
+  "source": "file_event",
+  "event_type": "file_deleted",
+  "severity": "Warning",
+  "message": "File deleted under watched path",
+  "metrics": [
+    {
+      "name": "file.event_count",
+      "value": 1.0,
+      "unit": "count",
+      "labels": {
+        "path": "/tmp/sysmonitor-demo/app.conf",
+        "watch_root": "/tmp/sysmonitor-demo"
+      },
+      "timestamp": 1779000007
+    }
+  ],
+  "evidence": [
+    "watch_root=/tmp/sysmonitor-demo",
+    "event_kind=delete",
+    "path=/tmp/sysmonitor-demo/app.conf"
+  ],
+  "timestamp": 1779000007
+}

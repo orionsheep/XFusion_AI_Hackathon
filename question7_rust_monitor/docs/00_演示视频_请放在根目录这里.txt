@@ -1,0 +1,24 @@
+演示视频已放在本整理包根目录：
+
+  demo-video.mp4
+
+该文件由桌面原始录屏“第七题视频总.mov”无损转封装生成，保留原视频画质与音频。
+
+根目录现在应包含：
+  赛题7_Rust智能监控模块_交付整理_20260519/
+    demo-video.mp4
+    README_使用引导.md
+    技术架构与实现说明.html
+    01_source/
+    02_test_lab/
+    ...
+
+视频建议内容：
+1. 系统启动与监控组件初始化。
+2. Controller 控制中心打开和主机列表刷新。
+3. Agent 接入并持续上传真实监控数据。
+4. CPU/内存/磁盘/进程等关键指标变化。
+5. 异常事件触发、告警、Incident 和 evidence 展示。
+6. AI 问答页展示 Agent Trace、Tool Calls、Evidence、Safety Notes。
+7. Remediation dry-run 展示 executed=false 和 safety checks。
+8. 15VM 或公网 VPS 接入效果展示。

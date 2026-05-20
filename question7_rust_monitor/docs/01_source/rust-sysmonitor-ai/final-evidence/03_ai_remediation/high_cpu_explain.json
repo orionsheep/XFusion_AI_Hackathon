@@ -1,0 +1,68 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/rust-sysmonitor explain --event ./tests/fixtures/high_cpu_event.json`
+{
+  "event_id": "fixture-cpu-high",
+  "event_type": "cpu_usage_high",
+  "source": "cpu",
+  "risk_level": "Medium",
+  "confidence": 0.75,
+  "diagnosis": "CPU usage alarm classified as Medium risk",
+  "root_cause": "基于事件证据的本地规则判断。系统 CPU 使用率超过阈值，可能由压测、计算任务、异常进程或服务负载升高导致。 当前事件未提供 top 进程证据，需要结合进程级指标进一步确认。",
+  "trend": {
+    "metric_name": "cpu.usage",
+    "direction": "Rising",
+    "slope": 0.0,
+    "confidence": 0.55,
+    "prediction": "CPU usage is currently high and may continue to affect service latency.",
+    "evidence": [
+      "not enough history is available; trend inferred from current event type",
+      "current metric cpu.usage=95.20"
+    ]
+  },
+  "findings": [
+    {
+      "finding_type": "anomaly_classification",
+      "severity": "Medium",
+      "title": "CPU usage threshold exceeded",
+      "description": "CPU usage is 95.20%",
+      "evidence": [
+        "/proc/stat sampled",
+        "alarm threshold: 90.00%",
+        "resume threshold: 80.00%"
+      ],
+      "confidence": 0.75
+    }
+  ],
+  "evidence": [
+    "/proc/stat sampled",
+    "alarm threshold: 90.00%",
+    "resume threshold: 80.00%",
+    "/proc/stat sampled",
+    "alarm threshold: 90.00%",
+    "resume threshold: 80.00%",
+    "metric cpu.usage=95.2 % labels={}"
+  ],
+  "suggested_actions": [
+    "检查 top CPU 进程，确认是否为压测、批处理或异常任务。",
+    "如果影响业务，优先考虑限流、扩容或迁移任务。",
+    "Stage 4 不会自动 kill 未知进程。"
+  ],
+  "remediation_plan": {
+    "plan_id": "plan-cpu_usage_high-1779000000",
+    "event_type": "cpu_usage_high",
+    "mode": "Suggest",
+    "allowed": false,
+    "actions": [],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected"
+    ],
+    "expected_result": "No automatic action is expected; operator review is required.",
+    "rollback_hint": "No rollback because no action is planned.",
+    "reason": "CPU high events only allow investigation; killing processes is refused"
+  },
+  "explanation": "系统检测到 CPU usage alarm classified as Medium risk，风险等级为 Medium。关键证据包括：/proc/stat sampled；alarm threshold: 90.00%；resume threshold: 80.00%；/proc/stat sampled。 基于事件证据的本地规则判断。系统 CPU 使用率超过阈值，可能由压测、计算任务、异常进程或服务负载升高导致。 当前事件未提供 top 进程证据，需要结合进程级指标进一步确认。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：检查 top CPU 进程，确认是否为压测、批处理或异常任务。 自动处置未被允许：CPU high events only allow investigation; killing processes is refused。Stage 4 不会绕过 allowlist 执行命令。",
+  "generated_at": 1779027962
+}

@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "answer": [
+        "Isaac Scott"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Isaac Scott\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-657",
+          "score": 0.3888,
+          "text": "Operations brief | G01-657\nThe maker rehearsal brief records Isaac Scott as lead and Nina Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:52 and opening remarks at 08:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-726",
+          "score": 0.368,
+          "text": "Operations brief | G01-726\nThe exhibit setup review brief records Hannah Bell as lead and Isaac Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:55 and opening remarks at 13:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-852",
+          "score": 0.368,
+          "text": "Operations brief | G01-852\nThe exhibit setup review brief records Isaac Grant as lead and Nina Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:37 and opening remarks at 11:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.3679,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1164",
+          "score": 0.3679,
+          "text": "Operations brief | G01-1164\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:01 and opening remarks at 11:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-264",
+          "score": 0.3679,
+          "text": "Operations brief | G01-264\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:01 and opening remarks at 15:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-900",
+          "score": 0.3679,
+          "text": "Operations brief | G01-900\nThe exhibit setup review brief records Isaac Brooks as lead and Nina Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:13 and opening remarks at 11:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-702",
+          "score": 0.3678,
+          "text": "Operations brief | G01-702\nThe exhibit setup review brief records Hannah Grant as lead and Isaac Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:07 and opening remarks at 13:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "answer": [
+        "Isaac Scott"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Isaac Scott\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-657",
+          "score": 0.3888,
+          "text": "Operations brief | G01-657\nThe maker rehearsal brief records Isaac Scott as lead and Nina Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:52 and opening remarks at 08:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-726",
+          "score": 0.368,
+          "text": "Operations brief | G01-726\nThe exhibit setup review brief records Hannah Bell as lead and Isaac Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:55 and opening remarks at 13:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-852",
+          "score": 0.368,
+          "text": "Operations brief | G01-852\nThe exhibit setup review brief records Isaac Grant as lead and Nina Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:37 and opening remarks at 11:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.3679,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1164",
+          "score": 0.3679,
+          "text": "Operations brief | G01-1164\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:01 and opening remarks at 11:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-264",
+          "score": 0.3679,
+          "text": "Operations brief | G01-264\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:01 and opening remarks at 15:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-900",
+          "score": 0.3679,
+          "text": "Operations brief | G01-900\nThe exhibit setup review brief records Isaac Brooks as lead and Nina Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:13 and opening remarks at 11:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-702",
+          "score": 0.3678,
+          "text": "Operations brief | G01-702\nThe exhibit setup review brief records Hannah Grant as lead and Isaac Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:07 and opening remarks at 13:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "answer": [
+        "Isaac Scott"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Isaac Scott\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-657",
+          "score": 0.3888,
+          "text": "Operations brief | G01-657\nThe maker rehearsal brief records Isaac Scott as lead and Nina Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:52 and opening remarks at 08:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-726",
+          "score": 0.368,
+          "text": "Operations brief | G01-726\nThe exhibit setup review brief records Hannah Bell as lead and Isaac Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:55 and opening remarks at 13:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-852",
+          "score": 0.368,
+          "text": "Operations brief | G01-852\nThe exhibit setup review brief records Isaac Grant as lead and Nina Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:37 and opening remarks at 11:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.3679,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1164",
+          "score": 0.3679,
+          "text": "Operations brief | G01-1164\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:01 and opening remarks at 11:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-264",
+          "score": 0.3679,
+          "text": "Operations brief | G01-264\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:01 and opening remarks at 15:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-900",
+          "score": 0.3679,
+          "text": "Operations brief | G01-900\nThe exhibit setup review brief records Isaac Brooks as lead and Nina Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:13 and opening remarks at 11:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-702",
+          "score": 0.3678,
+          "text": "Operations brief | G01-702\nThe exhibit setup review brief records Hannah Grant as lead and Isaac Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:07 and opening remarks at 13:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "answer": [
+        "Isaac Scott"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Isaac Scott\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-657",
+          "score": 0.3888,
+          "text": "Operations brief | G01-657\nThe maker rehearsal brief records Isaac Scott as lead and Nina Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:52 and opening remarks at 08:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-726",
+          "score": 0.368,
+          "text": "Operations brief | G01-726\nThe exhibit setup review brief records Hannah Bell as lead and Isaac Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:55 and opening remarks at 13:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-852",
+          "score": 0.368,
+          "text": "Operations brief | G01-852\nThe exhibit setup review brief records Isaac Grant as lead and Nina Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:37 and opening remarks at 11:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-438",
+          "score": 0.3679,
+          "text": "Operations brief | G01-438\nThe exhibit setup review brief records Isaac Price as lead and Nina Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1164",
+          "score": 0.3679,
+          "text": "Operations brief | G01-1164\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:01 and opening remarks at 11:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-264",
+          "score": 0.3679,
+          "text": "Operations brief | G01-264\nThe exhibit setup review brief records Hannah Moore as lead and Isaac Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 15:01 and opening remarks at 15:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-900",
+          "score": 0.3679,
+          "text": "Operations brief | G01-900\nThe exhibit setup review brief records Isaac Brooks as lead and Nina Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 11:13 and opening remarks at 11:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-702",
+          "score": 0.3678,
+          "text": "Operations brief | G01-702\nThe exhibit setup review brief records Hannah Grant as lead and Isaac Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.\nThe working schedule keeps check-in at 13:07 and opening remarks at 13:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.\nBadge color stays green, and margin notes use the teal version.",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

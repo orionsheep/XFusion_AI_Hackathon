@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_01_12",
+      "answer": [
+        "设备与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-886",
+          "score": 0.025,
+          "text": "复盘报告｜G102-886\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴若宁 在人流初期如何处理信息密度，为什么 姜景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G102-886 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 裴若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-881",
+          "score": 0.025,
+          "text": "执行长记｜G102-881\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G102-881 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 何清和 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-866",
+          "score": 0.025,
+          "text": "执行长记｜G102-866\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 入场说明会 这类场景中，像 G102-866 这样的记录才会反复提到 晨光室、枫林台、相机包 与 燕麦饼 的相对顺序， 并以 沈意宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-861",
+          "score": 0.025,
+          "text": "手册章节｜G102-861\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 岳书宁 与 方泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 暖金 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G102-861 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 岳书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-856",
+          "score": 0.025,
+          "text": "复盘报告｜G102-856\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许若宁 在人流初期如何处理信息密度，为什么 任景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 创作彩排 这类场景中，像 G102-856 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 许若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 856：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 许若宁 和 任景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-846",
+          "score": 0.025,
+          "text": "手册章节｜G102-846\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 董知行 与 季以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 湖青 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 导览台演练 这类场景中，像 G102-846 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 董知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-838",
+          "score": 0.025,
+          "text": "复盘报告｜G102-838\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周嘉木 在人流初期如何处理信息密度，为什么 江之恒 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 838：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 周嘉木 和 江之恒 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-829",
+          "score": 0.025,
+          "text": "复盘报告｜G102-829\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董星然 在人流初期如何处理信息密度，为什么 季嘉木 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，海蓝 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 829：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董星然 和 季嘉木 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_01_12",
+      "answer": [
+        "设备：与导视牌放在同一视线带内，并讨论其摆放，与导视牌和签到区视作整体安排；零食：不应过早摆上台面，需注意发放时机；例外标识：只能用于例外提示，明确在例外情况中的使用边界。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备：与导视牌放在同一视线带内，并讨论其摆放，与导视牌和签到区视作整体安排；零食：不应过早摆上台面，需注意发放时机；例外标识：只能用于例外提示，明确在例外情况中的使用边界。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-886",
+          "score": 0.025,
+          "text": "复盘报告｜G102-886\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴若宁 在人流初期如何处理信息密度，为什么 姜景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G102-886 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 裴若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-881",
+          "score": 0.025,
+          "text": "执行长记｜G102-881\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G102-881 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 何清和 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-866",
+          "score": 0.025,
+          "text": "执行长记｜G102-866\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 入场说明会 这类场景中，像 G102-866 这样的记录才会反复提到 晨光室、枫林台、相机包 与 燕麦饼 的相对顺序， 并以 沈意宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-861",
+          "score": 0.025,
+          "text": "手册章节｜G102-861\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 岳书宁 与 方泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 暖金 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G102-861 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 岳书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-856",
+          "score": 0.025,
+          "text": "复盘报告｜G102-856\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许若宁 在人流初期如何处理信息密度，为什么 任景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 创作彩排 这类场景中，像 G102-856 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 许若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 856：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 许若宁 和 任景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-846",
+          "score": 0.025,
+          "text": "手册章节｜G102-846\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 董知行 与 季以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 湖青 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 导览台演练 这类场景中，像 G102-846 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 董知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-838",
+          "score": 0.025,
+          "text": "复盘报告｜G102-838\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周嘉木 在人流初期如何处理信息密度，为什么 江之恒 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 838：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 周嘉木 和 江之恒 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-829",
+          "score": 0.025,
+          "text": "复盘报告｜G102-829\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董星然 在人流初期如何处理信息密度，为什么 季嘉木 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，海蓝 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 829：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董星然 和 季嘉木 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_01_12",
+      "answer": [
+        "设备需与导视牌放在同一视线带内或合理安排摆放；零食不应过早摆上台面并注意发放时机；例外标识只能用于例外提示并明确使用边界。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备需与导视牌放在同一视线带内或合理安排摆放；零食不应过早摆上台面并注意发放时机；例外标识只能用于例外提示并明确使用边界。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-886",
+          "score": 0.025,
+          "text": "复盘报告｜G102-886\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴若宁 在人流初期如何处理信息密度，为什么 姜景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G102-886 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 裴若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-881",
+          "score": 0.025,
+          "text": "执行长记｜G102-881\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G102-881 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 何清和 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-866",
+          "score": 0.025,
+          "text": "执行长记｜G102-866\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 入场说明会 这类场景中，像 G102-866 这样的记录才会反复提到 晨光室、枫林台、相机包 与 燕麦饼 的相对顺序， 并以 沈意宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-861",
+          "score": 0.025,
+          "text": "手册章节｜G102-861\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 岳书宁 与 方泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 暖金 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G102-861 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 岳书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-856",
+          "score": 0.025,
+          "text": "复盘报告｜G102-856\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许若宁 在人流初期如何处理信息密度，为什么 任景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 创作彩排 这类场景中，像 G102-856 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 许若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 856：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 许若宁 和 任景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-846",
+          "score": 0.025,
+          "text": "手册章节｜G102-846\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 董知行 与 季以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 湖青 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 导览台演练 这类场景中，像 G102-846 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 董知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-838",
+          "score": 0.025,
+          "text": "复盘报告｜G102-838\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周嘉木 在人流初期如何处理信息密度，为什么 江之恒 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 838：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 周嘉木 和 江之恒 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-829",
+          "score": 0.025,
+          "text": "复盘报告｜G102-829\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董星然 在人流初期如何处理信息密度，为什么 季嘉木 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，海蓝 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 829：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董星然 和 季嘉木 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_01_12",
+      "answer": [
+        "设备：与导视牌放在同一视线带内（或与导视牌、签到区视作整体安排）；零食：不应过早摆上台面，需把握发放时机；例外标识：只能用于例外提示，明确在例外情况中的使用边界。"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"设备：与导视牌放在同一视线带内（或与导视牌、签到区视作整体安排）；零食：不应过早摆上台面，需把握发放时机；例外标识：只能用于例外提示，明确在例外情况中的使用边界。\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1987,
+          "posting_lists": 1987
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-886",
+          "score": 0.025,
+          "text": "复盘报告｜G102-886\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴若宁 在人流初期如何处理信息密度，为什么 姜景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，银灰 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 创作彩排 这类场景中，像 G102-886 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 裴若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-881",
+          "score": 0.025,
+          "text": "执行长记｜G102-881\n社区阅读课 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 远山室、花园台、签到板、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 社区阅读课 这类场景中，像 G102-881 这样的记录才会反复提到 远山室、花园台、签到板 与 燕麦饼 的相对顺序， 并以 何清和 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-866",
+          "score": 0.025,
+          "text": "执行长记｜G102-866\n入场说明会 的长文记录采用分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。文本通过 晨光室、枫林台、相机包、燕麦饼 四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 入场说明会 这类场景中，像 G102-866 这样的记录才会反复提到 晨光室、枫林台、相机包 与 燕麦饼 的相对顺序， 并以 沈意宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-861",
+          "score": 0.025,
+          "text": "手册章节｜G102-861\n本章围绕 编目工坊 的全流程执行展开。章节一先说明为什么 清风厅 必须在第一位参与者到场前达到可进入状态，章节二解释 岳书宁 与 方泽言 如何让 北门台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 标签机 的摆放、牛奶饼 的发放时机，以及 暖金 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G102-861 这样的记录才会反复提到 清风厅、北门台、标签机 与 牛奶饼 的相对顺序， 并以 岳书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-856",
+          "score": 0.025,
+          "text": "复盘报告｜G102-856\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许若宁 在人流初期如何处理信息密度，为什么 任景川 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 创作彩排 这类场景中，像 G102-856 这样的记录才会反复提到 星河坊、河湾台、平板车 与 米香块 的相对顺序， 并以 许若宁 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 856：场地使用清单通常会提醒，真正有效的不是不断增加提示，而是先消除彼此竞争的提示，让来访者在第一次判断时就能走对方向。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 许若宁 和 任景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-846",
+          "score": 0.025,
+          "text": "手册章节｜G102-846\n本章围绕 导览台演练 的全流程执行展开。章节一先说明为什么 书湾厅 必须在第一位参与者到场前达到可进入状态，章节二解释 董知行 与 季以宁 如何让 工坊台 周边的导视、桌牌和排队线保持一致。\n正文把案例拆成多段，依次讨论 便携音箱 的摆放、牛奶饼 的发放时机，以及 湖青 标识在例外情况中的使用边界。最后一节把常见失误归纳为四类：房间已开但不显得已就绪、指示信息互相竞争、签到发言过长、观察记录延迟回写。\n\n参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访者的第一判断。 因此在 导览台演练 这类场景中，像 G102-846 这样的记录才会反复提到 书湾厅、工坊台、便携音箱 与 牛奶饼 的相对顺序， 并以 董知行 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-838",
+          "score": 0.025,
+          "text": "复盘报告｜G102-838\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周嘉木 在人流初期如何处理信息密度，为什么 江之恒 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 838：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 周嘉木 和 江之恒 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 1,
+          "chunk_id": "G102-829",
+          "score": 0.025,
+          "text": "复盘报告｜G102-829\n本报告回顾 展陈复核会 的执行经验。报告先重建 竹影坊 的入口状态，再分析 董星然 在人流初期如何处理信息密度，为什么 季嘉木 要把 培训手册箱 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 米香块 不应过早摆上台面，海蓝 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。\n\n附录说明 829：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董星然 和 季嘉木 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

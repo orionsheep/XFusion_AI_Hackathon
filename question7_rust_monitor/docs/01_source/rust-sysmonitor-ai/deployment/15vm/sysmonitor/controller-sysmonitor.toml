@@ -1,0 +1,135 @@
+[runtime]
+pid_file = "/tmp/rust-sysmonitor.pid"
+log_file = "/tmp/rust-sysmonitor.log"
+tick_secs = 5
+
+[cpu]
+enabled = true
+alarm = 90.0
+resume = 80.0
+period_secs = 10
+
+[memory]
+enabled = true
+alarm = 90.0
+resume = 80.0
+period_secs = 10
+window = 3
+
+[disk]
+enabled = true
+period_secs = 30
+
+[[disk.mounts]]
+path = "/"
+alarm = 90.0
+resume = 80.0
+
+[inode]
+enabled = true
+alarm = 90.0
+resume = 80.0
+period_secs = 30
+
+[process]
+enabled = true
+period_secs = 5
+process_count_alarm = 4096
+process_count_resume = 3500
+thread_count_alarm = 8192
+thread_count_resume = 7000
+top_n = 10
+
+[[process.watch]]
+enabled = true
+name = "demo-worker"
+match_cmdline = "demo-worker.sh"
+service = "rust-sysmonitor-demo-worker.service"
+severity = "Critical"
+
+[fd]
+enabled = true
+alarm = 80.0
+resume = 70.0
+period_secs = 60
+top_n = 10
+
+[zombie]
+enabled = true
+alarm = 1
+resume = 0
+period_secs = 30
+top_n = 10
+
+[file_watch]
+enabled = true
+
+[[file_watch.paths]]
+path = "/tmp/sysmonitor-demo"
+events = ["create", "modify", "delete", "rename"]
+
+[network]
+enabled = true
+period_secs = 10
+watch_interfaces = []
+
+[iodelay]
+enabled = true
+period_secs = 10
+busy_alarm = 80.0
+busy_resume = 60.0
+read_write_ops_alarm = 10000
+top_n = 10
+devices = []
+
+[custom]
+enabled = true
+period_secs = 30
+
+[[custom.items]]
+name = "custom_check_demo"
+enabled = true
+command = "/bin/true"
+args = []
+timeout_secs = 5
+expected_exit_code = 0
+
+[ai]
+enabled = true
+mode = "rules"
+
+[remediation]
+mode = "suggest"
+dry_run_default = true
+cooldown_secs = 300
+max_actions_per_hour = 10
+
+[[remediation.allowlist]]
+name = "restart_demo_worker"
+event_type = "process_watch_down"
+command = "systemctl"
+args = ["restart", "rust-sysmonitor-demo-worker.service"]
+requires_root = true
+risk = "medium"
+rollback_hint = "systemctl status rust-sysmonitor-demo-worker.service"
+timeout_secs = 30
+
+[[remediation.allowlist]]
+name = "cleanup_test_disk_fill"
+event_type = "disk_usage_high"
+command = "rm"
+args = ["-f", "/mnt/sysmonitor-disk-test/fill.bin"]
+requires_root = false
+risk = "medium"
+rollback_hint = "No rollback for file deletion; only allowed for test fill.bin"
+timeout_secs = 10
+
+[[remediation.allowlist]]
+name = "recover_custom_fail"
+event_type = "custom_monitor_failed"
+command = "rm"
+args = ["-f", "/tmp/sysmonitor-custom-fail"]
+requires_root = false
+risk = "low"
+rollback_hint = "touch /tmp/sysmonitor-custom-fail"
+timeout_secs = 10

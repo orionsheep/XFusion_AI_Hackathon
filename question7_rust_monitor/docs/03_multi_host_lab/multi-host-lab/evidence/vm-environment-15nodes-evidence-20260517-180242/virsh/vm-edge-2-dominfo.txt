@@ -1,0 +1,16 @@
+Id:             15
+Name:           vm-edge-2
+UUID:           15439684-416f-46f5-9f42-ecc361e4dc40
+OS Type:        hvm
+State:          running
+CPU(s):         1
+CPU time:       35.9s
+Max memory:     3145728 KiB
+Used memory:    3145728 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-15439684-416f-46f5-9f42-ecc361e4dc40 (enforcing)
+

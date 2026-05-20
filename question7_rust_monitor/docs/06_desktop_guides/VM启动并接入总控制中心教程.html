@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>任意机器启动并接入总控制中心详细命令教程</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --ink: #17202a;
+      --muted: #5f6b7a;
+      --line: #d9dee7;
+      --accent: #1463ff;
+      --accent-2: #0f766e;
+      --warn: #b45309;
+      --danger: #b91c1c;
+      --code-bg: #101827;
+      --code-ink: #e7edf7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.68;
+    }
+
+    .page {
+      width: min(1180px, calc(100vw - 40px));
+      margin: 0 auto;
+      padding: 34px 0 64px;
+    }
+
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 34px 38px;
+      border-radius: 8px;
+      border: 1px solid #0b1220;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.24;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 950px;
+      color: #dbe4f0;
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .metric {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 13px;
+      color: #aab8cc;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .metric span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    section {
+      margin-top: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 26px 30px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 23px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 24px 0 10px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    ul,
+    ol {
+      margin: 10px 0 0 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef2f8;
+      font-weight: 700;
+    }
+
+    code,
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #e8f2ff;
+      color: #174ea6;
+      vertical-align: 1px;
+    }
+
+    .ok {
+      color: #047857;
+      font-weight: 700;
+    }
+
+    .warn {
+      color: var(--warn);
+      font-weight: 700;
+    }
+
+    .danger {
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .note {
+      border-left: 4px solid var(--accent);
+      background: #f1f6ff;
+      padding: 12px 14px;
+      margin: 14px 0;
+      border-radius: 4px;
+    }
+
+    .success {
+      border-left: 4px solid var(--accent-2);
+      background: #eefaf7;
+      padding: 12px 14px;
+      margin: 14px 0;
+      border-radius: 4px;
+    }
+
+    .warning {
+      border-left: 4px solid var(--warn);
+      background: #fff7ed;
+      padding: 12px 14px;
+      margin: 14px 0;
+      border-radius: 4px;
+    }
+
+    .code-block {
+      position: relative;
+      margin: 14px 0 18px;
+    }
+
+    pre {
+      margin: 0;
+      background: var(--code-bg);
+      color: var(--code-ink);
+      border-radius: 8px;
+      padding: 18px;
+      overflow-x: auto;
+      white-space: pre;
+      line-height: 1.48;
+      font-size: 13px;
+      border: 1px solid #263247;
+    }
+
+    .copy {
+      position: absolute;
+      top: 9px;
+      right: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border-radius: 5px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .steps {
+      counter-reset: step;
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .step {
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 14px 16px 14px 52px;
+      position: relative;
+      background: #fbfcfe;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 16px;
+      top: 15px;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 4px;
+      border: 1px solid #c7cfdd;
+      background: #fff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+    }
+
+    footer {
+      margin-top: 22px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 820px) {
+      .page {
+        width: min(100vw - 24px, 1180px);
+        padding-top: 16px;
+      }
+
+      header,
+      section {
+        padding: 20px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>任意机器启动并接入总控制中心详细命令教程</h1>
+      <p class="subtitle">
+        目标：连接任意一台 Linux 机器，执行通用 Agent 初始化命令。命令会自动生成或修正配置，让这台机器向 Controller 上报心跳和监控事件，然后在前端总控制中心刷新后看到主机 Online、指标和事件。
+      </p>
+      <div class="grid">
+        <div class="metric">
+          <strong>前端总控制中心</strong>
+          <span>http://39.107.221.247:18080/control-center</span>
+        </div>
+        <div class="metric">
+          <strong>默认 Controller</strong>
+          <span>http://192.168.150.10:8080</span>
+        </div>
+        <div class="metric">
+          <strong>通用要求</strong>
+          <span>机器能访问 Controller，且有 rust-sysmonitor 二进制</span>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>一、通用适用范围</h2>
+      <p>这份教程不绑定具体三台 VM。只要目标机器满足下面条件，执行第三部分命令后就能接入总控制中心。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>条件</th>
+            <th>默认值</th>
+            <th>如何覆盖</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Agent 二进制路径</td>
+            <td><code>/home/xfusion/rust-sysmonitor</code></td>
+            <td>执行前设置 <code>export AGENT_BIN=/你的路径/rust-sysmonitor</code></td>
+          </tr>
+          <tr>
+            <td>Agent 配置文件路径</td>
+            <td><code>/home/xfusion/agent.toml</code></td>
+            <td>执行前设置 <code>export AGENT_CONFIG=/你的路径/agent.toml</code></td>
+          </tr>
+          <tr>
+            <td>Controller 地址</td>
+            <td><code>http://192.168.150.10:8080</code></td>
+            <td>执行前设置 <code>export CONTROLLER_URL=http://你的Controller:8080</code></td>
+          </tr>
+          <tr>
+            <td>主机展示名</td>
+            <td>自动使用当前机器 <code>hostname</code></td>
+            <td>执行前设置 <code>export HOST_ID=你想显示的名字</code></td>
+          </tr>
+          <tr>
+            <td>是否沿用旧配置里的主机名</td>
+            <td>默认不沿用，避免克隆机器出现重复 <code>host_id</code></td>
+            <td>确实要沿用时设置 <code>export KEEP_EXISTING_HOST_ID=1</code></td>
+          </tr>
+          <tr>
+            <td>主机角色</td>
+            <td><code>generic</code></td>
+            <td>执行前设置 <code>export ROLE=web</code>、<code>app</code>、<code>db</code> 等</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="warning">
+        重要边界：所谓“所有机器”指所有能访问 Controller 的 Linux 机器。如果一台公网机器访问不到 <code>CONTROLLER_URL/health</code>，需要先打通网络、VPN、隧道或暴露 Controller 接入地址，否则 Agent 没有地方上报。
+      </div>
+
+      <h3>已暴露公网 SSH 的三台机器只是示例</h3>
+      <p>下面三台可以直接用 FinalShell 连接做录屏演示；其他机器按自己的 SSH 地址连接，进入终端后执行同一段通用命令即可。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>VM</th>
+            <th>FinalShell 主机</th>
+            <th>端口</th>
+            <th>用户名</th>
+            <th>认证方式</th>
+            <th>密码</th>
+            <th>用途</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>vm-web-1</code></td>
+            <td><code>39.107.221.247</code></td>
+            <td><code>19988</code></td>
+            <td><code>xfusion</code></td>
+            <td>密码</td>
+            <td><code>请填写实际密码</code></td>
+            <td>推荐录屏演示这台</td>
+          </tr>
+          <tr>
+            <td><code>vm-app-1</code></td>
+            <td><code>39.107.221.247</code></td>
+            <td><code>19989</code></td>
+            <td><code>xfusion</code></td>
+            <td>密码</td>
+            <td><code>请填写实际密码</code></td>
+            <td>应用节点</td>
+          </tr>
+          <tr>
+            <td><code>vm-db-1</code></td>
+            <td><code>39.107.221.247</code></td>
+            <td><code>19990</code></td>
+            <td><code>xfusion</code></td>
+            <td>密码</td>
+            <td><code>请填写实际密码</code></td>
+            <td>数据库节点</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="warning">
+        如果示例机器 FinalShell 一直提示重新输入密码，优先检查三点：用户名必须是 <code>xfusion</code>，不是 <code>root</code>；认证方式选择“密码”；密码请按实际环境填写。
+      </div>
+    </section>
+
+    <section>
+      <h2>二、录屏演示的整体顺序</h2>
+      <p>录屏时建议只演示一台机器的完整接入过程。多台服务器的部署原理相同，换一台机器继续执行同一段命令即可。</p>
+      <div class="steps">
+        <div class="step">
+          <strong>先打开前端页面</strong>
+          浏览器访问 <code>http://39.107.221.247:18080/control-center</code>，鼠标指向顶部的“刷新”按钮和主机列表区域，说明这是总控制中心。
+        </div>
+        <div class="step">
+          <strong>用 FinalShell 连接任意目标机器</strong>
+          示例可以连接 <code>vm-web-1</code>；实际部署时连接任何一台要纳管的 Linux 机器都可以。
+        </div>
+        <div class="step">
+          <strong>在目标机器终端执行完整命令块</strong>
+          把第三部分的命令完整复制到 FinalShell 终端里执行。这个命令会检查二进制、自动生成配置、检查 Controller、重启 Agent、等待上报、查询 Controller 状态。
+        </div>
+        <div class="step">
+          <strong>切回前端刷新</strong>
+          命令执行成功后，回到 <code>/control-center</code> 页面，点击顶部“刷新”。鼠标指向对应主机行的 <span class="pill">Online</span>、最近心跳时间、事件数量和指标面板。
+        </div>
+        <div class="step">
+          <strong>继续讲监控能力</strong>
+          切到主机详情、事件列表或指标区域，按 CPU、Memory、Disk、Inode、Process、Thread、FD、Zombie、File Event、Network、I/O Delay、Custom 这些监控项逐个讲。
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>三、任意机器上一键执行的完整启动命令</h2>
+      <p>下面这段命令在 <span class="ok">任意已放好 Agent 二进制、且能访问 Controller 的 Linux 机器</span> 上都可以直接执行。它默认使用当前机器 hostname 作为 <code>host_id</code>，避免多台克隆机器共用同一个主机名；如果已有配置，会先备份旧配置，再生成标准配置。</p>
+      <div class="note">
+        录屏讲解词：这里先确定通用参数，包括 Agent 路径、配置文件、Controller 地址和主机名。然后命令会生成标准 agent.toml，检查 Controller 健康状态，安全停止旧 Agent，重新启动 Rust 监控 Agent。Agent 启动后会每 5 秒上传心跳和监控事件，前端刷新后就能看到这台机器。
+      </div>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>set -e
+
+echo "== 0. 通用参数，可在执行前用 export 覆盖 =="
+AGENT_BIN="${AGENT_BIN:-/home/xfusion/rust-sysmonitor}"
+AGENT_CONFIG="${AGENT_CONFIG:-/home/xfusion/agent.toml}"
+DEFAULT_CONTROLLER_URL="http://192.168.150.10:8080"
+
+RAW_HOSTNAME="$(hostname -s 2&gt;/dev/null || hostname)"
+DEFAULT_HOST_ID="$(printf '%s' "$RAW_HOSTNAME" | tr -cs 'A-Za-z0-9_.-' '-' | sed 's/^-//; s/-$//')"
+if [ -z "$DEFAULT_HOST_ID" ]; then
+  DEFAULT_HOST_ID="host-$(date +%s)"
+fi
+
+EXISTING_HOST_ID=""
+EXISTING_ROLE=""
+EXISTING_CONTROLLER_URL=""
+if [ -f "$AGENT_CONFIG" ]; then
+  EXISTING_HOST_ID="$(awk -F'"' '/^[[:space:]]*host_id/ {print $2; exit}' "$AGENT_CONFIG" || true)"
+  EXISTING_ROLE="$(awk -F'"' '/^[[:space:]]*role/ {print $2; exit}' "$AGENT_CONFIG" || true)"
+  EXISTING_CONTROLLER_URL="$(awk -F'"' '/^[[:space:]]*controller_url/ {print $2; exit}' "$AGENT_CONFIG" || true)"
+fi
+
+if [ "${KEEP_EXISTING_HOST_ID:-0}" = "1" ] &amp;&amp; [ -n "$EXISTING_HOST_ID" ]; then
+  DEFAULT_HOST_ID="$EXISTING_HOST_ID"
+fi
+
+HOST_ID="${HOST_ID:-$DEFAULT_HOST_ID}"
+ROLE="${ROLE:-${EXISTING_ROLE:-generic}}"
+CONTROLLER_URL="${CONTROLLER_URL:-${EXISTING_CONTROLLER_URL:-$DEFAULT_CONTROLLER_URL}}"
+AGENT_PORT="${AGENT_PORT:-9100}"
+HEARTBEAT_SECS="${HEARTBEAT_SECS:-5}"
+TICK_SECS="${TICK_SECS:-5}"
+
+echo "AGENT_BIN=$AGENT_BIN"
+echo "AGENT_CONFIG=$AGENT_CONFIG"
+echo "HOST_ID=$HOST_ID"
+echo "ROLE=$ROLE"
+echo "CONTROLLER_URL=$CONTROLLER_URL"
+echo
+
+echo "== 1. 当前机器基本信息 =="
+hostname
+id -un
+ip -4 addr show 2&gt;/dev/null | awk '/inet / {print $2}' || true
+echo
+
+echo "== 2. 检查 Agent 二进制 =="
+if [ -f "$AGENT_BIN" ] &amp;&amp; [ ! -x "$AGENT_BIN" ]; then
+  chmod +x "$AGENT_BIN"
+fi
+if [ ! -x "$AGENT_BIN" ]; then
+  echo "错误：没有找到可执行 Agent：$AGENT_BIN"
+  echo "请先把 rust-sysmonitor 上传到该路径，或执行前设置：export AGENT_BIN=/实际路径/rust-sysmonitor"
+  exit 1
+fi
+ls -lh "$AGENT_BIN"
+echo
+
+echo "== 3. 生成或刷新 Agent 配置 =="
+install -d "$(dirname "$AGENT_CONFIG")"
+if [ -f "$AGENT_CONFIG" ]; then
+  cp "$AGENT_CONFIG" "$AGENT_CONFIG.bak.$(date +%Y%m%d%H%M%S)"
+fi
+cat &gt; "$AGENT_CONFIG" &lt;&lt;EOF
+[agent]
+host_id = "$HOST_ID"
+role = "$ROLE"
+controller_url = "$CONTROLLER_URL"
+agent_port = $AGENT_PORT
+heartbeat_secs = $HEARTBEAT_SECS
+upload_events = true
+upload_ai_reports = true
+offline_queue_limit = 1000
+
+[runtime]
+pid_file = "/tmp/rust-sysmonitor-agent.pid"
+log_file = "/tmp/rust-sysmonitor-agent.log"
+tick_secs = $TICK_SECS
+
+[collectors]
+enabled = true
+
+[security]
+allow_remote_execute = false
+dry_run_only = true
+EOF
+cat "$AGENT_CONFIG"
+echo
+
+echo "== 4. 检查 Controller 是否可达 =="
+command -v curl &gt;/dev/null 2&gt;&amp;1 || { echo "错误：当前机器缺少 curl，无法验证 Controller"; exit 1; }
+curl -sS "$CONTROLLER_URL/health"
+echo
+echo
+
+echo "== 5. 安全停止已有 Agent 进程 =="
+PIDS="$(pgrep -f "$AGENT_BIN agent run" || true)"
+if [ -n "$PIDS" ]; then
+  kill $PIDS || true
+fi
+rm -f /tmp/rust-sysmonitor-agent.pid
+sleep 1
+echo "旧 Agent 已停止，如果之前没有运行，这一步没有输出也正常"
+echo
+
+echo "== 6. 启动 Rust 监控 Agent =="
+nohup "$AGENT_BIN" agent run --config "$AGENT_CONFIG" &gt; /tmp/rust-sysmonitor-agent.out 2&gt;&amp;1 &amp;
+sleep 10
+echo
+
+echo "== 7. 查看 Agent 进程和最近日志 =="
+if ! pgrep -af "$AGENT_BIN agent run"; then
+  echo "错误：Agent 没有运行起来，请看下面日志"
+  tail -n 80 /tmp/rust-sysmonitor-agent.out || true
+  tail -n 80 /tmp/rust-sysmonitor-agent.log || true
+  exit 1
+fi
+echo "---- /tmp/rust-sysmonitor-agent.out ----"
+tail -n 30 /tmp/rust-sysmonitor-agent.out || true
+echo "---- /tmp/rust-sysmonitor-agent.log ----"
+tail -n 30 /tmp/rust-sysmonitor-agent.log || true
+echo
+
+echo "== 8. 从 Controller 查询当前主机状态 =="
+if command -v jq &gt;/dev/null 2&gt;&amp;1; then
+  curl -sS "$CONTROLLER_URL/api/hosts" | jq --arg h "$HOST_ID" '.[] | select(.host_id==$h) | {host_id, role, status, last_heartbeat_at, last_event_at, event_count, warning_count, critical_count}'
+else
+  curl -sS "$CONTROLLER_URL/api/hosts" | grep -o "{[^{}]*\"host_id\"[^{}]*$HOST_ID[^{}]*}" || true
+fi
+echo
+
+echo "== 9. 从 Controller 查询当前主机最近事件 =="
+if command -v jq &gt;/dev/null 2&gt;&amp;1; then
+  curl -sS "$CONTROLLER_URL/api/events?limit=1000" | jq --arg h "$HOST_ID" '[.events[] | select(.host_id==$h) | {host_id,timestamp,event_type:.event.event_type,severity:.event.severity,metrics:((.event.metrics // [])|length)}][0:10]'
+else
+  curl -sS "$CONTROLLER_URL/api/events?limit=20"
+fi
+echo
+
+echo "== 10. 完成 =="
+echo "现在打开或刷新前端总控制中心： http://39.107.221.247:18080/control-center"
+echo "在主机列表里查找： $HOST_ID"</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>四、成功时你应该看到什么</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>位置</th>
+            <th>成功标志</th>
+            <th>讲解重点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>目标机器终端第 4 步</td>
+            <td><code>{"status":"ok"}</code></td>
+            <td>说明目标机器能访问 Controller，网络和服务端口是通的。</td>
+          </tr>
+          <tr>
+            <td>目标机器终端第 7 步</td>
+            <td>出现 <code>rust-sysmonitor agent run --config .../agent.toml</code></td>
+            <td>说明 Rust 监控 Agent 已经在目标机器上作为后台进程运行。</td>
+          </tr>
+          <tr>
+            <td>目标机器终端第 8 步</td>
+            <td><code>status: "Online"</code>，<code>last_heartbeat_at</code> 和 <code>last_event_at</code> 有新时间</td>
+            <td>说明 Controller 已收到这台机器的心跳和事件。</td>
+          </tr>
+          <tr>
+            <td>目标机器终端第 9 步</td>
+            <td>出现 <code>custom_monitor_ok</code>、<code>iodelay_summary</code>、<code>network_interface_summary</code>、<code>fd_usage</code> 等事件</td>
+            <td>说明监控组件已经采集并上传具体监控项，不只是空心跳。</td>
+          </tr>
+          <tr>
+            <td>前端总控制中心</td>
+            <td>主机列表里对应 <code>HOST_ID</code> 为 <span class="pill">Online</span>，事件数量增长，指标卡片刷新</td>
+            <td>说明后端数据已经进入前端展示链路。</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="success">
+        如果终端已经显示 <code>Online</code>，但前端页面暂时还没变化，等待 10 到 30 秒后再点一次“刷新”。Agent 默认按秒级周期持续上报，前端刷新后会重新拉取数据。
+      </div>
+    </section>
+
+    <section>
+      <h2>五、前端应该切到哪里、鼠标指哪里</h2>
+      <p>这部分是给你录屏时对着前端讲的结构。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>演示动作</th>
+            <th>前端位置</th>
+            <th>鼠标指向</th>
+            <th>可以这样讲</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>证明接入成功</td>
+            <td><code>/control-center</code> 总览页</td>
+            <td>顶部“刷新”按钮、主机列表中的当前 <code>HOST_ID</code></td>
+            <td>“刚才这台机器上的 Agent 已经启动，这里刷新后可以看到对应主机变成 Online，并且最近心跳和事件时间已经更新。”</td>
+          </tr>
+          <tr>
+            <td>讲 CPU / Memory</td>
+            <td>主机指标卡片或主机详情</td>
+            <td>CPU 使用率、内存使用率、负载趋势</td>
+            <td>“CPU 和 Memory 用来判断主机计算和内存资源是否紧张，是最基础的容量监控。”</td>
+          </tr>
+          <tr>
+            <td>讲 Disk / Inode</td>
+            <td>磁盘相关指标</td>
+            <td>磁盘使用率、inode 使用率</td>
+            <td>“Disk 关注空间是否耗尽，Inode 关注文件数量是否耗尽。空间没满但 inode 满了，也会导致新文件创建失败。”</td>
+          </tr>
+          <tr>
+            <td>讲 Process / Thread / FD</td>
+            <td>进程资源指标</td>
+            <td>进程数、线程数、文件描述符数量</td>
+            <td>“这三类用于发现进程泄漏、线程泄漏和文件句柄泄漏，尤其适合定位服务长时间运行后的资源问题。”</td>
+          </tr>
+          <tr>
+            <td>讲 Zombie</td>
+            <td>异常进程或事件列表</td>
+            <td>zombie process 事件</td>
+            <td>“Zombie 用来发现僵尸进程，说明父进程没有正确回收子进程，数量过多会影响系统稳定性。”</td>
+          </tr>
+          <tr>
+            <td>讲 File Event</td>
+            <td>文件事件区域或事件列表</td>
+            <td>文件变化、配置变化相关事件</td>
+            <td>“File Event 用来监控关键文件变化，比如配置文件、日志文件、业务目录，有助于发现异常改动。”</td>
+          </tr>
+          <tr>
+            <td>讲 Network</td>
+            <td>网络指标或事件列表</td>
+            <td>网卡收发、连接情况</td>
+            <td>“Network 用来观察网络吞吐、接口状态和连接异常，判断问题是在主机资源还是网络链路。”</td>
+          </tr>
+          <tr>
+            <td>讲 I/O Delay</td>
+            <td>I/O 延迟指标或事件列表</td>
+            <td><code>iodelay_summary</code> 事件</td>
+            <td>“I/O Delay 关注磁盘读写等待。如果 CPU 不高但服务响应慢，就要看这里是否有磁盘阻塞。”</td>
+          </tr>
+          <tr>
+            <td>讲 Custom</td>
+            <td>自定义监控事件</td>
+            <td><code>custom_monitor_ok</code> 事件</td>
+            <td>“Custom 是扩展监控能力，允许按业务需求增加自定义检查项，不局限于系统内置指标。”</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>六、只想快速启动时的最短命令</h2>
+      <p>如果这台机器已经有正确的 <code>agent.toml</code>，录屏时不想展示全部检查过程，可以先执行这个短命令启动 Agent，然后回前端刷新。新机器第一次接入仍建议使用第三部分的完整命令。</p>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>AGENT_BIN="${AGENT_BIN:-/home/xfusion/rust-sysmonitor}"
+AGENT_CONFIG="${AGENT_CONFIG:-/home/xfusion/agent.toml}"
+nohup "$AGENT_BIN" agent run --config "$AGENT_CONFIG" &gt; /tmp/rust-sysmonitor-agent.out 2&gt;&amp;1 &amp;
+sleep 8
+pgrep -af "$AGENT_BIN agent run"
+tail -n 30 /tmp/rust-sysmonitor-agent.out</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>七、单独验证 Controller 和前端链路</h2>
+      <p>这些命令可以在目标机器终端里执行，用于排查“终端成功了但前端没看到”的情况。</p>
+      <h3>1. 验证 Controller 健康</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>CONTROLLER_URL="${CONTROLLER_URL:-http://192.168.150.10:8080}"
+curl -sS "$CONTROLLER_URL/health"
+</code></pre>
+      </div>
+      <p>预期输出：</p>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>{"status":"ok"}</code></pre>
+      </div>
+
+      <h3>2. 查询当前机器的主机状态</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>AGENT_CONFIG="${AGENT_CONFIG:-/home/xfusion/agent.toml}"
+CONTROLLER_URL="$(awk -F'"' '/^[[:space:]]*controller_url/ {print $2; exit}' "$AGENT_CONFIG")"
+HOST_ID="$(awk -F'"' '/^[[:space:]]*host_id/ {print $2; exit}' "$AGENT_CONFIG")"
+curl -sS "$CONTROLLER_URL/api/hosts" | jq --arg h "$HOST_ID" '.[] | select(.host_id==$h)'
+</code></pre>
+      </div>
+
+      <h3>3. 查询当前机器最近上传的事件</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>AGENT_CONFIG="${AGENT_CONFIG:-/home/xfusion/agent.toml}"
+CONTROLLER_URL="$(awk -F'"' '/^[[:space:]]*controller_url/ {print $2; exit}' "$AGENT_CONFIG")"
+HOST_ID="$(awk -F'"' '/^[[:space:]]*host_id/ {print $2; exit}' "$AGENT_CONFIG")"
+curl -sS "$CONTROLLER_URL/api/events?limit=1000" | jq --arg h "$HOST_ID" '[.events[] | select(.host_id==$h) | {host_id,timestamp,event_type:.event.event_type,severity:.event.severity,metrics:((.event.metrics // [])|length)}][0:10]'
+</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>八、常见问题处理</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>现象</th>
+            <th>原因</th>
+            <th>处理命令或动作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>FinalShell 密码一直失败</td>
+            <td>用户名、端口、密码大小写或认证方式填错</td>
+            <td>如果连接示例机器，确认用户是 <code>xfusion</code>，端口按示例分别是 <code>19988</code>/<code>19989</code>/<code>19990</code>，密码按实际环境填写。其他机器按实际 SSH 账号填写。</td>
+          </tr>
+          <tr>
+            <td>不知道连到哪台机器</td>
+            <td>FinalShell 会话名称可能写错</td>
+            <td>执行 <code>hostname</code>。第三部分命令默认会把这个 hostname 作为前端展示名。</td>
+          </tr>
+          <tr>
+            <td>提示找不到 Agent 二进制</td>
+            <td>这台机器还没有放置 <code>rust-sysmonitor</code> 文件，或路径不在默认位置</td>
+            <td>先把二进制上传到机器，或执行前设置 <code>export AGENT_BIN=/实际路径/rust-sysmonitor</code>。</td>
+          </tr>
+          <tr>
+            <td><code>curl Controller health</code> 失败</td>
+            <td>VM 到 Controller 网络不通，或 Controller 没启动</td>
+            <td>在目标机器执行 <code>curl -sS http://192.168.150.10:8080/health</code>。如果机器不在该内网，先设置正确的 <code>CONTROLLER_URL</code>，或先打通网络。</td>
+          </tr>
+          <tr>
+            <td>Agent 没有进程</td>
+            <td>启动失败或命令没有执行成功</td>
+            <td>执行 <code>pgrep -af 'rust-sysmonitor agent run'</code>，再看 <code>tail -n 80 /tmp/rust-sysmonitor-agent.out</code>。</td>
+          </tr>
+          <tr>
+            <td>Controller 有数据，前端没马上显示</td>
+            <td>前端还没刷新，或数据聚合有短暂延迟</td>
+            <td>等待 10 到 30 秒，点击前端顶部“刷新”；再查看主机列表和事件列表。</td>
+          </tr>
+          <tr>
+            <td>主机名和预期不一致</td>
+            <td><code>agent.toml</code> 里的 <code>host_id</code> 决定前端展示名</td>
+            <td>执行前设置 <code>export HOST_ID=你想显示的名字</code>，然后重新运行第三部分命令；或执行 <code>grep -E 'host_id|role|controller_url' /home/xfusion/agent.toml</code> 确认配置。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>九、录屏时可以直接照读的总结</h2>
+      <p>
+        “现在我演示系统启动与监控组件初始化过程。这套命令不是绑定某三台固定 VM，而是可以用于任意能访问 Controller 的 Linux 机器。命令会自动识别当前机器的 hostname，生成标准 agent.toml，配置 host_id、角色和 Controller 地址。随后启动 Rust 监控 Agent，Agent 会周期性采集 CPU、内存、磁盘、inode、进程、线程、文件描述符、僵尸进程、文件事件、网络、I/O 延迟和自定义监控项，并把心跳和事件上传到 Controller。最后回到总控制中心刷新页面，可以看到这台机器已经 Online，事件数量和最新心跳时间已经更新，说明它已经成功接入平台。”
+      </p>
+    </section>
+
+    <footer>
+      生成位置：/home/xfusion/Desktop/VM启动并接入总控制中心教程.html
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll(".code-block").forEach((block) => {
+      const button = block.querySelector(".copy");
+      const code = block.querySelector("code");
+      if (!button || !code) return;
+      button.addEventListener("click", async () => {
+        try {
+          const text = code.textContent.trimEnd();
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.style.position = "fixed";
+            textarea.style.left = "-9999px";
+            textarea.style.top = "0";
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            document.execCommand("copy");
+            textarea.remove();
+          }
+          const old = button.textContent;
+          button.textContent = "已复制";
+          setTimeout(() => {
+            button.textContent = old;
+          }, 1200);
+        } catch (error) {
+          button.textContent = "复制失败";
+          setTimeout(() => {
+            button.textContent = "复制";
+          }, 1200);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

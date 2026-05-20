@@ -1,0 +1,22 @@
+{
+  "id": "fixture-cpu-high",
+  "source": "cpu",
+  "event_type": "cpu_usage_high",
+  "severity": "Warning",
+  "message": "CPU usage is 95.20%",
+  "metrics": [
+    {
+      "name": "cpu.usage",
+      "value": 95.2,
+      "unit": "%",
+      "labels": {},
+      "timestamp": 1779000000
+    }
+  ],
+  "evidence": [
+    "/proc/stat sampled",
+    "alarm threshold: 90.00%",
+    "resume threshold: 80.00%"
+  ],
+  "timestamp": 1779000000
+}

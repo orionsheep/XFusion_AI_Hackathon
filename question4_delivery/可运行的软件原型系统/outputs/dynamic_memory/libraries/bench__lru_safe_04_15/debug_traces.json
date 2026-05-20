@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_04_15",
+      "answer": [
+        "if the team wants a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"if the team wants a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-871",
+          "score": 0.1377,
+          "text": "Review report | G105-871\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hazel Turner reduced decision friction and why Lucy Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-391",
+          "score": 0.1377,
+          "text": "Review report | G105-391\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Turner reduced decision friction and why Nina Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-211",
+          "score": 0.1377,
+          "text": "Review report | G105-211\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Turner reduced decision friction and why Emily Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-481",
+          "score": 0.1377,
+          "text": "Review report | G105-481\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Turner reduced decision friction and why Miles Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-061",
+          "score": 0.1377,
+          "text": "Review report | G105-061\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Mason Turner reduced decision friction and why Lucas Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-736",
+          "score": 0.1371,
+          "text": "Review report | G105-736\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Noah Evans reduced decision friction and why Mason Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ro",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-646",
+          "score": 0.1371,
+          "text": "Review report | G105-646\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Evans reduced decision friction and why Hazel Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan roo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-526",
+          "score": 0.1371,
+          "text": "Review report | G105-526\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Evans reduced decision friction and why Chloe Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_15",
+      "answer": [
+        "To ensure a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To ensure a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-871",
+          "score": 0.1377,
+          "text": "Review report | G105-871\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hazel Turner reduced decision friction and why Lucy Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-391",
+          "score": 0.1377,
+          "text": "Review report | G105-391\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Turner reduced decision friction and why Nina Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-211",
+          "score": 0.1377,
+          "text": "Review report | G105-211\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Turner reduced decision friction and why Emily Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-481",
+          "score": 0.1377,
+          "text": "Review report | G105-481\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Turner reduced decision friction and why Miles Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-061",
+          "score": 0.1377,
+          "text": "Review report | G105-061\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Mason Turner reduced decision friction and why Lucas Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-736",
+          "score": 0.1371,
+          "text": "Review report | G105-736\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Noah Evans reduced decision friction and why Mason Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ro",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-646",
+          "score": 0.1371,
+          "text": "Review report | G105-646\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Evans reduced decision friction and why Hazel Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan roo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-526",
+          "score": 0.1371,
+          "text": "Review report | G105-526\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Evans reduced decision friction and why Chloe Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_15",
+      "answer": [
+        "To ensure a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To ensure a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-871",
+          "score": 0.1377,
+          "text": "Review report | G105-871\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hazel Turner reduced decision friction and why Lucy Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-391",
+          "score": 0.1377,
+          "text": "Review report | G105-391\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Turner reduced decision friction and why Nina Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-211",
+          "score": 0.1377,
+          "text": "Review report | G105-211\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Turner reduced decision friction and why Emily Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-481",
+          "score": 0.1377,
+          "text": "Review report | G105-481\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Turner reduced decision friction and why Miles Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-061",
+          "score": 0.1377,
+          "text": "Review report | G105-061\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Mason Turner reduced decision friction and why Lucas Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-736",
+          "score": 0.1371,
+          "text": "Review report | G105-736\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Noah Evans reduced decision friction and why Mason Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ro",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-646",
+          "score": 0.1371,
+          "text": "Review report | G105-646\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Evans reduced decision friction and why Hazel Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan roo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-526",
+          "score": 0.1371,
+          "text": "Review report | G105-526\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Evans reduced decision friction and why Chloe Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_15",
+      "answer": [
+        "To ensure a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To ensure a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-871",
+          "score": 0.1377,
+          "text": "Review report | G105-871\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Hazel Turner reduced decision friction and why Lucy Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-391",
+          "score": 0.1377,
+          "text": "Review report | G105-391\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucy Turner reduced decision friction and why Nina Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room lab",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-211",
+          "score": 0.1377,
+          "text": "Review report | G105-211\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Clara Turner reduced decision friction and why Emily Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-481",
+          "score": 0.1377,
+          "text": "Review report | G105-481\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Turner reduced decision friction and why Miles Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-061",
+          "score": 0.1377,
+          "text": "Review report | G105-061\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Mason Turner reduced decision friction and why Lucas Turner kept the tablet cart and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-736",
+          "score": 0.1371,
+          "text": "Review report | G105-736\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Noah Evans reduced decision friction and why Mason Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ro",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-646",
+          "score": 0.1371,
+          "text": "Review report | G105-646\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Evans reduced decision friction and why Hazel Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan roo",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-526",
+          "score": 0.1371,
+          "text": "Review report | G105-526\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Evans reduced decision friction and why Chloe Evans kept the training binder and signage in one visual line.\nThe later sections argue that seed bars should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

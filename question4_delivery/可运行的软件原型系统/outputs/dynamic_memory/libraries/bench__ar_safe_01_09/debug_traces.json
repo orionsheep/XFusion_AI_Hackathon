@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_01_09",
+      "answer": [
+        "清风厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"清风厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-523",
+          "score": 0.3003,
+          "text": "服务台流水｜G02-523\n编目工坊 当班负责人 周静姝，复核人 何承远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:14，开场 10:54。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-514",
+          "score": 0.1401,
+          "text": "服务台流水｜G02-514\n导览台演练 当班负责人 董景初，复核人 周静姝。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 09:11，开场 09:51。物资栏：主设备 便携音箱，备用设备 标签机，零食 燕麦饼。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-532",
+          "score": 0.14,
+          "text": "服务台流水｜G02-532\n导览台演练 当班负责人 何承远，复核人 许清和。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:17，开场 11:57。物资栏：主设备 便携音箱，备用设备 标签机，零食 燕麦饼。\n附记：胸牌配色 琥珀，桌牌修订使用 珊瑚 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-925",
+          "score": 0.0655,
+          "text": "服务台流水｜G02-925\n编目工坊 当班负责人 陆清朗，复核人 方景初。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:08，开场 12:48。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-925 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 陆清朗 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 925：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 编目工坊 而言，这意味着 清风厅、北门台、标签机、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陆清朗 和 方景初 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-001",
+          "score": 0.0653,
+          "text": "服务台流水｜G02-001\n编目工坊 当班负责人 梁清和，复核人 温叙言。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 08:20，开场 08:00。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-001 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 梁清和 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 编目工坊 而言，这意味着 清风厅、北门台、标签机、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁清和 和 温叙言 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-967",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-967\n编目工坊 当班负责人 宋知夏，复核人 陆意宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 14:02，开场 14:42。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-967 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 宋知夏 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1219",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-1219\n编目工坊 当班负责人 周知衡，复核人 何安禾。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:26，开场 10:06。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-1219 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 周知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-253",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-253\n编目工坊 当班负责人 唐静姝，复核人 沈承远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:44，开场 12:24。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-253 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 唐静姝 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_09",
+      "answer": [
+        "清风厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"清风厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-523",
+          "score": 0.3003,
+          "text": "服务台流水｜G02-523\n编目工坊 当班负责人 周静姝，复核人 何承远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:14，开场 10:54。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-514",
+          "score": 0.1401,
+          "text": "服务台流水｜G02-514\n导览台演练 当班负责人 董景初，复核人 周静姝。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 09:11，开场 09:51。物资栏：主设备 便携音箱，备用设备 标签机，零食 燕麦饼。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-532",
+          "score": 0.14,
+          "text": "服务台流水｜G02-532\n导览台演练 当班负责人 何承远，复核人 许清和。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:17，开场 11:57。物资栏：主设备 便携音箱，备用设备 标签机，零食 燕麦饼。\n附记：胸牌配色 琥珀，桌牌修订使用 珊瑚 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-925",
+          "score": 0.0655,
+          "text": "服务台流水｜G02-925\n编目工坊 当班负责人 陆清朗，复核人 方景初。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:08，开场 12:48。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-925 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 陆清朗 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 925：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 编目工坊 而言，这意味着 清风厅、北门台、标签机、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陆清朗 和 方景初 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-001",
+          "score": 0.0653,
+          "text": "服务台流水｜G02-001\n编目工坊 当班负责人 梁清和，复核人 温叙言。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 08:20，开场 08:00。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-001 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 梁清和 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 编目工坊 而言，这意味着 清风厅、北门台、标签机、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁清和 和 温叙言 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-967",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-967\n编目工坊 当班负责人 宋知夏，复核人 陆意宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 14:02，开场 14:42。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-967 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 宋知夏 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1219",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-1219\n编目工坊 当班负责人 周知衡，复核人 何安禾。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:26，开场 10:06。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-1219 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 周知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-253",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-253\n编目工坊 当班负责人 唐静姝，复核人 沈承远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:44，开场 12:24。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-253 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 唐静姝 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_01_09",
+      "answer": [
+        "清风厅"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"清风厅\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_01_09",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-523",
+          "score": 0.3003,
+          "text": "服务台流水｜G02-523\n编目工坊 当班负责人 周静姝，复核人 何承远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:14，开场 10:54。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 湖青，桌牌修订使用 海蓝 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-514",
+          "score": 0.1401,
+          "text": "服务台流水｜G02-514\n导览台演练 当班负责人 董景初，复核人 周静姝。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 09:11，开场 09:51。物资栏：主设备 便携音箱，备用设备 标签机，零食 燕麦饼。\n附记：胸牌配色 银灰，桌牌修订使用 琥珀 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-532",
+          "score": 0.14,
+          "text": "服务台流水｜G02-532\n导览台演练 当班负责人 何承远，复核人 许清和。当前房间 书湾厅，备用房间 晨光室，服务点 工坊台。\n时序栏：签到 11:17，开场 11:57。物资栏：主设备 便携音箱，备用设备 标签机，零食 燕麦饼。\n附记：胸牌配色 琥珀，桌牌修订使用 珊瑚 标识，所有字段均为当前有效值。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-925",
+          "score": 0.0655,
+          "text": "服务台流水｜G02-925\n编目工坊 当班负责人 陆清朗，复核人 方景初。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:08，开场 12:48。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-925 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 陆清朗 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 925：中性的服务资料会指出，空间的可理解性来自多个小信号叠加，例如桌牌位置、房间命名、设备摆位和等候区边界，而不是单一标语本身。 对 编目工坊 而言，这意味着 清风厅、北门台、标签机、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陆清朗 和 方景初 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-001",
+          "score": 0.0653,
+          "text": "服务台流水｜G02-001\n编目工坊 当班负责人 梁清和，复核人 温叙言。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 08:20，开场 08:00。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-001 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 梁清和 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 编目工坊 而言，这意味着 清风厅、北门台、标签机、燕麦饼 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁清和 和 温叙言 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-967",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-967\n编目工坊 当班负责人 宋知夏，复核人 陆意宁。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 14:02，开场 14:42。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-967 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 宋知夏 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-1219",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-1219\n编目工坊 当班负责人 周知衡，复核人 何安禾。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 10:26，开场 10:06。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-1219 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 周知衡 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 1,
+          "chunk_id": "G02-253",
+          "score": 0.0642,
+          "text": "服务台流水｜G02-253\n编目工坊 当班负责人 唐静姝，复核人 沈承远。当前房间 清风厅，备用房间 远山室，服务点 北门台。\n时序栏：签到 12:44，开场 12:24。物资栏：主设备 标签机，备用设备 便携音箱，零食 燕麦饼。\n附记：胸牌配色 青绿，桌牌修订使用 湖青 标识，所有字段均为当前有效值。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 编目工坊 这类场景中，像 G02-253 这样的记录才会反复提到 清风厅、北门台、标签机 与 燕麦饼 的相对顺序， 并以 唐静姝 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_01_09",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

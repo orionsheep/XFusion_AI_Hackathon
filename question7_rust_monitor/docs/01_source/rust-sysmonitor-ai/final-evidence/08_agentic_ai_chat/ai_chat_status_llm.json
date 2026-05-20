@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "model_configured": true,
+  "base_url": "https://jmrai.net/v1",
+  "model": "gpt-5.5",
+  "api_style": "responses",
+  "agent_mode": "agent_workflow_adapter",
+  "mode": "llm_available",
+  "note": "API key is loaded from environment and never exposed"
+}

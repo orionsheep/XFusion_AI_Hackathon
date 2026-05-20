@@ -1,0 +1,16 @@
+Id:             13
+Name:           vm-ops-2
+UUID:           9efda85b-7a40-4c89-9d9d-e08bbdb6de81
+OS Type:        hvm
+State:          running
+CPU(s):         2
+CPU time:       41.6s
+Max memory:     4194304 KiB
+Used memory:    4194304 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-9efda85b-7a40-4c89-9d9d-e08bbdb6de81 (enforcing)
+

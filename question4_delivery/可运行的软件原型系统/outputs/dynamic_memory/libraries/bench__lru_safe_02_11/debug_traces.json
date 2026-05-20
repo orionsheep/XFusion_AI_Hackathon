@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_02_11",
+      "answer": [
+        "if the team wants a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"if the team wants a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-351",
+          "score": 0.1253,
+          "text": "Review report | G103-351\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Scott reduced decision friction and why Adrian Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-171",
+          "score": 0.1253,
+          "text": "Review report | G103-171\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Scott reduced decision friction and why Henry Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-411",
+          "score": 0.1252,
+          "text": "Review report | G103-411\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Julian Scott reduced decision friction and why Ethan Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room la",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-666",
+          "score": 0.1246,
+          "text": "Review report | G103-666\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Adrian Grant reduced decision friction and why Lucy Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-396",
+          "score": 0.1246,
+          "text": "Review report | G103-396\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Hannah Grant reduced decision friction and why Caleb Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to sca",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-846",
+          "score": 0.1246,
+          "text": "Review report | G103-846\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Mason Grant reduced decision friction and why Ella Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-216",
+          "score": 0.1246,
+          "text": "Review report | G103-216\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Grant reduced decision friction and why Ethan Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-246",
+          "score": 0.1246,
+          "text": "Review report | G103-246\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Aiden Grant reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_11",
+      "answer": [
+        "if the team wants a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"if the team wants a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-351",
+          "score": 0.1253,
+          "text": "Review report | G103-351\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Scott reduced decision friction and why Adrian Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-171",
+          "score": 0.1253,
+          "text": "Review report | G103-171\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Scott reduced decision friction and why Henry Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-411",
+          "score": 0.1252,
+          "text": "Review report | G103-411\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Julian Scott reduced decision friction and why Ethan Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room la",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-666",
+          "score": 0.1246,
+          "text": "Review report | G103-666\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Adrian Grant reduced decision friction and why Lucy Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-396",
+          "score": 0.1246,
+          "text": "Review report | G103-396\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Hannah Grant reduced decision friction and why Caleb Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to sca",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-846",
+          "score": 0.1246,
+          "text": "Review report | G103-846\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Mason Grant reduced decision friction and why Ella Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-216",
+          "score": 0.1246,
+          "text": "Review report | G103-216\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Grant reduced decision friction and why Ethan Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-246",
+          "score": 0.1246,
+          "text": "Review report | G103-246\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Aiden Grant reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_11",
+      "answer": [
+        "if the team wants a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"if the team wants a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-351",
+          "score": 0.1253,
+          "text": "Review report | G103-351\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Scott reduced decision friction and why Adrian Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-171",
+          "score": 0.1253,
+          "text": "Review report | G103-171\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Scott reduced decision friction and why Henry Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-411",
+          "score": 0.1252,
+          "text": "Review report | G103-411\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Julian Scott reduced decision friction and why Ethan Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room la",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-666",
+          "score": 0.1246,
+          "text": "Review report | G103-666\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Adrian Grant reduced decision friction and why Lucy Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-396",
+          "score": 0.1246,
+          "text": "Review report | G103-396\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Hannah Grant reduced decision friction and why Caleb Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to sca",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-846",
+          "score": 0.1246,
+          "text": "Review report | G103-846\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Mason Grant reduced decision friction and why Ella Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-216",
+          "score": 0.1246,
+          "text": "Review report | G103-216\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Grant reduced decision friction and why Ethan Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-246",
+          "score": 0.1246,
+          "text": "Review report | G103-246\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Aiden Grant reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_11",
+      "answer": [
+        "if the team wants a reliable retrospective"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"if the team wants a reliable retrospective\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-351",
+          "score": 0.1253,
+          "text": "Review report | G103-351\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Isaac Scott reduced decision friction and why Adrian Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-171",
+          "score": 0.1253,
+          "text": "Review report | G103-171\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Lucas Scott reduced decision friction and why Henry Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room l",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-411",
+          "score": 0.1252,
+          "text": "Review report | G103-411\nThis report revisits the execution of the maker rehearsal. It reconstructs the first fifteen minutes in North Studio, then examines how Julian Scott reduced decision friction and why Ethan Perry kept the tablet cart and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room la",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-666",
+          "score": 0.1246,
+          "text": "Review report | G103-666\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Adrian Grant reduced decision friction and why Lucy Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-396",
+          "score": 0.1246,
+          "text": "Review report | G103-396\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Hannah Grant reduced decision friction and why Caleb Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that coral notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to sca",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-846",
+          "score": 0.1246,
+          "text": "Review report | G103-846\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Mason Grant reduced decision friction and why Ella Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan r",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-216",
+          "score": 0.1246,
+          "text": "Review report | G103-216\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Grant reduced decision friction and why Ethan Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-246",
+          "score": 0.1246,
+          "text": "Review report | G103-246\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Aiden Grant reduced decision friction and why Hazel Collins kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that green notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

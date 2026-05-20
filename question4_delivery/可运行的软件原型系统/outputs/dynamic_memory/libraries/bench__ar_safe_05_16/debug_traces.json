@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_05_16",
+      "answer": [
+        "竹影坊"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"竹影坊\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_05_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-1003",
+          "score": 0.2743,
+          "text": "活动备忘｜G06-1003\n展陈复核会 的执行摘要显示：主协调人 程星阑，协同人 罗若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，暖金 为胸牌颜色，银灰 为附记颜色。\n排程提醒再次强调：签到从 10:14 开始，正式开场时间是 10:54。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-103",
+          "score": 0.2741,
+          "text": "活动备忘｜G06-103\n展陈复核会 的执行摘要显示：主协调人 程星阑，协同人 罗若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，海蓝 为胸牌颜色，暖金 为附记颜色。\n排程提醒再次强调：签到从 14:14 开始，正式开场时间是 14:54。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-970",
+          "score": 0.1104,
+          "text": "活动备忘｜G06-970\n创作彩排 的执行摘要显示：主协调人 杜叙安，协同人 程星阑，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:23 开始，正式开场时间是 09:03。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-136",
+          "score": 0.1104,
+          "text": "活动备忘｜G06-136\n创作彩排 的执行摘要显示：主协调人 罗若宁，协同人 季星然，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 15:05 开始，正式开场时间是 15:45。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-1036",
+          "score": 0.1103,
+          "text": "活动备忘｜G06-1036\n创作彩排 的执行摘要显示：主协调人 罗若宁，协同人 季星然，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 11:05 开始，正式开场时间是 11:45。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-070",
+          "score": 0.1103,
+          "text": "活动备忘｜G06-070\n创作彩排 的执行摘要显示：主协调人 杜叙安，协同人 程星阑，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:23 开始，正式开场时间是 13:03。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-001",
+          "score": 0.0859,
+          "text": "活动备忘｜G06-001\n展陈复核会 的执行摘要显示：主协调人 程言舟，协同人 罗明远，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，湖青 为胸牌颜色，海蓝 为附记颜色。\n排程提醒再次强调：签到从 08:20 开始，正式开场时间是 08:00。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G06-001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 程言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 程言舟 和 罗明远 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-463",
+          "score": 0.0855,
+          "text": "活动备忘｜G06-463\n展陈复核会 的执行摘要显示：主协调人 沈星阑，协同人 白若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，湖青 为胸牌颜色，海蓝 为附记颜色。\n排程提醒再次强调：签到从 14:14 开始，正式开场时间是 14:54。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G06-463 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 463：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 沈星阑 和 白若宁 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_05_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_05_16",
+      "answer": [
+        "竹影坊"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"竹影坊\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_05_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-1003",
+          "score": 0.2743,
+          "text": "活动备忘｜G06-1003\n展陈复核会 的执行摘要显示：主协调人 程星阑，协同人 罗若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，暖金 为胸牌颜色，银灰 为附记颜色。\n排程提醒再次强调：签到从 10:14 开始，正式开场时间是 10:54。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-103",
+          "score": 0.2741,
+          "text": "活动备忘｜G06-103\n展陈复核会 的执行摘要显示：主协调人 程星阑，协同人 罗若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，海蓝 为胸牌颜色，暖金 为附记颜色。\n排程提醒再次强调：签到从 14:14 开始，正式开场时间是 14:54。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-970",
+          "score": 0.1104,
+          "text": "活动备忘｜G06-970\n创作彩排 的执行摘要显示：主协调人 杜叙安，协同人 程星阑，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:23 开始，正式开场时间是 09:03。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-136",
+          "score": 0.1104,
+          "text": "活动备忘｜G06-136\n创作彩排 的执行摘要显示：主协调人 罗若宁，协同人 季星然，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 15:05 开始，正式开场时间是 15:45。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-1036",
+          "score": 0.1103,
+          "text": "活动备忘｜G06-1036\n创作彩排 的执行摘要显示：主协调人 罗若宁，协同人 季星然，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 11:05 开始，正式开场时间是 11:45。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-070",
+          "score": 0.1103,
+          "text": "活动备忘｜G06-070\n创作彩排 的执行摘要显示：主协调人 杜叙安，协同人 程星阑，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:23 开始，正式开场时间是 13:03。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-001",
+          "score": 0.0859,
+          "text": "活动备忘｜G06-001\n展陈复核会 的执行摘要显示：主协调人 程言舟，协同人 罗明远，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，湖青 为胸牌颜色，海蓝 为附记颜色。\n排程提醒再次强调：签到从 08:20 开始，正式开场时间是 08:00。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G06-001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 程言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 程言舟 和 罗明远 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-463",
+          "score": 0.0855,
+          "text": "活动备忘｜G06-463\n展陈复核会 的执行摘要显示：主协调人 沈星阑，协同人 白若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，湖青 为胸牌颜色，海蓝 为附记颜色。\n排程提醒再次强调：签到从 14:14 开始，正式开场时间是 14:54。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G06-463 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 463：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 沈星阑 和 白若宁 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_05_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_05_16",
+      "answer": [
+        "竹影坊"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"竹影坊\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_05_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 2729,
+          "posting_lists": 2729
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-1003",
+          "score": 0.2743,
+          "text": "活动备忘｜G06-1003\n展陈复核会 的执行摘要显示：主协调人 程星阑，协同人 罗若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，暖金 为胸牌颜色，银灰 为附记颜色。\n排程提醒再次强调：签到从 10:14 开始，正式开场时间是 10:54。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-103",
+          "score": 0.2741,
+          "text": "活动备忘｜G06-103\n展陈复核会 的执行摘要显示：主协调人 程星阑，协同人 罗若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，海蓝 为胸牌颜色，暖金 为附记颜色。\n排程提醒再次强调：签到从 14:14 开始，正式开场时间是 14:54。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-970",
+          "score": 0.1104,
+          "text": "活动备忘｜G06-970\n创作彩排 的执行摘要显示：主协调人 杜叙安，协同人 程星阑，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。\n排程提醒再次强调：签到从 09:23 开始，正式开场时间是 09:03。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-136",
+          "score": 0.1104,
+          "text": "活动备忘｜G06-136\n创作彩排 的执行摘要显示：主协调人 罗若宁，协同人 季星然，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，琥珀 为胸牌颜色，珊瑚 为附记颜色。\n排程提醒再次强调：签到从 15:05 开始，正式开场时间是 15:45。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-1036",
+          "score": 0.1103,
+          "text": "活动备忘｜G06-1036\n创作彩排 的执行摘要显示：主协调人 罗若宁，协同人 季星然，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 11:05 开始，正式开场时间是 11:45。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-070",
+          "score": 0.1103,
+          "text": "活动备忘｜G06-070\n创作彩排 的执行摘要显示：主协调人 杜叙安，协同人 程星阑，房间 星河坊，备用房间 书湾厅，服务台 河湾台。\n准备清单写明：平板车 为主设备，培训手册箱 为备用，米香块 为默认补给，珊瑚 为胸牌颜色，青绿 为附记颜色。\n排程提醒再次强调：签到从 13:23 开始，正式开场时间是 13:03。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-001",
+          "score": 0.0859,
+          "text": "活动备忘｜G06-001\n展陈复核会 的执行摘要显示：主协调人 程言舟，协同人 罗明远，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，湖青 为胸牌颜色，海蓝 为附记颜色。\n排程提醒再次强调：签到从 08:20 开始，正式开场时间是 08:00。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G06-001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 程言舟 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 1：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 程言舟 和 罗明远 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 5,
+          "chunk_id": "G06-463",
+          "score": 0.0855,
+          "text": "活动备忘｜G06-463\n展陈复核会 的执行摘要显示：主协调人 沈星阑，协同人 白若宁，房间 竹影坊，备用房间 清风厅，服务台 书香台。\n准备清单写明：培训手册箱 为主设备，平板车 为备用，米香块 为默认补给，湖青 为胸牌颜色，海蓝 为附记颜色。\n排程提醒再次强调：签到从 14:14 开始，正式开场时间是 14:54。\n\n参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G06-463 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 米香块 的相对顺序， 并以 沈星阑 负责的这一轮安排作为示例，而不是只罗列物资名称。\n\n附录说明 463：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 展陈复核会 而言，这意味着 竹影坊、书香台、培训手册箱、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 沈星阑 和 白若宁 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_05_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

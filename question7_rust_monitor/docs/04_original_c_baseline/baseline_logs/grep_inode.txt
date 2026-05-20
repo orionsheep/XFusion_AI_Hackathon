@@ -1,0 +1,92 @@
+./sysmonitor-kmod.spec:77:install -m 600 conf/inode %{buildroot}%{_sysconfdir}/sysmonitor/inode
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:76:    (void)exec_cmd_test("echo 'INODE_MONITOR_PERIOD=\"-1\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:92:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'INODE_MONITOR_PERIOD set error'");
+./sysmonitor-1.3.2/src/common.h:80:#define DISK_INODE_ABNORMAL 1011
+./sysmonitor-1.3.2/src/common.h:128:    INODE_ITEM,
+./sysmonitor-1.3.2/src/disk.h:21:void inode_monitor_init(void);
+./sysmonitor-1.3.2/src/monitor_thread.h:37:    THREAD_INODE_ITEM,
+./sysmonitor-1.3.2/src/sysmonitor.c:46:#define INODE_PERIOD 60
+./sysmonitor-1.3.2/src/sysmonitor.c:399:    g_thread_item[INODE_ITEM].init = inode_monitor_init;
+./sysmonitor-1.3.2/src/sysmonitor.c:410:    g_thread_item[INODE_ITEM].period = INODE_PERIOD;
+./sysmonitor-1.3.2/src/sysmonitor.c:568:static bool _parse__inode_monitor(const char *item, const char *value)
+./sysmonitor-1.3.2/src/sysmonitor.c:570:    return _parse_value_off(item, value, &g_thread_item[INODE_ITEM].monitor);
+./sysmonitor-1.3.2/src/sysmonitor.c:573:static bool _parse__inode_monitor_period(const char *item, const char *value)
+./sysmonitor-1.3.2/src/sysmonitor.c:575:    g_thread_item[INODE_ITEM].period = (int)strtol(value, NULL, STRTOL_NUMBER_BASE);
+./sysmonitor-1.3.2/src/sysmonitor.c:576:    if (check_int(value) == false || g_thread_item[INODE_ITEM].period <= 0) {
+./sysmonitor-1.3.2/src/sysmonitor.c:577:        log_printf(LOG_INFO, "INODE_MONITOR_PERIOD set error");
+./sysmonitor-1.3.2/src/sysmonitor.c:671:    { "INODE_MONITOR", _parse__inode_monitor },
+./sysmonitor-1.3.2/src/sysmonitor.c:672:    { "INODE_MONITOR_PERIOD", _parse__inode_monitor_period },
+./sysmonitor-1.3.2/src/disk.c:11: * Description: disk, inode, io_delay monitor
+./sysmonitor-1.3.2/src/disk.c:24:#define DISK_INODE_CFG_PATH "/etc/sysmonitor/inode"
+./sysmonitor-1.3.2/src/disk.c:52:    int alarm;                     /* block or inode alarm value */
+./sysmonitor-1.3.2/src/disk.c:53:    int resume;                    /* block or inode resume value */
+./sysmonitor-1.3.2/src/disk.c:78:static mdisk *g_mdisk_inode_head;
+./sysmonitor-1.3.2/src/disk.c:81:static int g_inode_thread_start = 1;
+./sysmonitor-1.3.2/src/disk.c:364:                    type == INODE_ITEM ? "disk inode" : "disk space",
+./sysmonitor-1.3.2/src/disk.c:447:        type = INODE_ITEM;
+./sysmonitor-1.3.2/src/disk.c:448:        set_thread_item_reload_flag(INODE_ITEM, false);
+./sysmonitor-1.3.2/src/disk.c:494:static int get_disk_inode(const mdisk *disk)
+./sysmonitor-1.3.2/src/disk.c:505:        log_printf(LOG_ERR, "get_disk_inode: snprintf_s tmp_cmd failed, ret: %d", ret);
+./sysmonitor-1.3.2/src/disk.c:513:            log_printf(LOG_ERR, "get_disk_inode: memcpy_s tmp_cmd failed, ret: %d", ret);
+./sysmonitor-1.3.2/src/disk.c:580:static void inode_runqueue(void)
+./sysmonitor-1.3.2/src/disk.c:586:    for (t = g_mdisk_inode_head; t;) {
+./sysmonitor-1.3.2/src/disk.c:587:        /* get inode usage */
+./sysmonitor-1.3.2/src/disk.c:588:        used = get_disk_inode(t);
+./sysmonitor-1.3.2/src/disk.c:590:            log_printf(LOG_WARNING, "get_disk_inode used %s failed", t->disk);
+./sysmonitor-1.3.2/src/disk.c:596:        if (check_disk(used, t, g_inode_thread_start, &alarm_type)) {
+./sysmonitor-1.3.2/src/disk.c:598:                log_printf(LOG_WARNING, "report disk inode alarm, %s used:%d%% alarm:%d%%", t->disk, used, t->alarm);
+./sysmonitor-1.3.2/src/disk.c:600:                log_printf(LOG_INFO, "report disk inode recovered, %s used:%d%% resume:%d%%", t->disk, used, t->resume);
+./sysmonitor-1.3.2/src/disk.c:607:    g_inode_thread_start = 0;
+./sysmonitor-1.3.2/src/disk.c:670:static int inode_reload_file(void)
+./sysmonitor-1.3.2/src/disk.c:674:    ret = reload_file(DISK_INODE_CFG_PATH, &g_mdisk_inode_head);
+./sysmonitor-1.3.2/src/disk.c:676:        log_printf(LOG_INFO, "reload disk inode monitor configuration failed");
+./sysmonitor-1.3.2/src/disk.c:677:        ret = set_thread_status_check_flag(THREAD_INODE_ITEM, false);
+./sysmonitor-1.3.2/src/disk.c:679:            log_printf(LOG_ERR, "reload disk inode monitor set check flag error");
+./sysmonitor-1.3.2/src/disk.c:686:static void *inode_monitor_start(void *arg)
+./sysmonitor-1.3.2/src/disk.c:691:    (void)prctl(PR_SET_NAME, "monitor-inode");
+./sysmonitor-1.3.2/src/disk.c:692:    log_printf(LOG_INFO, "disk inode monitor starting up");
+./sysmonitor-1.3.2/src/disk.c:693:    period = (unsigned int)get_thread_item_period(INODE_ITEM);
+./sysmonitor-1.3.2/src/disk.c:694:    log_printf(LOG_INFO, "disk inode monitor period:%u\n", period);
+./sysmonitor-1.3.2/src/disk.c:695:    ret = set_thread_check_value(THREAD_INODE_ITEM, true, period);
+./sysmonitor-1.3.2/src/disk.c:697:        log_printf(LOG_ERR, "disk inode monitor set check flag or period error");
+./sysmonitor-1.3.2/src/disk.c:702:        if (get_thread_item_reload_flag(INODE_ITEM)) {
+./sysmonitor-1.3.2/src/disk.c:703:            ret = inode_reload_file();
+./sysmonitor-1.3.2/src/disk.c:708:        inode_runqueue();
+./sysmonitor-1.3.2/src/disk.c:709:        ret = feed_thread_status_count(THREAD_INODE_ITEM);
+./sysmonitor-1.3.2/src/disk.c:711:            log_printf(LOG_ERR, "disk inode monitor feed error");
+./sysmonitor-1.3.2/src/disk.c:719:void inode_monitor_init(void)
+./sysmonitor-1.3.2/src/disk.c:723:    if (pthread_create(&tid, NULL, inode_monitor_start, NULL)) {
+./sysmonitor-1.3.2/src/disk.c:724:        log_printf(LOG_ERR, "create disk inode monitor thread error [%d]", errno);
+./sysmonitor-1.3.2/src/disk.c:727:    set_thread_item_tid(INODE_ITEM, tid);
+./sysmonitor-1.3.2/module/signo_catch.c:75:static int qemu_open(struct inode *inode, struct file *file)
+./sysmonitor-1.3.2/module/signo_catch.c:84:static int qemu_release(struct inode *inode, struct file *file)
+./sysmonitor-1.3.2/module/sysmonitor_main.c:117:static int sysmonitor_open(struct inode *inode, struct file *file)
+./sysmonitor-1.3.2/module/sysmonitor_main.c:126:static int sysmonitor_release(struct inode *inode, struct file *file)
+./sysmonitor-1.3.2/conf/sysmonitor:28:# disk inode monitor
+./sysmonitor-1.3.2/conf/sysmonitor:29:INODE_MONITOR="on"
+./sysmonitor-1.3.2/conf/sysmonitor:31:# disk inode monitor period(second)
+./sysmonitor-1.3.2/conf/sysmonitor:32:INODE_MONITOR_PERIOD="60"
+./docs/en/sysmonitor_user_guide.md:31:| INODE_MONITOR             | Whether to enable drive inode monitoring. The value can be **on** or **off**.         | No      | on                                   |
+./docs/en/sysmonitor_user_guide.md:32:| INODE_MONITOR_PERIOD      | Drive inode monitoring period, in seconds.                             | No      | 60                                   |
+./docs/en/sysmonitor_user_guide.md:651:## Drive Inode Monitoring
+./docs/en/sysmonitor_user_guide.md:655:Periodically monitors the inodes of mounted drive partitions. When the drive partition inode usage is greater than or equal to the configured alarm threshold, the system records a drive inode alarm. When the drive inode usage falls below the configured alarm recovery threshold, a drive inode recovery alarm is recorded.
+./docs/en/sysmonitor_user_guide.md:659:The configuration file is **/etc/sysmonitor/inode**.
+./docs/en/sysmonitor_user_guide.md:669:| ALARM  | Integer indicating the drive inode alarm threshold| No      | 90     |
+./docs/en/sysmonitor_user_guide.md:670:| RESUME | Integer indicating the drive inode alarm recovery threshold| No      | 80     |
+./docs/en/sysmonitor_user_guide.md:672:- After modifying the configuration file for drive inode monitoring, run `systemctl reload sysmonitor`. The new configuration takes effect after a monitoring period.
+./docs/en/sysmonitor_user_guide.md:676:- When the CPU usage and I/O usage are high, the `df` command execution may time out. As a result, the drive inode usage cannot be obtained.
+./docs/en/sysmonitor_user_guide.md:681:If a drive inode alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:684:info|sysmonitor[4570]:report disk inode alarm, /var/log used:90% alarm:90%
+./docs/en/sysmonitor_user_guide.md:685:info|sysmonitor[4570]:report disk inode recovered, /var/log used:79% alarm:80%
+./docs/zh/sysmonitor_user_guide.md:33:| INODE_MONITOR             | 设定是否开启磁盘 inode 监控，on 为开启， off 为关闭          | 否       | on                                   |
+./docs/zh/sysmonitor_user_guide.md:34:| INODE_MONITOR_PERIOD      | 设定磁盘 inode 监控周期，单位秒                              | 否       | 开启                                   |
+./docs/zh/sysmonitor_user_guide.md:653:## 磁盘 inode 监控
+./docs/zh/sysmonitor_user_guide.md:657:定期监控系统中挂载的磁盘分区 inode，当磁盘分区 inode 使用率大于或等于用户设置的告警阈值，记录磁盘 inode 告警。发生告警后，当磁盘分区 inode 使用率小于用户设置的告警恢复阈值，记录磁盘 inode 恢复告警。
+./docs/zh/sysmonitor_user_guide.md:661:配置文件为 `/etc/sysmonitor/inode`。
+./docs/zh/sysmonitor_user_guide.md:671:| ALARM  | 整数，磁盘 inode 告警阈值 | 否       | 90     |
+./docs/zh/sysmonitor_user_guide.md:672:| RESUME | 整数，磁盘 inode 恢复阈值 | 否       | 80     |
+./docs/zh/sysmonitor_user_guide.md:674:- 修改磁盘 inode 监控的配置文件后，须执行 `systemctl reload sysmonitor`，新的配置在一个监控周期后生效。
+./docs/zh/sysmonitor_user_guide.md:678:- 在 CPU 和 IO 高压场景下，df 执行命令超时，会导致磁盘 inode 利用率获取不到。
+./docs/zh/sysmonitor_user_guide.md:683:如果监控到磁盘 inode 告警，`/var/log/sysmonitor.log`中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:686:info|sysmonitor[4570]:report disk inode alarm, /var/log used:90% alarm:90%
+./docs/zh/sysmonitor_user_guide.md:687:info|sysmonitor[4570]:report disk inode recovered, /var/log used:79% alarm:80%

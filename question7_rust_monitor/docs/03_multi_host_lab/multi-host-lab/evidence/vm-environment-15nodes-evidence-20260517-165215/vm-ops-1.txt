@@ -1,0 +1,7 @@
+host_id=vm-ops-1
+role=ops-chaos
+ip=192.168.150.20
+mac=52:54:00:50:00:20
+vcpus=2
+memory_mb=4096
+disk_gb=30

@@ -1,0 +1,4 @@
+	linux-vdso.so.1 (0x0000edd2ee7cb000)
+	libboundscheck.so => /home/xfusion/rust-sysmonitor-work/libboundscheck/lib/libboundscheck.so (0x0000edd2ee710000)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000edd2ee550000)
+	/lib/ld-linux-aarch64.so.1 (0x0000edd2ee780000)

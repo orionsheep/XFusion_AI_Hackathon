@@ -1,0 +1,112 @@
+[runtime]
+pid_file = "/tmp/rust-sysmonitor-demo.pid"
+log_file = "/home/xfusion/rust-sysmonitor-work/test-lab/logs/rust-sysmonitor-demo.log"
+tick_secs = 5
+
+[cpu]
+enabled = true
+alarm = 70.0
+resume = 50.0
+period_secs = 5
+
+[memory]
+enabled = true
+alarm = 35.0
+resume = 25.0
+period_secs = 5
+window = 3
+
+[disk]
+enabled = true
+period_secs = 5
+
+[[disk.mounts]]
+path = "/"
+alarm = 90.0
+resume = 80.0
+
+[[disk.mounts]]
+path = "/mnt/sysmonitor-disk-test"
+alarm = 60.0
+resume = 45.0
+
+[[disk.mounts]]
+path = "/mnt/sysmonitor-inode-test"
+alarm = 60.0
+resume = 45.0
+
+[inode]
+enabled = true
+alarm = 60.0
+resume = 45.0
+period_secs = 5
+
+[process]
+enabled = true
+period_secs = 5
+process_count_alarm = 4096
+process_count_resume = 3500
+thread_count_alarm = 700
+thread_count_resume = 400
+top_n = 10
+
+[[process.watch]]
+enabled = true
+name = "rust-sysmonitor-demo-worker"
+match_cmdline = "demo-worker.sh"
+service = "rust-sysmonitor-demo-worker.service"
+severity = "Critical"
+
+[process_watch]
+names = ["rust-sysmonitor-demo-worker"]
+services = ["rust-sysmonitor-demo-worker.service"]
+
+[fd]
+enabled = true
+alarm = 1.0
+resume = 0.5
+period_secs = 5
+top_n = 10
+
+[zombie]
+enabled = true
+alarm = 1
+resume = 0
+period_secs = 5
+top_n = 10
+
+[file_watch]
+enabled = true
+
+[[file_watch.paths]]
+path = "/home/xfusion/rust-sysmonitor-work/test-lab/demo-watch"
+events = ["create", "modify", "delete", "move"]
+
+[network]
+enabled = true
+period_secs = 5
+
+[iodelay]
+enabled = true
+period_secs = 5
+
+[custom]
+enabled = true
+period_secs = 5
+command = "/home/xfusion/rust-sysmonitor-work/test-lab/scripts/custom_check_demo.sh"
+ok_exit_codes = [0]
+alarm_exit_codes = [1, 2]
+
+[ai]
+enabled = true
+mode = "rules"
+
+[remediation]
+mode = "suggest"
+dry_run_default = true
+cooldown_secs = 60
+allowlist = [
+  "systemctl restart rust-sysmonitor-demo-worker.service",
+  "rm -f /mnt/sysmonitor-disk-test/fill.bin",
+]
+

@@ -1,0 +1,1231 @@
+{
+  "task_type": "Accurate_Retrieval",
+  "contexts": [
+    {
+      "context_index": 0,
+      "context_file": "contexts/000.txt"
+    },
+    {
+      "context_index": 1,
+      "context_file": "contexts/001.txt"
+    },
+    {
+      "context_index": 2,
+      "context_file": "contexts/002.txt"
+    },
+    {
+      "context_index": 3,
+      "context_file": "contexts/003.txt"
+    },
+    {
+      "context_index": 4,
+      "context_file": "contexts/004.txt"
+    },
+    {
+      "context_index": 5,
+      "context_file": "contexts/005.txt"
+    }
+  ],
+  "qa_pairs": [
+    {
+      "qa_pair_id": "ar_safe_00_01",
+      "context_index": 0,
+      "query_index": 0,
+      "question": "In the maker rehearsal setup where Liam Sanders is the support and corn puffs is on the refreshment plan, who leads the arrangement?",
+      "answer": [
+        "Ava Murray"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "context_index": 0,
+      "query_index": 1,
+      "question": "Which active room goes with the catalog workshop record led by Caleb Carter and supported by Adrian Grant?",
+      "answer": [
+        "Harbor Hall"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_03",
+      "context_index": 0,
+      "query_index": 2,
+      "question": "In the orientation clinic setup that keeps Maple Room active and assigns gold badges, which equipment is currently active?",
+      "answer": [
+        "camera kit"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_04",
+      "context_index": 0,
+      "query_index": 3,
+      "question": "What snack goes with the exhibit setup review arrangement that keeps Pine Loft active?",
+      "answer": [
+        "corn puffs"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "context_index": 0,
+      "query_index": 4,
+      "question": "For the navigation desk drill setup that routes check-in through Studio Desk and keeps seed bars on hand, which room stays active?",
+      "answer": [
+        "Caleb Adams and Violet Scott"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_06",
+      "context_index": 0,
+      "query_index": 5,
+      "question": "Who leads the community reading lab record that keeps River Lab active and camera kit in reserve?",
+      "answer": [
+        "Julian Evans"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "context_index": 0,
+      "query_index": 6,
+      "question": "For the maker rehearsal setup that routes check-in through River Desk and keeps corn puffs on hand, which room stays active?",
+      "answer": [
+        "North Studio"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "context_index": 0,
+      "query_index": 7,
+      "question": "Which active equipment is attached to the catalog workshop arrangement at North Desk?",
+      "answer": [
+        "label printer"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_09",
+      "context_index": 0,
+      "query_index": 8,
+      "question": "In the orientation clinic setup led by Clara Turner with camera kit active at Maple Desk, what refreshment is planned?",
+      "answer": [
+        "apple chips"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "context_index": 0,
+      "query_index": 9,
+      "question": "Which active room goes with the exhibit setup review record led by Nina Price and supported by Mason Reed?",
+      "answer": [
+        "Nina Price and Mason Reed"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "context_index": 0,
+      "query_index": 10,
+      "question": "In the navigation desk drill setup where Isaac Scott is the support and seed bars is on the refreshment plan, who leads the arrangement?",
+      "answer": [
+        "Hannah Adams"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_12",
+      "context_index": 0,
+      "query_index": 11,
+      "question": "Which active room goes with the community reading lab record led by Clara Evans with the listed support coordinator?",
+      "answer": [
+        "River Lab"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_13",
+      "context_index": 0,
+      "query_index": 12,
+      "question": "In the maker rehearsal setup that keeps North Studio active and assigns teal badges, which equipment is currently active?",
+      "answer": [
+        "tablet cart"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "context_index": 0,
+      "query_index": 13,
+      "question": "What snack goes with the catalog workshop arrangement that keeps Harbor Hall active?",
+      "answer": [
+        "seed bars"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_15",
+      "context_index": 0,
+      "query_index": 14,
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps apple chips on hand, which room stays active?",
+      "answer": [
+        "Henry Turner and Chloe Foster"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_16",
+      "context_index": 0,
+      "query_index": 15,
+      "question": "Who leads the exhibit setup review record that keeps Pine Loft active and tablet cart in reserve?",
+      "answer": [
+        "Owen Price"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_00_17",
+      "context_index": 0,
+      "query_index": 16,
+      "question": "For the catalog workshop setup that routes check-in through North Desk and keeps seed bars on hand, which room stays active?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "context_index": 1,
+      "query_index": 17,
+      "question": "哪位负责人对应社区阅读课这条记录，其中主会场为远山室、备用设备为相机包？",
+      "answer": [
+        "岳星阑"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_02",
+      "context_index": 1,
+      "query_index": 18,
+      "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "星河坊"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_03",
+      "context_index": 1,
+      "query_index": 19,
+      "question": "编目工坊 这条记录对应的主设备是什么，且服务点为 北门台？",
+      "answer": [
+        "标签机"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_04",
+      "context_index": 1,
+      "query_index": 20,
+      "question": "在 江嘉木 负责的 入场说明会 这条安排里，若主设备是 相机包、服务点是 枫林台，现场补给是什么？",
+      "answer": [
+        "米香块"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_05",
+      "context_index": 1,
+      "query_index": 21,
+      "question": "展陈复核会 这条记录由 姜清越 负责、顾雨桐 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "姜清越，顾雨桐"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_06",
+      "context_index": 1,
+      "query_index": 22,
+      "question": "导览台演练 这条安排里，若协同人是 许知夏、补给是 燕麦饼，负责人是谁？",
+      "answer": [
+        "何安禾"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "context_index": 1,
+      "query_index": 23,
+      "question": "社区阅读课 这条记录由 季星阑 负责、协作同事 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "远山室"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_08",
+      "context_index": 1,
+      "query_index": 24,
+      "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "平板车"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_09",
+      "context_index": 1,
+      "query_index": 25,
+      "question": "编目工坊 这条记录由 周静姝 负责、何承远 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "燕麦饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_10",
+      "context_index": 1,
+      "query_index": 26,
+      "question": "在 入场说明会 这条安排里，如果服务点是 枫林台、现场补给是 米香块，主会场是哪一个？",
+      "answer": [
+        "裴嘉木，岳之恒"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_11",
+      "context_index": 1,
+      "query_index": 27,
+      "question": "展陈复核会 这条记录由 陆清越 负责、方雨桐 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "陆清越"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_12",
+      "context_index": 1,
+      "query_index": 28,
+      "question": "导览台演练 这条安排里，如果服务点是 工坊台、现场补给是 燕麦饼，主会场是哪一个？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_13",
+      "context_index": 1,
+      "query_index": 29,
+      "question": "社区阅读课 这条记录对应的主设备是什么，且服务点为 花园台？",
+      "answer": [
+        "签到板"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_14",
+      "context_index": 1,
+      "query_index": 30,
+      "question": "创作彩排 这条安排里，若主会场是 星河坊、胸牌色为 青绿，当前主设备是什么？",
+      "answer": [
+        "牛奶饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_15",
+      "context_index": 1,
+      "query_index": 31,
+      "question": "编目工坊 这条记录由 林静姝 负责、杜承远 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "林静姝，杜承远"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_16",
+      "context_index": 1,
+      "query_index": 32,
+      "question": "在 入场说明会 这条安排里，若协同人是 协作同事、补给是 米香块，负责人是谁？",
+      "answer": [
+        "温嘉木"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_01_17",
+      "context_index": 1,
+      "query_index": 33,
+      "question": "创作彩排 这条记录由 季闻笙 负责、江清越 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "context_index": 2,
+      "query_index": 34,
+      "question": "In the navigation desk drill setup where Miles Bennett is the support and apple chips is on the refreshment plan, who leads the arrangement?",
+      "answer": [
+        "Ruby Parker"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_02",
+      "context_index": 2,
+      "query_index": 35,
+      "question": "Which active room goes with the community reading lab record led by Mia Ward with the listed support coordinator?",
+      "answer": [
+        "River Lab"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "context_index": 2,
+      "query_index": 36,
+      "question": "In the maker rehearsal setup that keeps North Studio active and assigns green badges, which equipment is currently active?",
+      "answer": [
+        "tablet cart"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "context_index": 2,
+      "query_index": 37,
+      "question": "What snack goes with the catalog workshop arrangement that keeps Harbor Hall active?",
+      "answer": [
+        "apple chips"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_05",
+      "context_index": 2,
+      "query_index": 38,
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps corn puffs on hand, which room stays active?",
+      "answer": [
+        "Mia Powell and Henry Rivera"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_06",
+      "context_index": 2,
+      "query_index": 39,
+      "question": "Who leads the exhibit setup review record that keeps Pine Loft active and tablet cart in reserve?",
+      "answer": [
+        "Nathan Collins"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_07",
+      "context_index": 2,
+      "query_index": 40,
+      "question": "For the navigation desk drill setup that routes check-in through Studio Desk and keeps apple chips on hand, which room stays active?",
+      "answer": [
+        "Sun Court"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_08",
+      "context_index": 2,
+      "query_index": 41,
+      "question": "Which active equipment is attached to the community reading lab arrangement at Garden Desk?",
+      "answer": [
+        "welcome board"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_09",
+      "context_index": 2,
+      "query_index": 42,
+      "question": "In the maker rehearsal setup led by Nathan Perry with tablet cart active at River Desk, what refreshment is planned?",
+      "answer": [
+        "seed bars"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_10",
+      "context_index": 2,
+      "query_index": 43,
+      "question": "Which active room goes with the catalog workshop record led by Ethan Moore and supported by Lucy Bell?",
+      "answer": [
+        "Ethan Moore and Lucy Bell"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_11",
+      "context_index": 2,
+      "query_index": 44,
+      "question": "In the orientation clinic setup with the listed support coordinator and corn puffs on the refreshment plan, who leads the arrangement?",
+      "answer": [
+        "Noah Powell"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_12",
+      "context_index": 2,
+      "query_index": 45,
+      "question": "Which active room goes with the exhibit setup review record led by Emily Collins and supported by Ivy Ellis?",
+      "answer": [
+        "Pine Loft"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_13",
+      "context_index": 2,
+      "query_index": 46,
+      "question": "In the navigation desk drill setup that keeps Sun Court active and assigns amber badges, which equipment is currently active?",
+      "answer": [
+        "portable speaker"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_14",
+      "context_index": 2,
+      "query_index": 47,
+      "question": "What snack goes with the community reading lab arrangement that keeps River Lab active?",
+      "answer": [
+        "corn puffs"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_15",
+      "context_index": 2,
+      "query_index": 48,
+      "question": "For the maker rehearsal setup that routes check-in through River Desk and keeps seed bars on hand, which room stays active?",
+      "answer": [
+        "Emily Perry and Liam Hayes"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_16",
+      "context_index": 2,
+      "query_index": 49,
+      "question": "Who leads the catalog workshop record that keeps Harbor Hall active and portable speaker in reserve?",
+      "answer": [
+        "Grace Moore"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_02_17",
+      "context_index": 2,
+      "query_index": 50,
+      "question": "For the community reading lab setup that routes check-in through Garden Desk and keeps corn puffs on hand, which room stays active?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_01",
+      "context_index": 3,
+      "query_index": 51,
+      "question": "展陈复核会 这条记录由 林静姝 负责、方景初 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "林静姝"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_02",
+      "context_index": 3,
+      "query_index": 52,
+      "question": "导览台演练 这条安排里，如果服务点是 工坊台、现场补给是 米香块，主会场是哪一个？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_03",
+      "context_index": 3,
+      "query_index": 53,
+      "question": "社区阅读课 这条记录对应的主设备是什么，且服务点为 花园台？",
+      "answer": [
+        "签到板"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "context_index": 3,
+      "query_index": 54,
+      "question": "创作彩排 这条安排里，若主会场是 星河坊、胸牌色为 珊瑚，当前主设备是什么？",
+      "answer": [
+        "燕麦饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_05",
+      "context_index": 3,
+      "query_index": 55,
+      "question": "编目工坊 这条记录由 梁星阑 负责、何明远 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "梁星阑，何明远"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_06",
+      "context_index": 3,
+      "query_index": 56,
+      "question": "在 入场说明会 这条安排里，若协同人是 协作同事、补给是 牛奶饼，负责人是谁？",
+      "answer": [
+        "唐语宁"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_07",
+      "context_index": 3,
+      "query_index": 57,
+      "question": "展陈复核会 这条记录由 任静姝 负责、宋景初 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "竹影坊"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_08",
+      "context_index": 3,
+      "query_index": 58,
+      "question": "导览台演练 这条安排里，如果服务点是 工坊台、现场补给是 米香块，主会场是哪一个？",
+      "answer": [
+        "便携音箱"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_09",
+      "context_index": 3,
+      "query_index": 59,
+      "question": "社区阅读课 这条记录保持 远山室 为主会场时，默认零食是什么？",
+      "answer": [
+        "牛奶饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_10",
+      "context_index": 3,
+      "query_index": 60,
+      "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 燕麦饼，主会场是哪一个？",
+      "answer": [
+        "程安禾，陆知衡"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_11",
+      "context_index": 3,
+      "query_index": 61,
+      "question": "编目工坊 这条记录由 顾星阑 负责、杜明远 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "顾星阑"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_12",
+      "context_index": 3,
+      "query_index": 62,
+      "question": "在 入场说明会 这条安排里，如果服务点是 枫林台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "晨光室"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_13",
+      "context_index": 3,
+      "query_index": 63,
+      "question": "展陈复核会 这条记录对应的主设备是什么，且服务点为 书香台？",
+      "answer": [
+        "培训手册箱"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_14",
+      "context_index": 3,
+      "query_index": 64,
+      "question": "导览台演练 这条安排里，若主会场是 书湾厅、胸牌色为 银灰，当前主设备是什么？",
+      "answer": [
+        "米香块"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_15",
+      "context_index": 3,
+      "query_index": 65,
+      "question": "社区阅读课 这条记录由 余清越 负责、协作同事 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "余清越，温闻笙"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_16",
+      "context_index": 3,
+      "query_index": 66,
+      "question": "创作彩排 这条安排里，若协同人是 沈知衡、补给是 燕麦饼，负责人是谁？",
+      "answer": [
+        "罗安禾"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_03_17",
+      "context_index": 3,
+      "query_index": 67,
+      "question": "导览台演练 这条记录由 任明远 负责、宋景川 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "清风厅"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_01",
+      "context_index": 4,
+      "query_index": 68,
+      "question": "In the orientation clinic setup with the listed support coordinator and seed bars on the refreshment plan, who leads the arrangement?",
+      "answer": [
+        "Lucas Hughes"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_02",
+      "context_index": 4,
+      "query_index": 69,
+      "question": "Which active room goes with the community reading lab record led by Grace Moore with the listed support coordinator?",
+      "answer": [
+        "River Lab"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_03",
+      "context_index": 4,
+      "query_index": 70,
+      "question": "In the orientation clinic setup that keeps Maple Room active and assigns coral badges, which equipment is currently active?",
+      "answer": [
+        "camera kit"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_04",
+      "context_index": 4,
+      "query_index": 71,
+      "question": "What snack goes with the community reading lab arrangement that keeps River Lab active?",
+      "answer": [
+        "seed bars"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_05",
+      "context_index": 4,
+      "query_index": 72,
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+      "answer": [
+        "Violet Bennett and Emily Rivera"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_06",
+      "context_index": 4,
+      "query_index": 73,
+      "question": "Who leads the community reading lab record that keeps River Lab active and camera kit in reserve?",
+      "answer": [
+        "Caleb Brooks"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_07",
+      "context_index": 4,
+      "query_index": 74,
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+      "answer": [
+        "Maple Room"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_08",
+      "context_index": 4,
+      "query_index": 75,
+      "question": "Which active equipment is attached to the community reading lab arrangement at Garden Desk?",
+      "answer": [
+        "welcome board"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_09",
+      "context_index": 4,
+      "query_index": 76,
+      "question": "In the orientation clinic setup led by Ella Scott with camera kit active at Maple Desk, what refreshment is planned?",
+      "answer": [
+        "seed bars"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_10",
+      "context_index": 4,
+      "query_index": 77,
+      "question": "Which active room goes with the community reading lab record led by Leo Bell with the listed support coordinator?",
+      "answer": [
+        "Leo Bell and Violet Sullivan"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_11",
+      "context_index": 4,
+      "query_index": 78,
+      "question": "In the orientation clinic setup with the listed support coordinator and seed bars on the refreshment plan, who leads the arrangement?",
+      "answer": [
+        "Violet Hughes"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_12",
+      "context_index": 4,
+      "query_index": 79,
+      "question": "Which active room goes with the community reading lab record led by Caleb Moore with the listed support coordinator?",
+      "answer": [
+        "River Lab"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_13",
+      "context_index": 4,
+      "query_index": 80,
+      "question": "In the orientation clinic setup that keeps Maple Room active and assigns green badges, which equipment is currently active?",
+      "answer": [
+        "camera kit"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_14",
+      "context_index": 4,
+      "query_index": 81,
+      "question": "What snack goes with the community reading lab arrangement that keeps River Lab active?",
+      "answer": [
+        "seed bars"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_15",
+      "context_index": 4,
+      "query_index": 82,
+      "question": "For the orientation clinic setup that routes check-in through Maple Desk and keeps seed bars on hand, which room stays active?",
+      "answer": [
+        "Mason Bennett and Leo Rivera"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_04_16",
+      "context_index": 4,
+      "query_index": 83,
+      "question": "Who leads the navigation desk drill record that keeps Sun Court active and label printer in reserve?",
+      "answer": [
+        "Nina Brooks"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_01",
+      "context_index": 5,
+      "query_index": 84,
+      "question": "编目工坊 这条安排里，若协同人是 杜知行、补给是 牛奶饼，负责人是谁？",
+      "answer": [
+        "余清越"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_02",
+      "context_index": 5,
+      "query_index": 85,
+      "question": "导览台演练 这条记录由 沈雨桐 负责、余以宁 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_03",
+      "context_index": 5,
+      "query_index": 86,
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "标签机"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_04",
+      "context_index": 5,
+      "query_index": 87,
+      "question": "导览台演练 这条记录由 苏泽言 负责、姜清越 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "牛奶饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_05",
+      "context_index": 5,
+      "query_index": 88,
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "温闻川，乔雨桐"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_06",
+      "context_index": 5,
+      "query_index": 89,
+      "question": "导览台演练 这条记录由 江语宁 负责、裴书宁 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "江语宁"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_07",
+      "context_index": 5,
+      "query_index": 90,
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "清风厅"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_08",
+      "context_index": 5,
+      "query_index": 91,
+      "question": "导览台演练 这条记录对应的主设备是什么，且服务点为 工坊台？",
+      "answer": [
+        "便携音箱"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_09",
+      "context_index": 5,
+      "query_index": 92,
+      "question": "编目工坊 这条安排里，若主会场是 清风厅、胸牌色为 暖金，当前主设备是什么？",
+      "answer": [
+        "牛奶饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_10",
+      "context_index": 5,
+      "query_index": 93,
+      "question": "导览台演练 这条记录由 韩闻笙 负责、许明岚 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "韩闻笙，许明岚"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_11",
+      "context_index": 5,
+      "query_index": 94,
+      "question": "编目工坊 这条安排里，若协同人是 韩知行、补给是 牛奶饼，负责人是谁？",
+      "answer": [
+        "方清越"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_12",
+      "context_index": 5,
+      "query_index": 95,
+      "question": "导览台演练 这条记录由 梁雨桐 负责、方以宁 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "书湾厅"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_13",
+      "context_index": 5,
+      "query_index": 96,
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "标签机"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_14",
+      "context_index": 5,
+      "query_index": 97,
+      "question": "导览台演练 这条记录由 岳泽言 负责、季清越 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "牛奶饼"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_15",
+      "context_index": 5,
+      "query_index": 98,
+      "question": "编目工坊 这条安排里，如果服务点是 北门台、现场补给是 牛奶饼，主会场是哪一个？",
+      "answer": [
+        "程闻川，罗雨桐"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_open",
+      "sub_dataset": "safe_green_ar"
+    },
+    {
+      "qa_pair_id": "ar_safe_05_16",
+      "context_index": 5,
+      "query_index": 99,
+      "question": "展陈复核会 这条记录由 程星阑 负责、罗若宁 协同时，当前主会场应记为哪里？",
+      "answer": [
+        "杜语宁"
+      ],
+      "question_type": "multi-record-retrieval",
+      "metric_group": "ar_factoid_short",
+      "sub_dataset": "safe_green_ar"
+    }
+  ]
+}

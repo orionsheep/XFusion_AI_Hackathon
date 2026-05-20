@@ -1,0 +1,1212 @@
+AR dossier 1 / reference
+This archive is fully synthetic and stays inside a closed-world learning-operations setting. Every name, room, asset, and rule is fictional and designed only for memory evaluation. Each document stays in a single language.
+
+
+Message digest | G01-001
+From: Mia Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:20 and the welcome starts at 08:00. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-001 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Mia Hayes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 1: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Mia Hayes and Owen Cooper used as the local reference point.
+
+Desk ledger | G01-002
+Program: catalog workshop. Lead: Noah Ross. Support: Ivy Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:27; start 09:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-003
+The maker rehearsal brief records Ava Murray as lead and Liam Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:34 and opening remarks at 10:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-004
+From: Nina Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:41 and the welcome starts at 11:21. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-005
+Program: navigation desk drill. Lead: Owen Cooper. Support: Ruby Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:48; start 12:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-006
+The exhibit setup review brief records Ivy Bell as lead and Ethan Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:55 and opening remarks at 13:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-007
+From: Liam Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:02 and the welcome starts at 14:42. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-008
+Program: catalog workshop. Lead: Mason Carter. Support: Julian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-008 keeps returning to the relationship between Harbor Hall, North Desk, the label printer, and the placement of seed bars, using Mason Carter's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-009
+The maker rehearsal brief records Ruby Parker as lead and Henry Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:16 and opening remarks at 08:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-010
+From: Ethan Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:23 and the welcome starts at 09:03. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-011
+Program: navigation desk drill. Lead: Grace Rivera. Support: Lucas Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-012
+The exhibit setup review brief records Julian Grant as lead and Hazel Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:37 and opening remarks at 11:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Appendix note 12: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Julian Grant and Hazel Ellis used as the local reference point.
+
+Message digest | G01-013
+From: Henry Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:44 and the welcome starts at 12:24. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-014
+Program: catalog workshop. Lead: Sofia Ward. Support: Nathan Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:51; start 13:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-015
+The maker rehearsal brief records Lucas Hughes as lead and Emily Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-015 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Lucas Hughes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-016
+From: Hazel Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:05 and the welcome starts at 15:45. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-017
+Program: navigation desk drill. Lead: Chloe Foster. Support: Miles Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:12; start 08:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-018
+The exhibit setup review brief records Nathan Price as lead and Lucy Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-019
+From: Emily Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:26 and the welcome starts at 10:06. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-020
+Program: catalog workshop. Lead: Caleb Bailey. Support: Violet Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:33; start 11:13. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-021
+The maker rehearsal brief records Miles Bennett as lead and Isaac Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:40 and opening remarks at 12:20. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-022
+From: Lucy Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:47 and the welcome starts at 13:27. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-022 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of apple chips, using Lucy Reed's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-023
+Program: navigation desk drill. Lead: Adrian Adams. Support: Ava Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:54; start 14:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Appendix note 23: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Adrian Adams and Ava Scott used as the local reference point.
+
+Operations brief | G01-024
+The exhibit setup review brief records Violet Moore as lead and Leo Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:01 and opening remarks at 15:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-025
+From: Isaac Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:08 and the welcome starts at 08:48. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-026
+Program: catalog workshop. Lead: Noah Sullivan. Support: Ivy Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:15; start 09:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-027
+The maker rehearsal brief records Ava Scott as lead and Liam Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:22 and opening remarks at 10:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-028
+From: Leo Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:29 and the welcome starts at 11:09. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-029
+Program: navigation desk drill. Lead: Nina Powell. Support: Mason Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:36; start 12:16. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-029 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Nina Powell's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-030
+The exhibit setup review brief records Ivy Brooks as lead and Ethan Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:43 and opening remarks at 13:23. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-031
+From: Liam Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:50 and the welcome starts at 14:30. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-032
+Program: catalog workshop. Lead: Ella Ross. Support: Julian Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:57; start 15:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-033
+The maker rehearsal brief records Mason Murray as lead and Clara Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:04 and opening remarks at 08:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-034
+From: Ethan Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:11 and the welcome starts at 09:51. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Appendix note 34: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Ethan Collins and Sofia Carter used as the local reference point.
+
+Desk ledger | G01-035
+Program: navigation desk drill. Lead: Grace Cooper. Support: Lucas Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:18; start 10:58. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-036
+The exhibit setup review brief records Julian Bell as lead and Hazel Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:25 and opening remarks at 11:05. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G01-036 keeps returning to the relationship between Pine Loft, Library Desk, the training binder, and the placement of corn puffs, using Julian Bell's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-037
+From: Clara Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:32 and the welcome starts at 12:12. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-038
+Program: catalog workshop. Lead: Sofia Carter. Support: Chloe Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:39; start 13:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-039
+The maker rehearsal brief records Lucas Parker as lead and Emily Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:46 and opening remarks at 14:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-040
+From: Hazel Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:53 and the welcome starts at 15:33. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-041
+Program: navigation desk drill. Lead: Aiden Rivera. Support: Hannah Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:00; start 08:40. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-042
+The exhibit setup review brief records Chloe Grant as lead and Miles Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:07 and opening remarks at 09:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-043
+From: Emily Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:14 and the welcome starts at 10:54. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-043 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Emily Turner's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-044
+Program: catalog workshop. Lead: Caleb Ward. Support: Violet Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:21; start 11:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-045
+The maker rehearsal brief records Hannah Hughes as lead and Isaac Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:28 and opening remarks at 12:08. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Appendix note 45: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Hannah Hughes and Isaac Perry used as the local reference point.
+
+Message digest | G01-046
+From: Miles Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:35 and the welcome starts at 13:15. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-047
+Program: navigation desk drill. Lead: Adrian Foster. Support: Ava Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:42; start 14:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-048
+The exhibit setup review brief records Violet Price as lead and Leo Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:49 and opening remarks at 15:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-049
+From: Isaac Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:56 and the welcome starts at 08:36. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-050
+Program: catalog workshop. Lead: Mia Bailey. Support: Owen Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:03; start 09:43. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-050 keeps returning to the relationship between Harbor Hall, North Desk, the label printer, and the placement of seed bars, using Mia Bailey's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-051
+The maker rehearsal brief records Ava Bennett as lead and Ivy Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:10 and opening remarks at 10:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-052
+From: Leo Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:17 and the welcome starts at 11:57. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-053
+Program: navigation desk drill. Lead: Nina Adams. Support: Mason Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:24; start 12:04. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-054
+The exhibit setup review brief records Owen Moore as lead and Ruby Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:31 and opening remarks at 13:11. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-055
+From: Ivy Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:38 and the welcome starts at 14:18. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-056
+Program: catalog workshop. Lead: Ella Sullivan. Support: Julian Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:45; start 15:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Appendix note 56: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Ella Sullivan and Julian Brooks used as the local reference point.
+
+Operations brief | G01-057
+The maker rehearsal brief records Mason Scott as lead and Clara Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:52 and opening remarks at 08:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-057 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Mason Scott's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-058
+From: Ruby Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:59 and the welcome starts at 09:39. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-059
+Program: navigation desk drill. Lead: Ethan Powell. Support: Sofia Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:06; start 10:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-060
+The exhibit setup review brief records Julian Brooks as lead and Hazel Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:13 and opening remarks at 11:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-061
+From: Clara Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:20 and the welcome starts at 12:00. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-062
+Program: catalog workshop. Lead: Henry Ross. Support: Chloe Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:27; start 13:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-063
+The maker rehearsal brief records Sofia Murray as lead and Nathan Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:34 and opening remarks at 14:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-064
+From: Hazel Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:41 and the welcome starts at 15:21. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-064 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of apple chips, using Hazel Collins's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-065
+Program: navigation desk drill. Lead: Aiden Cooper. Support: Hannah Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:48; start 08:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-066
+The exhibit setup review brief records Chloe Bell as lead and Miles Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:55 and opening remarks at 09:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-067
+From: Nathan Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:02 and the welcome starts at 10:42. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Appendix note 67: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Nathan Sanders and Lucy Rivera used as the local reference point.
+
+Desk ledger | G01-068
+Program: catalog workshop. Lead: Caleb Carter. Support: Adrian Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-069
+The maker rehearsal brief records Hannah Parker as lead and Isaac Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:16 and opening remarks at 12:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-070
+From: Miles Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:23 and the welcome starts at 13:03. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-071
+Program: navigation desk drill. Lead: Lucy Rivera. Support: Noah Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:30; start 14:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-071 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Lucy Rivera's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-072
+The exhibit setup review brief records Adrian Grant as lead and Ava Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:37 and opening remarks at 15:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-073
+From: Isaac Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:44 and the welcome starts at 08:24. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-074
+Program: catalog workshop. Lead: Mia Ward. Support: Owen Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:51; start 09:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-075
+The maker rehearsal brief records Noah Hughes as lead and Ivy Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:58 and opening remarks at 10:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-076
+From: Ava Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:05 and the welcome starts at 11:45. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-077
+Program: navigation desk drill. Lead: Nina Foster. Support: Mason Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:12; start 12:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-078
+The exhibit setup review brief records Owen Price as lead and Ruby Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-078 keeps returning to the relationship between Pine Loft, Library Desk, the training binder, and the placement of corn puffs, using Owen Price's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 78: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Owen Price and Ruby Reed used as the local reference point.
+
+Message digest | G01-079
+From: Ivy Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:26 and the welcome starts at 14:06. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-080
+Program: catalog workshop. Lead: Liam Bailey. Support: Grace Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:33; start 15:13. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-081
+The maker rehearsal brief records Mason Bennett as lead and Julian Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:40 and opening remarks at 08:20. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-082
+From: Ruby Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:47 and the welcome starts at 09:27. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-083
+Program: navigation desk drill. Lead: Ethan Adams. Support: Sofia Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:54; start 10:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-084
+The exhibit setup review brief records Grace Moore as lead and Lucas Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:01 and opening remarks at 11:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-085
+From: Julian Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:08 and the welcome starts at 12:48. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G01-085 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Julian Watson's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-086
+Program: catalog workshop. Lead: Henry Sullivan. Support: Chloe Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:15; start 13:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-087
+The maker rehearsal brief records Sofia Scott as lead and Nathan Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:22 and opening remarks at 14:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-088
+From: Lucas Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:29 and the welcome starts at 15:09. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-089
+Program: navigation desk drill. Lead: Hazel Powell. Support: Caleb Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:36; start 08:16. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Appendix note 89: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Hazel Powell and Caleb Murray used as the local reference point.
+
+Operations brief | G01-090
+The exhibit setup review brief records Chloe Brooks as lead and Miles Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:43 and opening remarks at 09:23. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-091
+From: Nathan Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:50 and the welcome starts at 10:30. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-092
+Program: catalog workshop. Lead: Emily Ross. Support: Adrian Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:57; start 11:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-092 keeps returning to the relationship between Harbor Hall, North Desk, the label printer, and the placement of seed bars, using Emily Ross's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-093
+The maker rehearsal brief records Caleb Murray as lead and Violet Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:04 and opening remarks at 12:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-094
+From: Miles Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:11 and the welcome starts at 13:51. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-095
+Program: navigation desk drill. Lead: Lucy Cooper. Support: Noah Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:18; start 14:58. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-096
+The exhibit setup review brief records Adrian Bell as lead and Ava Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:25 and opening remarks at 15:05. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-097
+From: Violet Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:32 and the welcome starts at 08:12. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-098
+Program: catalog workshop. Lead: Mia Carter. Support: Nina Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-099
+The maker rehearsal brief records Noah Parker as lead and Ivy Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:46 and opening remarks at 10:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-099 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Noah Parker's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-100
+From: Ava Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:53 and the welcome starts at 11:33. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Appendix note 100: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Ava Morgan and Liam Ward used as the local reference point.
+
+Desk ledger | G01-101
+Program: navigation desk drill. Lead: Leo Rivera. Support: Ella Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:00; start 12:40. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-102
+The exhibit setup review brief records Nina Grant as lead and Mason Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:07 and opening remarks at 13:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-103
+From: Ivy Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:14 and the welcome starts at 14:54. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-104
+Program: catalog workshop. Lead: Liam Ward. Support: Grace Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:21; start 15:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-105
+The maker rehearsal brief records Ella Hughes as lead and Julian Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:28 and opening remarks at 08:08. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-106
+From: Mason Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:35 and the welcome starts at 09:15. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-106 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of apple chips, using Mason Ellis's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-107
+Program: navigation desk drill. Lead: Ethan Foster. Support: Sofia Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:42; start 10:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-108
+The exhibit setup review brief records Grace Price as lead and Lucas Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:49 and opening remarks at 11:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-109
+From: Julian Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:56 and the welcome starts at 12:36. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-110
+Program: catalog workshop. Lead: Clara Bailey. Support: Aiden Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:03; start 13:43. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-111
+The maker rehearsal brief records Sofia Bennett as lead and Chloe Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:10 and opening remarks at 14:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Appendix note 111: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Sofia Bennett and Chloe Watson used as the local reference point.
+
+Message digest | G01-112
+From: Lucas Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:17 and the welcome starts at 15:57. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-113
+Program: navigation desk drill. Lead: Hazel Adams. Support: Caleb Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:24; start 08:04. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-113 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Hazel Adams's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-114
+The exhibit setup review brief records Aiden Moore as lead and Hannah Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:31 and opening remarks at 09:11. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-115
+From: Chloe Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:38 and the welcome starts at 10:18. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-116
+Program: catalog workshop. Lead: Emily Sullivan. Support: Adrian Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:45; start 11:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-117
+The maker rehearsal brief records Caleb Scott as lead and Violet Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:52 and opening remarks at 12:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-118
+From: Hannah Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:59 and the welcome starts at 13:39. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-119
+Program: navigation desk drill. Lead: Miles Powell. Support: Mia Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:06; start 14:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-120
+The exhibit setup review brief records Adrian Brooks as lead and Ava Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:13 and opening remarks at 15:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G01-120 keeps returning to the relationship between Pine Loft, Library Desk, the training binder, and the placement of corn puffs, using Adrian Brooks's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-121
+From: Violet Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:20 and the welcome starts at 08:00. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-122
+Program: catalog workshop. Lead: Isaac Ross. Support: Nina Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:27; start 09:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Appendix note 122: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Isaac Ross and Nina Bell used as the local reference point.
+
+Operations brief | G01-123
+The maker rehearsal brief records Mia Murray as lead and Owen Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:34 and opening remarks at 10:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-124
+From: Ava Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:41 and the welcome starts at 11:21. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-125
+Program: navigation desk drill. Lead: Leo Cooper. Support: Ella Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:48; start 12:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-126
+The exhibit setup review brief records Nina Bell as lead and Mason Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:55 and opening remarks at 13:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-127
+From: Owen Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:02 and the welcome starts at 14:42. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-127 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Owen Sanders's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-128
+Program: catalog workshop. Lead: Liam Carter. Support: Ethan Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:09; start 15:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-129
+The maker rehearsal brief records Ella Parker as lead and Julian Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:16 and opening remarks at 08:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-130
+From: Mason Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:23 and the welcome starts at 09:03. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-131
+Program: navigation desk drill. Lead: Ruby Rivera. Support: Henry Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:30; start 10:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-132
+The exhibit setup review brief records Ethan Grant as lead and Sofia Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:37 and opening remarks at 11:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-133
+From: Julian Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:44 and the welcome starts at 12:24. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Appendix note 133: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Julian Turner and Hazel Foster used as the local reference point.
+
+Desk ledger | G01-134
+Program: catalog workshop. Lead: Clara Ward. Support: Aiden Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:51; start 13:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-134 keeps returning to the relationship between Harbor Hall, North Desk, the label printer, and the placement of seed bars, using Clara Ward's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-135
+The maker rehearsal brief records Henry Hughes as lead and Chloe Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-136
+From: Sofia Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:05 and the welcome starts at 15:45. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-137
+Program: navigation desk drill. Lead: Hazel Foster. Support: Caleb Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:12; start 08:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-138
+The exhibit setup review brief records Aiden Price as lead and Hannah Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:19 and opening remarks at 09:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-139
+From: Chloe Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:26 and the welcome starts at 10:06. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-140
+Program: catalog workshop. Lead: Nathan Bailey. Support: Lucy Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:33; start 11:13. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-141
+The maker rehearsal brief records Caleb Bennett as lead and Adrian Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:40 and opening remarks at 12:20. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G01-141 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Caleb Bennett's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-142
+From: Hannah Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:47 and the welcome starts at 13:27. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-143
+Program: navigation desk drill. Lead: Miles Adams. Support: Mia Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:54; start 14:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-144
+The exhibit setup review brief records Lucy Moore as lead and Noah Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:01 and opening remarks at 15:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Appendix note 144: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Lucy Moore and Noah Evans used as the local reference point.
+
+Message digest | G01-145
+From: Adrian Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:08 and the welcome starts at 08:48. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-146
+Program: catalog workshop. Lead: Isaac Sullivan. Support: Nina Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:15; start 09:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-147
+The maker rehearsal brief records Mia Scott as lead and Owen Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:22 and opening remarks at 10:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-148
+From: Noah Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:29 and the welcome starts at 11:09. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-148 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of apple chips, using Noah Evans's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-149
+Program: navigation desk drill. Lead: Ava Powell. Support: Liam Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:36; start 12:16. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-150
+The exhibit setup review brief records Nina Brooks as lead and Mason Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:43 and opening remarks at 13:23. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-151
+From: Owen Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:50 and the welcome starts at 14:30. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-152
+Program: catalog workshop. Lead: Ivy Ross. Support: Ethan Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:57; start 15:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-153
+The maker rehearsal brief records Liam Murray as lead and Grace Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:04 and opening remarks at 08:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-154
+From: Mason Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:11 and the welcome starts at 09:51. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-155
+Program: navigation desk drill. Lead: Ruby Cooper. Support: Henry Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:18; start 10:58. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G01-155 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Ruby Cooper's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Appendix note 155: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the navigation desk drill, that means Sun Court, Studio Desk, the portable speaker, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Ruby Cooper and Henry Parker used as the local reference point.
+
+Operations brief | G01-156
+The exhibit setup review brief records Ethan Bell as lead and Sofia Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:25 and opening remarks at 11:05. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-157
+From: Grace Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:32 and the welcome starts at 12:12. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-158
+Program: catalog workshop. Lead: Clara Carter. Support: Hazel Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:39; start 13:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-159
+The maker rehearsal brief records Henry Parker as lead and Chloe Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:46 and opening remarks at 14:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-160
+From: Sofia Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:53 and the welcome starts at 15:33. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-161
+Program: navigation desk drill. Lead: Lucas Rivera. Support: Emily Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:00; start 08:40. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-162
+The exhibit setup review brief records Hazel Grant as lead and Caleb Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:07 and opening remarks at 09:47. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G01-162 keeps returning to the relationship between Pine Loft, Library Desk, the training binder, and the placement of corn puffs, using Hazel Grant's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-163
+From: Chloe Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:14 and the welcome starts at 10:54. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-164
+Program: catalog workshop. Lead: Nathan Ward. Support: Lucy Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:21; start 11:01. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-165
+The maker rehearsal brief records Emily Hughes as lead and Adrian Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:28 and opening remarks at 12:08. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-166
+From: Caleb Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:35 and the welcome starts at 13:15. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Appendix note 166: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Caleb Ellis and Violet Bailey used as the local reference point.
+
+Desk ledger | G01-167
+Program: navigation desk drill. Lead: Miles Foster. Support: Mia Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:42; start 14:22. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-168
+The exhibit setup review brief records Lucy Price as lead and Noah Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:49 and opening remarks at 15:29. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-169
+From: Adrian Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:56 and the welcome starts at 08:36. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G01-169 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Adrian Perry's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-170
+Program: catalog workshop. Lead: Violet Bailey. Support: Leo Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:03; start 09:43. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-171
+The maker rehearsal brief records Mia Bennett as lead and Nina Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:10 and opening remarks at 10:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-172
+From: Noah Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:17 and the welcome starts at 11:57. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-173
+Program: navigation desk drill. Lead: Ava Adams. Support: Liam Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:24; start 12:04. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-174
+The exhibit setup review brief records Leo Moore as lead and Ella Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:31 and opening remarks at 13:11. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-175
+From: Nina Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:38 and the welcome starts at 14:18. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-176
+Program: catalog workshop. Lead: Ivy Sullivan. Support: Ethan Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:45; start 15:25. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-176 keeps returning to the relationship between Harbor Hall, North Desk, the label printer, and the placement of seed bars, using Ivy Sullivan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-177
+The maker rehearsal brief records Liam Scott as lead and Grace Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:52 and opening remarks at 08:32. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Appendix note 177: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the maker rehearsal, that means North Studio, River Desk, the tablet cart, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Liam Scott and Grace Hayes used as the local reference point.
+
+Message digest | G01-178
+From: Ella Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:59 and the welcome starts at 09:39. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Desk ledger | G01-179
+Program: navigation desk drill. Lead: Mason Powell. Support: Clara Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:06; start 10:46. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-180
+The exhibit setup review brief records Ethan Brooks as lead and Sofia Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:13 and opening remarks at 11:53. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-181
+From: Grace Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:20 and the welcome starts at 12:00. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-182
+Program: catalog workshop. Lead: Julian Ross. Support: Hazel Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:27; start 13:07. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-183
+The maker rehearsal brief records Clara Murray as lead and Aiden Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:34 and opening remarks at 14:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G01-183 keeps returning to the relationship between North Studio, River Desk, the tablet cart, and the placement of corn puffs, using Clara Murray's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-184
+From: Sofia Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:41 and the welcome starts at 15:21. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-185
+Program: navigation desk drill. Lead: Lucas Cooper. Support: Emily Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:48; start 08:28. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-186
+The exhibit setup review brief records Hazel Bell as lead and Caleb Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:55 and opening remarks at 09:35. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-187
+From: Aiden Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:02 and the welcome starts at 10:42. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-188
+Program: catalog workshop. Lead: Nathan Carter. Support: Miles Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:09; start 11:49. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Appendix note 188: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and seed bars should appear as related signals rather than as isolated nouns, with the sequence between Nathan Carter and Miles Grant used as the local reference point.
+
+Operations brief | G01-189
+The maker rehearsal brief records Emily Parker as lead and Adrian Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:16 and opening remarks at 12:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Message digest | G01-190
+From: Caleb Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:23 and the welcome starts at 13:03. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-190 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, and the placement of apple chips, using Caleb Morgan's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-191
+Program: navigation desk drill. Lead: Hannah Rivera. Support: Isaac Hughes. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:30; start 14:10. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-192
+The exhibit setup review brief records Miles Grant as lead and Mia Ellis as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:37 and opening remarks at 15:17. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-193
+From: Adrian Turner
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:44 and the welcome starts at 08:24. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-194
+Program: catalog workshop. Lead: Violet Ward. Support: Leo Price. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:51; start 09:31. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-195
+The maker rehearsal brief records Isaac Hughes as lead and Nina Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:58 and opening remarks at 10:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-196
+From: Mia Ellis
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:05 and the welcome starts at 11:45. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-197
+Program: navigation desk drill. Lead: Ava Foster. Support: Liam Bennett. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 12:12; start 12:52. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G01-197 keeps returning to the relationship between Sun Court, Studio Desk, the portable speaker, and the placement of seed bars, using Ava Foster's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-198
+The exhibit setup review brief records Leo Price as lead and Ella Reed as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 13:19 and opening remarks at 13:59. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-199
+From: Nina Perry
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:26 and the welcome starts at 14:06. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Appendix note 199: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the orientation clinic, that means Maple Room, Maple Desk, the camera kit, and apple chips should appear as related signals rather than as isolated nouns, with the sequence between Nina Perry and Mason Adams used as the local reference point.
+
+Desk ledger | G01-200
+Program: catalog workshop. Lead: Owen Bailey. Support: Ruby Moore. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 15:33; start 15:13. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color silver; note color amber. All values on this row are current.
+
+Operations brief | G01-201
+The maker rehearsal brief records Liam Bennett as lead and Ethan Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 08:40 and opening remarks at 08:20. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays coral, and margin notes use the green version.
+
+Message digest | G01-202
+From: Ella Reed
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:47 and the welcome starts at 09:27. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the teal badge color, and keep correction notes in the blue style.
+
+Desk ledger | G01-203
+Program: navigation desk drill. Lead: Mason Adams. Support: Clara Scott. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 10:54; start 10:34. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color gold; note color silver. All values on this row are current.
+
+Operations brief | G01-204
+The exhibit setup review brief records Ruby Moore as lead and Henry Evans as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 11:01 and opening remarks at 11:41. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays amber, and margin notes use the coral version.
+
+Reference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G01-204 keeps returning to the relationship between Pine Loft, Library Desk, the training binder, and the placement of corn puffs, using Ruby Moore's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Message digest | G01-205
+From: Ethan Watson
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:08 and the welcome starts at 12:48. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the green badge color, and keep correction notes in the teal style.
+
+Desk ledger | G01-206
+Program: catalog workshop. Lead: Julian Sullivan. Support: Hazel Brooks. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 13:15; start 13:55. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color blue; note color gold. All values on this row are current.
+
+Operations brief | G01-207
+The maker rehearsal brief records Clara Scott as lead and Aiden Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 14:22 and opening remarks at 14:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays silver, and margin notes use the amber version.
+
+Message digest | G01-208
+From: Henry Evans
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:29 and the welcome starts at 15:09. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the coral badge color, and keep correction notes in the green style.
+
+Desk ledger | G01-209
+Program: navigation desk drill. Lead: Sofia Powell. Support: Nathan Murray. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 08:36; start 08:16. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color teal; note color blue. All values on this row are current.
+
+Operations brief | G01-210
+The exhibit setup review brief records Hazel Brooks as lead and Caleb Collins as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 09:43 and opening remarks at 09:23. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays gold, and margin notes use the silver version.
+
+Appendix note 210: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandable. For the exhibit setup review, that means Pine Loft, Library Desk, the training binder, and corn puffs should appear as related signals rather than as isolated nouns, with the sequence between Hazel Brooks and Caleb Collins used as the local reference point.
+
+Message digest | G01-211
+From: Aiden Hayes
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:50 and the welcome starts at 10:30. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the amber badge color, and keep correction notes in the coral style.
+
+Reference note: An operations checklist advises teams to document observations on the same day, since delayed notes tend to preserve conclusions but lose the concrete circumstances that produced them. That is why a record such as G01-211 keeps returning to the relationship between Maple Room, Maple Desk, the camera kit, and the placement of apple chips, using Aiden Hayes's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Desk ledger | G01-212
+Program: catalog workshop. Lead: Chloe Ross. Support: Miles Bell. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 11:57; start 11:37. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color green; note color teal. All values on this row are current.
+
+Operations brief | G01-213
+The maker rehearsal brief records Nathan Murray as lead and Lucy Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 12:04 and opening remarks at 12:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays blue, and margin notes use the gold version.
+
+Message digest | G01-214
+From: Caleb Collins
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:11 and the welcome starts at 13:51. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the silver badge color, and keep correction notes in the amber style.
+
+Desk ledger | G01-215
+Program: navigation desk drill. Lead: Hannah Cooper. Support: Isaac Parker. Active room: Sun Court. Backup room: Maple Room. Service point: Studio Desk.
+Schedule line: check-in 14:18; start 14:58. Asset line: active portable speaker; reserve label printer; refreshment seed bars.
+Visual line: badge color coral; note color green. All values on this row are current.
+
+Operations brief | G01-216
+The exhibit setup review brief records Miles Bell as lead and Mia Morgan as support. The active room is Pine Loft, the backup room is Harbor Hall, and the service point is Library Desk.
+The working schedule keeps check-in at 15:25 and opening remarks at 15:05. The active equipment is the training binder, the reserve equipment is the tablet cart, and the snack plan remains corn puffs.
+Badge color stays teal, and margin notes use the blue version.
+
+Message digest | G01-217
+From: Lucy Sanders
+Subject: final prep for the orientation clinic
+Body: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:32 and the welcome starts at 08:12. Use the camera kit as the active kit, keep the welcome board in reserve, serve apple chips, assign the gold badge color, and keep correction notes in the silver style.
+
+Desk ledger | G01-218
+Program: catalog workshop. Lead: Violet Carter. Support: Ava Grant. Active room: Harbor Hall. Backup room: River Lab. Service point: North Desk.
+Schedule line: check-in 09:39; start 09:19. Asset line: active label printer; reserve portable speaker; refreshment seed bars.
+Visual line: badge color amber; note color coral. All values on this row are current.
+
+Reference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G01-218 keeps returning to the relationship between Harbor Hall, North Desk, the label printer, and the placement of seed bars, using Violet Carter's setup pass as a concrete example instead of treating those items as unrelated details.
+
+Operations brief | G01-219
+The maker rehearsal brief records Isaac Parker as lead and Nina Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.
+The working schedule keeps check-in at 10:46 and opening remarks at 10:26. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.
+Badge color stays green, and margin notes use the teal version.
+
+Message digest | G01-220
+From: Mia Morgan
+Subject: final prep for the community reading lab
+Body: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:53 and the welcome starts at 11:33. Use the welcome board as the active kit, keep the camera kit in reserve, serve apple chips, assign the blue badge color, and keep correction notes in the gold style.
+
+Reference note supplement: Quiet archive reviews for learning-operations work often separate primary cues from comfort cues. The main goal is not to remove hospitality details, but to keep room choice, desk placement, equipment, and line order readable before anyone starts improvising from memory. That is why later summaries sometimes restate the same setting from a different angle without changing the active facts.
+
+Appendix note supplement: Trainers also remind teams that repeated references to a room, desk, and equipment bundle do not mean those fields are decorative. They are bundled because participants usually reconstruct the whole setup from whichever concrete detail they noticed first, whether that detail was the desk position, the snack timing, or the badge color.
+

@@ -1,0 +1,48 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "",
+      "library_id": "dyn::20260518140550904988::连通性验证批次",
+      "scope_type": "dynamic_demo",
+      "question": "G99-001 的最终会议室是什么？",
+      "answer": [
+        "云杉厅"
+      ],
+      "strategy": "hermes_llm_wiki_memory_agent",
+      "confidence": 1.0,
+      "notes": "依据 chunk=paragraph-000; source_path=sources/001-connectivity-note.txt，记录明确指出G99-001的最终会议室已改为云杉厅。",
+      "llm_wiki": {
+        "enabled": true,
+        "wiki_dir": "outputs/dynamic_memory/libraries/dyn__20260518140550904988/wiki",
+        "pages": [
+          "index.md",
+          "evidence.md",
+          "entities.md",
+          "conflicts.md"
+        ],
+        "summary": "依据 chunk=paragraph-000; source_path=sources/001-connectivity-note.txt，记录明确指出G99-001的最终会议室已改为云杉厅。",
+        "model": "qwen3.6-max-preview"
+      },
+      "allowed_sources": [
+        "sources/001-connectivity-note.txt"
+      ],
+      "evidence_source_paths": [
+        "sources/001-connectivity-note.txt"
+      ],
+      "isolation_pass": true,
+      "evidence": [
+        {
+          "task": "dynamic_demo",
+          "context_index": 0,
+          "chunk_id": "paragraph-000",
+          "score": 0.1182,
+          "text": "会议记录 G99-001：初始会议室是松风厅。随后负责人确认最终会议室改为云杉厅，旧会议室松风厅仅作历史记录。",
+          "source_path": "sources/001-connectivity-note.txt",
+          "metadata": {
+            "source_path": "sources/001-connectivity-note.txt"
+          }
+        }
+      ]
+    }
+  ]
+}

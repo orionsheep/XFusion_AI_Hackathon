@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_05_03",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-625",
+          "score": 0.2325,
+          "text": "训练记录｜G156-520\n宋叙安 的请求以 创作彩排 为主题。文本主体关注 星河坊 与 河湾台，支撑线索包括 平板车，最终标签应判为 catering-request，并转入 route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1174",
+          "score": 0.1282,
+          "text": "附录说明 976：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈若宁 和 林星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1549",
+          "score": 0.1279,
+          "text": "附录说明 1288：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 罗嘉木 和 季言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-987",
+          "score": 0.1277,
+          "text": "附录说明 820：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴叙安 和 乔星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-612",
+          "score": 0.1277,
+          "text": "附录说明 508：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董嘉木 和 罗言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-518",
+          "score": 0.1277,
+          "text": "附录说明 430：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江叙安 和 温星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-424",
+          "score": 0.116,
+          "text": "附录说明 352：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁予安 和 顾景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1362",
+          "score": 0.1159,
+          "text": "附录说明 1132：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 方予安 和 宋景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_03",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-625",
+          "score": 0.2325,
+          "text": "训练记录｜G156-520\n宋叙安 的请求以 创作彩排 为主题。文本主体关注 星河坊 与 河湾台，支撑线索包括 平板车，最终标签应判为 catering-request，并转入 route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1174",
+          "score": 0.1282,
+          "text": "附录说明 976：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈若宁 和 林星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1549",
+          "score": 0.1279,
+          "text": "附录说明 1288：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 罗嘉木 和 季言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-987",
+          "score": 0.1277,
+          "text": "附录说明 820：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴叙安 和 乔星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-612",
+          "score": 0.1277,
+          "text": "附录说明 508：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董嘉木 和 罗言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-518",
+          "score": 0.1277,
+          "text": "附录说明 430：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江叙安 和 温星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-424",
+          "score": 0.116,
+          "text": "附录说明 352：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁予安 和 顾景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1362",
+          "score": 0.1159,
+          "text": "附录说明 1132：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 方予安 和 宋景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_03",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-625",
+          "score": 0.2325,
+          "text": "训练记录｜G156-520\n宋叙安 的请求以 创作彩排 为主题。文本主体关注 星河坊 与 河湾台，支撑线索包括 平板车，最终标签应判为 catering-request，并转入 route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1174",
+          "score": 0.1282,
+          "text": "附录说明 976：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈若宁 和 林星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1549",
+          "score": 0.1279,
+          "text": "附录说明 1288：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 罗嘉木 和 季言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-987",
+          "score": 0.1277,
+          "text": "附录说明 820：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴叙安 和 乔星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-612",
+          "score": 0.1277,
+          "text": "附录说明 508：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董嘉木 和 罗言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-518",
+          "score": 0.1277,
+          "text": "附录说明 430：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江叙安 和 温星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-424",
+          "score": 0.116,
+          "text": "附录说明 352：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁予安 和 顾景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1362",
+          "score": 0.1159,
+          "text": "附录说明 1132：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 方予安 和 宋景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_03",
+      "answer": [
+        "catering-request"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"catering-request\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_05_03",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-625",
+          "score": 0.2325,
+          "text": "训练记录｜G156-520\n宋叙安 的请求以 创作彩排 为主题。文本主体关注 星河坊 与 河湾台，支撑线索包括 平板车，最终标签应判为 catering-request，并转入 route-catering。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1174",
+          "score": 0.1282,
+          "text": "附录说明 976：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 陈若宁 和 林星然 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1549",
+          "score": 0.1279,
+          "text": "附录说明 1288：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 罗嘉木 和 季言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-987",
+          "score": 0.1277,
+          "text": "附录说明 820：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 裴叙安 和 乔星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-612",
+          "score": 0.1277,
+          "text": "附录说明 508：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 董嘉木 和 罗言舟 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-518",
+          "score": 0.1277,
+          "text": "附录说明 430：公开流程简报通常要求同时记录结论和现场条件，因为只有把二者放在一起，后续复盘时才知道当时为什么会做出那个判断。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 江叙安 和 温星阑 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-424",
+          "score": 0.116,
+          "text": "附录说明 352：前台工作手册常常把“重复解释次数过多”视为结构设计信号，说明流程顺序或视觉层级需要调整，而不是单纯要求工作人员说得更快。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 梁予安 和 顾景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 5,
+          "chunk_id": "paragraph-1362",
+          "score": 0.1159,
+          "text": "附录说明 1132：志愿者协作说明会强调，补给和资料的出现时机也属于流程设计的一部分，过早摆放并不会增加秩序，反而可能和入口判断抢注意力。 对 创作彩排 而言，这意味着 星河坊、河湾台、平板车、米香块 这些字段不能只作为名词出现， 还必须在材料里呈现出它们之间的先后与主次关系；本条记录以 方予安 和 宋景川 的配合顺序作参照。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_05_03",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

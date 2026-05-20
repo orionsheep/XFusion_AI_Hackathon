@@ -1,0 +1,33 @@
+# Local runtime state
+.omx/
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+node_modules/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Local secrets and captured browser traffic
+.env
+.env.*
+config.json
+config.local.json
+*.secret
+*.har
+
+# Temporary/generated scratch files
+download-test.docx
+~$*.docx
+outputs/*.docx
+outputs/*.log
+outputs/*_raw_txt/
+tmp/
+temp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

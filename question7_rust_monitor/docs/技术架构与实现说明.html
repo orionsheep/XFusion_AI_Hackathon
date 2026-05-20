@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>赛题7 Rust 智能监控系统技术架构与实现说明</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --paper: #ffffff;
+      --ink: #15202b;
+      --muted: #5d6978;
+      --line: #d8dee8;
+      --blue: #2563eb;
+      --cyan: #0891b2;
+      --green: #0f766e;
+      --amber: #b45309;
+      --red: #b91c1c;
+      --slate: #334155;
+      --code-bg: #111827;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif;
+    }
+
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 34px 28px 28px;
+      border-bottom: 4px solid var(--cyan);
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      letter-spacing: 0;
+    }
+
+    header p {
+      margin: 0;
+      max-width: 1080px;
+      color: #dbeafe;
+      font-size: 16px;
+    }
+
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 21px;
+      color: #0f172a;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+    }
+
+    p { margin: 8px 0; }
+
+    .muted { color: var(--muted); }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .summary div {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdff;
+      padding: 14px;
+      min-height: 92px;
+    }
+
+    .summary strong {
+      display: block;
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .arch {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .layer {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #f8fafc;
+    }
+
+    .layer-title {
+      display: inline-block;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    .nodes {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .node {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--blue);
+      border-radius: 8px;
+      background: #fff;
+      padding: 10px;
+      min-height: 82px;
+    }
+
+    .node.green { border-left-color: var(--green); }
+    .node.cyan { border-left-color: var(--cyan); }
+    .node.amber { border-left-color: var(--amber); }
+    .node.red { border-left-color: var(--red); }
+
+    .node strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #0f172a;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+      align-items: stretch;
+    }
+
+    .step {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      background: #fff;
+      min-height: 110px;
+    }
+
+    .step b {
+      display: block;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef2f7;
+      color: #0f172a;
+    }
+
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    code {
+      background: #eef2f7;
+      border: 1px solid #d7dde7;
+      border-radius: 5px;
+      padding: 1px 5px;
+      color: #111827;
+      word-break: break-all;
+    }
+
+    pre {
+      margin: 10px 0 0;
+      padding: 13px 14px;
+      background: var(--code-bg);
+      color: #e5e7eb;
+      border-radius: 8px;
+      overflow-x: auto;
+      line-height: 1.55;
+    }
+
+    ul, ol {
+      margin: 8px 0 0 22px;
+      padding: 0;
+    }
+
+    li { margin: 5px 0; }
+
+    .tag {
+      display: inline-block;
+      padding: 2px 9px;
+      margin: 2px 4px 2px 0;
+      border-radius: 999px;
+      background: #eef6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      font-size: 12px;
+    }
+
+    .note {
+      border-left: 4px solid var(--amber);
+      background: #fff7ed;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+
+    .ok {
+      border-left: 4px solid var(--green);
+      background: #ecfdf5;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+
+    .warn {
+      border-left: 4px solid var(--red);
+      background: #fef2f2;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 20px 10px 30px;
+    }
+
+    @media (max-width: 980px) {
+      .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flow { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      header { padding: 26px 16px 22px; }
+      header h1 { font-size: 23px; }
+      main { padding: 14px; }
+      section { padding: 16px; }
+      .summary, .nodes { grid-template-columns: 1fr; }
+      table { font-size: 13px; }
+      th, td { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>赛题7 Rust 智能监控系统技术架构与实现说明</h1>
+    <p>本说明用于快速讲清楚系统如何从 C 版 sysmonitor 重构为 Rust 多主机智能监控平台，以及监控、AI 分析、控制中心、Agent 和安全处置如何协同工作。</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>一、系统定位</h2>
+      <p>本项目面向“Rust 重构操作系统智能监控模块”赛题。核心不是做一个概念页面，而是把 openEuler C 版 sysmonitor 的关键监控能力用 Rust 重新实现，并扩展为可真实运行的智能运维系统。</p>
+      <p>
+        <span class="tag">Rust 重构</span>
+        <span class="tag">真实 Linux 指标采集</span>
+        <span class="tag">结构化事件</span>
+        <span class="tag">AI-lite 本地分析</span>
+        <span class="tag">Controller/Agent Fleet</span>
+        <span class="tag">Control Center 前端</span>
+        <span class="tag">Remediation Dry-run</span>
+      </p>
+      <div class="summary">
+        <div><strong>11 类 Collector</strong><span>覆盖 CPU、内存、磁盘、inode、进程、FD、僵尸进程、文件、网络、I/O 延迟、自定义检查。</span></div>
+        <div><strong>15VM Fleet</strong><span>支持多主机 Agent 注册、心跳、事件上传和统一控制中心展示。</span></div>
+        <div><strong>AI 闭环</strong><span>事件识别、趋势判断、根因解释、处置建议、dry-run 计划。</span></div>
+        <div><strong>162 测试通过</strong><span>整理包源码已执行 cargo test，0 failed。</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>二、总体技术架构</h2>
+      <div class="arch">
+        <div class="layer">
+          <span class="layer-title">展示层</span>
+          <div class="nodes">
+            <div class="node cyan"><strong>Control Center</strong>主机、指标、事件、Incident、任务、审计、AI 问答。</div>
+            <div class="node cyan"><strong>Dashboard</strong>轻量 fleet summary 和实时状态展示。</div>
+            <div class="node cyan"><strong>AI Chat 页面</strong>对话式追问、Markdown 渲染、Agent Trace。</div>
+            <div class="node cyan"><strong>Demo 页面</strong>辅助触发 allowlist 内的演示动作。</div>
+          </div>
+        </div>
+
+        <div class="layer">
+          <span class="layer-title">控制层</span>
+          <div class="nodes">
+            <div class="node green"><strong>Controller API</strong>接收 heartbeat、event、AI report，提供 fleet API。</div>
+            <div class="node green"><strong>Host Registry</strong>维护主机、角色、在线状态、uptime、最新指标。</div>
+            <div class="node green"><strong>Incident Engine</strong>基于事件聚合风险和故障条目。</div>
+            <div class="node green"><strong>Task/Audit</strong>生成任务、记录 dry-run 处置和安全审计。</div>
+          </div>
+        </div>
+
+        <div class="layer">
+          <span class="layer-title">智能分析与安全处置层</span>
+          <div class="nodes">
+            <div class="node amber"><strong>AI-lite</strong>异常分类、趋势分析、根因解释、建议生成。</div>
+            <div class="node amber"><strong>Agentic AI Chat</strong>收集上下文、工具调用轨迹、安全说明。</div>
+            <div class="node amber"><strong>Remediation Planner</strong>把异常转成可解释的处置计划。</div>
+            <div class="node red"><strong>Safe Executor</strong>默认 dry-run、allowlist、拒绝危险命令。</div>
+          </div>
+        </div>
+
+        <div class="layer">
+          <span class="layer-title">采集与运行层</span>
+          <div class="nodes">
+            <div class="node"><strong>Daemon</strong>单机周期监控循环，统一调度 collector。</div>
+            <div class="node"><strong>Agent</strong>每台主机上报 heartbeat、events、AI reports。</div>
+            <div class="node"><strong>Collectors</strong>读取 /proc、/sys、statvfs、inotify、命令输出。</div>
+            <div class="node"><strong>Runtime</strong>pid lock、调度器、信号处理、日志输出。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>三、核心数据流</h2>
+      <div class="flow">
+        <div class="step"><b>1. 采集</b>Collector 从 Linux 真实数据源读取指标，例如 <code>/proc/stat</code>、<code>/proc/meminfo</code>、<code>/sys/class/net</code>。</div>
+        <div class="step"><b>2. 事件化</b>采样结果转成统一 <code>SystemEvent</code>，包含 severity、metrics、evidence、timestamp。</div>
+        <div class="step"><b>3. 智能分析</b>AI-lite 对事件做风险级别、趋势、根因、建议和解释。</div>
+        <div class="step"><b>4. 上报汇聚</b>Agent 把 heartbeat、event、AI report 上传到 Controller。</div>
+        <div class="step"><b>5. 展示与处置</b>控制中心展示主机状态、Incident、AI 问答和 dry-run 处置结果。</div>
+      </div>
+      <pre>Linux OS → Collector → SystemEvent → AI-lite → Agent Upload → Controller State → Control Center / AI Chat / Remediation Dry-run</pre>
+    </section>
+
+    <section>
+      <h2>四、Rust 模块划分</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>模块</th>
+            <th>代码路径</th>
+            <th>实现职责</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CLI</td>
+            <td><code>src/cli.rs</code>、<code>src/main.rs</code></td>
+            <td>提供 <code>run</code>、<code>once</code>、<code>check-config</code>、<code>explain</code>、<code>remediate</code>、<code>agent</code>、<code>controller</code> 命令入口。</td>
+          </tr>
+          <tr>
+            <td>配置系统</td>
+            <td><code>src/config/</code>、<code>config/*.toml</code></td>
+            <td>加载 TOML 配置，校验阈值、周期、allowlist、自定义命令和运行参数。</td>
+          </tr>
+          <tr>
+            <td>监控采集</td>
+            <td><code>src/collectors/</code></td>
+            <td>实现 CPU、内存、磁盘、inode、进程、FD、僵尸进程、文件事件、网络、I/O 延迟、自定义检查。</td>
+          </tr>
+          <tr>
+            <td>事件模型</td>
+            <td><code>src/event/</code></td>
+            <td>定义 <code>SystemEvent</code>、<code>MetricSnapshot</code>、告警 severity、阈值状态机和恢复事件。</td>
+          </tr>
+          <tr>
+            <td>AI-lite</td>
+            <td><code>src/ai/</code></td>
+            <td>本地异常识别、趋势判断、根因分析、策略建议和解释生成，不依赖外部模型也可运行。</td>
+          </tr>
+          <tr>
+            <td>处置闭环</td>
+            <td><code>src/remediate/</code></td>
+            <td>生成处置动作、执行 dry-run、安全检查、allowlist 精确匹配、危险命令拒绝。</td>
+          </tr>
+          <tr>
+            <td>Controller</td>
+            <td><code>src/controller/</code></td>
+            <td>API 服务、主机注册、事件存储、Incident 聚合、任务审计、部署 dry-run、AI Chat。</td>
+          </tr>
+          <tr>
+            <td>Agent</td>
+            <td><code>src/agent/</code></td>
+            <td>运行本机 collector、上传事件、发送 heartbeat、维护本地队列、处理安全 remote action。</td>
+          </tr>
+          <tr>
+            <td>运行时</td>
+            <td><code>src/runtime/</code>、<code>src/daemon.rs</code></td>
+            <td>监控循环、调度、pid lock、信号退出和 daemon 生命周期。</td>
+          </tr>
+          <tr>
+            <td>输出</td>
+            <td><code>src/output/</code></td>
+            <td>JSON 输出、人类可读输出、日志初始化。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>五、监控能力实现</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>能力</th>
+            <th>数据来源</th>
+            <th>关键输出</th>
+            <th>价值</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>CPU</td><td><code>/proc/stat</code></td><td><code>cpu.usage</code></td><td>识别 CPU 高负载和恢复。</td></tr>
+          <tr><td>Memory</td><td><code>/proc/meminfo</code></td><td>内存使用率、swap 使用率、窗口平均值</td><td>识别内存压力和趋势。</td></tr>
+          <tr><td>Disk</td><td><code>statvfs</code></td><td>挂载点总量、已用、可用、使用率</td><td>识别磁盘空间不足。</td></tr>
+          <tr><td>Inode</td><td><code>statvfs</code></td><td>inode 总量、已用、可用、使用率</td><td>识别 inode 耗尽风险。</td></tr>
+          <tr><td>Process/Thread</td><td><code>/proc/&lt;pid&gt;/status</code></td><td>进程数、线程数、top process、进程 watch</td><td>识别进程异常、线程风暴、关键服务掉线。</td></tr>
+          <tr><td>FD</td><td><code>/proc/sys/fs/file-nr</code>、<code>/proc/&lt;pid&gt;/fd</code></td><td>系统 FD 使用率、top FD process</td><td>识别 FD 泄漏。</td></tr>
+          <tr><td>Zombie</td><td><code>/proc/&lt;pid&gt;/status</code></td><td>僵尸进程数量、top zombies</td><td>识别进程回收异常。</td></tr>
+          <tr><td>File Event</td><td>notify/inotify</td><td>create、modify、delete、rename</td><td>识别关键文件变化。</td></tr>
+          <tr><td>Network</td><td><code>/sys/class/net</code>、<code>/proc/net/dev</code></td><td>网卡上下线、接口数量、rx/tx bytes</td><td>识别网络状态变化。</td></tr>
+          <tr><td>I/O Delay</td><td><code>/proc/diskstats</code></td><td>busy%、ops/s、await 近似值</td><td>识别磁盘 I/O 压力。</td></tr>
+          <tr><td>Custom</td><td>安全命令 + args</td><td>exit_code、duration、stdout/stderr 摘要</td><td>兼容业务自定义检查。</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>六、AI 智能运维实现</h2>
+      <p>系统有两层 AI 能力：本地 AI-lite 和控制中心 AI Chat。</p>
+      <h3>AI-lite Pipeline</h3>
+      <ol>
+        <li><strong>Feature Extract：</strong>从事件类型、severity、metrics、evidence 中抽取特征。</li>
+        <li><strong>Anomaly Classifier：</strong>判断风险等级，例如 disk high、process down、custom failed。</li>
+        <li><strong>Trend Analyzer：</strong>基于单事件规则和历史窗口判断 Rising、Falling、Stable。</li>
+        <li><strong>Root Cause Analyzer：</strong>用 evidence 生成可追溯根因。</li>
+        <li><strong>Policy/Suggestion：</strong>输出具体、安全、可解释的运维建议。</li>
+        <li><strong>Remediation Plan：</strong>形成 dry-run 处置计划，交给安全执行器。</li>
+      </ol>
+      <h3>AI Chat</h3>
+      <p>AI Chat 不是简单转发 Prompt。它会先收集 Controller 上下文，包括 fleet summary、hosts、events、incidents，再生成公开推理步骤、tool calls、evidence、suggested actions 和 safety notes。没有 API Key 时走本地 fallback，有 API Key 时可调用比赛模型。</p>
+      <pre>用户问题 → Context Gathering → Local Preanalysis → Model/Fallback → Safety Review → Final Answer</pre>
+    </section>
+
+    <section>
+      <h2>七、安全处置设计</h2>
+      <p>比赛要求体现“感知-分析-处置”闭环，但真实执行命令有风险。因此系统默认选择可解释的 dry-run 安全闭环。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>安全机制</th>
+            <th>实现方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>默认 dry-run</td><td>处置输出 <code>executed=false</code>、<code>would_execute</code>，不修改远端机器。</td></tr>
+          <tr><td>Allowlist</td><td>只有精确匹配的 command + args 才能进入计划。</td></tr>
+          <tr><td>危险命令拒绝</td><td>拒绝 <code>rm -rf /</code>、shell 注入、未知服务重启等高风险动作。</td></tr>
+          <tr><td>审计记录</td><td>Controller task/audit 记录 requester、command_preview、risk、reason、safety_checks。</td></tr>
+          <tr><td>AI 不越权</td><td>AI 问答只分析和建议，不直接执行命令。</td></tr>
+        </tbody>
+      </table>
+      <div class="ok">
+        <p><strong>演示重点：</strong>处置闭环不是假执行，而是明确、安全、可追溯地展示“如果执行会做什么、为什么允许或拒绝、风险是什么”。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>八、多主机 Fleet 架构</h2>
+      <p>多主机场景中，每台 VM 运行 Agent，Controller 作为统一控制平面。</p>
+      <pre>VM Agent 1 ─┐
+VM Agent 2 ─┼─ heartbeat/events/ai_reports → Controller → Host Registry / Event Store / Incidents → Control Center
+VM Agent N ─┘</pre>
+      <table>
+        <thead>
+          <tr>
+            <th>角色</th>
+            <th>数量</th>
+            <th>模拟场景</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>controller</td><td>1</td><td>控制面、Dashboard、API、事件聚合。</td></tr>
+          <tr><td>web</td><td>2</td><td>Web 层、入口流量和网络状态。</td></tr>
+          <tr><td>app</td><td>2</td><td>业务进程、线程、服务状态。</td></tr>
+          <tr><td>db</td><td>2</td><td>磁盘、I/O、数据节点风险。</td></tr>
+          <tr><td>cache</td><td>2</td><td>内存压力和缓存服务状态。</td></tr>
+          <tr><td>queue</td><td>1</td><td>队列服务、任务堆积类场景。</td></tr>
+          <tr><td>ops</td><td>2</td><td>运维节点、自定义检查和处置测试。</td></tr>
+          <tr><td>edge</td><td>3</td><td>边缘节点、网络和轻量负载变化。</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>九、运行与演示入口</h2>
+      <h3>构建和测试</h3>
+      <pre>cd 01_source/rust-sysmonitor-ai
+cargo fmt --check
+cargo build
+cargo test</pre>
+
+      <h3>启动控制中心</h3>
+      <pre>cargo run -- controller run --config ./config/controller.toml</pre>
+      <p>访问：</p>
+      <pre>http://127.0.0.1:8080/control-center</pre>
+
+      <h3>启动 Agent</h3>
+      <pre>cargo run -- agent run --config ./config/agent.toml</pre>
+
+      <h3>单次采集、AI 解释和 dry-run 处置</h3>
+      <pre>cargo run -- once --collector cpu --config ./config/sysmonitor.toml
+cargo run -- explain --event ./tests/fixtures/high_disk_event.json
+cargo run -- remediate --event ./tests/fixtures/high_disk_event.json --dry-run</pre>
+    </section>
+
+    <section>
+      <h2>十、代码与文档对应关系</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>想看什么</th>
+            <th>看哪里</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>系统设计说明</td><td><code>01_source/rust-sysmonitor-ai/docs/final_design_document.md</code></td></tr>
+          <tr><td>评分点映射</td><td><code>01_source/rust-sysmonitor-ai/docs/score_mapping_table.md</code></td></tr>
+          <tr><td>最终验证报告</td><td><code>01_source/rust-sysmonitor-ai/docs/final_validation_report.md</code></td></tr>
+          <tr><td>演示脚本</td><td><code>01_source/rust-sysmonitor-ai/docs/final_demo_script.md</code></td></tr>
+          <tr><td>AI Chat 实现说明</td><td><code>01_source/rust-sysmonitor-ai/docs/ai_chat_agent_workflow.md</code></td></tr>
+          <tr><td>C 到 Rust 映射</td><td><code>04_original_c_baseline/sysmonitor/docs/c_rewrite_map.md</code></td></tr>
+          <tr><td>最终 evidence</td><td><code>01_source/rust-sysmonitor-ai/final-evidence/</code></td></tr>
+          <tr><td>演示视频</td><td><code>demo-video.mp4</code>，已放在整理包根目录。</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>十一、实现边界</h2>
+      <ul>
+        <li>系统重点是操作系统智能监控，不是完整 PaaS 或通用云平台。</li>
+        <li>远程任务和部署能力主要用于演示 dry-run、安全审计和闭环逻辑。</li>
+        <li>AI-lite 本地可运行；外部模型是增强项，不是系统可用性的前置条件。</li>
+        <li>VM 镜像、私钥、真实 API Key、Codex 原始聊天数据库没有放进交付包。</li>
+        <li>最终演示视频已直接放在整理包根目录，便于评审第一眼找到。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    文件位置：赛题7_Rust智能监控模块_交付整理_20260519/技术架构与实现说明.html
+  </footer>
+</body>
+</html>

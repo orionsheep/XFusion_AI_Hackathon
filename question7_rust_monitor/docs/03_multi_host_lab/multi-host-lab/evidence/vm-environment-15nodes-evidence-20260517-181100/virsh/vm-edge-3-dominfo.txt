@@ -1,0 +1,16 @@
+Id:             16
+Name:           vm-edge-3
+UUID:           cc40e41a-bfda-48db-89fd-98c94962e0c1
+OS Type:        hvm
+State:          running
+CPU(s):         1
+CPU time:       38.6s
+Max memory:     3145728 KiB
+Used memory:    3145728 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-cc40e41a-bfda-48db-89fd-98c94962e0c1 (enforcing)
+

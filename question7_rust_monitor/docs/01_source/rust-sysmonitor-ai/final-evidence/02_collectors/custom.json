@@ -1,0 +1,49 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor once --collector custom --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "custom-custom_monitor_ok-custom_check_demo-1779027861",
+    "source": "custom",
+    "event_type": "custom_monitor_ok",
+    "severity": "Info",
+    "message": "Custom monitor custom_check_demo completed with exit code 0",
+    "metrics": [
+      {
+        "name": "custom.exit_code",
+        "value": 0.0,
+        "unit": "code",
+        "labels": {
+          "item": "custom_check_demo"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "custom.duration_ms",
+        "value": 10.0,
+        "unit": "ms",
+        "labels": {
+          "item": "custom_check_demo"
+        },
+        "timestamp": 1779027861
+      },
+      {
+        "name": "custom.timeout",
+        "value": 0.0,
+        "unit": "bool",
+        "labels": {
+          "item": "custom_check_demo"
+        },
+        "timestamp": 1779027861
+      }
+    ],
+    "evidence": [
+      "command=/bin/true",
+      "args=",
+      "expected_exit_code=0",
+      "actual_exit_code=0",
+      "stdout=",
+      "stderr="
+    ],
+    "timestamp": 1779027861
+  }
+]

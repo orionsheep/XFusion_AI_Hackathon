@@ -1,0 +1,2516 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_01",
+      "answer": [
+        "Ava Murray"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "answer": [
+        "Harbor Hall"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_03",
+      "answer": [
+        "camera kit"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_04",
+      "answer": [
+        "corn puffs"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_06",
+      "answer": [
+        "Ethan Collins",
+        "Ruby Evans",
+        "Henry Reed",
+        "Mason Ellis",
+        "Mason Evans",
+        "Violet Morgan",
+        "Violet Ellis",
+        "Violet Evans"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_08",
+      "answer": [
+        "label printer"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_09",
+      "answer": [
+        "apple chips"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_10",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_11",
+      "answer": [
+        "Isaac Scott"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_12",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_13",
+      "answer": [
+        "tablet cart"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_14",
+      "answer": [
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_15",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_16",
+      "answer": [
+        "Owen Price",
+        "Julian Bell",
+        "Owen Brooks",
+        "Mason Price",
+        "Mason Brooks",
+        "Hazel Bell",
+        "Liam Grant",
+        "Sofia Brooks"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_17",
+      "answer": [
+        "Harbor Hall"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "answer": [
+        "罗星然",
+        "周景川",
+        "程言舟",
+        "唐星然",
+        "季之恒",
+        "方星阑"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_02",
+      "answer": [
+        "星河坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_03",
+      "answer": [
+        "标签机"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_04",
+      "answer": [
+        "米香块"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_05",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_06",
+      "answer": [
+        "何安禾"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_07",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_08",
+      "answer": [
+        "星河坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_09",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_10",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_11",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_12",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_13",
+      "answer": [
+        "签到板"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_14",
+      "answer": [
+        "平板车"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_15",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_16",
+      "answer": [
+        "方予安"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_17",
+      "answer": [
+        "星河坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "answer": [
+        "Not found in evidence"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_02",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "answer": [
+        "tablet cart"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "answer": [
+        "apple chips"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_05",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_06",
+      "answer": [
+        "Noah Reed",
+        "Hazel Morgan",
+        "Lucy Evans",
+        "Emily Reed",
+        "Emily Evans",
+        "Mason Morgan",
+        "Lucy Ellis",
+        "Emily Morgan"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_07",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_08",
+      "answer": [
+        "welcome board"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_09",
+      "answer": [
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_10",
+      "answer": [
+        "Harbor Hall"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_11",
+      "answer": [
+        "Mia Adams"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_12",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_13",
+      "answer": [
+        "portable speaker"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_14",
+      "answer": [
+        "corn puffs"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_15",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_16",
+      "answer": [
+        "Grace Moore",
+        "Miles Brooks",
+        "Sofia Bell",
+        "Isaac Bell",
+        "Ella Brooks",
+        "Grace Bell",
+        "Grace Price",
+        "Mason Moore"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_17",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_01",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_02",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_03",
+      "answer": [
+        "签到板"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "answer": [
+        "平板车"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_05",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_06",
+      "answer": [
+        "董雨桐"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_07",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_08",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_09",
+      "answer": [
+        "牛奶饼"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_10",
+      "answer": [
+        "星河坊"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_11",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_12",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_13",
+      "answer": [
+        "培训手册箱"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_14",
+      "answer": [
+        "便携音箱"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_15",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_16",
+      "answer": [
+        "罗安禾"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_17",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_01",
+      "answer": [
+        "Mason Bennett",
+        "Mia Hughes",
+        "Nina Hughes",
+        "Mia Murray",
+        "Julian Hughes",
+        "Emily Parker",
+        "Lucy Parker",
+        "Mason Parker"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_02",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_03",
+      "answer": [
+        "camera kit"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_04",
+      "answer": [
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_05",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_06",
+      "answer": [
+        "Ava Bell",
+        "Violet Price",
+        "Hannah Brooks",
+        "Ivy Grant",
+        "Chloe Brooks",
+        "Clara Price",
+        "Mia Grant",
+        "Ella Grant"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_07",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_08",
+      "answer": [
+        "welcome board"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_09",
+      "answer": [
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_10",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_11",
+      "answer": [
+        "Nina Hughes"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_12",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_13",
+      "answer": [
+        "camera kit"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_14",
+      "answer": [
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_15",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_04_16",
+      "answer": [
+        "Henry Turner",
+        "Miles Watson",
+        "Mason Perry",
+        "Mason Hayes",
+        "Violet Hayes",
+        "Chloe Turner",
+        "Violet Sanders",
+        "Chloe Hayes"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_01",
+      "answer": [
+        "余清越"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_02",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_03",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_04",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_05",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_06",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_07",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_08",
+      "answer": [
+        "便携音箱"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_09",
+      "answer": [
+        "标签机"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_10",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_11",
+      "answer": [
+        "方清越"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_12",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_13",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_14",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_15",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_05_16",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_01",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_02",
+      "answer": [
+        "15:30"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_03",
+      "answer": [
+        "平板车"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_04",
+      "answer": [
+        "不可以，活动已改到书湾厅，旧房间星河坊仅作历史留档"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_05",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_06",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_07",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_08",
+      "answer": [
+        "培训手册箱"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_09",
+      "answer": [
+        "不可以"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_10",
+      "answer": [
+        "星河坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_11",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_12",
+      "answer": [
+        "15:30"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_13",
+      "answer": [
+        "平板车"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_14",
+      "answer": [
+        "不可以"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_15",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_16",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_17",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_01",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_02",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_03",
+      "answer": [
+        "welcome board"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_04",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_05",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_06",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_07",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_08",
+      "answer": [
+        "welcome board"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_09",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_10",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_11",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_12",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_13",
+      "answer": [
+        "welcome board"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_14",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_15",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_16",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_17",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_01",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_02",
+      "answer": [
+        "09:00",
+        "13:00",
+        "15:30"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_03",
+      "answer": [
+        "便携音箱"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_04",
+      "answer": [
+        "不可以，旧值不得再作为当前方案引用，最终房间已覆盖为晨光室。"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_05",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_06",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_07",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_08",
+      "answer": [
+        "标签机"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_09",
+      "answer": [
+        "不可以"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_10",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_11",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_12",
+      "answer": [
+        "13:00"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_13",
+      "answer": [
+        "便携音箱"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_14",
+      "answer": [
+        "不可以，旧值不得再作为当前方案引用"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_15",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_16",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_17",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_01",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_02",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_03",
+      "answer": [
+        "training binder"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_04",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "answer": [
+        "North Studio",
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_06",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_07",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_08",
+      "answer": [
+        "training binder"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_09",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_10",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_11",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_12",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_13",
+      "answer": [
+        "training binder"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_14",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_15",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_16",
+      "answer": [
+        "Harbor Hall"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_17",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_01",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_02",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_03",
+      "answer": [
+        "相机包"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_04",
+      "answer": [
+        "不可以"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_05",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_06",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_07",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_08",
+      "answer": [
+        "相机包"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_09",
+      "answer": [
+        "不可以"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_10",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_11",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_12",
+      "answer": [
+        "16:21"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_13",
+      "answer": [
+        "相机包"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_14",
+      "answer": [
+        "不可以"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_15",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_04_16",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_01",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_02",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_03",
+      "answer": [
+        "label printer"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_04",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_05",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_06",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_07",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_08",
+      "answer": [
+        "label printer"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_09",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_10",
+      "answer": [
+        "Sun Court",
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_11",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_12",
+      "answer": [
+        "14:03"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_13",
+      "answer": [
+        "label printer"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_14",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_15",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_05_16",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "answer": [
+        "The section outlines the full operating arc of the navigation desk drill, detailing Sun Court's pre-arrival readiness, Studio Desk management, logistical examples like speaker placement and corn puff timing, and a breakdown of recurring failures into four themes, while emphasizing the need to preserve concrete observations alongside outcomes."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_02",
+      "answer": [
+        "most confusion comes from noisy structure rather than missing effort"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_03",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_04",
+      "answer": [
+        "The orientation clinic guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_05",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_06",
+      "answer": [
+        "Most confusion comes from noisy structure rather than missing effort."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_07",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_08",
+      "answer": [
+        "The guide for the community reading lab is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_09",
+      "answer": [
+        "River Lab",
+        "Garden Desk",
+        "welcome board",
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_10",
+      "answer": [
+        "Most confusion comes from noisy structure rather than missing effort."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_11",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_12",
+      "answer": [
+        "The section argues that most confusion comes from noisy structure rather than missing effort, and organizes the orientation clinic around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_13",
+      "answer": [
+        "River Lab",
+        "Garden Desk",
+        "welcome board",
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_14",
+      "answer": [
+        "most confusion comes from noisy structure rather than missing effort"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_15",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_16",
+      "answer": [
+        "The orientation clinic guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_17",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "seed bars"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_01",
+      "answer": [
+        "本章通过回顾展陈复核会的执行经验，重点探讨了空间入口状态、人流初期的信息密度处理及物资摆放的先后主次关系，并强调必须当天归档观察细节以保障复盘的真实性与流程优化。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_02",
+      "answer": [
+        "书湾厅",
+        "工坊台",
+        "便携音箱",
+        "牛奶饼"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_03",
+      "answer": [
+        "书湾厅或清风厅达到可进入状态",
+        "工坊台或北门台周边的导视、桌牌和排队线保持一致"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_04",
+      "answer": [
+        "无相关信息"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_05",
+      "answer": [
+        "本章围绕编目工坊的全流程执行展开，系统阐述了场地提前就绪、导视与动线布置、物资摆放与发放时机、例外标识使用及常见失误归纳等实操细节与顺序安排。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_06",
+      "answer": [
+        "清风厅",
+        "北门台",
+        "标签机",
+        "牛奶饼"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_07",
+      "answer": [
+        "书湾厅/清风厅达到可进入状态",
+        "工坊台/北门台周边的导视、桌牌和排队线保持一致"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_08",
+      "answer": [
+        "设备需与导视牌放在同一视线带内；零食不应过早摆上台面；例外标识只能用于例外提示。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_09",
+      "answer": [
+        "本章围绕导览台演练的全流程执行展开，涵盖书湾厅提前就绪要求、工坊台周边导视一致性维护、便携音箱摆放与牛奶饼发放时机及标识使用边界。最后归纳了四类常见失误，并强调必须当天完成观察记录以保留细节，通过具体安排示例说明物资与区域的相对顺序而非单纯罗列。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_10",
+      "answer": [
+        "房间已开但不显得已就绪",
+        "指示信息互相竞争",
+        "签到发言过长",
+        "观察记录延迟回写"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_11",
+      "answer": [
+        "房间达到可进入状态",
+        "导视、桌牌和排队线保持一致"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_12",
+      "answer": [
+        "设备需与导视牌放在同一视线带内或合理安排摆放；零食不应过早摆上台面并注意发放时机；例外标识只能用于例外提示并明确使用边界。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_13",
+      "answer": [
+        "本章围绕导览台演练的全流程执行展开，系统说明了场地预备、导视与物资的摆放顺序及发放时机、例外标识使用与常见失误，并强调通过当日详实记录与清晰的流程安排确保现场指引一目了然。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_14",
+      "answer": [
+        "书湾厅",
+        "工坊台",
+        "便携音箱",
+        "牛奶饼"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_15",
+      "answer": [
+        "厅室达到可进入状态",
+        "台周边导视、桌牌和排队线保持一致"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_16",
+      "answer": [
+        "未提供证据"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_17",
+      "answer": [
+        "本章围绕编目工坊的全流程执行展开，详细说明了场地准备、动线标识布置、物资发放与例外处理，归纳了常见失误，并强调结合具体案例与当日观察记录以保留关键执行细节。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "apple chips"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_02",
+      "answer": [
+        "walking paths",
+        "sight lines",
+        "the ability to scan room labels quickly"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_03",
+      "answer": [
+        "To prevent late documentation, which is identified as a recurring failure theme."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_04",
+      "answer": [
+        "Because a public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "answer": [
+        "The section reviews the maker rehearsal's execution by reconstructing the initial studio setup, analyzing strategies to reduce decision friction and align equipment, and establishing guidelines for snack timing, exception notes, and same-day logging to ensure a reliable retrospective."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_06",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_07",
+      "answer": [
+        "To ensure a reliable retrospective"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_08",
+      "answer": [
+        "To reduce decision friction"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_09",
+      "answer": [
+        "The exhibit setup review section reconstructs the first fifteen minutes in Pine Loft, examines how team members reduced decision friction and aligned training materials, and argues for delaying corn puffs until the queue stabilizes, using colored notes only for exceptions, and completing the final log on the same day to ensure a reliable retrospective."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_10",
+      "answer": [
+        "placement of the label printer or portable speaker",
+        "timing of seed bars",
+        "limited role of notes for exceptions only"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_11",
+      "answer": [
+        "if the team wants a reliable retrospective"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_12",
+      "answer": [
+        "The evidence indicates that the section examines why it was done, but does not explicitly state the purpose of the action."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_13",
+      "answer": [
+        "The exhibit setup review section reconstructs the first fifteen minutes in Pine Loft, examines how Brooks reduced decision friction and Reed kept training materials in one visual line, and argues that corn puffs should wait until the queue stabilizes, notes should only mark exceptions, and the final log must be written the same day for a reliable retrospective."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_14",
+      "answer": [
+        "walking paths",
+        "sight lines",
+        "the ability to scan room labels quickly"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_15",
+      "answer": [
+        "Late documentation is identified as a recurring failure."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_16",
+      "answer": [
+        "A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_17",
+      "answer": [
+        "The section reviews the maker rehearsal's execution by analyzing early setup and decision-making, while arguing that snacks should wait until the queue stabilizes, notes should only mark exceptions, and the final log must be written the same day to ensure a reliable retrospective."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_01",
+      "answer": [
+        "本章围绕编目工坊的全流程执行展开，依次说明场地就绪要求、导视布置、物资发放时机与常见失误，并强调记录各要素的先后与主次关系以便后续复盘。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_02",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_03",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_04",
+      "answer": [
+        "该章通过空间就绪、导视统一、签到秩序与留痕规则的分段叙述，反复论证了不要靠额外噪声而要靠清晰结构和当天完成的记录来解决流程问题的核心原则。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_05",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_06",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_07",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_08",
+      "answer": [
+        "该章采用分段叙述（空间就绪、导视统一、签到秩序、留痕规则），并通过晨光室、枫林台、相机包、米香块四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_09",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_10",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_11",
+      "answer": [
+        "分段叙述：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_12",
+      "answer": [
+        "该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_13",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_14",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_15",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_16",
+      "answer": [
+        "该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_17",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_01",
+      "answer": [
+        "The section reviews the maker rehearsal's execution to demonstrate that reducing decision friction, arranging physical elements as a cohesive sequence rather than isolated items, and logging concrete observations on the same day are essential for structural clarity and reliable retrospectives."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_02",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_03",
+      "answer": [
+        "To ensure a reliable retrospective."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_04",
+      "answer": [
+        "To make the equipment visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly, ensuring the items appear as related signals that make the room immediately understandable."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_05",
+      "answer": [
+        "Maple Room",
+        "Maple Desk",
+        "camera kit",
+        "corn puffs"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_06",
+      "answer": [
+        "most confusion comes from noisy structure rather than missing effort"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_07",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_08",
+      "answer": [
+        "The orientation clinic guide is organized around a repeated sequence of preparing the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than a lack of effort."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_09",
+      "answer": [
+        "The section outlines the full operating arc of the navigation desk drill, covering pre-arrival readiness and Studio Desk management, detailing operational examples like speaker placement and apple chip timing, and concluding with four recurring failure themes: room readiness, sign consistency, check-in pace, and late documentation."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_10",
+      "answer": [
+        "room readiness",
+        "sign consistency",
+        "check-in pace",
+        "late documentation"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_11",
+      "answer": [
+        "Harbor Hall must feel ready",
+        "keep the space around North Desk legible and calm"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_12",
+      "answer": [
+        "Movable equipment should be placed where it is visible at a glance without interrupting walking paths, sight lines, or the ability to scan room labels quickly; snacks (apple chips) are handled based on their timing and placement; and exception notes have a limited role, used strictly for exceptions only."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_13",
+      "answer": [
+        "The section argues that the exhibit setup review should reduce decision friction by arranging key elements as cohesive visual signals through revised sequence and placement rather than relying on repeated explanations, while also enforcing strict protocols for queue stabilization, exception marking, and same-day logging."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_14",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_15",
+      "answer": [
+        "To ensure a reliable retrospective"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_04_16",
+      "answer": [
+        "The provided evidence does not specify the purpose; it only mentions that the report examines why the training binder and signage were kept in one visual line."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_01",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_02",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_03",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_04",
+      "answer": [
+        "本章通过分段叙述与四条线索反复论证了同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_05",
+      "answer": [
+        "本章围绕编目工坊的全流程执行展开，重点说明场地（清风厅、北门台）在参与者到场前的就绪状态与导视一致性，详细拆解标签机摆放、米香块发放时机及例外标识的使用边界。章节最后归纳了场地看似未就绪、指示冲突、签到发言过长及观察记录延迟四类常见失误，并强调必须当天完成观察记录以保留关键细节，通过具体案例示范流程与物资的相对顺序，而非单纯罗列清单。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_06",
+      "answer": [
+        "房间已开但不显得已就绪",
+        "指示信息互相竞争",
+        "签到发言过长",
+        "观察记录延迟回写"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_07",
+      "answer": [
+        "房间达到可进入状态",
+        "导视、桌牌和排队线保持一致"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_08",
+      "answer": [
+        "设备：讨论其摆放位置（或与导视牌放在同一视线带内）；零食：明确发放时机或规定不应过早摆上台面；例外标识：界定在例外情况中的使用边界或强调只能用于例外提示。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_09",
+      "answer": [
+        "本章通过复盘展陈复核会的执行经验与现场布置案例，强调了注重物资摆放顺序及必须当天完成观察记录以保留真实细节的方法论。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_10",
+      "answer": [
+        "无证据"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_11",
+      "answer": [
+        "否则第二天的会议很难复述真实细节"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_12",
+      "answer": [
+        "在人流初期处理信息密度"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_13",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_14",
+      "answer": [
+        "不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_15",
+      "answer": [
+        "先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_05_16",
+      "answer": [
+        "该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_06",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_07",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_08",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_09",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_10",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_11",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_12",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_13",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_14",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_15",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_16",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_17",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_01",
+      "answer": [
+        "route-schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_04",
+      "answer": [
+        "route-wayfinding"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_06",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_07",
+      "answer": [
+        "route-schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_08",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_09",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_10",
+      "answer": [
+        "route-wayfinding"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_11",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_12",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_13",
+      "answer": [
+        "route-schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_14",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_15",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_16",
+      "answer": [
+        "route-wayfinding"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_17",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_06",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_07",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_08",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_09",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_10",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_11",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_12",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_13",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_14",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_15",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_16",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_17",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_03",
+      "answer": [
+        "route-catering"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_06",
+      "answer": [
+        "route-equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_07",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_08",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_09",
+      "answer": [
+        "route-catering"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_10",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_11",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_12",
+      "answer": [
+        "route-equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_13",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_14",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_15",
+      "answer": [
+        "route-catering"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_16",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_17",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_06",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_07",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_08",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_09",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_10",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_11",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_12",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_13",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_14",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_15",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_16",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_02",
+      "answer": [
+        "route-front-desk"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_05",
+      "answer": [
+        "route-room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_06",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_07",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_08",
+      "answer": [
+        "route-front-desk"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_09",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_10",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_11",
+      "answer": [
+        "route-room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_12",
+      "answer": [
+        "equipment-loan"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_13",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_14",
+      "answer": [
+        "route-front-desk"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_15",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_05_16",
+      "answer": [
+        "wayfinding-update"
+      ]
+    }
+  ]
+}

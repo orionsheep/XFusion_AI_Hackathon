@@ -1,0 +1,24 @@
+{
+  "id": "fixture-iodelay-high",
+  "source": "iodelay",
+  "event_type": "iodelay_high",
+  "severity": "Warning",
+  "message": "I/O delay estimate for nvme0n1: busy 91.00%",
+  "metrics": [
+    {
+      "name": "iodelay.busy_percent",
+      "value": 91.0,
+      "unit": "%",
+      "labels": {
+        "device": "nvme0n1"
+      },
+      "timestamp": 1779000009
+    }
+  ],
+  "evidence": [
+    "/proc/diskstats delta sampled",
+    "device=nvme0n1",
+    "busy alarm threshold: 80.00%"
+  ],
+  "timestamp": 1779000009
+}

@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "answer": [
+        "The section traces the full operating arc of the navigation desk drill, detailing Sun Court's readiness, Studio Desk management, operational examples like speaker placement and corn puff timing, and four recurring failure themes, while advising teams to record concrete observations alongside outcomes."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section traces the full operating arc of the navigation desk drill, detailing Sun Court's readiness, Studio Desk management, operational examples like speaker placement and corn puff timing, and four recurring failure themes, while advising teams to record concrete observations alongside outcomes.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-847",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-847\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Leo Sanders and Emily Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 847: A public operations brief recommends that teams preserve concrete observations instead of only",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-577",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-577\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Mia Sanders and Aiden Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 577: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-127",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-127\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Henry Sanders and Nina Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 127: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-397",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-397\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Hazel Sanders and Liam Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 397: A public operations brief recommends that teams preserve concrete observations instead of o",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-877",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-877\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Ruby Sanders and Isaac Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-787",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-787\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Sanders and Ella Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-697",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-697\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Sanders and Lucas Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-637",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-637\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Clara Sanders and Leo Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "answer": [
+        "The section outlines the full operating arc of the navigation desk drill, covering Sun Court's pre-arrival readiness, Studio Desk management, operational examples like speaker placement and corn puff timing, and four themes of recurring failures, while emphasizing the importance of preserving concrete observations alongside outcomes."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section outlines the full operating arc of the navigation desk drill, covering Sun Court's pre-arrival readiness, Studio Desk management, operational examples like speaker placement and corn puff timing, and four themes of recurring failures, while emphasizing the importance of preserving concrete observations alongside outcomes.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-847",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-847\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Leo Sanders and Emily Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 847: A public operations brief recommends that teams preserve concrete observations instead of only",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-577",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-577\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Mia Sanders and Aiden Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 577: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-127",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-127\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Henry Sanders and Nina Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 127: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-397",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-397\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Hazel Sanders and Liam Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 397: A public operations brief recommends that teams preserve concrete observations instead of o",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-877",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-877\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Ruby Sanders and Isaac Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-787",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-787\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Sanders and Ella Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-697",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-697\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Sanders and Lucas Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-637",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-637\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Clara Sanders and Leo Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "answer": [
+        "The section outlines the full operating arc of the navigation desk drill, detailing Sun Court's pre-arrival readiness, Studio Desk management, logistical examples like speaker placement and corn puff timing, and a breakdown of recurring failures into four themes, while emphasizing the need to preserve concrete observations alongside outcomes."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section outlines the full operating arc of the navigation desk drill, detailing Sun Court's pre-arrival readiness, Studio Desk management, logistical examples like speaker placement and corn puff timing, and a breakdown of recurring failures into four themes, while emphasizing the need to preserve concrete observations alongside outcomes.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-847",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-847\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Leo Sanders and Emily Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 847: A public operations brief recommends that teams preserve concrete observations instead of only",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-577",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-577\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Mia Sanders and Aiden Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 577: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-127",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-127\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Henry Sanders and Nina Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 127: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-397",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-397\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Hazel Sanders and Liam Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 397: A public operations brief recommends that teams preserve concrete observations instead of o",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-877",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-877\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Ruby Sanders and Isaac Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-787",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-787\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Sanders and Ella Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-697",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-697\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Sanders and Lucas Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-637",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-637\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Clara Sanders and Leo Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "answer": [
+        "The section outlines the full operating arc of the navigation desk drill, covering Sun Court's pre-arrival readiness, Studio Desk management, operational examples like speaker placement and corn puff timing, and a breakdown of recurring failures into four themes, while emphasizing the importance of preserving concrete observations for context."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The section outlines the full operating arc of the navigation desk drill, covering Sun Court's pre-arrival readiness, Studio Desk management, operational examples like speaker placement and corn puff timing, and a breakdown of recurring failures into four themes, while emphasizing the importance of preserving concrete observations for context.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_01",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-847",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-847\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Leo Sanders and Emily Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 847: A public operations brief recommends that teams preserve concrete observations instead of only",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-577",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-577\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Mia Sanders and Aiden Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 577: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-127",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-127\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Henry Sanders and Nina Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of gold notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 127: A public operations brief recommends that teams preserve concrete observations instead of onl",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-397",
+          "score": 0.216,
+          "text": "Handbook chapter | G101-397\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Hazel Sanders and Liam Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nAppendix note 397: A public operations brief recommends that teams preserve concrete observations instead of o",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-877",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-877\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Ruby Sanders and Isaac Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-787",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-787\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Aiden Sanders and Ella Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-697",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-697\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Violet Sanders and Lucas Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-637",
+          "score": 0.2157,
+          "text": "Handbook chapter | G101-637\nThis chapter follows the full operating arc of the navigation desk drill. The opening sections explain why Sun Court must feel ready before the first arrival and how Clara Sanders and Leo Bennett keep the space around Studio Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the portable speaker, the timing of corn puffs, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_01",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

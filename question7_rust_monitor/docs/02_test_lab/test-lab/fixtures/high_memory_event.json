@@ -1,0 +1,31 @@
+{
+  "id": "test-lab-high-memory",
+  "source": "memory",
+  "event_type": "memory_usage_high",
+  "severity": "Warning",
+  "message": "Memory usage is 78.1%, above alarm threshold 35%",
+  "metrics": [
+    {
+      "name": "memory.usage",
+      "value": 78.1,
+      "unit": "%",
+      "labels": {},
+      "timestamp": 1778990000
+    },
+    {
+      "name": "memory.available",
+      "value": 28192.0,
+      "unit": "MB",
+      "labels": {},
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_memory_heavy.py --gb 64 --duration 120",
+    "collector=memory",
+    "window=3"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain sustained memory pressure, possible OOM risk, distinguish cache from allocated process memory, suggest top offenders."
+}
+

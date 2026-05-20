@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_03_08",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-665",
+          "score": 0.2897,
+          "text": "已标注样例｜G154-553\n来件摘要：何清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-666",
+          "score": 0.2279,
+          "text": "参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 社区阅读课 这类场景中，像 G154-553 这样的记录才会反复提到 远山室、花园台、签到板 与 牛奶饼 的相对顺序， 并以 何清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1530",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1273\n来件摘要：任清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1501",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1249\n来件摘要：杜闻川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1386",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1153\n来件摘要：江清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1271",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1057\n来件摘要：方明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1155",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-961\n来件摘要：余书宁 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1126",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-937\n来件摘要：韩明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_08",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-665",
+          "score": 0.2897,
+          "text": "已标注样例｜G154-553\n来件摘要：何清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-666",
+          "score": 0.2279,
+          "text": "参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 社区阅读课 这类场景中，像 G154-553 这样的记录才会反复提到 远山室、花园台、签到板 与 牛奶饼 的相对顺序， 并以 何清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1530",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1273\n来件摘要：任清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1501",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1249\n来件摘要：杜闻川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1386",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1153\n来件摘要：江清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1271",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1057\n来件摘要：方明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1155",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-961\n来件摘要：余书宁 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1126",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-937\n来件摘要：韩明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_08",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-665",
+          "score": 0.2897,
+          "text": "已标注样例｜G154-553\n来件摘要：何清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-666",
+          "score": 0.2279,
+          "text": "参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 社区阅读课 这类场景中，像 G154-553 这样的记录才会反复提到 远山室、花园台、签到板 与 牛奶饼 的相对顺序， 并以 何清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1530",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1273\n来件摘要：任清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1501",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1249\n来件摘要：杜闻川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1386",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1153\n来件摘要：江清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1271",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1057\n来件摘要：方明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1155",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-961\n来件摘要：余书宁 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1126",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-937\n来件摘要：韩明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_08",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_03_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2415,
+          "posting_lists": 2415
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-665",
+          "score": 0.2897,
+          "text": "已标注样例｜G154-553\n来件摘要：何清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-666",
+          "score": 0.2279,
+          "text": "参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 因此在 社区阅读课 这类场景中，像 G154-553 这样的记录才会反复提到 远山室、花园台、签到板 与 牛奶饼 的相对顺序， 并以 何清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1530",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1273\n来件摘要：任清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1501",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1249\n来件摘要：杜闻川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1386",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1153\n来件摘要：江清越 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、银灰 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1271",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-1057\n来件摘要：方明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1155",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-961\n来件摘要：余书宁 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 3,
+          "chunk_id": "paragraph-1126",
+          "score": 0.1571,
+          "text": "已标注样例｜G154-937\n来件摘要：韩明岚 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：front-desk-support。路由：route-front-desk。备注：牛奶饼、珊瑚 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_03_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

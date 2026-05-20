@@ -1,0 +1,16 @@
+Id:             4
+Name:           vm-web-2
+UUID:           5253f59a-c300-4b00-b012-f6fc21833d6f
+OS Type:        hvm
+State:          running
+CPU(s):         2
+CPU time:       41.9s
+Max memory:     4194304 KiB
+Used memory:    4194304 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-5253f59a-c300-4b00-b012-f6fc21833d6f (enforcing)
+

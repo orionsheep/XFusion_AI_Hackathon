@@ -1,0 +1,40 @@
+{
+  "intents": [
+    {
+      "name": "read",
+      "patterns": ["温湿度", "温度", "湿度", "多少度", "读传感器", "读取"],
+      "task": "read"
+    },
+    {
+      "name": "light",
+      "patterns": ["红灯", "绿灯", "黄灯", "三色灯", "闪烁", "爆闪", "关灯", "关闭"],
+      "task": "light"
+    },
+    {
+      "name": "link",
+      "patterns": ["超过", "低于", "阈值", "联动", "否则", "报警"],
+      "task": "link"
+    },
+    {
+      "name": "resource_lookup",
+      "patterns": ["接线图", "JHB100", "手册", "说明书", "三色灯说明", "温湿度说明", "SSCOM", "MobaXterm", "附件"],
+      "task": "hardware_knowledge_lookup"
+    }
+  ],
+  "colors": {
+    "red": ["红", "red"],
+    "green": ["绿", "green"],
+    "yellow": ["黄", "yellow"],
+    "off": ["关", "关闭", "熄灭", "off"]
+  },
+  "modes": {
+    "blink": ["闪烁", "闪", "blink"],
+    "flash": ["爆闪", "报警", "flash"],
+    "steady": ["常亮", "steady"]
+  },
+  "openclaw_tools": {
+    "catalog": "openclaw/tools.catalog.json",
+    "resource_index": "openclaw/resources/attachment-index.json",
+    "default_profile": "industrial-board-full"
+  }
+}

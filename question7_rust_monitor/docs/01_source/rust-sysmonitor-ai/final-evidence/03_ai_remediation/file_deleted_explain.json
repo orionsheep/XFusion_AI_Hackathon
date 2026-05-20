@@ -1,0 +1,68 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor explain --event ./tests/fixtures/file_deleted_event.json`
+{
+  "event_id": "fixture-file-deleted",
+  "event_type": "file_deleted",
+  "source": "file_event",
+  "risk_level": "Medium",
+  "confidence": 0.75,
+  "diagnosis": "file_event reported file_deleted; local AI-lite classified it as Medium risk",
+  "root_cause": "基于事件证据的本地规则判断。监控路径发生文件变更，可能是发布、配置变更、日志轮转或异常删除；需要结合路径重要性判断风险。",
+  "trend": {
+    "metric_name": "file.event_count",
+    "direction": "Unknown",
+    "slope": 0.0,
+    "confidence": 0.35,
+    "prediction": "No enough history is available; trend is inferred from current event type.",
+    "evidence": [
+      "not enough history is available; trend inferred from current event type",
+      "current metric file.event_count=1.00"
+    ]
+  },
+  "findings": [
+    {
+      "finding_type": "anomaly_classification",
+      "severity": "Medium",
+      "title": "System event classified",
+      "description": "File deleted under watched path",
+      "evidence": [
+        "watch_root=/tmp/sysmonitor-demo",
+        "event_kind=delete",
+        "path=/tmp/sysmonitor-demo/app.conf"
+      ],
+      "confidence": 0.75
+    }
+  ],
+  "evidence": [
+    "watch_root=/tmp/sysmonitor-demo",
+    "event_kind=delete",
+    "path=/tmp/sysmonitor-demo/app.conf",
+    "watch_root=/tmp/sysmonitor-demo",
+    "event_kind=delete",
+    "path=/tmp/sysmonitor-demo/app.conf",
+    "metric file.event_count=1 count labels={\"path\": \"/tmp/sysmonitor-demo/app.conf\", \"watch_root\": \"/tmp/sysmonitor-demo\"}"
+  ],
+  "suggested_actions": [
+    "确认文件变更是否来自预期发布、日志轮转或配置管理。",
+    "检查监控路径是否承载关键配置或业务数据。",
+    "Stage 4 不自动回滚文件或删除未知路径。"
+  ],
+  "remediation_plan": {
+    "plan_id": "plan-file_deleted-1779000007",
+    "event_type": "file_deleted",
+    "mode": "Suggest",
+    "allowed": false,
+    "actions": [],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected"
+    ],
+    "expected_result": "No automatic action is expected; operator review is required.",
+    "rollback_hint": "No rollback because no action is planned.",
+    "reason": "no allowlisted remediation rule matched this event"
+  },
+  "explanation": "系统检测到 file_event reported file_deleted; local AI-lite classified it as Medium risk，风险等级为 Medium。关键证据包括：watch_root=/tmp/sysmonitor-demo；event_kind=delete；path=/tmp/sysmonitor-demo/app.conf；watch_root=/tmp/sysmonitor-demo。 基于事件证据的本地规则判断。监控路径发生文件变更，可能是发布、配置变更、日志轮转或异常删除；需要结合路径重要性判断风险。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：确认文件变更是否来自预期发布、日志轮转或配置管理。 自动处置未被允许：no allowlisted remediation rule matched this event。Stage 4 不会绕过 allowlist 执行命令。",
+  "generated_at": 1779027963
+}

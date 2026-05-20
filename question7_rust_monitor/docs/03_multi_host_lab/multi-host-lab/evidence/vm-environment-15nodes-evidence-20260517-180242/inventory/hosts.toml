@@ -1,0 +1,155 @@
+[fleet]
+name = "rust-sysmonitor-ai-multi-host"
+size = 15
+network = "sysmonitor-net"
+agent_port = 9100
+
+[[hosts]]
+host_id = "controller"
+role = "control-plane"
+ip = "192.168.150.10"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["control-plane", "dashboard", "ai-orchestrator"]
+services = ["controller", "dashboard", "ai-orchestrator"]
+
+[[hosts]]
+host_id = "vm-web-1"
+role = "web"
+ip = "192.168.150.11"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["web", "nginx"]
+services = ["nginx"]
+
+[[hosts]]
+host_id = "vm-web-2"
+role = "web"
+ip = "192.168.150.12"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["web", "nginx"]
+services = ["nginx"]
+
+[[hosts]]
+host_id = "vm-app-1"
+role = "app-api"
+ip = "192.168.150.13"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["api"]
+services = ["api"]
+
+[[hosts]]
+host_id = "vm-app-2"
+role = "app-worker"
+ip = "192.168.150.14"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["worker", "fd-leak-demo"]
+services = ["worker", "fd-leak-demo"]
+
+[[hosts]]
+host_id = "vm-db-1"
+role = "database-primary"
+ip = "192.168.150.15"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["postgres-primary", "disk", "iodelay"]
+services = ["postgres-primary", "disk", "iodelay"]
+
+[[hosts]]
+host_id = "vm-db-2"
+role = "database-replica"
+ip = "192.168.150.16"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["postgres-replica"]
+services = ["postgres-replica"]
+
+[[hosts]]
+host_id = "vm-cache-1"
+role = "cache-primary"
+ip = "192.168.150.17"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["redis-primary", "memory"]
+services = ["redis-primary", "memory"]
+
+[[hosts]]
+host_id = "vm-cache-2"
+role = "cache-replica"
+ip = "192.168.150.18"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["redis-replica"]
+services = ["redis-replica"]
+
+[[hosts]]
+host_id = "vm-queue-1"
+role = "message-queue"
+ip = "192.168.150.19"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["queue"]
+services = ["queue"]
+
+[[hosts]]
+host_id = "vm-ops-1"
+role = "ops-chaos"
+ip = "192.168.150.20"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["chaos", "fd", "zombie", "file"]
+services = ["chaos", "fd", "zombie", "file"]
+
+[[hosts]]
+host_id = "vm-ops-2"
+role = "ops-network-io"
+ip = "192.168.150.21"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["chaos", "network", "iodelay"]
+services = ["chaos", "network", "iodelay"]
+
+[[hosts]]
+host_id = "vm-edge-1"
+role = "edge-node"
+ip = "192.168.150.22"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["edge", "scale-demo"]
+services = ["edge", "scale-demo"]
+
+[[hosts]]
+host_id = "vm-edge-2"
+role = "edge-node"
+ip = "192.168.150.23"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["edge", "scale-demo"]
+services = ["edge", "scale-demo"]
+
+[[hosts]]
+host_id = "vm-edge-3"
+role = "edge-node"
+ip = "192.168.150.24"
+ssh_user = "xfusion"
+ssh_key = "multi-host-lab/keys/sysmon_vm_ed25519"
+agent_port = 9100
+tags = ["edge", "scale-demo"]
+services = ["edge", "scale-demo"]

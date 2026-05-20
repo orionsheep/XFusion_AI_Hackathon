@@ -1,0 +1,21 @@
+{
+  "targets": [
+    {
+      "id": "local",
+      "name": "current node",
+      "url": "local"
+    },
+    {
+      "id": "vm01",
+      "name": "demo vm 01",
+      "url": "http://192.168.150.101:18088",
+      "token_env": "LOAD_DEMO_TOKEN"
+    },
+    {
+      "id": "vm02",
+      "name": "demo vm 02",
+      "url": "http://192.168.150.102:18088",
+      "token_env": "LOAD_DEMO_TOKEN"
+    }
+  ]
+}

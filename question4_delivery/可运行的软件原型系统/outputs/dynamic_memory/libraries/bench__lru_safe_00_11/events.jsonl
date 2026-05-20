@@ -1,0 +1,1 @@
+{"time": "2026-05-18 14:12:30", "event": "benchmark_library_built", "library_id": "bench::lru_safe_00_11", "payload": {"qa_pair_id": "lru_safe_00_11", "task": "long_range_understanding", "context_index": 0, "source_path": "reference/long_range_understanding/contexts/000.txt", "chunk_count": 900}}

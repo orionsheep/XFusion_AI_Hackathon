@@ -1,0 +1,500 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_04_02",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-846",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-846\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Price and Miles Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-786",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-786\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Leo Price and Ethan Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-696",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-696\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Grace Price and Chloe Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addin",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-426",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-426\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Price and Lucas Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-276",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-276\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Price and Grace Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-246",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-246\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Adrian Price and Owen Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid add",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-756",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-756\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucy Price and Nina Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-516",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-516\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mia Price and Ella Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_02",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-846",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-846\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Price and Miles Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-786",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-786\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Leo Price and Ethan Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-696",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-696\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Grace Price and Chloe Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addin",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-426",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-426\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Price and Lucas Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-276",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-276\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Price and Grace Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-246",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-246\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Adrian Price and Owen Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid add",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-756",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-756\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucy Price and Nina Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-516",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-516\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mia Price and Ella Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_02",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-846",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-846\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Price and Miles Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-786",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-786\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Leo Price and Ethan Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-696",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-696\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Grace Price and Chloe Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addin",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-426",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-426\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Price and Lucas Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-276",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-276\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Price and Grace Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-246",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-246\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Adrian Price and Owen Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid add",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-756",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-756\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucy Price and Nina Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-516",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-516\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mia Price and Ella Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_04_02",
+      "answer": [
+        "keep directional language short",
+        "use stable labels",
+        "avoid adding temporary wording unless the existing signs are clearly insufficient"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"keep directional language short\", \"use stable labels\", \"avoid adding temporary wording unless the existing signs are clearly insufficient\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_04_02",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1390,
+          "posting_lists": 1390
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-846",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-846\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucas Price and Miles Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-786",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-786\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Leo Price and Ethan Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of coral notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-696",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-696\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Grace Price and Chloe Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addin",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-426",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-426\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mason Price and Lucas Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of green notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid addi",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-276",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-276\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Nina Price and Grace Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of teal notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-246",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-246\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Adrian Price and Owen Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of silver notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid add",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-756",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-756\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Lucy Price and Nina Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of blue notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 4,
+          "chunk_id": "G105-516",
+          "score": 0.1179,
+          "text": "Handbook chapter | G105-516\nThis chapter follows the full operating arc of the catalog workshop. The opening sections explain why Harbor Hall must feel ready before the first arrival and how Mia Price and Ella Price keep the space around North Desk legible and calm.\nThe body of the chapter expands into examples about the placement of the label printer, the timing of apple chips, and the limited role of amber notes for exceptions only. The closing section groups recurring failures into four themes: room readiness, sign consistency, check-in pace, and late documentation.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_04_02",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

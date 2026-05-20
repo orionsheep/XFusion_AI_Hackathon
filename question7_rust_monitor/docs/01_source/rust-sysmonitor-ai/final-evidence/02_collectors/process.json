@@ -1,0 +1,76 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running `target/debug/rust-sysmonitor once --collector process --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "process-process_summary-1779027859",
+    "source": "process",
+    "event_type": "process_summary",
+    "severity": "Info",
+    "message": "Process count is 605 and thread count is 1757",
+    "metrics": [
+      {
+        "name": "process.count",
+        "value": 605.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "thread.count",
+        "value": 1757.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027859
+      },
+      {
+        "name": "process.skipped",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027859
+      }
+    ],
+    "evidence": [
+      "/proc scanned",
+      "skipped pid count: 0",
+      "process alarm/resume threshold: 4096/3500",
+      "thread alarm/resume threshold: 8192/7000",
+      "top thread process: pid=998104 name=ToDesk threads=86 cmd=/opt/todesk/bin/ToDesk",
+      "top thread process: pid=2328897 name=ToDesk_Session threads=60 cmd=/opt/todesk/bin/ToDesk_Session --localPort=35600 --isVideoSession=true",
+      "top thread process: pid=101355 name=ToDesk_Service threads=54 cmd=/opt/todesk/bin/ToDesk_Service",
+      "top thread process: pid=1902331 name=libvirtd threads=36 cmd=/usr/sbin/libvirtd --timeout 120",
+      "top thread process: pid=942165 name=codex threads=31 cmd=/usr/local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex/codex --enable goals --dangerously-bypass-approvals-and-sandbox",
+      "top thread process: pid=427258 name=codex threads=28 cmd=/usr/local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex/codex",
+      "top thread process: pid=1347259 name=codex threads=28 cmd=/usr/local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex/codex --enable goals --dangerously-bypass-approvals-and-sandbox",
+      "top thread process: pid=1498229 name=codex threads=28 cmd=/usr/local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex/codex --enable goals --dangerously-bypass-approvals-and-sandbox",
+      "top thread process: pid=1507 name=snapd threads=27 cmd=/snap/snapd/current/usr/lib/snapd/snapd",
+      "top thread process: pid=501258 name=mihomo threads=27 cmd=/usr/local/bin/mihomo -d /etc/mihomo"
+    ],
+    "timestamp": 1779027859
+  },
+  {
+    "id": "process-watch_down-demo-worker-1779027859",
+    "source": "process",
+    "event_type": "process_watch_down",
+    "severity": "Critical",
+    "message": "Watched process demo-worker is down",
+    "metrics": [
+      {
+        "name": "process.watch.matched",
+        "value": 0.0,
+        "unit": "count",
+        "labels": {
+          "watch": "demo-worker"
+        },
+        "timestamp": 1779027859
+      }
+    ],
+    "evidence": [
+      "watch name: demo-worker",
+      "match_cmdline: demo-worker.sh",
+      "no matching process found",
+      "service: rust-sysmonitor-demo-worker.service"
+    ],
+    "timestamp": 1779027859
+  }
+]

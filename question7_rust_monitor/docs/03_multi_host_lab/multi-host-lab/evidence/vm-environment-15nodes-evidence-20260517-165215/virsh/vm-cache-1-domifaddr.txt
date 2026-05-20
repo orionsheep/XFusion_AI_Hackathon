@@ -1,0 +1,1 @@
+skipped: virsh missing, VM not inspectable from this host

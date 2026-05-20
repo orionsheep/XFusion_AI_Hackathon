@@ -1,0 +1,17 @@
+[Unit]
+Description=Rust SysMonitor AI Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=xfusion
+WorkingDirectory=/home/xfusion
+ExecStart=/home/xfusion/rust-sysmonitor agent run --config /home/xfusion/agent.toml
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/home/xfusion/agent.log
+StandardError=append:/home/xfusion/agent.log
+
+[Install]
+WantedBy=multi-user.target

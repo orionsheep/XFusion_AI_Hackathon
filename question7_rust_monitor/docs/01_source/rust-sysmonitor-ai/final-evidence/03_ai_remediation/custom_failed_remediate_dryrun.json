@@ -1,0 +1,192 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor remediate --event ./tests/fixtures/custom_failed_event.json --dry-run`
+{
+  "event_type": "custom_monitor_failed",
+  "risk_level": "Medium",
+  "analysis": {
+    "event_id": "fixture-custom-failed",
+    "event_type": "custom_monitor_failed",
+    "source": "custom",
+    "risk_level": "Medium",
+    "confidence": 0.75,
+    "diagnosis": "custom reported custom_monitor_failed; local AI-lite classified it as Medium risk",
+    "root_cause": "基于事件证据的本地规则判断。自定义健康检查返回非预期状态，应查看 stdout/stderr 和对应服务状态。",
+    "trend": {
+      "metric_name": "custom.exit_code",
+      "direction": "Rising",
+      "slope": 0.0,
+      "confidence": 0.55,
+      "prediction": "No enough history is available; trend is inferred from current event type.",
+      "evidence": [
+        "not enough history is available; trend inferred from current event type",
+        "current metric custom.exit_code=1.00"
+      ]
+    },
+    "findings": [
+      {
+        "finding_type": "anomaly_classification",
+        "severity": "Medium",
+        "title": "Custom monitor failed",
+        "description": "Custom monitor custom_check_demo completed with exit code 1",
+        "evidence": [
+          "command=/bin/test",
+          "args=-e /tmp/sysmonitor-custom-fail",
+          "expected_exit_code=0",
+          "actual_exit_code=1",
+          "stderr=missing /tmp/sysmonitor-custom-fail"
+        ],
+        "confidence": 0.75
+      }
+    ],
+    "evidence": [
+      "command=/bin/test",
+      "args=-e /tmp/sysmonitor-custom-fail",
+      "expected_exit_code=0",
+      "actual_exit_code=1",
+      "stderr=missing /tmp/sysmonitor-custom-fail",
+      "command=/bin/test",
+      "args=-e /tmp/sysmonitor-custom-fail",
+      "expected_exit_code=0",
+      "actual_exit_code=1",
+      "stderr=missing /tmp/sysmonitor-custom-fail",
+      "metric custom.exit_code=1 code labels={\"item\": \"custom_check_demo\"}"
+    ],
+    "suggested_actions": [
+      "查看 custom monitor stdout/stderr 证据。",
+      "检查被监控服务或脚本依赖是否异常。",
+      "如果是 /tmp/sysmonitor-custom-fail 测试场景，可 dry-run allowlist 恢复计划。"
+    ],
+    "remediation_plan": {
+      "plan_id": "plan-custom_monitor_failed-1779000010",
+      "event_type": "custom_monitor_failed",
+      "mode": "Suggest",
+      "allowed": true,
+      "actions": [
+        {
+          "name": "recover_custom_fail",
+          "command": "rm",
+          "args": [
+            "-f",
+            "/tmp/sysmonitor-custom-fail"
+          ],
+          "risk": "Low",
+          "requires_root": false,
+          "dry_run": true,
+          "allowed_by_policy": true
+        }
+      ],
+      "safety_checks": [
+        "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+        "no shell is used; command and args are executed directly",
+        "every executable action must exactly match remediation allowlist",
+        "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+        "dry-run is the default execution mode",
+        "command and args are executed directly without shell",
+        "command and args must not contain shell control characters",
+        "action must exactly match remediation allowlist before execution",
+        "event_type must match allowlist entry: custom_monitor_failed",
+        "action 'recover_custom_fail' allowed_by_policy=true"
+      ],
+      "expected_result": "Would run allowlisted action(s): rm -f /tmp/sysmonitor-custom-fail",
+      "rollback_hint": "touch /tmp/sysmonitor-custom-fail",
+      "reason": "planned action matches allowlist; mode=suggest prevents real execution"
+    },
+    "explanation": "系统检测到 custom reported custom_monitor_failed; local AI-lite classified it as Medium risk，风险等级为 Medium。关键证据包括：command=/bin/test；args=-e /tmp/sysmonitor-custom-fail；expected_exit_code=0；actual_exit_code=1。 基于事件证据的本地规则判断。自定义健康检查返回非预期状态，应查看 stdout/stderr 和对应服务状态。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：查看 custom monitor stdout/stderr 证据。 处置计划命中 allowlist，但默认仍以 dry-run/suggest 为主；plan_id=plan-custom_monitor_failed-1779000010。",
+    "generated_at": 1779027963
+  },
+  "plan": {
+    "plan_id": "plan-custom_monitor_failed-1779000010",
+    "event_type": "custom_monitor_failed",
+    "mode": "Suggest",
+    "allowed": true,
+    "actions": [
+      {
+        "name": "recover_custom_fail",
+        "command": "rm",
+        "args": [
+          "-f",
+          "/tmp/sysmonitor-custom-fail"
+        ],
+        "risk": "Low",
+        "requires_root": false,
+        "dry_run": true,
+        "allowed_by_policy": true
+      }
+    ],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+      "dry-run is the default execution mode",
+      "command and args are executed directly without shell",
+      "command and args must not contain shell control characters",
+      "action must exactly match remediation allowlist before execution",
+      "event_type must match allowlist entry: custom_monitor_failed",
+      "action 'recover_custom_fail' allowed_by_policy=true"
+    ],
+    "expected_result": "Would run allowlisted action(s): rm -f /tmp/sysmonitor-custom-fail",
+    "rollback_hint": "touch /tmp/sysmonitor-custom-fail",
+    "reason": "planned action matches allowlist; mode=suggest prevents real execution"
+  },
+  "execution_result": {
+    "plan_id": "plan-custom_monitor_failed-1779000010",
+    "dry_run": true,
+    "allowed": true,
+    "executed": false,
+    "would_execute": [
+      "rm -f /tmp/sysmonitor-custom-fail"
+    ],
+    "executed_actions": [],
+    "rejected_actions": [],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+      "dry-run is the default execution mode",
+      "command and args are executed directly without shell",
+      "command and args must not contain shell control characters",
+      "action must exactly match remediation allowlist before execution",
+      "event_type must match allowlist entry: custom_monitor_failed",
+      "action 'recover_custom_fail' allowed_by_policy=true"
+    ],
+    "stdout": [],
+    "stderr": [],
+    "exit_codes": [],
+    "explanation": "dry-run requested; no command was executed. would_execute lists the planned actions."
+  },
+  "dry_run": true,
+  "allowed": true,
+  "would_execute": [
+    "rm -f /tmp/sysmonitor-custom-fail"
+  ],
+  "executed": false,
+  "safety_checks": [
+    "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+    "no shell is used; command and args are executed directly",
+    "every executable action must exactly match remediation allowlist",
+    "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+    "dry-run is the default execution mode",
+    "command and args are executed directly without shell",
+    "command and args must not contain shell control characters",
+    "action must exactly match remediation allowlist before execution",
+    "event_type must match allowlist entry: custom_monitor_failed",
+    "action 'recover_custom_fail' allowed_by_policy=true"
+  ],
+  "explanation": "dry-run requested; no command was executed. would_execute lists the planned actions.",
+  "verifier_result": {
+    "verified": false,
+    "status": "verification_deferred",
+    "evidence": [
+      "event_id=fixture-custom-failed",
+      "plan_id=plan-custom_monitor_failed-1779000010",
+      "dry-run mode cannot verify real recovery"
+    ],
+    "next_steps": [
+      "If auto execution is enabled later, rerun the corresponding collector after action",
+      "Compare the follow-up SystemEvent against the original evidence",
+      "Stage 5/6 will extend this verifier with controller and fleet context"
+    ]
+  }
+}

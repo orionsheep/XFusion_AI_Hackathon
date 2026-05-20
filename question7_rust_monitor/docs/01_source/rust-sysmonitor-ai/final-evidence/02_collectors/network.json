@@ -1,0 +1,575 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/rust-sysmonitor once --collector network --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "network-network_interface_summary-1779027860",
+    "source": "network",
+    "event_type": "network_interface_summary",
+    "severity": "Info",
+    "message": "Network interface count is 29",
+    "metrics": [
+      {
+        "name": "network.interface_count",
+        "value": 29.0,
+        "unit": "count",
+        "labels": {},
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 76050263.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "Meta"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 167014096.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "Meta"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 740.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "br-e467c3af0506"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 53172.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "br-e467c3af0506"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "br-f5e181934b4a"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "br-f5e181934b4a"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "docker0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "docker0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enP2p1s0f0np0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enP2p1s0f0np0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enP2p1s0f1np1"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enP2p1s0f1np1"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enP7s7"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enP7s7"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enp1s0f0np0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enp1s0f0np0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enp1s0f1np1"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "enp1s0f1np1"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 768.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vethb25a718"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 1692218.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vethb25a718"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 126.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vethe3d81a3"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 1692023.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vethe3d81a3"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "virbr0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 0.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "virbr0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 29113476.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "virbr150"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 1116516318.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "virbr150"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 95784799.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 435086271.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet0"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 25361752.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet1"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 79015373.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet1"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 25591905.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet10"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 79020294.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet10"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 25065625.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet11"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 79104133.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet11"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24981446.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet12"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 79095745.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet12"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24858242.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet13"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78853551.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet13"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24937689.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet14"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78960471.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet14"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24554733.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet2"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78922416.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet2"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24820277.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet3"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78959383.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet3"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24812910.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet4"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78916516.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet4"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24992133.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet5"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78878125.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet5"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24762082.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet6"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78935769.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet6"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24687550.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet7"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78884975.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet7"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 24745432.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet8"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78766713.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet8"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 25049126.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet9"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 78933572.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "vnet9"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.rx_bytes",
+        "value": 4476758776.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "wlP9s9"
+        },
+        "timestamp": 1779027860
+      },
+      {
+        "name": "network.tx_bytes",
+        "value": 1771653411.0,
+        "unit": "bytes",
+        "labels": {
+          "interface": "wlP9s9"
+        },
+        "timestamp": 1779027860
+      }
+    ],
+    "evidence": [
+      "/sys/class/net scanned",
+      "interface=Meta operstate=unknown rx_bytes=76050263 tx_bytes=167014096",
+      "interface=br-e467c3af0506 operstate=up rx_bytes=740 tx_bytes=53172",
+      "interface=br-f5e181934b4a operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=docker0 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=enP2p1s0f0np0 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=enP2p1s0f1np1 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=enP7s7 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=enp1s0f0np0 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=enp1s0f1np1 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=vethb25a718 operstate=up rx_bytes=768 tx_bytes=1692218",
+      "interface=vethe3d81a3 operstate=up rx_bytes=126 tx_bytes=1692023",
+      "interface=virbr0 operstate=down rx_bytes=0 tx_bytes=0",
+      "interface=virbr150 operstate=up rx_bytes=29113476 tx_bytes=1116516318",
+      "interface=vnet0 operstate=unknown rx_bytes=95784799 tx_bytes=435086271",
+      "interface=vnet1 operstate=unknown rx_bytes=25361752 tx_bytes=79015373",
+      "interface=vnet10 operstate=unknown rx_bytes=25591905 tx_bytes=79020294",
+      "interface=vnet11 operstate=unknown rx_bytes=25065625 tx_bytes=79104133",
+      "interface=vnet12 operstate=unknown rx_bytes=24981446 tx_bytes=79095745",
+      "interface=vnet13 operstate=unknown rx_bytes=24858242 tx_bytes=78853551",
+      "interface=vnet14 operstate=unknown rx_bytes=24937689 tx_bytes=78960471",
+      "interface=vnet2 operstate=unknown rx_bytes=24554733 tx_bytes=78922416",
+      "interface=vnet3 operstate=unknown rx_bytes=24820277 tx_bytes=78959383",
+      "interface=vnet4 operstate=unknown rx_bytes=24812910 tx_bytes=78916516",
+      "interface=vnet5 operstate=unknown rx_bytes=24992133 tx_bytes=78878125",
+      "interface=vnet6 operstate=unknown rx_bytes=24762082 tx_bytes=78935769",
+      "interface=vnet7 operstate=unknown rx_bytes=24687550 tx_bytes=78884975",
+      "interface=vnet8 operstate=unknown rx_bytes=24745432 tx_bytes=78766713",
+      "interface=vnet9 operstate=unknown rx_bytes=25049126 tx_bytes=78933572",
+      "interface=wlP9s9 operstate=up rx_bytes=4476758776 tx_bytes=1771653411"
+    ],
+    "timestamp": 1779027860
+  }
+]

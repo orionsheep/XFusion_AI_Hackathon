@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_00_15",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"ready the room, unify the signs, calm the check-in path, and close the day with written notes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-894",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-894\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-888",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-888\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-882",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-882\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-870",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-870\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-864",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-864\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-858",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-858\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-852",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-852\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_15",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"ready the room, unify the signs, calm the check-in path, and close the day with written notes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-894",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-894\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-888",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-888\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-882",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-882\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-870",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-870\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-864",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-864\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-858",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-858\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-852",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-852\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_15",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"ready the room, unify the signs, calm the check-in path, and close the day with written notes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-894",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-894\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-888",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-888\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-882",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-882\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-870",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-870\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-864",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-864\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-858",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-858\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-852",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-852\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_15",
+      "answer": [
+        "ready the room, unify the signs, calm the check-in path, and close the day with written notes"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"ready the room, unify the signs, calm the check-in path, and close the day with written notes\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_15",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-894",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-894\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-888",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-888\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-882",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-882\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-870",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-870\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-864",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-864\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-858",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-858\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-852",
+          "score": 0.2347,
+          "text": "Long-form guide | G101-852\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_15",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

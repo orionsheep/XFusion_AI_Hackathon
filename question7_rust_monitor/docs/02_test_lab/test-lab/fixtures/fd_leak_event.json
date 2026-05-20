@@ -1,0 +1,32 @@
+{
+  "id": "test-lab-fd-leak",
+  "source": "fd",
+  "event_type": "fd_usage_high",
+  "severity": "Warning",
+  "message": "File descriptor usage is high and trigger_fd_leak.py is a top FD holder",
+  "metrics": [
+    {
+      "name": "fd.usage",
+      "value": 82.0,
+      "unit": "%",
+      "labels": {},
+      "timestamp": 1778990000
+    },
+    {
+      "name": "process.fd_count",
+      "value": 5000.0,
+      "unit": "count",
+      "labels": {
+        "process": "trigger_fd_leak.py"
+      },
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_fd_leak.py --count 5000 --duration 60",
+    "lsof or /proc/<pid>/fd count confirms many open files"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain FD leak symptoms, identify offending PID/process, recommend graceful restart or leak investigation."
+}
+

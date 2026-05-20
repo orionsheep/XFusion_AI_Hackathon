@@ -1,0 +1,66 @@
+[
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_deleted",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again2.txt (delete)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_renamed",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again2.txt (rename)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_renamed",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again.txt (rename)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_renamed",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again2.txt (rename)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_renamed",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again.txt (rename)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_modified",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again.txt (modify)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_modified",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again.txt (modify)",
+    "has_ai": true
+  },
+  {
+    "host_id": "vm-ops-1",
+    "event_type": "file_created",
+    "severity": "Warning",
+    "timestamp": 1779020280,
+    "message": "File event under watched path: /tmp/sysmonitor-demo/fleet_test_again.txt (create)",
+    "has_ai": true
+  }
+]

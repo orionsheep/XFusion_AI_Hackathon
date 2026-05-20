@@ -1,0 +1,25 @@
+{
+  "id": "test-lab-high-cpu",
+  "source": "cpu",
+  "event_type": "cpu_usage_high",
+  "severity": "Warning",
+  "message": "CPU usage for the host is 92.4%, above alarm threshold 70%",
+  "metrics": [
+    {
+      "name": "cpu.usage",
+      "value": 92.4,
+      "unit": "%",
+      "labels": {},
+      "timestamp": 1778990000
+    }
+  ],
+  "evidence": [
+    "trigger_cpu.sh --workers 8 --duration 120",
+    "collector=cpu",
+    "alarm threshold: 70%",
+    "resume threshold: 50%"
+  ],
+  "timestamp": 1778990000,
+  "expected_ai_output": "Explain CPU saturation, likely stress workload or runaway process, include risk and commands for top/ps verification."
+}
+

@@ -1,0 +1,13 @@
+[  8%] Building C object src/CMakeFiles/sysmonitor.dir/common.c.o
+[ 16%] Building C object src/CMakeFiles/sysmonitor.dir/custom.c.o
+[ 25%] Building C object src/CMakeFiles/sysmonitor.dir/disk.c.o
+[ 33%] Building C object src/CMakeFiles/sysmonitor.dir/fsmonitor.c.o
+[ 41%] Building C object src/CMakeFiles/sysmonitor.dir/filemonitor.c.o
+[ 50%] Building C object src/CMakeFiles/sysmonitor.dir/process.c.o
+[ 58%] Building C object src/CMakeFiles/sysmonitor.dir/sys_resources.c.o
+[ 66%] Building C object src/CMakeFiles/sysmonitor.dir/sys_event.c.o
+[ 75%] Building C object src/CMakeFiles/sysmonitor.dir/sysmonitor.c.o
+[ 83%] Building C object src/CMakeFiles/sysmonitor.dir/zombie.c.o
+[ 91%] Building C object src/CMakeFiles/sysmonitor.dir/monitor_thread.c.o
+[100%] Linking C executable sysmonitor
+[100%] Built target sysmonitor

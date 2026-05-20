@@ -1,0 +1,4 @@
+{"time": "2026-05-18 14:05:39", "event": "dynamic_ingest_received", "library_id": "dyn::20260518140539021914::连通性验证批次", "payload": {"documents": 1, "title": "连通性验证批次"}}
+{"time": "2026-05-18 14:05:39", "event": "sources_written", "library_id": "dyn::20260518140539021914::连通性验证批次", "payload": {"source_paths": ["sources/001-connectivity-note.txt"]}}
+{"time": "2026-05-18 14:05:39", "event": "source_hashes_created", "library_id": "dyn::20260518140539021914::连通性验证批次", "payload": {"source_hashes": {"sources/001-connectivity-note.txt": "729d61710fe32c675e4be95e53542bf8ad6d00a94210a486c36f38660cd3ef59"}}}
+{"time": "2026-05-18 14:05:39", "event": "chunks_indexed", "library_id": "dyn::20260518140539021914::连通性验证批次", "payload": {"chunk_count": 1, "index_stats": {"chunks": 1, "documents": 1, "unique_tokens": 13, "posting_lists": 13}}}

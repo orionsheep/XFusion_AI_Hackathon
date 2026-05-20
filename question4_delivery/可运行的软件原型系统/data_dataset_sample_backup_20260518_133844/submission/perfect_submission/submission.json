@@ -1,0 +1,484 @@
+{
+  "results": [
+    {
+      "qa_pair_id": "ar_safe_00_01",
+      "answer": [
+        "Ava Murray"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_02",
+      "answer": [
+        "River Lab"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_03",
+      "answer": [
+        "portable speaker"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_04",
+      "answer": [
+        "corn puffs"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_00_05",
+      "answer": [
+        "Owen Sanders and Ruby Rivera"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_01",
+      "answer": [
+        "岳星阑"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_02",
+      "answer": [
+        "书湾厅"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_03",
+      "answer": [
+        "培训手册箱"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_04",
+      "answer": [
+        "米香块"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_01_05",
+      "answer": [
+        "姜知夏，方意宁"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_01",
+      "answer": [
+        "Ruby Parker"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_02",
+      "answer": [
+        "Pine Loft"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_03",
+      "answer": [
+        "camera kit"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_04",
+      "answer": [
+        "apple chips"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_02_05",
+      "answer": [
+        "Julian Turner and Adrian Watson"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_01",
+      "answer": [
+        "林静姝"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_02",
+      "answer": [
+        "晨光室"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_03",
+      "answer": [
+        "标签机"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_04",
+      "answer": [
+        "燕麦饼"
+      ]
+    },
+    {
+      "qa_pair_id": "ar_safe_03_05",
+      "answer": [
+        "梁明岚，杜语宁"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_01",
+      "answer": [
+        "清风厅"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_02",
+      "answer": [
+        "13:16"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_03",
+      "answer": [
+        "便携音箱"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_04",
+      "answer": [
+        "不能"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_00_05",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_01",
+      "answer": [
+        "North Studio"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_02",
+      "answer": [
+        "13:16"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_03",
+      "answer": [
+        "training binder"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_04",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_01_05",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_01",
+      "answer": [
+        "远山室"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_02",
+      "answer": [
+        "13:16"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_03",
+      "answer": [
+        "相机包"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_04",
+      "answer": [
+        "不能"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_02_05",
+      "answer": [
+        "竹影坊"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_01",
+      "answer": [
+        "Sun Court"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_02",
+      "answer": [
+        "13:16"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_03",
+      "answer": [
+        "label printer"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_04",
+      "answer": [
+        "No"
+      ]
+    },
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "answer": [
+        "Maple Room"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "answer": [
+        "G101-001 frames navigation desk drill around making Sun Court feel ready before arrival, keeping the area around Studio Desk legible, sequencing the portable speaker and corn puffs, and reserving gold notes for exceptions."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_02",
+      "answer": [
+        "In the exhibit setup review flow, apple chips should wait until the queue stabilizes, green notes should mark exceptions only, and the final log should be written on the same day."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_03",
+      "answer": [
+        "For Ethan Hughes's orientation clinic sequence, the steps are to ready the room, unify the signs, calm the check-in path, and close the day with written notes."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_04",
+      "answer": [
+        "Place the portable speaker deliberately, delay corn puffs until the flow is stable, and use blue notes only for exceptions."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_00_05",
+      "answer": [
+        "G101-146 revisits the exhibit setup review by reconstructing the first fifteen minutes in Pine Loft, reducing decision friction, keeping the training binder aligned with signage, and requiring same-day logging."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_01",
+      "answer": [
+        "G102-001 复盘了 展陈复核会 在 竹影坊 的前段执行，强调通过把 培训手册箱 与导视牌置于同一视线带来降低判断阻力，并要求当天完成记录回写。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_02",
+      "answer": [
+        "在 邵安禾 负责的这段记录里，围绕 晨光室、枫林台、相机包 和 燕麦饼 这四条线，模块强调不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_03",
+      "answer": [
+        "先让 清风厅 达到可进入状态，并由 许以宁 与 任闻笙 让 北门台 周边的导视、桌牌和排队线保持一致。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_04",
+      "answer": [
+        "这样做是为了让 许星然 与 任嘉木 在 竹影坊 的前段人流中降低信息密度带来的判断阻力。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_01_05",
+      "answer": [
+        "顾意宁 负责的 入场说明会 记录里，四条线分别是 晨光室、枫林台、相机包、燕麦饼"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "answer": [
+        "In Lucas Sanders's orientation clinic guide, the four running examples are Maple Room, Maple Desk, camera kit, and apple chips"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_02",
+      "answer": [
+        "In Leo Ward's catalog workshop section, the closing failure themes are room readiness, sign consistency, check-in pace, and late documentation."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_03",
+      "answer": [
+        "Because Aiden Bennett's team needs a reliable retrospective for North Studio rather than a reconstruction built from next-day memory."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_04",
+      "answer": [
+        "G103-109 uses Maple Room, Maple Desk, camera kit, and apple chips to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "answer": [
+        "G103-146 frames catalog workshop around making Harbor Hall feel ready before arrival, keeping the area around North Desk legible, sequencing the label printer and seed bars, and reserving gold notes for exceptions."
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_01",
+      "answer": [
+        "G104-001 围绕 编目工坊 展开，要求先让 清风厅 呈现可进入状态，再统一 北门台 周边导视，并按顺序处理 标签机、燕麦饼，同时把 海蓝 标识限定为例外提示。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_02",
+      "answer": [
+        "牛奶饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，所有观察都必须当天写回档案。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_03",
+      "answer": [
+        "对 陆景川 负责的 社区阅读课 来说，记录顺序是：先写空间就绪，再写导视统一，再写签到秩序，最后写留痕规则。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_04",
+      "answer": [
+        "在 编目工坊 场景里，标签机 的摆放要服务于整体动线，燕麦饼 不应抢在主提示之前出现，湖青 标识只用于例外情况。"
+      ]
+    },
+    {
+      "qa_pair_id": "lru_safe_03_05",
+      "answer": [
+        "G104-146 复盘了 创作彩排 在 星河坊 的前段执行，强调通过把 平板车 与导视牌置于同一视线带来降低判断阻力，并要求当天完成记录回写。"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_00_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_02_05",
+      "answer": [
+        "room-booking"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_01",
+      "answer": [
+        "schedule-change"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_02",
+      "answer": [
+        "front-desk-support"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_03",
+      "answer": [
+        "catering-request"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_04",
+      "answer": [
+        "wayfinding-update"
+      ]
+    },
+    {
+      "qa_pair_id": "ttl_safe_03_05",
+      "answer": [
+        "room-booking"
+      ]
+    }
+  ]
+}

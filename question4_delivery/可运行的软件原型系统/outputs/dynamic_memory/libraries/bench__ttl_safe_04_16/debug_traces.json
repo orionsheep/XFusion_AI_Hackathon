@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_04_16",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-430",
+          "score": 0.2873,
+          "text": "Routing example | G155-430\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 430: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as re",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-040",
+          "score": 0.2872,
+          "text": "Routing example | G155-040\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 40: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-820",
+          "score": 0.2823,
+          "text": "Routing example | G155-820\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 820: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1210",
+          "score": 0.2823,
+          "text": "Routing example | G155-1210\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 1210: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appe",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-352",
+          "score": 0.2667,
+          "text": "Routing example | G155-352\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 352: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-508",
+          "score": 0.2667,
+          "text": "Routing example | G155-508\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-274",
+          "score": 0.2667,
+          "text": "Routing example | G155-274\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 274: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-742",
+          "score": 0.2666,
+          "text": "Routing example | G155-742\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 742: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_16",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-430",
+          "score": 0.2873,
+          "text": "Routing example | G155-430\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 430: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as re",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-040",
+          "score": 0.2872,
+          "text": "Routing example | G155-040\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 40: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-820",
+          "score": 0.2823,
+          "text": "Routing example | G155-820\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 820: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1210",
+          "score": 0.2823,
+          "text": "Routing example | G155-1210\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 1210: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appe",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-352",
+          "score": 0.2667,
+          "text": "Routing example | G155-352\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 352: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-508",
+          "score": 0.2667,
+          "text": "Routing example | G155-508\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-274",
+          "score": 0.2667,
+          "text": "Routing example | G155-274\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 274: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-742",
+          "score": 0.2666,
+          "text": "Routing example | G155-742\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 742: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_16",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-430",
+          "score": 0.2873,
+          "text": "Routing example | G155-430\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 430: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as re",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-040",
+          "score": 0.2872,
+          "text": "Routing example | G155-040\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 40: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-820",
+          "score": 0.2823,
+          "text": "Routing example | G155-820\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 820: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1210",
+          "score": 0.2823,
+          "text": "Routing example | G155-1210\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 1210: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appe",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-352",
+          "score": 0.2667,
+          "text": "Routing example | G155-352\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 352: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-508",
+          "score": 0.2667,
+          "text": "Routing example | G155-508\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-274",
+          "score": 0.2667,
+          "text": "Routing example | G155-274\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 274: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-742",
+          "score": 0.2666,
+          "text": "Routing example | G155-742\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 742: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_04_16",
+      "answer": [
+        "wayfinding-update"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"wayfinding-update\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_04_16",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1300,
+        "library_index_stats": {
+          "chunks": 1300,
+          "documents": 1,
+          "unique_tokens": 1782,
+          "posting_lists": 1782
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-430",
+          "score": 0.2873,
+          "text": "Routing example | G155-430\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 430: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as re",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-040",
+          "score": 0.2872,
+          "text": "Routing example | G155-040\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 40: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as rel",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-820",
+          "score": 0.2823,
+          "text": "Routing example | G155-820\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 820: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-1210",
+          "score": 0.2823,
+          "text": "Routing example | G155-1210\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 1210: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appe",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-352",
+          "score": 0.2667,
+          "text": "Routing example | G155-352\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 352: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-508",
+          "score": 0.2667,
+          "text": "Routing example | G155-508\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 508: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-274",
+          "score": 0.2667,
+          "text": "Routing example | G155-274\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 274: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 4,
+          "chunk_id": "G155-742",
+          "score": 0.2666,
+          "text": "Routing example | G155-742\nWhen a request about the catalog workshop is really asking for a room, schedule, equipment, or wayfinding action, classify by that main operation first. In this case the decisive signals come from Harbor Hall, North Desk, and label printer; corn puffs is incidental. Recommended route: route-wayfinding; expected label: wayfinding-update.\n\nAppendix note 742: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the catalog workshop, that means Harbor Hall, North Desk, the label printer, and corn puffs should appear as related signals rather than",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_04_16",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

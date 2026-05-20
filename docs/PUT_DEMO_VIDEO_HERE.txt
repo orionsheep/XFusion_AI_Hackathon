@@ -1,0 +1,3 @@
+Demo video should be placed in this root directory as demo-video.mp4 after recording.
+
+Do not put the final video only under 05_submission_materials/ or any other subfolder.

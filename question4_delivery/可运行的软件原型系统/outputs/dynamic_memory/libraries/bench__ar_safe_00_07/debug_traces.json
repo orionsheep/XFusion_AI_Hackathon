@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-771",
+          "score": 0.2762,
+          "text": "Operations brief | G01-771\nThe maker rehearsal brief records Chloe Bennett as lead and Hannah Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:10 and opening remarks at 10:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-375",
+          "score": 0.2745,
+          "text": "Operations brief | G01-375\nThe maker rehearsal brief records Ethan Hughes as lead and Sofia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 375: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-507",
+          "score": 0.2743,
+          "text": "Operations brief | G01-507\nThe maker rehearsal brief records Hannah Scott as lead and Isaac Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:22 and opening remarks at 10:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1233",
+          "score": 0.2727,
+          "text": "Operations brief | G01-1233\nThe maker rehearsal brief records Aiden Murray as lead and Hannah Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:04 and opening remarks at 08:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a rec",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1167",
+          "score": 0.267,
+          "text": "Operations brief | G01-1167\nThe maker rehearsal brief records Violet Scott as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:22 and opening remarks at 14:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.\n\nAppendix note 1167: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-573",
+          "score": 0.267,
+          "text": "Operations brief | G01-573\nThe maker rehearsal brief records Henry Murray as lead and Chloe Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:04 and opening remarks at 12:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-969",
+          "score": 0.2669,
+          "text": "Operations brief | G01-969\nThe maker rehearsal brief records Hannah Parker as lead and Isaac Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:16 and opening remarks at 08:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 969: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-903",
+          "score": 0.2662,
+          "text": "Operations brief | G01-903\nThe maker rehearsal brief records Ava Murray as lead and Liam Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:34 and opening remarks at 14:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 903: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandab",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-771",
+          "score": 0.2762,
+          "text": "Operations brief | G01-771\nThe maker rehearsal brief records Chloe Bennett as lead and Hannah Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:10 and opening remarks at 10:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-375",
+          "score": 0.2745,
+          "text": "Operations brief | G01-375\nThe maker rehearsal brief records Ethan Hughes as lead and Sofia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 375: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-507",
+          "score": 0.2743,
+          "text": "Operations brief | G01-507\nThe maker rehearsal brief records Hannah Scott as lead and Isaac Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:22 and opening remarks at 10:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1233",
+          "score": 0.2727,
+          "text": "Operations brief | G01-1233\nThe maker rehearsal brief records Aiden Murray as lead and Hannah Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:04 and opening remarks at 08:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a rec",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1167",
+          "score": 0.267,
+          "text": "Operations brief | G01-1167\nThe maker rehearsal brief records Violet Scott as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:22 and opening remarks at 14:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.\n\nAppendix note 1167: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-573",
+          "score": 0.267,
+          "text": "Operations brief | G01-573\nThe maker rehearsal brief records Henry Murray as lead and Chloe Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:04 and opening remarks at 12:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-969",
+          "score": 0.2669,
+          "text": "Operations brief | G01-969\nThe maker rehearsal brief records Hannah Parker as lead and Isaac Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:16 and opening remarks at 08:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 969: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-903",
+          "score": 0.2662,
+          "text": "Operations brief | G01-903\nThe maker rehearsal brief records Ava Murray as lead and Liam Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:34 and opening remarks at 14:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 903: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandab",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-771",
+          "score": 0.2762,
+          "text": "Operations brief | G01-771\nThe maker rehearsal brief records Chloe Bennett as lead and Hannah Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:10 and opening remarks at 10:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-375",
+          "score": 0.2745,
+          "text": "Operations brief | G01-375\nThe maker rehearsal brief records Ethan Hughes as lead and Sofia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 375: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-507",
+          "score": 0.2743,
+          "text": "Operations brief | G01-507\nThe maker rehearsal brief records Hannah Scott as lead and Isaac Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:22 and opening remarks at 10:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1233",
+          "score": 0.2727,
+          "text": "Operations brief | G01-1233\nThe maker rehearsal brief records Aiden Murray as lead and Hannah Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:04 and opening remarks at 08:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a rec",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1167",
+          "score": 0.267,
+          "text": "Operations brief | G01-1167\nThe maker rehearsal brief records Violet Scott as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:22 and opening remarks at 14:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.\n\nAppendix note 1167: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-573",
+          "score": 0.267,
+          "text": "Operations brief | G01-573\nThe maker rehearsal brief records Henry Murray as lead and Chloe Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:04 and opening remarks at 12:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-969",
+          "score": 0.2669,
+          "text": "Operations brief | G01-969\nThe maker rehearsal brief records Hannah Parker as lead and Isaac Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:16 and opening remarks at 08:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 969: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-903",
+          "score": 0.2662,
+          "text": "Operations brief | G01-903\nThe maker rehearsal brief records Ava Murray as lead and Liam Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:34 and opening remarks at 14:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 903: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandab",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_00_07",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_00_07",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-771",
+          "score": 0.2762,
+          "text": "Operations brief | G01-771\nThe maker rehearsal brief records Chloe Bennett as lead and Hannah Watson as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:10 and opening remarks at 10:50. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such a",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-375",
+          "score": 0.2745,
+          "text": "Operations brief | G01-375\nThe maker rehearsal brief records Ethan Hughes as lead and Sofia Perry as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:58 and opening remarks at 14:38. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays silver, and margin notes use the amber version.\n\nAppendix note 375: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-507",
+          "score": 0.2743,
+          "text": "Operations brief | G01-507\nThe maker rehearsal brief records Hannah Scott as lead and Isaac Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 10:22 and opening remarks at 10:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1233",
+          "score": 0.2727,
+          "text": "Operations brief | G01-1233\nThe maker rehearsal brief records Aiden Murray as lead and Hannah Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:04 and opening remarks at 08:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays amber, and margin notes use the coral version.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a rec",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-1167",
+          "score": 0.267,
+          "text": "Operations brief | G01-1167\nThe maker rehearsal brief records Violet Scott as lead and Leo Hayes as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:22 and opening remarks at 14:02. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays coral, and margin notes use the green version.\n\nAppendix note 1167: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-573",
+          "score": 0.267,
+          "text": "Operations brief | G01-573\nThe maker rehearsal brief records Henry Murray as lead and Chloe Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 12:04 and opening remarks at 12:44. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays teal, and margin notes use the blue version.\n\nAppendix note 573: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-969",
+          "score": 0.2669,
+          "text": "Operations brief | G01-969\nThe maker rehearsal brief records Hannah Parker as lead and Isaac Turner as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 08:16 and opening remarks at 08:56. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays blue, and margin notes use the gold version.\n\nAppendix note 969: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more word",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 0,
+          "chunk_id": "G01-903",
+          "score": 0.2662,
+          "text": "Operations brief | G01-903\nThe maker rehearsal brief records Ava Murray as lead and Liam Sanders as support. The active room is North Studio, the backup room is Sun Court, and the service point is River Desk.\nThe working schedule keeps check-in at 14:34 and opening remarks at 14:14. The active equipment is the tablet cart, the reserve equipment is the training binder, and the snack plan remains corn puffs.\nBadge color stays gold, and margin notes use the silver version.\n\nAppendix note 903: A neutral facility memo points out that visible readiness is cumulative: chair alignment, desk naming, sign placement, and equipment position all contribute to whether a room feels immediately understandab",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_00_07",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

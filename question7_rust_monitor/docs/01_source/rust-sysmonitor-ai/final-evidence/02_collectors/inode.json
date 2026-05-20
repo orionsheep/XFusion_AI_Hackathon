@@ -1,0 +1,56 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target/debug/rust-sysmonitor once --collector inode --config ./config/sysmonitor.toml`
+[
+  {
+    "id": "inode-inode_usage-/-1779027859",
+    "source": "inode",
+    "event_type": "inode_usage",
+    "severity": "Info",
+    "message": "Inode usage for / is 0.72%",
+    "metrics": [
+      {
+        "name": "inode.usage",
+        "value": 0.7155846752629857,
+        "unit": "%",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      },
+      {
+        "name": "inode.total",
+        "value": 122068992.0,
+        "unit": "count",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      },
+      {
+        "name": "inode.used",
+        "value": 873507.0,
+        "unit": "count",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      },
+      {
+        "name": "inode.free",
+        "value": 121195485.0,
+        "unit": "count",
+        "labels": {
+          "mount": "/"
+        },
+        "timestamp": 1779027859
+      }
+    ],
+    "evidence": [
+      "statvfs sampled",
+      "mount path: /",
+      "alarm threshold: 90.00%",
+      "resume threshold: 80.00%"
+    ],
+    "timestamp": 1779027859
+  }
+]

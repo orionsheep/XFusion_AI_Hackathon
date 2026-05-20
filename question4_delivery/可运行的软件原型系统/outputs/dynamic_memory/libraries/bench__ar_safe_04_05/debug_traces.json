@@ -1,0 +1,370 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_04_05",
+      "answer": [
+        "Maple Room"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1233",
+          "score": 0.2933,
+          "text": "Message digest | G05-1233\nFrom: Nina Hughes\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:04 and the welcome starts at 08:44. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G05-1233 keeps returning to the relationship be",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-771",
+          "score": 0.2867,
+          "text": "Message digest | G05-771\nFrom: Nina Murray\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:10 and the welcome starts at 10:50. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G05-771 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-309",
+          "score": 0.2843,
+          "text": "Message digest | G05-309\nFrom: Owen Bennett\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:16 and the welcome starts at 12:56. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-309 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-507",
+          "score": 0.2797,
+          "text": "Message digest | G05-507\nFrom: Mason Parker\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:22 and the welcome starts at 10:02. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-705",
+          "score": 0.2795,
+          "text": "Message digest | G05-705\nFrom: Julian Scott\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:28 and the welcome starts at 08:08. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 705: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, M",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-969",
+          "score": 0.276,
+          "text": "Message digest | G05-969\nFrom: Mason Bennett\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:16 and the welcome starts at 08:56. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 969: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-573",
+          "score": 0.2759,
+          "text": "Message digest | G05-573\nFrom: Mia Hughes\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:04 and the welcome starts at 12:44. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the blue badge color, and keep correction notes in the gold style.\n\nAppendix note 573: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple Room",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-111",
+          "score": 0.2745,
+          "text": "Message digest | G05-111\nFrom: Mia Murray\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:10 and the welcome starts at 14:50. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the blue badge color, and keep correction notes in the gold style.\n\nAppendix note 111: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the orientation clinic, that means Maple Ro",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_05",
+      "answer": [
+        "Maple Room"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1233",
+          "score": 0.2933,
+          "text": "Message digest | G05-1233\nFrom: Nina Hughes\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:04 and the welcome starts at 08:44. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G05-1233 keeps returning to the relationship be",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-771",
+          "score": 0.2867,
+          "text": "Message digest | G05-771\nFrom: Nina Murray\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:10 and the welcome starts at 10:50. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G05-771 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-309",
+          "score": 0.2843,
+          "text": "Message digest | G05-309\nFrom: Owen Bennett\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:16 and the welcome starts at 12:56. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-309 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-507",
+          "score": 0.2797,
+          "text": "Message digest | G05-507\nFrom: Mason Parker\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:22 and the welcome starts at 10:02. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-705",
+          "score": 0.2795,
+          "text": "Message digest | G05-705\nFrom: Julian Scott\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:28 and the welcome starts at 08:08. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 705: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, M",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-969",
+          "score": 0.276,
+          "text": "Message digest | G05-969\nFrom: Mason Bennett\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:16 and the welcome starts at 08:56. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 969: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-573",
+          "score": 0.2759,
+          "text": "Message digest | G05-573\nFrom: Mia Hughes\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:04 and the welcome starts at 12:44. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the blue badge color, and keep correction notes in the gold style.\n\nAppendix note 573: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple Room",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-111",
+          "score": 0.2745,
+          "text": "Message digest | G05-111\nFrom: Mia Murray\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:10 and the welcome starts at 14:50. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the blue badge color, and keep correction notes in the gold style.\n\nAppendix note 111: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the orientation clinic, that means Maple Ro",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_05",
+      "answer": [
+        "Maple Room"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Maple Room\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1233",
+          "score": 0.2933,
+          "text": "Message digest | G05-1233\nFrom: Nina Hughes\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:04 and the welcome starts at 08:44. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: The orientation notes remind staff to keep directional language short, use stable labels, and avoid adding temporary wording unless the existing signs are clearly insufficient. That is why a record such as G05-1233 keeps returning to the relationship be",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-771",
+          "score": 0.2867,
+          "text": "Message digest | G05-771\nFrom: Nina Murray\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:10 and the welcome starts at 10:50. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A volunteer handbook explains that queue friction usually comes from too many simultaneous prompts rather than from too little effort, so the cleaner fix is often to reduce competing signals. That is why a record such as G05-771 keeps returning to the re",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-309",
+          "score": 0.2843,
+          "text": "Message digest | G05-309\nFrom: Owen Bennett\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:16 and the welcome starts at 12:56. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A public-facing service guide suggests placing movable equipment where it is visible at a glance but does not interrupt walking paths, sight lines, or the ability to scan room labels quickly. That is why a record such as G05-309 keeps returning to the r",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-507",
+          "score": 0.2797,
+          "text": "Message digest | G05-507\nFrom: Mason Parker\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 10:22 and the welcome starts at 10:02. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 507: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, ",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-705",
+          "score": 0.2795,
+          "text": "Message digest | G05-705\nFrom: Julian Scott\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:28 and the welcome starts at 08:08. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 705: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the orientation clinic, that means Maple Room, M",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-969",
+          "score": 0.276,
+          "text": "Message digest | G05-969\nFrom: Mason Bennett\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 08:16 and the welcome starts at 08:56. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 969: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-573",
+          "score": 0.2759,
+          "text": "Message digest | G05-573\nFrom: Mia Hughes\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 12:04 and the welcome starts at 12:44. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the blue badge color, and keep correction notes in the gold style.\n\nAppendix note 573: A volunteer coordination note says that lightweight refreshments should appear after the line stabilizes, not because snacks are risky, but because early distribution often competes with orientation cues. For the orientation clinic, that means Maple Room",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-111",
+          "score": 0.2745,
+          "text": "Message digest | G05-111\nFrom: Mia Murray\nSubject: final prep for the orientation clinic\nBody: keep Maple Room as the active room and leave North Studio as quiet backup only. The desk stays at Maple Desk. Check-in opens at 14:10 and the welcome starts at 14:50. Use the camera kit as the active kit, keep the welcome board in reserve, serve seed bars, assign the blue badge color, and keep correction notes in the gold style.\n\nAppendix note 111: A front-desk guide notes that repeated explanations often signal that the structure itself is doing too little work, so the better fix is usually to revise sequence and placement rather than add more words. For the orientation clinic, that means Maple Ro",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

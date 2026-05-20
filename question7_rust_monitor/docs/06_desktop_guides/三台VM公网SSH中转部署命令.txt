@@ -1,0 +1,217 @@
+三台 VM 公网 SSH 中转部署命令
+================================
+
+目标
+----
+通过 VPS 39.107.221.247 做 SSH 反向隧道中转，把三台内网 VM 的 SSH 暴露为公网端口：
+
+1. vm-web-1  192.168.150.11  -> 39.107.221.247:19988
+2. vm-app-1  192.168.150.13  -> 39.107.221.247:19989
+3. vm-db-1   192.168.150.15  -> 39.107.221.247:19990
+
+注意
+----
+- VPS 已开启 GatewayPorts 和 TCP forwarding。
+- 当前 VPS 已经在 0.0.0.0 上直接监听 19988 / 19989 / 19990。
+- 已增加用户级 @reboot 持久化脚本：
+  /home/xfusion/.local/bin/start-sysmon-public-ssh-tunnels.sh
+- 三台 VM 当前已经开启公网 SSH 密码登录，用户为 xfusion。
+- root 密码登录未开启；root 仍然只允许 key / prohibit-password。
+- 仍然保留 SSH key 登录。
+- 私钥路径：
+  /home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+
+
+公网直接登录方式
+----------------
+
+在 Web 控制台或任意外部机器上直接输入：
+
+# 连接 vm-web-1
+ssh -p 19988 xfusion@39.107.221.247
+
+# 连接 vm-app-1
+ssh -p 19989 xfusion@39.107.221.247
+
+# 连接 vm-db-1
+ssh -p 19990 xfusion@39.107.221.247
+
+然后输入你提供的 xfusion 用户密码即可。
+
+
+一、启动三台 VM
+---------------
+
+cd /home/xfusion
+
+for vm in vm-web-1 vm-app-1 vm-db-1; do
+  state=$(virsh domstate "$vm" 2>/dev/null || true)
+  if [ "$state" != "running" ]; then
+    virsh start "$vm"
+  fi
+done
+
+
+二、确认三台 VM 的 SSH 可用
+---------------------------
+
+KEY=/home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+
+for target in vm-web-1:192.168.150.11 vm-app-1:192.168.150.13 vm-db-1:192.168.150.15; do
+  name=${target%%:*}
+  ip=${target##*:}
+  echo "== $name $ip =="
+  ssh -i "$KEY" \
+    -o BatchMode=yes \
+    -o ConnectTimeout=5 \
+    -o StrictHostKeyChecking=no \
+    xfusion@"$ip" 'hostname; id -un; systemctl is-active ssh || systemctl is-active sshd || true'
+done
+
+
+三、确认 VPS 允许反向端口转发
+-----------------------------
+
+ssh root@39.107.221.247 '
+  sshd -T 2>/dev/null | egrep "^(gatewayports|allowtcpforwarding|pubkeyauthentication|passwordauthentication)"
+'
+
+期望至少看到：
+
+gatewayports yes
+allowtcpforwarding yes
+
+
+四、启动三个公网反向 SSH 隧道
+-----------------------------
+
+autossh -M 0 -f -N \
+  -o ExitOnForwardFailure=yes \
+  -o ServerAliveInterval=30 \
+  -o ServerAliveCountMax=3 \
+  -o StrictHostKeyChecking=accept-new \
+  -R 0.0.0.0:19988:192.168.150.11:22 \
+  root@39.107.221.247
+
+autossh -M 0 -f -N \
+  -o ExitOnForwardFailure=yes \
+  -o ServerAliveInterval=30 \
+  -o ServerAliveCountMax=3 \
+  -o StrictHostKeyChecking=accept-new \
+  -R 0.0.0.0:19989:192.168.150.13:22 \
+  root@39.107.221.247
+
+autossh -M 0 -f -N \
+  -o ExitOnForwardFailure=yes \
+  -o ServerAliveInterval=30 \
+  -o ServerAliveCountMax=3 \
+  -o StrictHostKeyChecking=accept-new \
+  -R 0.0.0.0:19990:192.168.150.15:22 \
+  root@39.107.221.247
+
+
+五、检查 VPS 端口是否已经监听
+-----------------------------
+
+ssh root@39.107.221.247 '
+  ss -ltnp | egrep ":(19988|19989|19990)\b"
+'
+
+期望看到：
+
+0.0.0.0:19988
+0.0.0.0:19989
+0.0.0.0:19990
+
+
+六、从公网入口连接三台 VM
+-------------------------
+
+方式 A：密码登录，适合 Web 控制台直接输入
+
+# 连接 vm-web-1
+ssh -p 19988 xfusion@39.107.221.247
+
+# 连接 vm-app-1
+ssh -p 19989 xfusion@39.107.221.247
+
+# 连接 vm-db-1
+ssh -p 19990 xfusion@39.107.221.247
+
+方式 B：SSH key 登录，适合本机直接执行
+
+KEY=/home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+
+# 连接 vm-web-1
+ssh -i "$KEY" -p 19988 \
+  -o StrictHostKeyChecking=no \
+  -o UserKnownHostsFile=/tmp/sysmon-public-tunnel-known-hosts \
+  xfusion@39.107.221.247
+
+# 连接 vm-app-1
+ssh -i "$KEY" -p 19989 \
+  -o StrictHostKeyChecking=no \
+  -o UserKnownHostsFile=/tmp/sysmon-public-tunnel-known-hosts \
+  xfusion@39.107.221.247
+
+# 连接 vm-db-1
+ssh -i "$KEY" -p 19990 \
+  -o StrictHostKeyChecking=no \
+  -o UserKnownHostsFile=/tmp/sysmon-public-tunnel-known-hosts \
+  xfusion@39.107.221.247
+
+
+七、一键验证三个公网入口分别连到哪台 VM
+--------------------------------------
+
+KEY=/home/xfusion/rust-sysmonitor-work/multi-host-lab/keys/sysmon_vm_ed25519
+
+for port in 19988 19989 19990; do
+  echo "== public port $port =="
+  ssh -i "$KEY" -p "$port" \
+    -o BatchMode=yes \
+    -o ConnectTimeout=8 \
+    -o StrictHostKeyChecking=no \
+    -o UserKnownHostsFile=/tmp/sysmon-public-tunnel-known-hosts \
+    xfusion@39.107.221.247 \
+    'hostname; id -un; ip -4 addr show | grep -o "192\.168\.150\.[0-9]*" | head -1'
+done
+
+期望结果：
+
+19988 -> vm-web-1  xfusion  192.168.150.11
+19989 -> vm-app-1  xfusion  192.168.150.13
+19990 -> vm-db-1   xfusion  192.168.150.15
+
+强制使用密码认证验证：
+
+for port in 19988 19989 19990; do
+  echo "== password login test $port =="
+  ssh -p "$port" \
+    -o PreferredAuthentications=password \
+    -o PubkeyAuthentication=no \
+    xfusion@39.107.221.247 \
+    'hostname; id -un'
+done
+
+
+八、停止这三个公网隧道
+----------------------
+
+pkill -f 'autossh.*0\.0\.0\.0:19988:192\.168\.150\.11:22'
+pkill -f 'autossh.*0\.0\.0\.0:19989:192\.168\.150\.13:22'
+pkill -f 'autossh.*0\.0\.0\.0:19990:192\.168\.150\.15:22'
+
+ssh root@39.107.221.247 '
+  ss -ltnp | egrep ":(19988|19989|19990)\b" || true
+'
+
+
+九、重启或手动恢复这三个公网隧道
+-------------------------------
+
+/home/xfusion/.local/bin/start-sysmon-public-ssh-tunnels.sh
+
+当前用户 crontab 已配置：
+
+@reboot /home/xfusion/.local/bin/start-sysmon-public-ssh-tunnels.sh >> /home/xfusion/.local/state/sysmon-public-ssh-tunnels.log 2>&1

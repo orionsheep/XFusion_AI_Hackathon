@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_01_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-713",
+          "score": 0.2381,
+          "text": "训练记录｜G152-593\n谢清越 的请求以 展陈复核会 为主题。文本主体关注 竹影坊 与 书香台，支撑线索包括 培训手册箱，最终标签应判为 front-desk-support，并转入 route-front-desk。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-714",
+          "score": 0.2118,
+          "text": "参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 展陈复核会 这类场景中，像 G152-593 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 谢清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1204",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 季书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-166",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-137 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 程明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1464",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1217 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陈明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1349",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1121 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 罗书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1291",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1073 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 余清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1089",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-905 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陆以宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-713",
+          "score": 0.2381,
+          "text": "训练记录｜G152-593\n谢清越 的请求以 展陈复核会 为主题。文本主体关注 竹影坊 与 书香台，支撑线索包括 培训手册箱，最终标签应判为 front-desk-support，并转入 route-front-desk。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-714",
+          "score": 0.2118,
+          "text": "参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 展陈复核会 这类场景中，像 G152-593 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 谢清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1204",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 季书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-166",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-137 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 程明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1464",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1217 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陈明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1349",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1121 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 罗书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1291",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1073 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 余清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1089",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-905 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陆以宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-713",
+          "score": 0.2381,
+          "text": "训练记录｜G152-593\n谢清越 的请求以 展陈复核会 为主题。文本主体关注 竹影坊 与 书香台，支撑线索包括 培训手册箱，最终标签应判为 front-desk-support，并转入 route-front-desk。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-714",
+          "score": 0.2118,
+          "text": "参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 展陈复核会 这类场景中，像 G152-593 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 谢清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1204",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 季书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-166",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-137 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 程明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1464",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1217 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陈明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1349",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1121 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 罗书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1291",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1073 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 余清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1089",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-905 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陆以宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_14",
+      "answer": [
+        "front-desk-support"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"front-desk-support\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_14",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-713",
+          "score": 0.2381,
+          "text": "训练记录｜G152-593\n谢清越 的请求以 展陈复核会 为主题。文本主体关注 竹影坊 与 书香台，支撑线索包括 培训手册箱，最终标签应判为 front-desk-support，并转入 route-front-desk。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-714",
+          "score": 0.2118,
+          "text": "参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更有效。 因此在 展陈复核会 这类场景中，像 G152-593 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 谢清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1204",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1001 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 季书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-166",
+          "score": 0.1408,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-137 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 程明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1464",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1217 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陈明岚 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1349",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1121 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 罗书宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1291",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-1073 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 余清越 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1089",
+          "score": 0.1407,
+          "text": "参考摘录：服务台指南一般会把可移动设备、导视牌和签到区视作一个整体来安排，核心目标不是摆满，而是让人一眼看懂先做什么、再去哪里。 因此在 展陈复核会 这类场景中，像 G152-905 这样的记录才会反复提到 竹影坊、书香台、培训手册箱 与 牛奶饼 的相对顺序， 并以 陆以宁 负责的这一轮安排作为示例，而不是只罗列物资名称。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_14",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

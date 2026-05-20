@@ -1,0 +1,135 @@
+{
+  "submission_name": "outputs",
+  "team_id": "outputs",
+  "score_scale": "0-100",
+  "task_overview": {
+    "Accurate_Retrieval": 100.0,
+    "Conflict_Resolution": 100.0,
+    "Long_Range_Understanding": 93.0765,
+    "Test_Time_Learning": 100.0
+  },
+  "task_scores": {
+    "Accurate_Retrieval": {
+      "task_score": 100.0,
+      "weight": 0.3,
+      "weighted_score": 30.0,
+      "rule_score": 100.0,
+      "judge_score": null,
+      "judge_weight": 0,
+      "metric_scores": {
+        "exact_match": 100.0,
+        "f1": 100.0,
+        "substring_exact_match": 100.0
+      },
+      "metric_weights": {
+        "exact_match": 0.5,
+        "f1": 0.3571,
+        "substring_exact_match": 0.1429
+      },
+      "applied_metrics": [
+        "exact_match",
+        "f1",
+        "substring_exact_match"
+      ],
+      "total_queries": 20,
+      "answered_queries": 20,
+      "missing_queries": 0,
+      "validation_issue_count": 0,
+      "report_path": "../data/dataset/scoring_results/outputs/accurate_retrieval/score.json"
+    },
+    "Conflict_Resolution": {
+      "task_score": 100.0,
+      "weight": 0.25,
+      "weighted_score": 25.0,
+      "rule_score": 100.0,
+      "judge_score": null,
+      "judge_weight": 0,
+      "metric_scores": {
+        "exact_match": 100.0,
+        "f1": 100.0,
+        "substring_exact_match": 100.0
+      },
+      "metric_weights": {
+        "exact_match": 0.4167,
+        "f1": 0.4167,
+        "substring_exact_match": 0.1667
+      },
+      "applied_metrics": [
+        "exact_match",
+        "f1",
+        "substring_exact_match"
+      ],
+      "total_queries": 20,
+      "answered_queries": 20,
+      "missing_queries": 0,
+      "validation_issue_count": 0,
+      "report_path": "../data/dataset/scoring_results/outputs/conflict_resolution/score.json"
+    },
+    "Long_Range_Understanding": {
+      "task_score": 93.0765,
+      "weight": 0.25,
+      "weighted_score": 23.2691,
+      "rule_score": 94.0825,
+      "judge_score": null,
+      "judge_weight": 0,
+      "metric_scores": {
+        "rougeL_recall": 100.0,
+        "summary_fact_f1": 100.0,
+        "f1": 97.632,
+        "substring_exact_match": 76.9231
+      },
+      "metric_weights": {
+        "rougeL_recall": 0.1111,
+        "summary_fact_f1": 0.3333,
+        "f1": 0.3333,
+        "substring_exact_match": 0.2222
+      },
+      "applied_metrics": [
+        "f1",
+        "rougeL_recall",
+        "substring_exact_match",
+        "summary_fact_f1"
+      ],
+      "total_queries": 20,
+      "answered_queries": 20,
+      "missing_queries": 0,
+      "validation_issue_count": 0,
+      "report_path": "../data/dataset/scoring_results/outputs/long_range_understanding/score.json"
+    },
+    "Test_Time_Learning": {
+      "task_score": 100.0,
+      "weight": 0.2,
+      "weighted_score": 20.0,
+      "rule_score": 100.0,
+      "judge_score": null,
+      "judge_weight": 0,
+      "metric_scores": {
+        "exact_match": 100.0,
+        "f1": 100.0
+      },
+      "metric_weights": {
+        "exact_match": 0.55,
+        "f1": 0.45
+      },
+      "applied_metrics": [
+        "exact_match",
+        "f1"
+      ],
+      "total_queries": 20,
+      "answered_queries": 20,
+      "missing_queries": 0,
+      "validation_issue_count": 0,
+      "report_path": "../data/dataset/scoring_results/outputs/test_time_learning/score.json"
+    }
+  },
+  "task_weights": {
+    "Accurate_Retrieval": 0.3,
+    "Conflict_Resolution": 0.25,
+    "Long_Range_Understanding": 0.25,
+    "Test_Time_Learning": 0.2
+  },
+  "total_queries": 80,
+  "answered_queries": 80,
+  "missing_queries": 0,
+  "validation_issue_count": 0
+}

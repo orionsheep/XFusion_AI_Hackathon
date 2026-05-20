@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_00_08",
+      "answer": [
+        "The community reading lab guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The community reading lab guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-816",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-816\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-816 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-756",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-756\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-756 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-486",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-486\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-486 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-216",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-216\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-216 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-186",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-186\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-186 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-126",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-126\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-126 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-066",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-066\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-066 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2197,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_08",
+      "answer": [
+        "The community reading lab guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The community reading lab guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-816",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-816\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-816 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-756",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-756\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-756 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-486",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-486\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-486 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-216",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-216\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-216 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-186",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-186\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-186 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-126",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-126\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-126 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-066",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-066\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-066 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2197,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_08",
+      "answer": [
+        "The guide for the community reading lab is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The guide for the community reading lab is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-816",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-816\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-816 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-756",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-756\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-756 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-486",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-486\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-486 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-216",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-216\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-216 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-186",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-186\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-186 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-126",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-126\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-126 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-066",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-066\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-066 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2197,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_00_08",
+      "answer": [
+        "The guide for the community reading lab is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion comes from noisy structure rather than missing effort."
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"The guide for the community reading lab is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion comes from noisy structure rather than missing effort.\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_00_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/000.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-816",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-816\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-816 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-756",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-756\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-756 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-486",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-486\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-486 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-216",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-216\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-216 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-186",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-186\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-186 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-126",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-126\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-126 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-066",
+          "score": 0.2214,
+          "text": "Long-form guide | G101-066\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G101-066 keeps returning to the relationship between River Lab, Garden Desk, the welcome board, ",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 0,
+          "chunk_id": "G101-900",
+          "score": 0.2197,
+          "text": "Long-form guide | G101-900\nThe guide for community reading lab is organized around one repeated sequence: ready the room, unify the signs, calm the check-in path, and close the day with written notes. Using River Lab, Garden Desk, welcome board, and seed bars as running examples, the text argues that most confusion comes from noisy structure rather than missing effort.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/000.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_00_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/000.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

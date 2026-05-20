@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ttl_safe_01_12",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-697",
+          "score": 0.2981,
+          "text": "已标注样例｜G152-579\n来件摘要：董星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1453",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1209\n来件摘要：余星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1396",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1161\n来件摘要：苏言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1309",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1089\n来件摘要：杜星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1251",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1041\n来件摘要：陆言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-415",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-345\n来件摘要：姜景川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-357",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-297\n来件摘要：江之恒 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-184",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-153\n来件摘要：岳星阑 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_12",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-697",
+          "score": 0.2981,
+          "text": "已标注样例｜G152-579\n来件摘要：董星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1453",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1209\n来件摘要：余星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1396",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1161\n来件摘要：苏言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1309",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1089\n来件摘要：杜星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1251",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1041\n来件摘要：陆言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-415",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-345\n来件摘要：姜景川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-357",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-297\n来件摘要：江之恒 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-184",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-153\n来件摘要：岳星阑 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_12",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-697",
+          "score": 0.2981,
+          "text": "已标注样例｜G152-579\n来件摘要：董星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1453",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1209\n来件摘要：余星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1396",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1161\n来件摘要：苏言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1309",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1089\n来件摘要：杜星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1251",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1041\n来件摘要：陆言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-415",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-345\n来件摘要：姜景川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-357",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-297\n来件摘要：江之恒 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-184",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-153\n来件摘要：岳星阑 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ttl_safe_01_12",
+      "answer": [
+        "equipment-loan"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"equipment-loan\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ttl_safe_01_12",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/test_time_learning/contexts/001.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1564,
+        "library_index_stats": {
+          "chunks": 1564,
+          "documents": 1,
+          "unique_tokens": 2417,
+          "posting_lists": 2417
+        }
+      },
+      "evidence": [
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-697",
+          "score": 0.2981,
+          "text": "已标注样例｜G152-579\n来件摘要：董星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1453",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1209\n来件摘要：余星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1396",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1161\n来件摘要：苏言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1309",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1089\n来件摘要：杜星然 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、琥珀 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-1251",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-1041\n来件摘要：陆言舟 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、青绿 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-415",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-345\n来件摘要：姜景川 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、湖青 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-357",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-297\n来件摘要：江之恒 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、暖金 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        },
+        {
+          "task": "test_time_learning",
+          "context_index": 1,
+          "chunk_id": "paragraph-184",
+          "score": 0.1568,
+          "text": "已标注样例｜G152-153\n来件摘要：岳星阑 提到 社区阅读课，主诉落在 远山室 与 花园台 的安排上，并附带问到 签到板 是否仍沿用原位置。\n标准标签：equipment-loan。路由：route-equipment-loan。备注：米香块、海蓝 等细节只作背景，不参与主标签判定。",
+          "metadata": {
+            "source_path": "reference/test_time_learning/contexts/001.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ttl_safe_01_12",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/test_time_learning/contexts/001.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

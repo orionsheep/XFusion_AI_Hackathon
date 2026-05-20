@@ -1,0 +1,24 @@
+{
+  "library_id": "dyn::20260518140550904988::连通性验证批次",
+  "scope_type": "dynamic_demo",
+  "qa_pair_id": "",
+  "task": "dynamic_demo",
+  "context_index": 0,
+  "title": "连通性验证批次",
+  "source_paths": [
+    "sources/001-connectivity-note.txt"
+  ],
+  "source_hashes": {
+    "sources/001-connectivity-note.txt": "729d61710fe32c675e4be95e53542bf8ad6d00a94210a486c36f38660cd3ef59"
+  },
+  "chunk_count": 1,
+  "index_stats": {
+    "chunks": 1,
+    "documents": 1,
+    "unique_tokens": 13,
+    "posting_lists": 13
+  },
+  "created_at": "2026-05-18 14:05:50",
+  "updated_at": "2026-05-18 14:05:50",
+  "path": "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/dynamic_memory/libraries/dyn__20260518140550904988"
+}

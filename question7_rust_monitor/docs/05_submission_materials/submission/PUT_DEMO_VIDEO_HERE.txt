@@ -1,0 +1,5 @@
+The final demo video is placed at the delivery package root:
+
+../../demo-video.mp4
+
+It is kept at the root level to avoid duplicating the large video file inside this submission subfolder.

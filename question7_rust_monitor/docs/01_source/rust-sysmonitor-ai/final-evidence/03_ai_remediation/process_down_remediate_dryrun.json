@@ -1,0 +1,189 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/rust-sysmonitor remediate --event ./tests/fixtures/process_down_event.json --dry-run`
+{
+  "event_type": "process_watch_down",
+  "risk_level": "Critical",
+  "analysis": {
+    "event_id": "fixture-process-down",
+    "event_type": "process_watch_down",
+    "source": "process",
+    "risk_level": "Critical",
+    "confidence": 0.9,
+    "diagnosis": "Watched process availability alarm classified as Critical risk",
+    "root_cause": "基于事件证据的本地规则判断。关键服务或关键进程退出。证据包含 service 字段，建议检查 systemctl status 和服务日志；Stage 4 不会直接重启未知服务。",
+    "trend": {
+      "metric_name": "process.watch.matched",
+      "direction": "Rising",
+      "slope": 0.0,
+      "confidence": 0.55,
+      "prediction": "No enough history is available; trend is inferred from current event type.",
+      "evidence": [
+        "not enough history is available; trend inferred from current event type",
+        "current metric process.watch.matched=0.00"
+      ]
+    },
+    "findings": [
+      {
+        "finding_type": "anomaly_classification",
+        "severity": "Critical",
+        "title": "Watched process is down",
+        "description": "Watched process demo-worker is down",
+        "evidence": [
+          "watch name: demo-worker",
+          "match_cmdline: demo-worker.sh",
+          "service: rust-sysmonitor-demo-worker.service",
+          "no matching process found"
+        ],
+        "confidence": 0.9
+      }
+    ],
+    "evidence": [
+      "watch name: demo-worker",
+      "match_cmdline: demo-worker.sh",
+      "service: rust-sysmonitor-demo-worker.service",
+      "no matching process found",
+      "watch name: demo-worker",
+      "match_cmdline: demo-worker.sh",
+      "service: rust-sysmonitor-demo-worker.service",
+      "no matching process found",
+      "metric process.watch.matched=0 count labels={\"watch\": \"demo-worker\"}"
+    ],
+    "suggested_actions": [
+      "检查关键服务状态和最近日志。",
+      "如果服务命中 allowlist，可先执行 dry-run 重启计划。",
+      "默认不真实执行 restart，除非 remediation.mode=auto 且完全命中 allowlist。"
+    ],
+    "remediation_plan": {
+      "plan_id": "plan-process_watch_down-1779000004",
+      "event_type": "process_watch_down",
+      "mode": "Suggest",
+      "allowed": true,
+      "actions": [
+        {
+          "name": "restart_demo_worker",
+          "command": "systemctl",
+          "args": [
+            "restart",
+            "rust-sysmonitor-demo-worker.service"
+          ],
+          "risk": "Medium",
+          "requires_root": true,
+          "dry_run": true,
+          "allowed_by_policy": true
+        }
+      ],
+      "safety_checks": [
+        "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+        "no shell is used; command and args are executed directly",
+        "every executable action must exactly match remediation allowlist",
+        "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+        "dry-run is the default execution mode",
+        "command and args are executed directly without shell",
+        "command and args must not contain shell control characters",
+        "action must exactly match remediation allowlist before execution",
+        "event_type must match allowlist entry: process_watch_down",
+        "action 'restart_demo_worker' allowed_by_policy=true"
+      ],
+      "expected_result": "Would run allowlisted action(s): systemctl restart rust-sysmonitor-demo-worker.service",
+      "rollback_hint": "systemctl status rust-sysmonitor-demo-worker.service",
+      "reason": "planned action matches allowlist; mode=suggest prevents real execution"
+    },
+    "explanation": "系统检测到 Watched process availability alarm classified as Critical risk，风险等级为 Critical。关键证据包括：watch name: demo-worker；match_cmdline: demo-worker.sh；service: rust-sysmonitor-demo-worker.service；no matching process found。 基于事件证据的本地规则判断。关键服务或关键进程退出。证据包含 service 字段，建议检查 systemctl status 和服务日志；Stage 4 不会直接重启未知服务。 这是基于本地 AI-lite 规则、指标和证据链的判断，不调用外部 LLM。建议先执行：检查关键服务状态和最近日志。 处置计划命中 allowlist，但默认仍以 dry-run/suggest 为主；plan_id=plan-process_watch_down-1779000004。",
+    "generated_at": 1779027963
+  },
+  "plan": {
+    "plan_id": "plan-process_watch_down-1779000004",
+    "event_type": "process_watch_down",
+    "mode": "Suggest",
+    "allowed": true,
+    "actions": [
+      {
+        "name": "restart_demo_worker",
+        "command": "systemctl",
+        "args": [
+          "restart",
+          "rust-sysmonitor-demo-worker.service"
+        ],
+        "risk": "Medium",
+        "requires_root": true,
+        "dry_run": true,
+        "allowed_by_policy": true
+      }
+    ],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+      "dry-run is the default execution mode",
+      "command and args are executed directly without shell",
+      "command and args must not contain shell control characters",
+      "action must exactly match remediation allowlist before execution",
+      "event_type must match allowlist entry: process_watch_down",
+      "action 'restart_demo_worker' allowed_by_policy=true"
+    ],
+    "expected_result": "Would run allowlisted action(s): systemctl restart rust-sysmonitor-demo-worker.service",
+    "rollback_hint": "systemctl status rust-sysmonitor-demo-worker.service",
+    "reason": "planned action matches allowlist; mode=suggest prevents real execution"
+  },
+  "execution_result": {
+    "plan_id": "plan-process_watch_down-1779000004",
+    "dry_run": true,
+    "allowed": true,
+    "executed": false,
+    "would_execute": [
+      "systemctl restart rust-sysmonitor-demo-worker.service"
+    ],
+    "executed_actions": [],
+    "rejected_actions": [],
+    "safety_checks": [
+      "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+      "no shell is used; command and args are executed directly",
+      "every executable action must exactly match remediation allowlist",
+      "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+      "dry-run is the default execution mode",
+      "command and args are executed directly without shell",
+      "command and args must not contain shell control characters",
+      "action must exactly match remediation allowlist before execution",
+      "event_type must match allowlist entry: process_watch_down",
+      "action 'restart_demo_worker' allowed_by_policy=true"
+    ],
+    "stdout": [],
+    "stderr": [],
+    "exit_codes": [],
+    "explanation": "dry-run requested; no command was executed. would_execute lists the planned actions."
+  },
+  "dry_run": true,
+  "allowed": true,
+  "would_execute": [
+    "systemctl restart rust-sysmonitor-demo-worker.service"
+  ],
+  "executed": false,
+  "safety_checks": [
+    "default remediation mode is suggest/dry-run unless explicitly configured as auto",
+    "no shell is used; command and args are executed directly",
+    "every executable action must exactly match remediation allowlist",
+    "dangerous generic kill, rm unknown path, and network modification actions are rejected",
+    "dry-run is the default execution mode",
+    "command and args are executed directly without shell",
+    "command and args must not contain shell control characters",
+    "action must exactly match remediation allowlist before execution",
+    "event_type must match allowlist entry: process_watch_down",
+    "action 'restart_demo_worker' allowed_by_policy=true"
+  ],
+  "explanation": "dry-run requested; no command was executed. would_execute lists the planned actions.",
+  "verifier_result": {
+    "verified": false,
+    "status": "verification_deferred",
+    "evidence": [
+      "event_id=fixture-process-down",
+      "plan_id=plan-process_watch_down-1779000004",
+      "dry-run mode cannot verify real recovery"
+    ],
+    "next_steps": [
+      "If auto execution is enabled later, rerun the corresponding collector after action",
+      "Compare the follow-up SystemEvent against the original evidence",
+      "Stage 5/6 will extend this verifier with controller and fleet context"
+    ]
+  }
+}

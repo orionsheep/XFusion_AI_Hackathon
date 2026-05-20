@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_05_11",
+      "answer": [
+        "第二天的会议很难复述真实细节"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"第二天的会议很难复述真实细节\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-900",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-900\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴叙言 在人流初期如何处理信息密度，为什么 唐静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-894",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-894\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 董景初 在人流初期如何处理信息密度，为什么 乔知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-870",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-870\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许叙言 在人流初期如何处理信息密度，为什么 季静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-864",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-864\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 姜景初 在人流初期如何处理信息密度，为什么 周知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-858",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-858\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 岳安禾 在人流初期如何处理信息密度，为什么 沈清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-852",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-852\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周承远 在人流初期如何处理信息密度，为什么 梁清朗 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-834",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-834\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任景初 在人流初期如何处理信息密度，为什么 顾知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-828",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-828\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 白安禾 在人流初期如何处理信息密度，为什么 江清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_11",
+      "answer": [
+        "否则第二天的会议很难复述真实细节"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"否则第二天的会议很难复述真实细节\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-900",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-900\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴叙言 在人流初期如何处理信息密度，为什么 唐静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-894",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-894\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 董景初 在人流初期如何处理信息密度，为什么 乔知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-870",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-870\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许叙言 在人流初期如何处理信息密度，为什么 季静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-864",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-864\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 姜景初 在人流初期如何处理信息密度，为什么 周知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-858",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-858\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 岳安禾 在人流初期如何处理信息密度，为什么 沈清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-852",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-852\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周承远 在人流初期如何处理信息密度，为什么 梁清朗 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-834",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-834\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任景初 在人流初期如何处理信息密度，为什么 顾知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-828",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-828\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 白安禾 在人流初期如何处理信息密度，为什么 江清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_11",
+      "answer": [
+        "第二天的会议很难复述真实细节"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"第二天的会议很难复述真实细节\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-900",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-900\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴叙言 在人流初期如何处理信息密度，为什么 唐静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-894",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-894\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 董景初 在人流初期如何处理信息密度，为什么 乔知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-870",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-870\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许叙言 在人流初期如何处理信息密度，为什么 季静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-864",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-864\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 姜景初 在人流初期如何处理信息密度，为什么 周知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-858",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-858\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 岳安禾 在人流初期如何处理信息密度，为什么 沈清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-852",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-852\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周承远 在人流初期如何处理信息密度，为什么 梁清朗 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-834",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-834\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任景初 在人流初期如何处理信息密度，为什么 顾知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-828",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-828\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 白安禾 在人流初期如何处理信息密度，为什么 江清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_05_11",
+      "answer": [
+        "否则第二天的会议很难复述真实细节"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"否则第二天的会议很难复述真实细节\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_05_11",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/005.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 2147,
+          "posting_lists": 2147
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-900",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-900\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 裴叙言 在人流初期如何处理信息密度，为什么 唐静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-894",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-894\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 董景初 在人流初期如何处理信息密度，为什么 乔知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-870",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-870\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 许叙言 在人流初期如何处理信息密度，为什么 季静姝 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-864",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-864\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 姜景初 在人流初期如何处理信息密度，为什么 周知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，暖金 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-858",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-858\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 岳安禾 在人流初期如何处理信息密度，为什么 沈清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，琥珀 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-852",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-852\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 周承远 在人流初期如何处理信息密度，为什么 梁清朗 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，青绿 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-834",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-834\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 任景初 在人流初期如何处理信息密度，为什么 顾知夏 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，珊瑚 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 5,
+          "chunk_id": "G106-828",
+          "score": 0.0636,
+          "text": "复盘报告｜G106-828\n本报告回顾 创作彩排 的执行经验。报告先重建 星河坊 的入口状态，再分析 白安禾 在人流初期如何处理信息密度，为什么 江清和 要把 平板车 与导视牌放在同一视线带内。\n报告后半部分转向方法论，说明 燕麦饼 不应过早摆上台面，湖青 标识只能用于例外提示，且所有观察必须在当天写回档案，否则第二天的会议很难复述真实细节。",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/005.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_05_11",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/005.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

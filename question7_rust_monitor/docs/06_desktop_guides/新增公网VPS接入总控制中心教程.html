@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>公网 VPS 接入总控制中心用户教程</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --paper: #ffffff;
+      --ink: #17202a;
+      --muted: #5d6978;
+      --line: #d7dde7;
+      --blue: #165dff;
+      --green: #047857;
+      --amber: #b45309;
+      --red: #b91c1c;
+      --code-bg: #101827;
+      --code-fg: #edf3fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.66;
+    }
+
+    .page {
+      width: min(1180px, calc(100vw - 40px));
+      margin: 0 auto;
+      padding: 32px 0 60px;
+    }
+
+    header {
+      background: #111827;
+      color: #fff;
+      border-radius: 8px;
+      padding: 34px 38px;
+      border: 1px solid #0b1220;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      line-height: 1.24;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 23px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    .subtitle {
+      max-width: 960px;
+      color: #dbe4f0;
+      margin: 0;
+    }
+
+    section {
+      margin-top: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 26px 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .metric {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+
+    .metric strong {
+      display: block;
+      color: #aebbd0;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .metric span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      overflow-wrap: anywhere;
+      font-size: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #edf2f8;
+      font-weight: 700;
+    }
+
+    code,
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    .note {
+      border-left: 4px solid var(--blue);
+      background: #f1f6ff;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .success {
+      border-left: 4px solid var(--green);
+      background: #edf9f5;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .warning {
+      border-left: 4px solid var(--amber);
+      background: #fff7ed;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .danger {
+      border-left: 4px solid var(--red);
+      background: #fff1f2;
+      border-radius: 4px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .ok {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .warn {
+      color: var(--amber);
+      font-weight: 700;
+    }
+
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #e8f2ff;
+      color: #174ea6;
+      vertical-align: 1px;
+    }
+
+    .steps {
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fbfcfe;
+      padding: 14px 16px 14px 52px;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 16px;
+      top: 15px;
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: var(--blue);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .code-block {
+      position: relative;
+      margin: 14px 0 18px;
+    }
+
+    pre {
+      margin: 0;
+      background: var(--code-bg);
+      color: var(--code-fg);
+      border: 1px solid #263247;
+      border-radius: 8px;
+      padding: 18px;
+      overflow-x: auto;
+      white-space: pre;
+      line-height: 1.48;
+      font-size: 13px;
+    }
+
+    .copy {
+      position: absolute;
+      right: 9px;
+      top: 9px;
+      border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      border-radius: 5px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    ul {
+      margin: 10px 0 0 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 840px) {
+      .page {
+        width: min(100vw - 24px, 1180px);
+        padding-top: 16px;
+      }
+
+      header,
+      section {
+        padding: 20px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>公网 VPS 接入总控制中心用户教程</h1>
+      <p class="subtitle">
+        本教程用于把一台可访问公网的 Linux VPS 接入 Rust SysMonitor AI 总控制中心。接入后，VPS 会作为 <code>other</code> 角色持续上报心跳、系统指标和事件，并在前端“其他”分组中显示。
+      </p>
+      <div class="grid">
+        <div class="metric">
+          <strong>示例前端地址</strong>
+          <span>http://39.107.221.247:18080/control-center</span>
+        </div>
+        <div class="metric">
+          <strong>示例 Agent 接入口</strong>
+          <span>http://39.107.221.247:18080/agent-proxy</span>
+        </div>
+        <div class="metric">
+          <strong>接入后显示方式</strong>
+          <span>public-vps-公网IP · Online · 其他</span>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>一、开始前确认</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>确认项</th>
+            <th>要求</th>
+            <th>说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>机器类型</td>
+            <td><span class="ok">新的公网 VPS</span></td>
+            <td>本教程面向新接入的公网服务器，不用于已有内部 VM 的日常启动。</td>
+          </tr>
+          <tr>
+            <td>登录权限</td>
+            <td><span class="ok">root 或可切换 root</span></td>
+            <td>命令会写入 <code>/opt</code>、<code>/etc/systemd/system</code> 并启动 systemd 服务，需要管理员权限。</td>
+          </tr>
+          <tr>
+            <td>网络访问</td>
+            <td><span class="ok">能访问控制中心公网地址</span></td>
+            <td>VPS 需要能访问 Agent 接入口和 Agent 二进制下载地址，否则无法注册和上报。</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="note">
+        页面中的 <code>39.107.221.247</code> 是演示环境地址。用户实际使用时，需要把前端地址、Agent 接入口和下载地址换成自己环境里的 URL；本页命令块为了演示保持原样。
+      </div>
+      <div class="warning">
+        如果你连接的是 <code>vm-web-1</code>、<code>vm-app-1</code>、<code>vm-db-1</code> 这类已有内部 VM，不要执行本教程里的新增 VPS 命令。已有 VM 应使用对应的内部 Agent 启动方式。
+      </div>
+    </section>
+
+    <section>
+      <h2>二、常见情况处理</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>现象</th>
+            <th>原因</th>
+            <th>正确处理</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>终端显示 <code>xfusion@vm-db-1</code></td>
+            <td>你连到的是已有内部 VM，不是新的公网 VPS。</td>
+            <td>不要执行本教程的新增 VPS 命令。请按已有 VM 的方式启动或重启 Agent。</td>
+          </tr>
+          <tr>
+            <td>提示“请用 root 执行这段命令”然后断开</td>
+            <td>新增公网 VPS 命令需要写入 <code>/opt</code>、<code>/etc/systemd/system</code> 并启动 systemd 服务，普通用户没有权限。</td>
+            <td>如果确实是在新 VPS 上部署，先执行 <code>sudo -i</code> 切到 root，再粘贴完整命令；或直接用 root 登录新 VPS。</td>
+          </tr>
+          <tr>
+            <td>粘贴过程中出现乱码或命令插入到一半</td>
+            <td>FinalShell 大段粘贴时中断，或者终端编码显示中文有问题。</td>
+            <td>按 <code>Ctrl+C</code> 退出当前输入，重新粘贴整段。不要一行一行从中间接着粘贴。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>三、为什么必须用 agent-proxy</h2>
+      <p>
+        前端页面读取的是控制中心的 live 数据。公网 VPS 通常不能直接访问内部 Controller 地址，所以需要使用公开暴露给 Agent 的代理接入口：
+      </p>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>http://39.107.221.247:18080/agent-proxy</code></pre>
+      </div>
+      <p>
+        Agent 配置里的 <code>controller_url</code> 必须指向这个接入口。Agent 会自动请求：
+      </p>
+      <ul>
+        <li><code>/agent-proxy/api/agents/register</code>：注册主机</li>
+        <li><code>/agent-proxy/api/agents/heartbeat</code>：上传心跳</li>
+        <li><code>/agent-proxy/api/events</code>：上传 CPU、Memory、Disk 等事件</li>
+      </ul>
+      <div class="warning">
+        不要把新 VPS 的 Agent 配到控制中心根路径，也不要配到 <code>127.0.0.1</code> 这类本机地址。实际部署前，请确认 URL 已替换成你自己的控制中心公网地址。
+      </div>
+    </section>
+
+    <section>
+      <h2>四、接入步骤</h2>
+      <div class="steps">
+        <div class="step">
+          <strong>打开控制中心前端</strong>
+          浏览器访问你的总控制中心页面，确认当前页面可以正常加载主机列表和状态数据。
+        </div>
+        <div class="step">
+          <strong>登录新的公网 VPS</strong>
+          用 FinalShell 或普通 SSH 登录目标 VPS。建议直接使用 root，或者先切换到 root 后再执行命令。
+        </div>
+        <div class="step">
+          <strong>执行一键接入命令</strong>
+          完整复制第五部分命令执行。命令会自动识别 x86_64 或 aarch64 架构，下载对应 Agent，生成 <code>role=other</code> 的配置并注册 systemd 服务。
+        </div>
+        <div class="step">
+          <strong>回到前端刷新</strong>
+          等待命令执行完成后，回到控制中心前端刷新页面，检查主机列表中是否出现新的 <code>public-vps-...</code> 主机。
+        </div>
+        <div class="step">
+          <strong>确认“其他”分组</strong>
+          新增 VPS 不属于 Web、App、DB、Cache、Queue、Ops、Edge 等固定角色，前端会统一放到“其他”分组。
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>五、新 VPS 上直接复制执行的命令</h2>
+      <p>在新 VPS 的 root 终端中完整复制下面这一段。默认会用公网 IP 生成稳定的 <code>host_id</code>，例如 <code>public-vps-39-107-221-247</code>。</p>
+      <div class="note">
+        如果你是普通用户登录新 VPS，先执行 <code>sudo -i</code> 切到 root，再粘贴下面整段。如果你想手动指定前端显示名，可以先执行：<code>export HOST_ID=public-vps-demo-1</code>，再执行下面整段命令。实际使用时请先把命令里的 URL 确认为你自己的环境地址。
+      </div>
+      <div class="danger">
+        不要在已有内部 VM 上执行这一段，比如 <code>vm-db-1</code>。已有 VM 请使用“已有 VM 启动 Agent”的命令。
+      </div>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>set -e
+
+echo "== 0. 参数 =="
+FRONTEND_URL="http://39.107.221.247:18080/control-center"
+CONTROLLER_URL="${CONTROLLER_URL:-http://39.107.221.247:18080/agent-proxy}"
+DOWNLOAD_BASE="${DOWNLOAD_BASE:-http://39.107.221.247/sysmonitor}"
+INSTALL_DIR="${INSTALL_DIR:-/opt/rust-sysmonitor}"
+LOG_DIR="${LOG_DIR:-/var/log/rust-sysmonitor}"
+SERVICE_NAME="${SERVICE_NAME:-rust-sysmonitor-agent-public-vps}"
+ROLE="${ROLE:-other}"
+
+if [ "$(id -u)" -ne 0 ]; then
+  echo "请用 root 执行这段命令；如果不是 root，请先切换 root 或手动改成 sudo 版本。"
+  exit 1
+fi
+
+echo "== 1. 检查基础命令 =="
+if ! command -v curl &gt;/dev/null 2&gt;&amp;1; then
+  if command -v dnf &gt;/dev/null 2&gt;&amp;1; then
+    dnf install -y curl
+  elif command -v yum &gt;/dev/null 2&gt;&amp;1; then
+    yum install -y curl
+  elif command -v apt-get &gt;/dev/null 2&gt;&amp;1; then
+    apt-get update &amp;&amp; apt-get install -y curl
+  else
+    echo "找不到 curl，也找不到 dnf/yum/apt-get，请先安装 curl。"
+    exit 1
+  fi
+fi
+
+echo "== 2. 生成稳定 host_id =="
+PUBLIC_IP="$(
+  curl -fsS --max-time 5 https://api.ipify.org 2&gt;/dev/null ||
+  curl -fsS --max-time 5 https://ifconfig.me 2&gt;/dev/null ||
+  hostname -I 2&gt;/dev/null | awk '{print $1}' ||
+  hostname -s
+)"
+SAFE_IP="$(printf '%s' "$PUBLIC_IP" | tr -cs 'A-Za-z0-9_.-' '-' | sed 's/^-//; s/-$//; s/[.]/-/g')"
+HOST_ID="${HOST_ID:-public-vps-$SAFE_IP}"
+echo "PUBLIC_IP=$PUBLIC_IP"
+echo "HOST_ID=$HOST_ID"
+echo "ROLE=$ROLE"
+echo "CONTROLLER_URL=$CONTROLLER_URL"
+
+echo "== 3. 根据 CPU 架构下载 Agent =="
+ARCH="$(uname -m)"
+case "$ARCH" in
+  x86_64|amd64)
+    BIN_NAME="rust-sysmonitor-x86_64"
+    ;;
+  aarch64|arm64)
+    BIN_NAME="rust-sysmonitor-aarch64"
+    ;;
+  *)
+    echo "暂不支持的架构：$ARCH，只支持 x86_64 和 aarch64/arm64。"
+    exit 1
+    ;;
+esac
+
+install -d "$INSTALL_DIR" "$LOG_DIR"
+curl -fL "$DOWNLOAD_BASE/$BIN_NAME" -o "$INSTALL_DIR/rust-sysmonitor"
+chmod +x "$INSTALL_DIR/rust-sysmonitor"
+file "$INSTALL_DIR/rust-sysmonitor" || true
+
+echo "== 4. 检查公网 Agent 接入口 =="
+curl -fsS "$CONTROLLER_URL/api/agents/proxy-check/tasks/next"
+echo
+
+echo "== 5. 写入 Agent 配置：role 固定为 other =="
+cat &gt; "$INSTALL_DIR/agent.toml" &lt;&lt;EOF
+[agent]
+host_id = "$HOST_ID"
+role = "$ROLE"
+controller_url = "$CONTROLLER_URL"
+agent_port = 9100
+heartbeat_secs = 5
+upload_events = true
+upload_ai_reports = true
+offline_queue_limit = 1000
+
+[runtime]
+pid_file = "/run/rust-sysmonitor-agent.pid"
+log_file = "$LOG_DIR/agent.log"
+tick_secs = 5
+
+[collectors]
+enabled = true
+
+[security]
+allow_remote_execute = false
+dry_run_only = true
+EOF
+cat "$INSTALL_DIR/agent.toml"
+
+echo "== 6. 创建并启动 systemd 服务 =="
+cat &gt; "/etc/systemd/system/$SERVICE_NAME.service" &lt;&lt;EOF
+[Unit]
+Description=Rust SysMonitor Agent - Public VPS
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=$INSTALL_DIR/rust-sysmonitor agent run --config $INSTALL_DIR/agent.toml
+Restart=always
+RestartSec=3
+WorkingDirectory=$INSTALL_DIR
+StandardOutput=append:$LOG_DIR/agent.stdout.log
+StandardError=append:$LOG_DIR/agent.stderr.log
+
+[Install]
+WantedBy=multi-user.target
+EOF
+
+systemctl daemon-reload
+systemctl enable "$SERVICE_NAME.service"
+systemctl restart "$SERVICE_NAME.service"
+
+echo "== 7. 等待心跳和事件上传 =="
+sleep 15
+systemctl --no-pager --full status "$SERVICE_NAME.service" | sed -n '1,18p'
+echo "---- 最近日志 ----"
+tail -n 80 "$LOG_DIR/agent.stdout.log" 2&gt;/dev/null || true
+tail -n 80 "$LOG_DIR/agent.stderr.log" 2&gt;/dev/null || true
+
+echo "== 8. 查询前端 live 主机数量和当前 VPS 状态 =="
+HOSTS_JSON="$(curl -fsS 'http://39.107.221.247:18080/api/control-center/live/hosts')"
+if command -v jq &gt;/dev/null 2&gt;&amp;1; then
+  printf '%s' "$HOSTS_JSON" | jq 'length'
+  printf '%s' "$HOSTS_JSON" | jq --arg h "$HOST_ID" '.[] | select(.host_id==$h) | {host_id, role, normalized_role, status, last_heartbeat_at, last_event_at, event_count, warning_count, critical_count}'
+else
+  echo "主机数量："
+  printf '%s' "$HOSTS_JSON" | grep -o '"host_id"' | wc -l
+  echo "当前 VPS 是否出现："
+  printf '%s' "$HOSTS_JSON" | grep -o "\"host_id\":\"$HOST_ID\"[^}]*" || true
+fi
+
+echo "== 9. 完成 =="
+echo "现在切回前端刷新：$FRONTEND_URL"
+echo "主机列表里查找：$HOST_ID"
+echo "第一次新增该 host_id 时，总主机数量应从 15 变成 16；重复运行同一台 VPS 时数量保持不变，但心跳和事件会更新。"</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>六、接入成功后如何确认</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>检查项</th>
+            <th>应该看到的结果</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>主机名称</td>
+            <td>主机列表中出现 <code>public-vps-公网IP</code> 或你通过 <code>HOST_ID</code> 指定的名称。</td>
+          </tr>
+          <tr>
+            <td>运行状态</td>
+            <td>状态显示为 <code>Online</code>，最近心跳时间持续更新。</td>
+          </tr>
+          <tr>
+            <td>角色</td>
+            <td><code>other</code>，前端分组显示为“其他”。</td>
+          </tr>
+          <tr>
+            <td>Agent 服务</td>
+            <td><code>rust-sysmonitor-agent-public-vps.service</code> 处于 running 状态，并已设置开机自启。</td>
+          </tr>
+          <tr>
+            <td>Agent 配置</td>
+            <td><code>/opt/rust-sysmonitor/agent.toml</code> 中的 <code>controller_url</code> 指向 Agent 接入口。</td>
+          </tr>
+          <tr>
+            <td>监控数据</td>
+            <td>CPU、内存、磁盘、网络、进程、文件描述符和事件数据开始刷新。</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="success">
+        如果使用本页示例环境，已验证的示例主机为 <code>public-vps-39-107-221-247</code>，状态为 <code>Online</code>，前端分组显示为“其他”。
+      </div>
+    </section>
+
+    <section>
+      <h2>七、前端查看重点</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>查看内容</th>
+            <th>前端位置</th>
+            <th>判断标准</th>
+            <th>说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>新增主机</td>
+            <td><code>/control-center</code> 总览页</td>
+            <td>列表中出现新的 <code>public-vps-...</code></td>
+            <td>这说明 VPS 已经注册到当前控制中心。</td>
+          </tr>
+          <tr>
+            <td>在线状态</td>
+            <td>主机列表</td>
+            <td><code>Online</code> 且心跳时间刷新</td>
+            <td>如果长时间离线，优先检查服务状态、网络和 URL 配置。</td>
+          </tr>
+          <tr>
+            <td>角色分组</td>
+            <td>拓扑或角色分组</td>
+            <td>显示在“其他”分组</td>
+            <td>本教程默认将公网 VPS 设置为 <code>other</code> 角色。</td>
+          </tr>
+          <tr>
+            <td>监控指标</td>
+            <td>主机详情、指标卡片、事件列表</td>
+            <td>资源指标和事件持续更新</td>
+            <td>接入成功后会持续上报系统资源、进程、文件描述符、网络、I/O 延迟和自定义监控事件。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>八、排错命令</h2>
+      <h3>1. 看 Agent 服务是否运行</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>systemctl --no-pager --full status rust-sysmonitor-agent-public-vps.service
+journalctl -u rust-sysmonitor-agent-public-vps.service -n 120 --no-pager</code></pre>
+      </div>
+
+      <h3>2. 看 Agent 配置是不是上报到 agent-proxy</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>grep -E 'host_id|role|controller_url' /opt/rust-sysmonitor/agent.toml /opt/rust-sysmonitor/agent-public-vps.toml 2&gt;/dev/null || true</code></pre>
+      </div>
+
+      <h3>3. 从任意机器查当前主机数量</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>curl -sS 'http://39.107.221.247:18080/api/control-center/live/hosts' | grep -o '"host_id"' | wc -l</code></pre>
+      </div>
+
+      <h3>4. 用 jq 精确查新增 VPS</h3>
+      <div class="code-block">
+        <button class="copy" type="button">复制</button>
+<pre><code>curl -sS 'http://39.107.221.247:18080/api/control-center/live/hosts' \
+  | jq '.[] | select(.host_id=="public-vps-39-107-221-247") | {host_id, role, normalized_role, status, last_heartbeat_at, last_event_at, event_count}'</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>九、补充说明</h2>
+      <p>
+        公网 VPS 接入后会通过 <code>/agent-proxy</code> 上报到同一个控制中心。部署命令会自动下载对应架构的 Rust Agent，生成 <code>role=other</code> 的配置，并注册成 systemd 服务。接入成功后，前端可以看到新增主机处于 Online 状态，并在“其他”分组里持续上报 CPU、内存、磁盘、inode、进程、线程、FD、僵尸进程、文件事件、网络、I/O 延迟和自定义监控项。
+      </p>
+      <p>
+        再次提醒：本教程中的 URL 是演示环境地址。用户在自己的环境中使用时，需要自行替换为自己的前端地址、Agent 接入口和下载地址；本页命令内容保持不变，便于演示时直接使用。
+      </p>
+    </section>
+
+    <footer>
+      公网 VPS 接入总控制中心用户教程
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll(".code-block").forEach((block) => {
+      const button = block.querySelector(".copy");
+      const code = block.querySelector("code");
+      if (!button || !code) return;
+      button.addEventListener("click", async () => {
+        const text = code.textContent.trimEnd();
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.style.position = "fixed";
+            textarea.style.left = "-9999px";
+            textarea.style.top = "0";
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            document.execCommand("copy");
+            textarea.remove();
+          }
+          const old = button.textContent;
+          button.textContent = "已复制";
+          setTimeout(() => {
+            button.textContent = old;
+          }, 1200);
+        } catch (error) {
+          button.textContent = "复制失败";
+          setTimeout(() => {
+            button.textContent = "复制";
+          }, 1200);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

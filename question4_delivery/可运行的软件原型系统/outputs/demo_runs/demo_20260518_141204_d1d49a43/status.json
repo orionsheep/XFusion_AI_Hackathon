@@ -1,0 +1,187 @@
+{
+  "state": "error",
+  "stage": "三次独立 Agent 作答",
+  "stage_index": 3,
+  "total_stages": 7,
+  "message": "完整验收失败",
+  "progress": {
+    "answered": 425,
+    "total": 1200,
+    "percent": 35.4,
+    "current_run": "run_02",
+    "run_answered": 25,
+    "run_total": 400
+  },
+  "llm_judge": true,
+  "mode": "hermes",
+  "isolation": "question",
+  "events_path": "outputs/demo_runs/demo_20260518_141204_d1d49a43/events.jsonl",
+  "no_fallback": true,
+  "fresh_run": true,
+  "run_id": "demo_20260518_141204_d1d49a43",
+  "updated_at": "2026-05-18 16:38:31",
+  "started_at": "2026-05-18 14:12:04",
+  "metrics": {},
+  "result": {},
+  "error": "HTTP 502: ",
+  "judge_config": {
+    "config_path": "benchmark/configs/llm_api.yaml",
+    "model": "qwen3.6-max-preview",
+    "base_url": "http://218.28.9.108:50053/v1",
+    "api_key_env": "LLM_API_KEY",
+    "api_key_configured": true,
+    "official_judge": true,
+    "note": "官方评分脚本通过 configs/llm_api.yaml 调用比赛 LLM Judge；不在前端或日志展示密钥。",
+    "run_config_path": "outputs/demo_runs/demo_20260518_141204_d1d49a43/judge_config.no_cache.yaml",
+    "resume_from_cache": false,
+    "probe": {
+      "base_url": "http://218.28.9.108:50053/v1",
+      "model": "qwen3.6-max-preview",
+      "api_key_env": "LLM_API_KEY",
+      "api_key_configured": true,
+      "timeout_seconds": 180,
+      "max_retries": 1,
+      "parse_retries": 0,
+      "stream": true,
+      "top_k": 8,
+      "max_context_chars": 18000,
+      "config_path": "benchmark/configs/llm_api.yaml",
+      "official_judge": true
+    }
+  },
+  "hermes_config": {
+    "base_url": "http://218.28.9.108:50053/v1",
+    "model": "qwen3.6-max-preview",
+    "api_key_env": "HERMES_API_KEY",
+    "api_key_configured": true,
+    "timeout_seconds": 180,
+    "max_retries": 2,
+    "parse_retries": 1,
+    "stream": false,
+    "top_k": 8,
+    "max_context_chars": 18000
+  },
+  "dataset": {
+    "root": "data/dataset/reference",
+    "all_questions_path": "data/dataset/reference/all_questions.json",
+    "total_questions": 400,
+    "total_contexts": 24,
+    "tasks": [
+      {
+        "task": "accurate_retrieval",
+        "label": "精准检索",
+        "questions": 100,
+        "contexts": 6,
+        "questions_path": "data/dataset/reference/accurate_retrieval/questions.json",
+        "contexts_path": "data/dataset/reference/accurate_retrieval/contexts/",
+        "sample_question": {
+          "qa_pair_id": "ar_safe_00_01",
+          "context_index": 0,
+          "query_index": 0,
+          "question": "In the maker rehearsal setup where Liam Sanders is the support and corn puffs is on the refreshment plan, who leads the arrangement?",
+          "question_type": "multi-record-retrieval",
+          "metric_group": "ar_factoid_short",
+          "sub_dataset": "safe_green_ar"
+        }
+      },
+      {
+        "task": "conflict_resolution",
+        "label": "冲突消解",
+        "questions": 100,
+        "contexts": 6,
+        "questions_path": "data/dataset/reference/conflict_resolution/questions.json",
+        "contexts_path": "data/dataset/reference/conflict_resolution/contexts/",
+        "sample_question": {
+          "qa_pair_id": "cr_safe_00_01",
+          "context_index": 0,
+          "query_index": 0,
+          "question": "展陈复核会 这条调整链最后应采用哪个房间？",
+          "question_type": "conflict-resolution",
+          "metric_group": "cr_final_value",
+          "sub_dataset": "safe_green_cr"
+        }
+      },
+      {
+        "task": "long_range_understanding",
+        "label": "长程理解",
+        "questions": 100,
+        "contexts": 6,
+        "questions_path": "data/dataset/reference/long_range_understanding/questions.json",
+        "contexts_path": "data/dataset/reference/long_range_understanding/contexts/",
+        "sample_question": {
+          "qa_pair_id": "lru_safe_00_01",
+          "context_index": 0,
+          "query_index": 0,
+          "question": "Summarize the section on navigation desk drill in one sentence.",
+          "question_type": "section-summary",
+          "metric_group": "lru_summary_open",
+          "sub_dataset": "safe_green_lru"
+        }
+      },
+      {
+        "task": "test_time_learning",
+        "label": "测试时学习",
+        "questions": 100,
+        "contexts": 6,
+        "questions_path": "data/dataset/reference/test_time_learning/questions.json",
+        "contexts_path": "data/dataset/reference/test_time_learning/contexts/",
+        "sample_question": {
+          "qa_pair_id": "ttl_safe_00_01",
+          "context_index": 0,
+          "query_index": 0,
+          "question": "New request: Ava Bennett wants to confirm the handling of maker rehearsal, with the main action centered on North Studio and the sign order near River Desk; the note about corn puffs is secondary. Which label fits best?",
+          "question_type": "icl-routing",
+          "metric_group": "ttl_icl_classification",
+          "sub_dataset": "safe_green_ttl"
+        }
+      }
+    ],
+    "readme_rules": [
+      "以 all_questions.json 核对 qa_pair_id 与题目覆盖。",
+      "每类题目必须在对应题型目录下读取 contexts，不把 all_questions 当统一上下文。",
+      "answers.json 只用于本地评分和答案风格理解，生成链路不得读取。"
+    ]
+  },
+  "current_question": {
+    "run_name": "run_02",
+    "run_number": 2,
+    "index": 25,
+    "global_index": 425,
+    "total": 400,
+    "global_total": 1200,
+    "qa_pair_id": "ar_safe_01_08",
+    "task": "accurate_retrieval",
+    "task_label": "精准检索",
+    "context_index": 1,
+    "question": "创作彩排 这条安排里，如果服务点是 河湾台、现场补给是 牛奶饼，主会场是哪一个？",
+    "library_id": "bench::ar_safe_01_08",
+    "strategy": "hermes_llm_memory_agent",
+    "answer": [
+      "星河坊"
+    ],
+    "answer_preview": "星河坊",
+    "evidence_count": 8,
+    "evidence": [
+      {
+        "chunk_id": "G02-386",
+        "source_path": "reference/accurate_retrieval/contexts/001.txt",
+        "score": 0.1204,
+        "text": "活动备忘｜G02-386 创作彩排 的执行摘要显示：主协调人 任知行，协同人 董以宁，房间 星河坊，备用房间 书湾厅，服务台 河湾台。 准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。 排程提醒再次强调：签到从 09:15 开始，正式开场时间是 09:55。 参考摘录：常见的场馆使用手册会强调，空间是否显得已经准备好，往往比空间是否已经 technically 可用更影响来访…"
+      },
+      {
+        "chunk_id": "G02-848",
+        "source_path": "reference/accurate_retrieval/contexts/001.txt",
+        "score": 0.1198,
+        "text": "活动备忘｜G02-848 创作彩排 的执行摘要显示：主协调人 韩语宁，协同人 陆明岚，房间 星河坊，备用房间 书湾厅，服务台 河湾台。 准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。 排程提醒再次强调：签到从 15:09 开始，正式开场时间是 15:49。 参考摘录：面向公众的流程文件普遍要求当天完成观察记录，因为隔天补写虽然还能复述结论，却很难保留当时真正起作用的细节。 …"
+      },
+      {
+        "chunk_id": "G02-974",
+        "source_path": "reference/accurate_retrieval/contexts/001.txt",
+        "score": 0.1184,
+        "text": "活动备忘｜G02-974 创作彩排 的执行摘要显示：主协调人 余闻笙，协同人 唐清越，房间 星河坊，备用房间 书湾厅，服务台 河湾台。 准备清单写明：平板车 为主设备，培训手册箱 为备用，牛奶饼 为默认补给，青绿 为胸牌颜色，湖青 为附记颜色。 排程提醒再次强调：签到从 13:51 开始，正式开场时间是 13:31。 参考摘录：志愿者培训说明里经常会提到，排队变慢未必是人手不足，很多时候是提示层级过多、动线拐点不清，先减噪再补充说明更…"
+      }
+    ],
+    "isolation_pass": true,
+    "solve_seconds": 13.362
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "host_id": "vm-ops-1",
+  "executor": "Ssh",
+  "task_type": "SshCommand",
+  "title": "final dry-run recover custom fail",
+  "description": "Final validation dry-run for custom_monitor_failed.",
+  "command": "rm",
+  "args": ["-f", "/tmp/sysmonitor-custom-fail"],
+  "file_path": "/tmp/sysmonitor-custom-fail",
+  "dry_run": true,
+  "confirm_danger": false,
+  "permission_mode": "safe",
+  "created_by": "run_final_validation.sh"
+}

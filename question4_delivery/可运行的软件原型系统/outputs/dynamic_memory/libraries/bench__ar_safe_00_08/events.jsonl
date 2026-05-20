@@ -1,0 +1,1 @@
+{"time": "2026-05-18 14:12:23", "event": "benchmark_library_built", "library_id": "bench::ar_safe_00_08", "payload": {"qa_pair_id": "ar_safe_00_08", "task": "accurate_retrieval", "context_index": 0, "source_path": "reference/accurate_retrieval/contexts/000.txt", "chunk_count": 1250}}

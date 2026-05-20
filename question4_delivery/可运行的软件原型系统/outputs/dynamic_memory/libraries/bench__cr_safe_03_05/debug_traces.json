@@ -1,0 +1,493 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.1384,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-761",
+          "score": 0.096,
+          "text": "Archive notice | G54-761\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 761: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Caleb Bailey and Chloe Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1031",
+          "score": 0.096,
+          "text": "Archive notice | G54-1031\nOriginal notice: community reading lab in River Lab at 14:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 15:10 using the camera kit. The earlier values are retired.\n\nAppendix note 1031: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucy Bailey and Caleb Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-881",
+          "score": 0.096,
+          "text": "Archive notice | G54-881\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 881: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Nathan Bailey and Hazel Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-941",
+          "score": 0.096,
+          "text": "Archive notice | G54-941\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 941: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Owen Bailey and Ava Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-221",
+          "score": 0.096,
+          "text": "Archive notice | G54-221\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 221: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucas Bailey and Clara Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-611",
+          "score": 0.0959,
+          "text": "Archive notice | G54-611\nOriginal notice: community reading lab in River Lab at 10:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 11:10 using the camera kit. The earlier values are retired.\n\nAppendix note 611: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Hazel Bailey and Henry Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-821",
+          "score": 0.0959,
+          "text": "Archive notice | G54-821\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 821: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Liam Bailey and Nina Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.1384,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-761",
+          "score": 0.096,
+          "text": "Archive notice | G54-761\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 761: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Caleb Bailey and Chloe Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1031",
+          "score": 0.096,
+          "text": "Archive notice | G54-1031\nOriginal notice: community reading lab in River Lab at 14:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 15:10 using the camera kit. The earlier values are retired.\n\nAppendix note 1031: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucy Bailey and Caleb Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-881",
+          "score": 0.096,
+          "text": "Archive notice | G54-881\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 881: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Nathan Bailey and Hazel Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-941",
+          "score": 0.096,
+          "text": "Archive notice | G54-941\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 941: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Owen Bailey and Ava Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-221",
+          "score": 0.096,
+          "text": "Archive notice | G54-221\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 221: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucas Bailey and Clara Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-611",
+          "score": 0.0959,
+          "text": "Archive notice | G54-611\nOriginal notice: community reading lab in River Lab at 10:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 11:10 using the camera kit. The earlier values are retired.\n\nAppendix note 611: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Hazel Bailey and Henry Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-821",
+          "score": 0.0959,
+          "text": "Archive notice | G54-821\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 821: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Liam Bailey and Nina Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "answer": [
+        "North Studio",
+        "River Lab"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\", \"River Lab\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.1384,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-761",
+          "score": 0.096,
+          "text": "Archive notice | G54-761\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 761: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Caleb Bailey and Chloe Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1031",
+          "score": 0.096,
+          "text": "Archive notice | G54-1031\nOriginal notice: community reading lab in River Lab at 14:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 15:10 using the camera kit. The earlier values are retired.\n\nAppendix note 1031: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucy Bailey and Caleb Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-881",
+          "score": 0.096,
+          "text": "Archive notice | G54-881\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 881: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Nathan Bailey and Hazel Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-941",
+          "score": 0.096,
+          "text": "Archive notice | G54-941\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 941: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Owen Bailey and Ava Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-221",
+          "score": 0.096,
+          "text": "Archive notice | G54-221\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 221: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucas Bailey and Clara Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-611",
+          "score": 0.0959,
+          "text": "Archive notice | G54-611\nOriginal notice: community reading lab in River Lab at 10:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 11:10 using the camera kit. The earlier values are retired.\n\nAppendix note 611: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Hazel Bailey and Henry Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-821",
+          "score": 0.0959,
+          "text": "Archive notice | G54-821\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 821: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Liam Bailey and Nina Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "cr_safe_03_05",
+      "answer": [
+        "North Studio"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"North Studio\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::cr_safe_03_05",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/conflict_resolution/contexts/003.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1150,
+        "library_index_stats": {
+          "chunks": 1150,
+          "documents": 1,
+          "unique_tokens": 1875,
+          "posting_lists": 1875
+        }
+      },
+      "evidence": [
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1150",
+          "score": 0.1384,
+          "text": "Meeting minutes | G54-1150\nTopic: adjustments for the maker rehearsal. The opening draft listed North Studio, 13:03, and tablet cart as the active values.\nDuring review, the team considered Sun Court and training binder as fallback options. The decision line settled on Sun Court, 14:03, and training binder as the final active values.\nThe minutes repeat that the earlier room North Studio and equipment tablet cart remain archive-only.\n\nCross-check memo: Archive training for update chains distinguishes between a value that is merely older and a value that is still usable. When a later notice explicitly replaces room, time, or equipment fields, the earlier line remains part of the history but st",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-761",
+          "score": 0.096,
+          "text": "Archive notice | G54-761\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 761: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Caleb Bailey and Chloe Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-1031",
+          "score": 0.096,
+          "text": "Archive notice | G54-1031\nOriginal notice: community reading lab in River Lab at 14:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 15:10 using the camera kit. The earlier values are retired.\n\nAppendix note 1031: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucy Bailey and Caleb Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-881",
+          "score": 0.096,
+          "text": "Archive notice | G54-881\nOriginal notice: community reading lab in River Lab at 08:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 09:40 using the camera kit. The earlier values are retired.\n\nAppendix note 881: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Nathan Bailey and Hazel Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-941",
+          "score": 0.096,
+          "text": "Archive notice | G54-941\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 941: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Owen Bailey and Ava Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-221",
+          "score": 0.096,
+          "text": "Archive notice | G54-221\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 221: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Lucas Bailey and Clara Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-611",
+          "score": 0.0959,
+          "text": "Archive notice | G54-611\nOriginal notice: community reading lab in River Lab at 10:10 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 11:10 using the camera kit. The earlier values are retired.\n\nAppendix note 611: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Hazel Bailey and Henry Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        },
+        {
+          "task": "conflict_resolution",
+          "context_index": 3,
+          "chunk_id": "G54-821",
+          "score": 0.0959,
+          "text": "Archive notice | G54-821\nOriginal notice: community reading lab in River Lab at 12:40 using the welcome board.\nReplacement notice: final active plan is Pine Loft at 13:40 using the camera kit. The earlier values are retired.\n\nAppendix note 821: A room-use checklist adds that volunteers should resolve competing labels before they add new notes, because people usually commit to a path after their first confident cue. For the community reading lab, that means River Lab, Garden Desk, the welcome board, and oat cookies should appear as related signals rather than as isolated nouns, with the sequence between Liam Bailey and Nina Sullivan used as the local reference point.",
+          "metadata": {
+            "source_path": "reference/conflict_resolution/contexts/003.txt"
+          }
+        }
+      ],
+      "library_id": "bench::cr_safe_03_05",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/conflict_resolution/contexts/003.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

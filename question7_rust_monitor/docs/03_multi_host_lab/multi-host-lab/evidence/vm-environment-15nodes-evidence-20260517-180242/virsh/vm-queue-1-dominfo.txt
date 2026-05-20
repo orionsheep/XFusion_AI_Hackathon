@@ -1,0 +1,16 @@
+Id:             11
+Name:           vm-queue-1
+UUID:           a0ec0061-f5c4-42df-854c-168fdba67acf
+OS Type:        hvm
+State:          running
+CPU(s):         2
+CPU time:       39.9s
+Max memory:     4194304 KiB
+Used memory:    4194304 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-a0ec0061-f5c4-42df-854c-168fdba67acf (enforcing)
+

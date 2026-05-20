@@ -1,0 +1,156 @@
+./sysmonitor-kmod.spec:101:install -m 600 conf/zombie %{buildroot}%{_sysconfdir}/sysmonitor/zombie
+./sysmonitor-kmod.spec:102:install -m 500 script/getzombieparent.py %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-1.3.2/test/sysmonitor/CMakeLists.txt:16:add_executable(${EXE_TEST} ../../src/common.c ../../src/custom.c ../../src/disk.c ../../src/fsmonitor.c ../../src/filemonitor.c ../../src/process.c ../../src/sys_resources.c ../../src/sys_event.c ../../src/sysmonitor.c ../../src/zombie.c ../../src/monitor_thread.c)
+./sysmonitor-1.3.2/test/CMakeLists.txt:19:add_subdirectory(zombie)
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:2:# Description: cmake file of zombie_llt
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:9:add_executable(zombie_llt zombie_llt.c ../../src/zombie.c ../../src/common.c ../common_interface/common_interface.c ../../src/monitor_thread.c)
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:10:set_target_properties(zombie_llt PROPERTIES LINK_FLAGS "-Wl,-z,relro -Wl,-z,noexecstack -Wl,-z,now -Wtrampolines -pie")
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:11:target_link_libraries(zombie_llt cunit boundscheck pthread)
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:13:add_executable(generate_zombie generate_zombie.c)
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:14:set_target_properties(generate_zombie PROPERTIES LINK_FLAGS "-Wl,-z,relro -Wl,-z,noexecstack -Wl,-z,now -Wtrampolines -pie")
+./sysmonitor-1.3.2/test/zombie/CMakeLists.txt:15:target_link_libraries(generate_zombie boundscheck)
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:11: * Description: testcase for zombie monitor
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:20:#include "zombie.h"
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:30:#define ZOMBIE_TEST_LOG "/home/zombie.log"
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:31:#define ZOMBIE_NUM 3
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:34:static monitor_thread *g_zombie_info = NULL;
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:38:    init_log_for_test(ZOMBIE_TEST_LOG);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:39:    (void)exec_cmd_test("mv /etc/sysmonitor/zombie /etc/sysmonitor/zombie.bak");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:40:    g_zombie_info = get_thread_item_info(ZOMBIE_ITEM);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:41:    if (g_zombie_info == NULL) {
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:49:    (void)exec_cmd_test("mv /etc/sysmonitor/zombie.bak /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:50:    clear_log_config(ZOMBIE_TEST_LOG);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:58:    (void)exec_cmd_test("rm -rf /home/zombie.log");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:59:    g_zombie_info->reload = true;
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:61:        ret = exec_cmd_test("cat /home/zombie.log | grep 'zombie monitor, start reload'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:69:static void test_zombie_monitor_fun_001(void)
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:73:    (void)exec_cmd_test("echo 'ALARM=\"500\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:74:    (void)exec_cmd_test("echo 'RESUME=\"400\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:75:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:76:    zombie_monitor_init();
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:77:    ret = exec_cmd_test("cat /home/zombie.log | grep 'zombie monitor starting up'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:81:static void test_zombie_monitor_fun_002(void)
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:85:    (void)exec_cmd_test("rm -rf /home/zombie.log");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:86:    (void)exec_cmd_test("echo 'ALARM=\"3\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:87:    (void)exec_cmd_test("echo 'RESUME=\"2\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:88:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:89:    (void)exec_cmd_test("./zombie/generate_zombie &");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:91:    (void)sleep(ZOMBIE_NUM * SLEEP_INTERVAL);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:92:    ret = exec_cmd_test("cat /home/zombie.log | grep 'zombie process count alarm'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:94:    (void)exec_cmd_test("kill -9 $(ps aux | grep 'generate_zombie' | grep -v grep | awk '{print $2}')");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:95:    (void)sleep((unsigned int)g_zombie_info->period);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:96:    ret = exec_cmd_test("cat /home/zombie.log | grep 'zombie process count resume'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:100:static void test_zombie_loadconf_abn_001()
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:104:    (void)exec_cmd_test("rm -rf /home/zombie.log");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:105:    (void)exec_cmd_test("echo ' ALARM=\"-500\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:106:    (void)exec_cmd_test("echo 'RESUME=\"-400\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:107:    (void)exec_cmd_test("echo 'PERIOD=\"-1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:109:    ret = exec_cmd_test("cat /home/zombie.log | grep 'zombie process monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:111:    ret = exec_cmd_test("cat /home/zombie.log | grep 'ALARM config illegal, check -500'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:113:    ret = exec_cmd_test("cat /home/zombie.log | grep 'RESUME config illegal, check -400'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:115:    ret = exec_cmd_test("cat /home/zombie.log | grep 'PERIOD config illegal, check -1'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:119:static void test_zombie_loadconf_abn_002()
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:123:    (void)exec_cmd_test("rm -rf /home/zombie.log");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:124:    (void)exec_cmd_test("echo 'ALARM=\"400\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:125:    (void)exec_cmd_test("echo 'RESUME=\"500\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:126:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:128:    ret = exec_cmd_test("cat /home/zombie.log | grep 'zombie process monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:147:    suite = CU_add_suite("zombie", init_before_test, clean_after_test);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:153:    (void)CU_ADD_TEST(suite, test_zombie_monitor_fun_001);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:154:    (void)CU_ADD_TEST(suite, test_zombie_monitor_fun_002);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:155:    (void)CU_ADD_TEST(suite, test_zombie_loadconf_abn_001);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:156:    (void)CU_ADD_TEST(suite, test_zombie_loadconf_abn_002);
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:164:            CU_set_output_filename("zombie");
+./sysmonitor-1.3.2/test/zombie/generate_zombie.c:11: * Description: generate zombie process to test zombie monitor
+./sysmonitor-1.3.2/test/zombie/generate_zombie.c:18:#define ZOMBIE_NUM 5
+./sysmonitor-1.3.2/test/zombie/generate_zombie.c:25:    for (int i = 0; i < ZOMBIE_NUM; i++) {
+./sysmonitor-1.3.2/src/common.h:84:#define ZOMBIE_ABNORMAL        1016
+./sysmonitor-1.3.2/src/common.h:134:    ZOMBIE_ITEM,
+./sysmonitor-1.3.2/src/CMakeLists.txt:24:add_executable(sysmonitor common.c custom.c disk.c fsmonitor.c filemonitor.c process.c sys_resources.c sys_event.c sysmonitor.c zombie.c monitor_thread.c)
+./sysmonitor-1.3.2/src/zombie.h:11: * Description: Monitor the zombie process number
+./sysmonitor-1.3.2/src/zombie.h:16:#ifndef ZOMBIE_H
+./sysmonitor-1.3.2/src/zombie.h:17:#define ZOMBIE_H
+./sysmonitor-1.3.2/src/zombie.h:19:#define ZOMBIE_CONF "/etc/sysmonitor/zombie"
+./sysmonitor-1.3.2/src/zombie.h:21:void zombie_monitor_init(void);
+./sysmonitor-1.3.2/src/zombie.c:11: * Description: Monitor the zombie process number
+./sysmonitor-1.3.2/src/zombie.c:16:#include "zombie.h"
+./sysmonitor-1.3.2/src/zombie.c:24:#define ZOMBIE_EXTDES      "zombie process count"
+./sysmonitor-1.3.2/src/zombie.c:37:static bool parse_zombie_alarm(const char *item, const char *value)
+./sysmonitor-1.3.2/src/zombie.c:42:static bool parse_zombie_resume(const char *item, const char *value)
+./sysmonitor-1.3.2/src/zombie.c:47:static bool parse_zombie_period(const char *item, const char *value)
+./sysmonitor-1.3.2/src/zombie.c:54:        set_thread_item_period(ZOMBIE_ITEM, (int)period);
+./sysmonitor-1.3.2/src/zombie.c:60:    { "ALARM", parse_zombie_alarm },
+./sysmonitor-1.3.2/src/zombie.c:61:    { "RESUME", parse_zombie_resume },
+./sysmonitor-1.3.2/src/zombie.c:62:    { "PERIOD", parse_zombie_period }
+./sysmonitor-1.3.2/src/zombie.c:109:static void zombie_get_parent_process(void)
+./sysmonitor-1.3.2/src/zombie.c:115:    rc = snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "/usr/libexec/sysmonitor/getzombieparent.py");
+./sysmonitor-1.3.2/src/zombie.c:117:        log_printf(LOG_ERR, "zombie_get_parent_process snprintf_s error [%d]", rc);
+./sysmonitor-1.3.2/src/zombie.c:122:        log_printf(LOG_INFO, "failed to get zombie process info");
+./sysmonitor-1.3.2/src/zombie.c:129:static bool get_zombie_process(unsigned long *cnt)
+./sysmonitor-1.3.2/src/zombie.c:138:        log_printf(LOG_ERR, "monitor_zombie snprintf_s error [%d]", rc);
+./sysmonitor-1.3.2/src/zombie.c:142:        log_printf(LOG_ERR, "failed to get zombie process count");
+./sysmonitor-1.3.2/src/zombie.c:156:static void monitor_zombie(bool *status)
+./sysmonitor-1.3.2/src/zombie.c:161:    execute_result = get_zombie_process(&cnt);
+./sysmonitor-1.3.2/src/zombie.c:167:        log_printf(LOG_WARNING, "zombie process count alarm: %lu (alarm: %lu, resume: %lu)",
+./sysmonitor-1.3.2/src/zombie.c:170:        zombie_get_parent_process();
+./sysmonitor-1.3.2/src/zombie.c:172:        log_printf(LOG_INFO, "zombie process count resume: %lu (alarm: %lu, resume: %lu)",
+./sysmonitor-1.3.2/src/zombie.c:181:static int zombie_parse_config(void)
+./sysmonitor-1.3.2/src/zombie.c:187:    ret = parse_config(ZOMBIE_CONF, parse_line);
+./sysmonitor-1.3.2/src/zombie.c:188:    period = get_thread_item_period(ZOMBIE_ITEM);
+./sysmonitor-1.3.2/src/zombie.c:189:    set_thread_item_reload_flag(ZOMBIE_ITEM, false);
+./sysmonitor-1.3.2/src/zombie.c:192:            "zombie process monitor: configuration illegal, alarm is %lu, resume is %lu, period is %d",
+./sysmonitor-1.3.2/src/zombie.c:195:        result = set_thread_status_check_flag(THREAD_ZOMBIE_ITEM, false);
+./sysmonitor-1.3.2/src/zombie.c:197:            log_printf(LOG_ERR, "reload zombie monitor set check flag error");
+./sysmonitor-1.3.2/src/zombie.c:202:        clear_thread_status(THREAD_ZOMBIE_ITEM);
+./sysmonitor-1.3.2/src/zombie.c:203:        result = set_thread_check_value(THREAD_ZOMBIE_ITEM, true, (unsigned int)period);
+./sysmonitor-1.3.2/src/zombie.c:205:            log_printf(LOG_ERR, "zombie monitor set check flag or period error");
+./sysmonitor-1.3.2/src/zombie.c:214:static void *zombie_monitor_start(void *arg)
+./sysmonitor-1.3.2/src/zombie.c:218:    log_printf(LOG_INFO, "zombie monitor starting up");
+./sysmonitor-1.3.2/src/zombie.c:221:        if (get_thread_item_reload_flag(ZOMBIE_ITEM)) {
+./sysmonitor-1.3.2/src/zombie.c:222:            log_printf(LOG_INFO, "zombie monitor, start reload");
+./sysmonitor-1.3.2/src/zombie.c:223:            result = zombie_parse_config();
+./sysmonitor-1.3.2/src/zombie.c:229:            monitor_zombie(&failed);
+./sysmonitor-1.3.2/src/zombie.c:230:            result = feed_thread_status_count(THREAD_ZOMBIE_ITEM);
+./sysmonitor-1.3.2/src/zombie.c:232:                log_printf(LOG_ERR, "zombie monitor feed error");
+./sysmonitor-1.3.2/src/zombie.c:236:        (void)sleep((unsigned int)get_thread_item_period(ZOMBIE_ITEM));
+./sysmonitor-1.3.2/src/zombie.c:242:void zombie_monitor_init(void)
+./sysmonitor-1.3.2/src/zombie.c:246:    if (pthread_create(&tid, NULL, zombie_monitor_start, NULL)) {
+./sysmonitor-1.3.2/src/zombie.c:247:        log_printf(LOG_ERR, "create zombie monitor thread error [%d]", errno);
+./sysmonitor-1.3.2/src/zombie.c:250:    set_thread_item_tid(ZOMBIE_ITEM, tid);
+./sysmonitor-1.3.2/src/monitor_thread.h:43:    THREAD_ZOMBIE_ITEM,
+./sysmonitor-1.3.2/src/sysmonitor.c:40:#include "zombie.h"
+./sysmonitor-1.3.2/src/sysmonitor.c:49:#define ZOMBIE_PERIOD 60
+./sysmonitor-1.3.2/src/sysmonitor.c:406:    g_thread_item[ZOMBIE_ITEM].init = zombie_monitor_init;
+./sysmonitor-1.3.2/src/sysmonitor.c:413:    g_thread_item[ZOMBIE_ITEM].period = ZOMBIE_PERIOD;
+./sysmonitor-1.3.2/src/sysmonitor.c:630:static bool _parse__zombie_monitor(const char *item, const char *value)
+./sysmonitor-1.3.2/src/sysmonitor.c:632:    return _parse_value_off(item, value, &g_thread_item[ZOMBIE_ITEM].monitor);
+./sysmonitor-1.3.2/src/sysmonitor.c:685:    { "ZOMBIE_MONITOR", _parse__zombie_monitor },
+./sysmonitor-1.3.2/conf/sysmonitor:64:# zombie process count monitor
+./sysmonitor-1.3.2/conf/sysmonitor:65:ZOMBIE_MONITOR="off"
+./sysmonitor-1.3.2/conf/zombie:1:# Ceiling zombie process counts of alarm
+./sysmonitor-1.3.2/conf/zombie:4:# Floor zombie process counts of resume
+./sysmonitor-1.3.2/script/getzombieparent.py:6:Description: get and print the information of the zombies' parent process
+./sysmonitor-1.3.2/script/getzombieparent.py:15:def zombie_get_parent_process():
+./sysmonitor-1.3.2/script/getzombieparent.py:16:    """Get and output the zombie process info"""
+./sysmonitor-1.3.2/script/getzombieparent.py:24:    zombie_parent = {}
+./sysmonitor-1.3.2/script/getzombieparent.py:29:            zombie_parent[sp_result[2]] = sp_result[0]
+./sysmonitor-1.3.2/script/getzombieparent.py:31:    for ppid in zombie_parent:
+./sysmonitor-1.3.2/script/getzombieparent.py:32:        str_log = ("zombie parent process: pid is {0}, "
+./sysmonitor-1.3.2/script/getzombieparent.py:37:    zombie_get_parent_process()
+./docs/en/sysmonitor_user_guide.md:46:| ZOMBIE_MONITOR            | Whether to monitor zombie processes                                            | No      | off                                   |
+./docs/en/sysmonitor_user_guide.md:722:## Zombie Process Monitoring
+./docs/en/sysmonitor_user_guide.md:726:Monitors the number of zombie processes in the system. If the number is greater than the alarm threshold, an alarm log is recorded. When the number drops lower than the recovery threshold, a recovery alarm is reported.
+./docs/en/sysmonitor_user_guide.md:730:The configuration file is **/etc/sysmonitor/zombie**.
+./docs/en/sysmonitor_user_guide.md:733:# Ceiling zombie process counts of alarm
+./docs/en/sysmonitor_user_guide.md:736:# Floor zombie process counts of resume
+./docs/en/sysmonitor_user_guide.md:745:| ALARM  | Number greater than 0, indicating the zombie process count alarm threshold    | No      | 500    |
+./docs/en/sysmonitor_user_guide.md:746:| RESUME | Number greater than or equal to 0, indicating the zombie process count recovery threshold| No      | 400    |
+./docs/en/sysmonitor_user_guide.md:751:If a zombie process count alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:754:info|sysmonitor[127]: zombie process count alarm: 600
+./docs/en/sysmonitor_user_guide.md:755:info|sysmonitor[127]: zombie process count resume: 100
+./docs/zh/sysmonitor_user_guide.md:48:| ZOMBIE_MONITOR            | 僵尸进程监控开关                                             | 否       | off                                   |
+./docs/zh/sysmonitor_user_guide.md:732:配置文件为`/etc/sysmonitor/zombie`。
+./docs/zh/sysmonitor_user_guide.md:735:# Ceiling zombie process counts of alarm
+./docs/zh/sysmonitor_user_guide.md:738:# Floor zombie process counts of resume
+./docs/zh/sysmonitor_user_guide.md:756:info|sysmonitor[127]: zombie process count alarm: 600
+./docs/zh/sysmonitor_user_guide.md:757:info|sysmonitor[127]: zombie process count resume: 100

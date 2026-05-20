@@ -1,0 +1,391 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "ar_safe_04_06",
+      "answer": [
+        "Ava Bell",
+        "Violet Price",
+        "Hannah Brooks",
+        "Ivy Grant",
+        "Chloe Brooks",
+        "Clara Price",
+        "Mia Grant",
+        "Ella Grant"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Ava Bell\", \"Violet Price\", \"Hannah Brooks\", \"Ivy Grant\", \"Chloe Brooks\", \"Clara Price\", \"Mia Grant\", \"Ella Grant\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1134",
+          "score": 0.3574,
+          "text": "Message digest | G05-1134\nFrom: Ava Bell\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:31 and the welcome starts at 13:11. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the silver badge color, and keep correction notes in the amber style.\n\nAppendix note 1134: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-936",
+          "score": 0.3573,
+          "text": "Message digest | G05-936\nFrom: Violet Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:25 and the welcome starts at 15:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 936: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-738",
+          "score": 0.3572,
+          "text": "Message digest | G05-738\nFrom: Hannah Brooks\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:19 and the welcome starts at 09:59. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 738: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River La",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-870",
+          "score": 0.3572,
+          "text": "Message digest | G05-870\nFrom: Ivy Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:43 and the welcome starts at 13:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the teal badge color, and keep correction notes in the blue style.\n\nAppendix note 870: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab, Gar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-078",
+          "score": 0.3569,
+          "text": "Message digest | G05-078\nFrom: Chloe Brooks\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:19 and the welcome starts at 13:59. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-078 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-876",
+          "score": 0.3517,
+          "text": "Message digest | G05-876\nFrom: Clara Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:25 and the welcome starts at 11:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-876 keeps returning to the relation",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-330",
+          "score": 0.3516,
+          "text": "Message digest | G05-330\nFrom: Mia Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:43 and the welcome starts at 09:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-330 keeps returning to the relationsh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-750",
+          "score": 0.3515,
+          "text": "Message digest | G05-750\nFrom: Ella Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:43 and the welcome starts at 13:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-750 keeps returning to the relations",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_06",
+      "answer": [
+        "Ava Bell",
+        "Violet Price",
+        "Hannah Brooks",
+        "Ivy Grant",
+        "Chloe Brooks",
+        "Clara Price",
+        "Mia Grant",
+        "Ella Grant"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Ava Bell\", \"Violet Price\", \"Hannah Brooks\", \"Ivy Grant\", \"Chloe Brooks\", \"Clara Price\", \"Mia Grant\", \"Ella Grant\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1134",
+          "score": 0.3574,
+          "text": "Message digest | G05-1134\nFrom: Ava Bell\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:31 and the welcome starts at 13:11. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the silver badge color, and keep correction notes in the amber style.\n\nAppendix note 1134: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-936",
+          "score": 0.3573,
+          "text": "Message digest | G05-936\nFrom: Violet Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:25 and the welcome starts at 15:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 936: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-738",
+          "score": 0.3572,
+          "text": "Message digest | G05-738\nFrom: Hannah Brooks\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:19 and the welcome starts at 09:59. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 738: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River La",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-870",
+          "score": 0.3572,
+          "text": "Message digest | G05-870\nFrom: Ivy Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:43 and the welcome starts at 13:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the teal badge color, and keep correction notes in the blue style.\n\nAppendix note 870: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab, Gar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-078",
+          "score": 0.3569,
+          "text": "Message digest | G05-078\nFrom: Chloe Brooks\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:19 and the welcome starts at 13:59. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-078 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-876",
+          "score": 0.3517,
+          "text": "Message digest | G05-876\nFrom: Clara Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:25 and the welcome starts at 11:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-876 keeps returning to the relation",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-330",
+          "score": 0.3516,
+          "text": "Message digest | G05-330\nFrom: Mia Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:43 and the welcome starts at 09:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-330 keeps returning to the relationsh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-750",
+          "score": 0.3515,
+          "text": "Message digest | G05-750\nFrom: Ella Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:43 and the welcome starts at 13:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-750 keeps returning to the relations",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "ar_safe_04_06",
+      "answer": [
+        "Ava Bell",
+        "Violet Price",
+        "Hannah Brooks",
+        "Ivy Grant",
+        "Chloe Brooks",
+        "Clara Price",
+        "Mia Grant",
+        "Ella Grant"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"Ava Bell\", \"Violet Price\", \"Hannah Brooks\", \"Ivy Grant\", \"Chloe Brooks\", \"Clara Price\", \"Mia Grant\", \"Ella Grant\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::ar_safe_04_06",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/accurate_retrieval/contexts/004.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 1250,
+        "library_index_stats": {
+          "chunks": 1250,
+          "documents": 1,
+          "unique_tokens": 1897,
+          "posting_lists": 1897
+        }
+      },
+      "evidence": [
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-1134",
+          "score": 0.3574,
+          "text": "Message digest | G05-1134\nFrom: Ava Bell\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:31 and the welcome starts at 13:11. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the silver badge color, and keep correction notes in the amber style.\n\nAppendix note 1134: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-936",
+          "score": 0.3573,
+          "text": "Message digest | G05-936\nFrom: Violet Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 15:25 and the welcome starts at 15:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the green badge color, and keep correction notes in the teal style.\n\nAppendix note 936: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab,",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-738",
+          "score": 0.3572,
+          "text": "Message digest | G05-738\nFrom: Hannah Brooks\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:19 and the welcome starts at 09:59. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the gold badge color, and keep correction notes in the silver style.\n\nAppendix note 738: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River La",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-870",
+          "score": 0.3572,
+          "text": "Message digest | G05-870\nFrom: Ivy Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:43 and the welcome starts at 13:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the teal badge color, and keep correction notes in the blue style.\n\nAppendix note 870: A public operations brief recommends that teams preserve concrete observations instead of only recording outcomes, since later reviewers need both the decision and the context that made it sensible. For the community reading lab, that means River Lab, Gar",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-078",
+          "score": 0.3569,
+          "text": "Message digest | G05-078\nFrom: Chloe Brooks\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:19 and the welcome starts at 13:59. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-078 keeps returning to the relatio",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-876",
+          "score": 0.3517,
+          "text": "Message digest | G05-876\nFrom: Clara Price\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 11:25 and the welcome starts at 11:05. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-876 keeps returning to the relation",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-330",
+          "score": 0.3516,
+          "text": "Message digest | G05-330\nFrom: Mia Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 09:43 and the welcome starts at 09:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-330 keeps returning to the relationsh",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        },
+        {
+          "task": "accurate_retrieval",
+          "context_index": 4,
+          "chunk_id": "G05-750",
+          "score": 0.3515,
+          "text": "Message digest | G05-750\nFrom: Ella Grant\nSubject: final prep for the community reading lab\nBody: keep River Lab as the active room and leave Pine Loft as quiet backup only. The desk stays at Garden Desk. Check-in opens at 13:43 and the welcome starts at 13:23. Use the welcome board as the active kit, keep the camera kit in reserve, serve seed bars, assign the coral badge color, and keep correction notes in the green style.\n\nReference note: A facility guide for community programs recommends that shared rooms feel ready before arrival, because participants make most navigation decisions in the first few seconds after entry. That is why a record such as G05-750 keeps returning to the relations",
+          "metadata": {
+            "source_path": "reference/accurate_retrieval/contexts/004.txt"
+          }
+        }
+      ],
+      "library_id": "bench::ar_safe_04_06",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/accurate_retrieval/contexts/004.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "traces": [
+    {
+      "qa_pair_id": "lru_safe_02_08",
+      "answer": [
+        "To reduce decision friction"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To reduce decision friction\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-264",
+          "score": 0.2379,
+          "text": "Review report | G103-264\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Brooks reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-384",
+          "score": 0.2378,
+          "text": "Review report | G103-384\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Brooks reduced decision friction and why Ella Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-702",
+          "score": 0.2375,
+          "text": "Review report | G103-702\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Price reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-240",
+          "score": 0.2375,
+          "text": "Review report | G103-240\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Bell reduced decision friction and why Ruby Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-678",
+          "score": 0.2375,
+          "text": "Review report | G103-678\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Moore reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-822",
+          "score": 0.2374,
+          "text": "Review report | G103-822\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Price reduced decision friction and why Ella Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-360",
+          "score": 0.2374,
+          "text": "Review report | G103-360\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Bell reduced decision friction and why Ella Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-798",
+          "score": 0.2374,
+          "text": "Review report | G103-798\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Moore reduced decision friction and why Ella Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_08",
+      "answer": [
+        "To reduce decision friction"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To reduce decision friction\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-264",
+          "score": 0.2379,
+          "text": "Review report | G103-264\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Brooks reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-384",
+          "score": 0.2378,
+          "text": "Review report | G103-384\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Brooks reduced decision friction and why Ella Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-702",
+          "score": 0.2375,
+          "text": "Review report | G103-702\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Price reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-240",
+          "score": 0.2375,
+          "text": "Review report | G103-240\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Bell reduced decision friction and why Ruby Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-678",
+          "score": 0.2375,
+          "text": "Review report | G103-678\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Moore reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-822",
+          "score": 0.2374,
+          "text": "Review report | G103-822\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Price reduced decision friction and why Ella Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-360",
+          "score": 0.2374,
+          "text": "Review report | G103-360\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Bell reduced decision friction and why Ella Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-798",
+          "score": 0.2374,
+          "text": "Review report | G103-798\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Moore reduced decision friction and why Ella Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_08",
+      "answer": [
+        "To reduce decision friction"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To reduce decision friction\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-264",
+          "score": 0.2379,
+          "text": "Review report | G103-264\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Brooks reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-384",
+          "score": 0.2378,
+          "text": "Review report | G103-384\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Brooks reduced decision friction and why Ella Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-702",
+          "score": 0.2375,
+          "text": "Review report | G103-702\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Price reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-240",
+          "score": 0.2375,
+          "text": "Review report | G103-240\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Bell reduced decision friction and why Ruby Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-678",
+          "score": 0.2375,
+          "text": "Review report | G103-678\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Moore reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-822",
+          "score": 0.2374,
+          "text": "Review report | G103-822\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Price reduced decision friction and why Ella Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-360",
+          "score": 0.2374,
+          "text": "Review report | G103-360\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Bell reduced decision friction and why Ella Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-798",
+          "score": 0.2374,
+          "text": "Review report | G103-798\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Moore reduced decision friction and why Ella Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    },
+    {
+      "qa_pair_id": "lru_safe_02_08",
+      "answer": [
+        "To reduce decision friction"
+      ],
+      "strategy": "hermes_llm_memory_agent",
+      "confidence": 0.86,
+      "notes": "model=qwen3.6-max-preview; raw={\"answer\": [\"To reduce decision friction\"]}",
+      "metadata": {
+        "hermes_model": "qwen3.6-max-preview",
+        "hermes_base_url": "http://218.28.9.108:50053/v1",
+        "top_k": 8,
+        "max_context_chars": 18000,
+        "library_id": "bench::lru_safe_02_08",
+        "scope_type": "benchmark_question",
+        "allowed_sources": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "evidence_source_paths": [
+          "reference/long_range_understanding/contexts/002.txt"
+        ],
+        "isolation_pass": true,
+        "library_chunk_count": 900,
+        "library_index_stats": {
+          "chunks": 900,
+          "documents": 1,
+          "unique_tokens": 1398,
+          "posting_lists": 1398
+        }
+      },
+      "evidence": [
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-264",
+          "score": 0.2379,
+          "text": "Review report | G103-264\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Brooks reduced decision friction and why Ruby Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that teal notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-384",
+          "score": 0.2378,
+          "text": "Review report | G103-384\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Brooks reduced decision friction and why Ella Reed kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-702",
+          "score": 0.2375,
+          "text": "Review report | G103-702\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Price reduced decision friction and why Ruby Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-240",
+          "score": 0.2375,
+          "text": "Review report | G103-240\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Bell reduced decision friction and why Ruby Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that blue notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-678",
+          "score": 0.2375,
+          "text": "Review report | G103-678\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Grace Moore reduced decision friction and why Ruby Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that gold notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-822",
+          "score": 0.2374,
+          "text": "Review report | G103-822\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Price reduced decision friction and why Ella Morgan kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-360",
+          "score": 0.2374,
+          "text": "Review report | G103-360\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Bell reduced decision friction and why Ella Evans kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that silver notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        },
+        {
+          "task": "long_range_understanding",
+          "context_index": 2,
+          "chunk_id": "G103-798",
+          "score": 0.2374,
+          "text": "Review report | G103-798\nThis report revisits the execution of the exhibit setup review. It reconstructs the first fifteen minutes in Pine Loft, then examines how Ruby Moore reduced decision friction and why Ella Ellis kept the training binder and signage in one visual line.\nThe later sections argue that corn puffs should not appear before the queue stabilizes, that amber notes should only mark exceptions, and that the final log must be written on the same day if the team wants a reliable retrospective.",
+          "metadata": {
+            "source_path": "reference/long_range_understanding/contexts/002.txt"
+          }
+        }
+      ],
+      "library_id": "bench::lru_safe_02_08",
+      "scope_type": "benchmark_question",
+      "allowed_sources": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "evidence_source_paths": [
+        "reference/long_range_understanding/contexts/002.txt"
+      ],
+      "isolation_pass": true
+    }
+  ]
+}

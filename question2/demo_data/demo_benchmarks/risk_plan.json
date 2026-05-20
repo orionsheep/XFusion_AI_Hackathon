@@ -1,0 +1,92 @@
+{
+  "root": "D:\\Obsidian\\OneDrive\\文档\\赛题2\\demo_benchmarks\\benchmark_risk",
+  "moves": [
+    {
+      "source": "budget.xlsm",
+      "target_dir": "Review/Risky",
+      "target_name": "budget.xlsm",
+      "category": "security-risk",
+      "confidence": 0.98,
+      "risk_level": "review",
+      "reasons": [
+        "Macro-enabled Office document requires review."
+      ],
+      "flags": [
+        "security-risk",
+        "macro-document",
+        "needs-review"
+      ]
+    },
+    {
+      "source": "cleanup.ps1",
+      "target_dir": "Review/Risky",
+      "target_name": "cleanup.ps1",
+      "category": "security-risk",
+      "confidence": 0.98,
+      "risk_level": "review",
+      "reasons": [
+        "Executable or script file type requires review before moving."
+      ],
+      "flags": [
+        "security-risk",
+        "executable-or-script",
+        "needs-review"
+      ]
+    },
+    {
+      "source": "copy_a.txt",
+      "target_dir": "Documents/General",
+      "target_name": "copy_a.txt",
+      "category": "document",
+      "confidence": 0.68,
+      "risk_level": "safe",
+      "reasons": [
+        "Document file type detected."
+      ],
+      "flags": []
+    },
+    {
+      "source": "copy_b.txt",
+      "target_dir": "Review/Duplicates",
+      "target_name": "copy_b.txt",
+      "category": "duplicate",
+      "confidence": 0.99,
+      "risk_level": "review",
+      "reasons": [
+        "Same SHA-256 content was found in another file.",
+        "Marked for review only; SafeFile Agent never deletes duplicates automatically."
+      ],
+      "flags": [
+        "duplicate"
+      ]
+    },
+    {
+      "source": "invoice.pdf.exe",
+      "target_dir": "Review/Risky",
+      "target_name": "invoice.pdf.exe",
+      "category": "security-risk",
+      "confidence": 0.98,
+      "risk_level": "review",
+      "reasons": [
+        "Executable or script file type requires review before moving.",
+        "Double extension looks like a document or media file but ends as executable/script."
+      ],
+      "flags": [
+        "security-risk",
+        "executable-or-script",
+        "double-extension",
+        "needs-review"
+      ]
+    }
+  ],
+  "safety_notes": [
+    "Preview first: generated plans do not modify files.",
+    "No delete operations",
+    "Apply requires explicit confirmation.",
+    "Every confirmed run writes an undo log."
+  ],
+  "insights": [
+    "Scanned 5 files.",
+    "Detected 0 stale files."
+  ]
+}

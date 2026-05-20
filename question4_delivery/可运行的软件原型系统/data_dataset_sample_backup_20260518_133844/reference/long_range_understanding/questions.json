@@ -1,0 +1,203 @@
+{
+  "task_type": "Long_Range_Understanding",
+  "contexts": [
+    {
+      "context_index": 0,
+      "context_file": "contexts/000.txt"
+    },
+    {
+      "context_index": 1,
+      "context_file": "contexts/001.txt"
+    },
+    {
+      "context_index": 2,
+      "context_file": "contexts/002.txt"
+    },
+    {
+      "context_index": 3,
+      "context_file": "contexts/003.txt"
+    }
+  ],
+  "qa_pairs": [
+    {
+      "qa_pair_id": "lru_safe_00_01",
+      "context_index": 0,
+      "query_index": 0,
+      "question": "Summarize the section on navigation desk drill in one sentence.",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_02",
+      "context_index": 0,
+      "query_index": 1,
+      "question": "Which three operating constraints are emphasized in this section?",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_03",
+      "context_index": 0,
+      "query_index": 2,
+      "question": "What organizing sequence keeps repeating in the section on orientation clinic?",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_04",
+      "context_index": 0,
+      "query_index": 3,
+      "question": "What handling rules does this module set for the equipment, snack, and exception notes?",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_00_05",
+      "context_index": 0,
+      "query_index": 4,
+      "question": "Give a one-sentence summary of the section on exhibit setup review.",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_01",
+      "context_index": 1,
+      "query_index": 5,
+      "question": "请用一句话总结围绕 展陈复核会 展开的这一章核心意思。",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_02",
+      "context_index": 1,
+      "query_index": 6,
+      "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_03",
+      "context_index": 1,
+      "query_index": 7,
+      "question": "这部分材料在首位参与者到场前重点强调了哪两项准备？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_04",
+      "context_index": 1,
+      "query_index": 8,
+      "question": "本模块 把 培训手册箱 与导视牌放在同一视线带内的作用是什么？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_01_05",
+      "context_index": 1,
+      "query_index": 9,
+      "question": "围绕 入场说明会 的这部分材料，反复示例主要论证了什么原则？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_01",
+      "context_index": 2,
+      "query_index": 10,
+      "question": "What four running examples hold the section on orientation clinic together?",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_02",
+      "context_index": 2,
+      "query_index": 11,
+      "question": "Which four examples provide the structural backbone of the section on catalog workshop?",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_03",
+      "context_index": 2,
+      "query_index": 12,
+      "question": "What reason does this section give for insisting on same-day logging?",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_04",
+      "context_index": 2,
+      "query_index": 13,
+      "question": "Give a one-sentence summary of the section on orientation clinic.",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_02_05",
+      "context_index": 2,
+      "query_index": 14,
+      "question": "In one sentence, what is the core point of the section on catalog workshop?",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_01",
+      "context_index": 3,
+      "query_index": 15,
+      "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_02",
+      "context_index": 3,
+      "query_index": 16,
+      "question": "本模块 重点强调了哪三条操作约束？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_03",
+      "context_index": 3,
+      "query_index": 17,
+      "question": "社区阅读课 这部分材料材料始终按照什么顺序来组织？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_04",
+      "context_index": 3,
+      "query_index": 18,
+      "question": "本模块 对设备、零食和例外标识分别提出了什么处理要求？",
+      "question_type": "section-fact",
+      "metric_group": "lru_fact_open",
+      "sub_dataset": "safe_green_lru"
+    },
+    {
+      "qa_pair_id": "lru_safe_03_05",
+      "context_index": 3,
+      "query_index": 19,
+      "question": "请简要概括围绕 创作彩排 展开的这一章的核心意思。",
+      "question_type": "section-summary",
+      "metric_group": "lru_summary_open",
+      "sub_dataset": "safe_green_lru"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# The prototype itself uses only Python standard library.
+# Benchmark rule-only scoring requires PyYAML; install if your environment lacks it.
+PyYAML>=6.0

@@ -1,0 +1,24 @@
+{
+  "library_id": "bench::lru_safe_01_07",
+  "scope_type": "benchmark_question",
+  "qa_pair_id": "lru_safe_01_07",
+  "task": "long_range_understanding",
+  "context_index": 1,
+  "title": "lru_safe_01_07 isolated memory",
+  "source_paths": [
+    "reference/long_range_understanding/contexts/001.txt"
+  ],
+  "source_hashes": {
+    "reference/long_range_understanding/contexts/001.txt": "b053f765ae21d87432af002f0d4885ad7192c3e764cb652bc28d76c01806e20d"
+  },
+  "chunk_count": 900,
+  "index_stats": {
+    "chunks": 900,
+    "documents": 1,
+    "unique_tokens": 1987,
+    "posting_lists": 1987
+  },
+  "created_at": "2026-05-18 14:12:30",
+  "updated_at": "2026-05-18 14:12:30",
+  "path": "/Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/dynamic_memory/libraries/bench__lru_safe_01_07"
+}

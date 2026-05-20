@@ -1,0 +1,468 @@
+{
+  "entries": [
+    {
+      "prompt_hash": "7b78db593baa1df0e9d6c31ea636f53c693e740dd30cd4fc61c877141dd45038",
+      "qa_pair_id": "lru_safe_00_01",
+      "question_type": "section-summary",
+      "question": "Summarize the section on navigation desk drill in one sentence.",
+      "prediction": "[\"The section outlines the full operating arc of the navigation desk drill, detailing Sun Court's pre-arrival readiness, Studio Desk management, logistical examples like speaker placement and corn puff timing, and a breakdown of recurring failures into four themes, while emphasizing the need to preserve concrete observations alongside outcomes.\"]",
+      "ground_truth": [
+        "G101-001 frames navigation desk drill around making Sun Court feel ready before arrival, keeping the area around Studio Desk legible, sequencing the portable speaker and corn puffs, and reserving gold notes for exceptions."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:08:16.536128+00:00",
+      "response_text": "{\"score\":0.30,\"reason\":\"遗漏金笔记约束，添加四大主题等幻觉。\"}",
+      "response_json": {
+        "score": 0.3,
+        "reason": "遗漏金笔记约束，添加四大主题等幻觉。"
+      }
+    },
+    {
+      "prompt_hash": "6299d1933eebb207ba1fb618a65ec9e1d0c58163e6be7064955cb2f7e79c8c40",
+      "qa_pair_id": "lru_safe_00_08",
+      "question_type": "section-summary",
+      "question": "Give a one-sentence summary of the section on community reading lab.",
+      "prediction": "['The guide for the community reading lab is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort.']",
+      "ground_truth": [
+        "G101-372 uses River Lab, Garden Desk, welcome board, and seed bars to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:08:29.073554+00:00",
+      "response_text": "{\"score\":0.35,\"reason\":\"遗漏关键实体与工具，主体泛化\"}",
+      "response_json": {
+        "score": 0.35,
+        "reason": "遗漏关键实体与工具，主体泛化"
+      }
+    },
+    {
+      "prompt_hash": "c95257533f72d575fc429e01bfa30acb323a4b7073ec8300e98263387c991fc8",
+      "qa_pair_id": "lru_safe_00_04",
+      "question_type": "section-summary",
+      "question": "Summarize the section on orientation clinic in one sentence.",
+      "prediction": "['The orientation clinic guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort.']",
+      "ground_truth": [
+        "G101-159 uses Maple Room, Maple Desk, camera kit, and seed bars to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:08:30.366727+00:00",
+      "response_text": "{\"score\":0.50,\"reason\":\"遗漏具体编号与道具，核心论点流程一致\"}",
+      "response_json": {
+        "score": 0.5,
+        "reason": "遗漏具体编号与道具，核心论点流程一致"
+      }
+    },
+    {
+      "prompt_hash": "a63c1cf389d7b001509803dd25c1b3b99ed0c147b0450614fe37e1ed22165ed6",
+      "qa_pair_id": "lru_safe_00_12",
+      "question_type": "section-summary",
+      "question": "In one sentence, what is the core point of the section on orientation clinic?",
+      "prediction": "['The section argues that most confusion comes from noisy structure rather than missing effort, and organizes the orientation clinic around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes.']",
+      "ground_truth": [
+        "G101-585 uses Maple Room, Maple Desk, camera kit, and seed bars to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:08:30.990314+00:00",
+      "response_text": "{\"score\": 0.60, \"reason\": \"遗漏具体实体与工具，核心论点与流程准确\"}",
+      "response_json": {
+        "score": 0.6,
+        "reason": "遗漏具体实体与工具，核心论点与流程准确"
+      }
+    },
+    {
+      "prompt_hash": "f565a2c8cf3661c4d585055c5a72bae16de28fe39e2ebbc2439f82bde3a2d523",
+      "qa_pair_id": "lru_safe_00_16",
+      "question_type": "section-summary",
+      "question": "Summarize the section on orientation clinic in one sentence.",
+      "prediction": "['The orientation clinic guide is organized around a repeated sequence of readying the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than missing effort.']",
+      "ground_truth": [
+        "G101-795 uses Maple Room, Maple Desk, camera kit, and seed bars to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:09:08.048706+00:00",
+      "response_text": "{\"score\":0.55,\"reason\":\"缺失具体编号与道具，核心论点准确\"}",
+      "response_json": {
+        "score": 0.55,
+        "reason": "缺失具体编号与道具，核心论点准确"
+      }
+    },
+    {
+      "prompt_hash": "5df08b32dedfb6d1de38b3ee4a898c29b707c3137a72cde816e59275b137a81f",
+      "qa_pair_id": "lru_safe_01_01",
+      "question_type": "section-summary",
+      "question": "请用一句话总结围绕 展陈复核会 展开的这一章核心意思。",
+      "prediction": "['本章通过回顾展陈复核会的执行经验，重点探讨了空间入口状态、人流初期的信息密度处理及物资摆放的先后主次关系，并强调必须当天归档观察细节以保障复盘的真实性与流程优化。']",
+      "ground_truth": [
+        "G102-001 复盘了 展陈复核会 在 竹影坊 的前段执行，强调通过把 培训手册箱 与导视牌置于同一视线带来降低判断阻力，并要求当天完成记录回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:09:13.942866+00:00",
+      "response_text": "{\"score\": 0.42, \"reason\": \"遗漏关键实体与具体策略，覆盖不足\"}",
+      "response_json": {
+        "score": 0.42,
+        "reason": "遗漏关键实体与具体策略，覆盖不足"
+      }
+    },
+    {
+      "prompt_hash": "bdef45fe4fc192e8caac7c3d46ecb105a40c36da81957a75dd208cab67f0667a",
+      "qa_pair_id": "lru_safe_01_05",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+      "prediction": "['本章围绕编目工坊的全流程执行展开，系统阐述了场地提前就绪、导视与动线布置、物资摆放与发放时机、例外标识使用及常见失误归纳等实操细节与顺序安排。']",
+      "ground_truth": [
+        "G102-213 围绕 编目工坊 展开，要求先让 清风厅 呈现可进入状态，再统一 北门台 周边导视，并按顺序处理 标签机、牛奶饼，同时把 海蓝 标识限定为例外提示。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:09:21.348161+00:00",
+      "response_text": "{\"score\":0.45,\"reason\":\"过度泛化，遗漏全部关键实体与约束\"}",
+      "response_json": {
+        "score": 0.45,
+        "reason": "过度泛化，遗漏全部关键实体与约束"
+      }
+    },
+    {
+      "prompt_hash": "9ec85f009f32f477182f0158ca8347de18db898e4180786752b18a516c6b07c8",
+      "qa_pair_id": "lru_safe_01_09",
+      "question_type": "section-summary",
+      "question": "请简要概括围绕 导览台演练 展开的这一章的核心意思。",
+      "prediction": "['本章围绕导览台演练的全流程执行展开，涵盖书湾厅提前就绪要求、工坊台周边导视一致性维护、便携音箱摆放与牛奶饼发放时机及标识使用边界。最后归纳了四类常见失误，并强调必须当天完成观察记录以保留细节，通过具体安排示例说明物资与区域的相对顺序而非单纯罗列。']",
+      "ground_truth": [
+        "G102-426 围绕 导览台演练 展开，要求先让 书湾厅 呈现可进入状态，再统一 工坊台 周边导视，并按顺序处理 便携音箱、牛奶饼，同时把 湖青 标识限定为例外提示。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:09:46.422847+00:00",
+      "response_text": "{\"score\":0.20,\"reason\":\"凭空添加未提及事实与结论\"}",
+      "response_json": {
+        "score": 0.2,
+        "reason": "凭空添加未提及事实与结论"
+      }
+    },
+    {
+      "prompt_hash": "d83b47fbfcf499f2c25bdf72f7c884c5e8ed291758cd26ac5338e08889b6bbd3",
+      "qa_pair_id": "lru_safe_02_05",
+      "question_type": "section-summary",
+      "question": "In one sentence, what is the core point of the section on maker rehearsal?",
+      "prediction": "[\"The section reviews the maker rehearsal's execution by reconstructing the initial studio setup, analyzing strategies to reduce decision friction and align equipment, and establishing guidelines for snack timing, exception notes, and same-day logging to ensure a reliable retrospective.\"]",
+      "ground_truth": [
+        "G103-213 revisits the maker rehearsal by reconstructing the first fifteen minutes in North Studio, reducing decision friction, keeping the tablet cart aligned with signage, and requiring same-day logging."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:04.538662+00:00",
+      "response_text": "{\"score\":0.50,\"reason\":\"缺失关键实体与时间，含轻微幻觉\"}",
+      "response_json": {
+        "score": 0.5,
+        "reason": "缺失关键实体与时间，含轻微幻觉"
+      }
+    },
+    {
+      "prompt_hash": "bd1ce6c964a73f3aa07d4ca5c15abd13ad0d784adfd0ec2f0c0505572ad4ea38",
+      "qa_pair_id": "lru_safe_01_17",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+      "prediction": "['本章围绕编目工坊的全流程执行展开，详细说明了场地准备、动线标识布置、物资发放与例外处理，归纳了常见失误，并强调结合具体案例与当日观察记录以保留关键执行细节。']",
+      "ground_truth": [
+        "G102-849 围绕 编目工坊 展开，要求先让 清风厅 呈现可进入状态，再统一 北门台 周边导视，并按顺序处理 标签机、牛奶饼，同时把 青绿 标识限定为例外提示。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:10.042444+00:00",
+      "response_text": "{\"score\": 0.30, \"reason\": \"遗漏关键实体与约束，内容过度泛化\"}",
+      "response_json": {
+        "score": 0.3,
+        "reason": "遗漏关键实体与约束，内容过度泛化"
+      }
+    },
+    {
+      "prompt_hash": "5f762b4a718d30cddaabce3449793db6196663eb7c7032dbd8e6e2018212b11d",
+      "qa_pair_id": "lru_safe_01_13",
+      "question_type": "section-summary",
+      "question": "请用一句话总结围绕 导览台演练 展开的这一章核心意思。",
+      "prediction": "['本章围绕导览台演练的全流程执行展开，系统说明了场地预备、导视与物资的摆放顺序及发放时机、例外标识使用与常见失误，并强调通过当日详实记录与清晰的流程安排确保现场指引一目了然。']",
+      "ground_truth": [
+        "G102-636 围绕 导览台演练 展开，要求先让 书湾厅 呈现可进入状态，再统一 工坊台 周边导视，并按顺序处理 便携音箱、牛奶饼，同时把 湖青 标识限定为例外提示。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:14.446156+00:00",
+      "response_text": "{\"score\":0.42,\"reason\":\"无冲突但过度泛化，遗漏关键实体与约束\"}",
+      "response_json": {
+        "score": 0.42,
+        "reason": "无冲突但过度泛化，遗漏关键实体与约束"
+      }
+    },
+    {
+      "prompt_hash": "20b472a321726f0f790b1ddf5a09a8540795dfce965b5021aa1928a95ce34744",
+      "qa_pair_id": "lru_safe_02_09",
+      "question_type": "section-summary",
+      "question": "Summarize the section on exhibit setup review in one sentence.",
+      "prediction": "['The exhibit setup review section reconstructs the first fifteen minutes in Pine Loft, examines how team members reduced decision friction and aligned training materials, and argues for delaying corn puffs until the queue stabilizes, using colored notes only for exceptions, and completing the final log on the same day to ensure a reliable retrospective.']",
+      "ground_truth": [
+        "G103-426 revisits the exhibit setup review by reconstructing the first fifteen minutes in Pine Loft, reducing decision friction, keeping the training binder aligned with signage, and requiring same-day logging."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:10:52.546524+00:00",
+      "response_text": "{\"score\": 0.30, \"reason\": \"凭空添加未提及细节，存在幻觉\"}",
+      "response_json": {
+        "score": 0.3,
+        "reason": "凭空添加未提及细节，存在幻觉"
+      }
+    },
+    {
+      "prompt_hash": "007275a3a893f54a1d0b4981fa73d3c744ddda07f2c009ba5865934205ad62f6",
+      "qa_pair_id": "lru_safe_02_13",
+      "question_type": "section-summary",
+      "question": "Give a one-sentence summary of the section on exhibit setup review.",
+      "prediction": "['The exhibit setup review section reconstructs the first fifteen minutes in Pine Loft, examines how Brooks reduced decision friction and Reed kept training materials in one visual line, and argues that corn puffs should wait until the queue stabilizes, notes should only mark exceptions, and the final log must be written the same day for a reliable retrospective.']",
+      "ground_truth": [
+        "G103-636 revisits the exhibit setup review by reconstructing the first fifteen minutes in Pine Loft, reducing decision friction, keeping the training binder aligned with signage, and requiring same-day logging."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:11.828231+00:00",
+      "response_text": "{\"score\":0.20,\"reason\":\"含参考未提及事实，存在幻觉\"}",
+      "response_json": {
+        "score": 0.2,
+        "reason": "含参考未提及事实，存在幻觉"
+      }
+    },
+    {
+      "prompt_hash": "2ac6910f119df48d5de5e5414c1b8500daeef24ac27bf8ad334f9a987cc74def",
+      "qa_pair_id": "lru_safe_03_01",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 编目工坊 展开的这一章核心意思。",
+      "prediction": "['本章围绕编目工坊的全流程执行展开，依次说明场地就绪要求、导视布置、物资发放时机与常见失误，并强调记录各要素的先后与主次关系以便后续复盘。']",
+      "ground_truth": [
+        "G104-001 围绕 编目工坊 展开，要求先让 清风厅 呈现可进入状态，再统一 北门台 周边导视，并按顺序处理 标签机、燕麦饼，同时把 海蓝 标识限定为例外提示。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:14.554503+00:00",
+      "response_text": "{\"score\":0.35,\"reason\":\"遗漏全部关键实体与约束，泛化严重\"}",
+      "response_json": {
+        "score": 0.35,
+        "reason": "遗漏全部关键实体与约束，泛化严重"
+      }
+    },
+    {
+      "prompt_hash": "4d50ce81c7a608b67b3c487d61488565fed28f2160587807231a664926eb5952",
+      "qa_pair_id": "lru_safe_02_17",
+      "question_type": "section-summary",
+      "question": "In one sentence, what is the core point of the section on maker rehearsal?",
+      "prediction": "[\"The section reviews the maker rehearsal's execution by analyzing early setup and decision-making, while arguing that snacks should wait until the queue stabilizes, notes should only mark exceptions, and the final log must be written the same day to ensure a reliable retrospective.\"]",
+      "ground_truth": [
+        "G103-849 revisits the maker rehearsal by reconstructing the first fifteen minutes in North Studio, reducing decision friction, keeping the tablet cart aligned with signage, and requiring same-day logging."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:18.651300+00:00",
+      "response_text": "{\"score\": 0.20, \"reason\": \"捏造未发生细节，遗漏关键实体\"}",
+      "response_json": {
+        "score": 0.2,
+        "reason": "捏造未发生细节，遗漏关键实体"
+      }
+    },
+    {
+      "prompt_hash": "5bb20bdc050be659da617f1588ee40f4bd34228185d485da7bf44711510cddec",
+      "qa_pair_id": "lru_safe_03_08",
+      "question_type": "section-summary",
+      "question": "请简要概括围绕 入场说明会 展开的这一章的核心意思。",
+      "prediction": "['该章采用分段叙述（空间就绪、导视统一、签到秩序、留痕规则），并通过晨光室、枫林台、相机包、米香块四条线反复论证同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "G104-372 通过 晨光室、枫林台、相机包 和 米香块 四条线说明，不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:30.821636+00:00",
+      "response_text": "{\"score\":0.90,\"reason\":\"核心事实与结论一致，仅缺具体编号\"}",
+      "response_json": {
+        "score": 0.9,
+        "reason": "核心事实与结论一致，仅缺具体编号"
+      }
+    },
+    {
+      "prompt_hash": "50cb324749c126fa1cdac83adc467d7d2373fc45d3b04f5b927bed7f5886eeee",
+      "qa_pair_id": "lru_safe_03_04",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 社区阅读课 展开的这一章核心意思。",
+      "prediction": "['该章通过空间就绪、导视统一、签到秩序与留痕规则的分段叙述，反复论证了不要靠额外噪声而要靠清晰结构和当天完成的记录来解决流程问题的核心原则。']",
+      "ground_truth": [
+        "G104-159 通过 远山室、花园台、签到板 和 米香块 四条线说明，不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:33.174962+00:00",
+      "response_text": "{\"score\":0.65,\"reason\":\"核心结论一致但遗漏具体案例覆盖不足\"}",
+      "response_json": {
+        "score": 0.65,
+        "reason": "核心结论一致但遗漏具体案例覆盖不足"
+      }
+    },
+    {
+      "prompt_hash": "891c075b2d13ee06c967e85035d3762aa0ba0f6ad60816127a45a1c3b5fe4af6",
+      "qa_pair_id": "lru_safe_03_12",
+      "question_type": "section-summary",
+      "question": "请用一句话总结围绕 社区阅读课 展开的这一章核心意思。",
+      "prediction": "['该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "G104-585 通过 远山室、花园台、签到板 和 米香块 四条线说明，不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:11:57.014274+00:00",
+      "response_text": "{\"score\":0.55,\"reason\":\"遗漏具体编号与线索名，核心结论一致\"}",
+      "response_json": {
+        "score": 0.55,
+        "reason": "遗漏具体编号与线索名，核心结论一致"
+      }
+    },
+    {
+      "prompt_hash": "d5edb5c0d31726affd1c9eaf4d1aa0acd4da7696b936046205fd7ac40aa7ed50",
+      "qa_pair_id": "lru_safe_03_16",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 社区阅读课 展开的这一章核心意思。",
+      "prediction": "['该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "G104-795 通过 远山室、花园台、签到板 和 米香块 四条线说明，不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:02.227261+00:00",
+      "response_text": "{\"score\":0.65,\"reason\":\"结论一致，但遗漏具体编号与线索名称\"}",
+      "response_json": {
+        "score": 0.65,
+        "reason": "结论一致，但遗漏具体编号与线索名称"
+      }
+    },
+    {
+      "prompt_hash": "ca0f4257ac9625a78338796961a83e311de56f3749673b8c36e464f728091152",
+      "qa_pair_id": "lru_safe_04_01",
+      "question_type": "section-summary",
+      "question": "In one sentence, what is the core point of the section on maker rehearsal?",
+      "prediction": "[\"The section reviews the maker rehearsal's execution to demonstrate that reducing decision friction, arranging physical elements as a cohesive sequence rather than isolated items, and logging concrete observations on the same day are essential for structural clarity and reliable retrospectives.\"]",
+      "ground_truth": [
+        "G105-001 revisits the maker rehearsal by reconstructing the first fifteen minutes in North Studio, reducing decision friction, keeping the tablet cart aligned with signage, and requiring same-day logging."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:18.536178+00:00",
+      "response_text": "{\"score\":0.45,\"reason\":\"缺失编号地点时间等细节，覆盖不足\"}",
+      "response_json": {
+        "score": 0.45,
+        "reason": "缺失编号地点时间等细节，覆盖不足"
+      }
+    },
+    {
+      "prompt_hash": "4ca60b73d34c6e07b69ace0a26a2284d335ac155f8973ad86cf208b13e9edc68",
+      "qa_pair_id": "lru_safe_04_09",
+      "question_type": "section-summary",
+      "question": "Give a one-sentence summary of the section on navigation desk drill.",
+      "prediction": "['The section outlines the full operating arc of the navigation desk drill, covering pre-arrival readiness and Studio Desk management, detailing operational examples like speaker placement and apple chip timing, and concluding with four recurring failure themes: room readiness, sign consistency, check-in pace, and late documentation.']",
+      "ground_truth": [
+        "G105-453 frames navigation desk drill around making Sun Court feel ready before arrival, keeping the area around Studio Desk legible, sequencing the portable speaker and apple chips, and reserving amber notes for exceptions."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:31.641927+00:00",
+      "response_text": "{\"score\": 0.20, \"reason\": \"捏造失败主题结论，与参考严重冲突。\"}",
+      "response_json": {
+        "score": 0.2,
+        "reason": "捏造失败主题结论，与参考严重冲突。"
+      }
+    },
+    {
+      "prompt_hash": "2cce838533b002bd49b7aec66eac54f763769d8a9d7cb3802ff51d961c40468e",
+      "qa_pair_id": "lru_safe_04_08",
+      "question_type": "section-summary",
+      "question": "Summarize the section on orientation clinic in one sentence.",
+      "prediction": "['The orientation clinic guide is organized around a repeated sequence of preparing the room, unifying signs, calming the check-in path, and closing with written notes, arguing that most confusion stems from noisy structure rather than a lack of effort.']",
+      "ground_truth": [
+        "G105-395 uses Maple Room, Maple Desk, camera kit, and corn puffs to argue that most confusion comes from noisy structure rather than missing effort while the team readies the room, unifies signs, steadies check-in, and closes the day with written notes."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:45.182598+00:00",
+      "response_text": "{\"score\":0.75,\"reason\":\"核心论点与流程一致，省略具体道具与编号\"}",
+      "response_json": {
+        "score": 0.75,
+        "reason": "核心论点与流程一致，省略具体道具与编号"
+      }
+    },
+    {
+      "prompt_hash": "06c62d8ef28d76b6ff864e11babc00413fb4ae97b70b767b288f52fe421c7e47",
+      "qa_pair_id": "lru_safe_04_13",
+      "question_type": "section-summary",
+      "question": "In one sentence, what is the core point of the section on exhibit setup review?",
+      "prediction": "['The section argues that the exhibit setup review should reduce decision friction by arranging key elements as cohesive visual signals through revised sequence and placement rather than relying on repeated explanations, while also enforcing strict protocols for queue stabilization, exception marking, and same-day logging.']",
+      "ground_truth": [
+        "G105-676 revisits the exhibit setup review by reconstructing the first fifteen minutes in Pine Loft, reducing decision friction, keeping the training binder aligned with signage, and requiring same-day logging."
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:12:58.824982+00:00",
+      "response_text": "{\"score\": 0.35, \"reason\": \"遗漏关键实体与场景，存在协议幻觉\"}",
+      "response_json": {
+        "score": 0.35,
+        "reason": "遗漏关键实体与场景，存在协议幻觉"
+      }
+    },
+    {
+      "prompt_hash": "b5fa22359ee85454fde8ea10457879daad946f8e6e59e6981938abb9d9aa6912",
+      "qa_pair_id": "lru_safe_05_04",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 社区阅读课 展开的这一章核心意思。",
+      "prediction": "['本章通过分段叙述与四条线索反复论证了同一原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "G106-169 通过 远山室、花园台、签到板 和 牛奶饼 四条线说明，不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:19.219835+00:00",
+      "response_text": "{\"score\":0.50,\"reason\":\"结论一致，但缺具体线索名与编号\"}",
+      "response_json": {
+        "score": 0.5,
+        "reason": "结论一致，但缺具体线索名与编号"
+      }
+    },
+    {
+      "prompt_hash": "3fc75bbecb0d0a37adf6058ead427b9baef5273b4828bc5378eef8ddaf48ef32",
+      "qa_pair_id": "lru_safe_05_05",
+      "question_type": "section-summary",
+      "question": "请简要概括围绕 编目工坊 展开的这一章的核心意思。",
+      "prediction": "['本章围绕编目工坊的全流程执行展开，重点说明场地（清风厅、北门台）在参与者到场前的就绪状态与导视一致性，详细拆解标签机摆放、米香块发放时机及例外标识的使用边界。章节最后归纳了场地看似未就绪、指示冲突、签到发言过长及观察记录延迟四类常见失误，并强调必须当天完成观察记录以保留关键细节，通过具体案例示范流程与物资的相对顺序，而非单纯罗列清单。']",
+      "ground_truth": [
+        "G106-227 围绕 编目工坊 展开，要求先让 清风厅 呈现可进入状态，再统一 北门台 周边导视，并按顺序处理 标签机、米香块，同时把 暖金 标识限定为例外提示。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:22.386004+00:00",
+      "response_text": "{\"score\":0.35,\"reason\":\"后半段严重幻觉，遗漏关键顺序与实体\"}",
+      "response_json": {
+        "score": 0.35,
+        "reason": "后半段严重幻觉，遗漏关键顺序与实体"
+      }
+    },
+    {
+      "prompt_hash": "7e00ed0539ac6c1b0da46284b470074f8ce3b73c36035eb4acc81b980057c21f",
+      "qa_pair_id": "lru_safe_05_09",
+      "question_type": "section-summary",
+      "question": "请用一句话总结围绕 展陈复核会 展开的这一章核心意思。",
+      "prediction": "['本章通过复盘展陈复核会的执行经验与现场布置案例，强调了注重物资摆放顺序及必须当天完成观察记录以保留真实细节的方法论。']",
+      "ground_truth": [
+        "G106-453 复盘了 展陈复核会 在 竹影坊 的前段执行，强调通过把 培训手册箱 与导视牌置于同一视线带来降低判断阻力，并要求当天完成记录回写。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:47.154538+00:00",
+      "response_text": "{\"score\": 0.45, \"reason\": \"遗漏关键实体与核心方法，覆盖不足\"}",
+      "response_json": {
+        "score": 0.45,
+        "reason": "遗漏关键实体与核心方法，覆盖不足"
+      }
+    },
+    {
+      "prompt_hash": "8ab59a4880266a0c7d42e50492838b2de6fa30a8ee614eed441850d30cf0b3f3",
+      "qa_pair_id": "lru_safe_05_16",
+      "question_type": "section-summary",
+      "question": "请用一句话概括围绕 入场说明会 展开的这一章核心意思。",
+      "prediction": "['该章通过分段叙述与四条线索反复论证了同一核心原则：不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。']",
+      "ground_truth": [
+        "G106-844 通过 晨光室、枫林台、相机包 和 牛奶饼 四条线说明，不要靠额外噪声解决流程问题，而要靠更清楚的结构和当天完成的记录。"
+      ],
+      "prediction_variant": "raw",
+      "cached_at": "2026-05-18T07:13:57.172394+00:00",
+      "response_text": "{\"score\": 0.55, \"reason\": \"遗漏具体线索名与编号，核心结论一致\"}",
+      "response_json": {
+        "score": 0.55,
+        "reason": "遗漏具体线索名与编号，核心结论一致"
+      }
+    }
+  ],
+  "submission_name": "run_01",
+  "team_id": "run_01",
+  "task_type": "Long_Range_Understanding",
+  "sub_dataset": "safe_green_lru",
+  "metric_name": "llm_judge_summary"
+}

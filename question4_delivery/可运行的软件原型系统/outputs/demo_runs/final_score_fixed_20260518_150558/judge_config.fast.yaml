@@ -1,0 +1,20 @@
+enabled: true
+provider: openai_compatible
+auth:
+  api_key_env: LLM_API_KEY
+  api_key: null
+endpoint:
+  base_url: http://218.28.9.108:50053/v1
+request:
+  model: qwen3.6-max-preview
+  timeout_seconds: 180
+  max_retries: 3
+  extra_headers: {}
+  extra_body: {}
+runtime:
+  concurrency: 12
+  cache_dir: /Users/mychanging/Desktop/赛题4提交材料_最终交付_20260518_1236/可运行的软件原型系统/outputs/demo_runs/final_score_fixed_20260518_150558/judge_cache_fast
+  resume_from_cache: false
+output:
+  include_reason: true
+  reason_max_chars: 20

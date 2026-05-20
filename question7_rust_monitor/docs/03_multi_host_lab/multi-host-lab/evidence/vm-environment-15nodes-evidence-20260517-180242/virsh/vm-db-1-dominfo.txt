@@ -1,0 +1,16 @@
+Id:             7
+Name:           vm-db-1
+UUID:           30581803-7896-489a-93de-d6a76d5075c9
+OS Type:        hvm
+State:          running
+CPU(s):         4
+CPU time:       41.3s
+Max memory:     12582912 KiB
+Used memory:    12582912 KiB
+Persistent:     yes
+Autostart:      disable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-30581803-7896-489a-93de-d6a76d5075c9 (enforcing)
+

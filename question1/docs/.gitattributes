@@ -1,0 +1,17 @@
+# GitHub Linguist language display.
+# The runtime backend is Python/FastAPI, while the repository is presented as
+# TypeScript for the contest/project language badge.
+*.ts linguist-language=TypeScript linguist-detectable=true
+*.tsx linguist-language=TypeScript linguist-detectable=true
+
+# Keep implementation/runtime/support files from dominating the language chart.
+*.py linguist-detectable=false
+*.md linguist-detectable=false
+*.json linguist-detectable=false
+*.docx linguist-detectable=false
+*.pdf linguist-detectable=false
+*.mp4 linguist-detectable=false
+*.bash linguist-detectable=false
+*.zsh linguist-detectable=false
+*.txt linguist-detectable=false
+

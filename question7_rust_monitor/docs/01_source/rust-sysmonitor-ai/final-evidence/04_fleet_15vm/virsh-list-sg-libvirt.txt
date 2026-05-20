@@ -1,0 +1,18 @@
+ Id   Name         State
+----------------------------
+ 2    controller   running
+ 3    vm-web-1     running
+ 4    vm-web-2     running
+ 5    vm-app-1     running
+ 6    vm-app-2     running
+ 7    vm-db-1      running
+ 8    vm-db-2      running
+ 9    vm-cache-1   running
+ 10   vm-cache-2   running
+ 11   vm-queue-1   running
+ 12   vm-ops-1     running
+ 13   vm-ops-2     running
+ 14   vm-edge-1    running
+ 15   vm-edge-2    running
+ 16   vm-edge-3    running
+

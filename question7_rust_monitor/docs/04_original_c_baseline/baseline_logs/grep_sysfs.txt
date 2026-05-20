@@ -1,0 +1,1222 @@
+./sysmonitor-kmod.spec:58:mkdir -p %{buildroot}/etc/sysmonitor.d/
+./sysmonitor-kmod.spec:61:install -d %{buildroot}%{_sysconfdir}/sysconfig
+./sysmonitor-kmod.spec:62:install -d -m 700 %{buildroot}%{_sysconfdir}/sysmonitor/
+./sysmonitor-kmod.spec:63:install -d -m 700 %{buildroot}%{_sysconfdir}/sysmonitor/process
+./sysmonitor-kmod.spec:64:install -d -m 700 %{buildroot}/usr/libexec/sysmonitor
+./sysmonitor-kmod.spec:65:install -d -m 700 %{buildroot}%{_sysconfdir}/sysmonitor.d/
+./sysmonitor-kmod.spec:67:install -d -m 750 %{buildroot}/lib/modules/sysmonitor
+./sysmonitor-kmod.spec:68:install -d -m 750 %{buildroot}/usr/libexec/sysmonitor/data
+./sysmonitor-kmod.spec:70:install -m 600 conf/process/* %{buildroot}%{_sysconfdir}/sysmonitor/process
+./sysmonitor-kmod.spec:71:install -m 600 conf/signal %{buildroot}%{_sysconfdir}/sysmonitor
+./sysmonitor-kmod.spec:72:install -m 600 conf/network %{buildroot}%{_sysconfdir}/sysmonitor
+./sysmonitor-kmod.spec:73:install -m 500 src/sysmonitor %{buildroot}%{_bindir}
+./sysmonitor-kmod.spec:74:install -m 600 conf/sysmonitor %{buildroot}%{_sysconfdir}/sysconfig/sysmonitor
+./sysmonitor-kmod.spec:75:install -m 640 module/sysmonitor.ko %{buildroot}/lib/modules/sysmonitor
+./sysmonitor-kmod.spec:76:install -m 600 conf/disk %{buildroot}%{_sysconfdir}/sysmonitor/disk
+./sysmonitor-kmod.spec:77:install -m 600 conf/inode %{buildroot}%{_sysconfdir}/sysmonitor/inode
+./sysmonitor-kmod.spec:78:install -m 600 conf/file %{buildroot}%{_sysconfdir}/sysmonitor/file
+./sysmonitor-kmod.spec:79:install -m 600 conf/cpu %{buildroot}%{_sysconfdir}/sysmonitor/cpu
+./sysmonitor-kmod.spec:80:install -m 600 conf/memory %{buildroot}%{_sysconfdir}/sysmonitor/memory
+./sysmonitor-kmod.spec:81:install -m 600 conf/pscnt %{buildroot}%{_sysconfdir}/sysmonitor/pscnt
+./sysmonitor-kmod.spec:82:install -m 600 conf/iodelay %{buildroot}%{_sysconfdir}/sysmonitor/iodelay
+./sysmonitor-kmod.spec:83:install -m 600 conf/process_fd_conf %{buildroot}%{_sysconfdir}/sysmonitor/process_fd_conf
+./sysmonitor-kmod.spec:84:install -m 600 conf/sys_fd_conf %{buildroot}%{_sysconfdir}/sysmonitor/sys_fd_conf
+./sysmonitor-kmod.spec:85:install -m 600 conf/w_log_conf %{buildroot}%{_sysconfdir}/sysmonitor/w_log_conf
+./sysmonitor-kmod.spec:86:install -m 500 script/get_local_disk.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:87:install -m 500 script/check_sshd.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:88:install -m 500 script/check_dbus.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:89:install -m 600 conf/rsyslog.d/sysmonitor.conf %{buildroot}/etc/rsyslog.d/sysmonitor.conf
+./sysmonitor-kmod.spec:90:install -m 500 script/check_syslog.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:91:install -m 600 conf/logrotate.d/sysmonitor-logrotate %{buildroot}/usr/libexec/sysmonitor/sysmonitor-logrotate
+./sysmonitor-kmod.spec:92:install -m 500 script/sysmonitor_log_dump.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:93:install -m 500 script/check_cron.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:94:install -m 600 conf/clock_transition %{buildroot}%{_sysconfdir}/sysmonitor.d/clock_transition
+./sysmonitor-kmod.spec:95:install -m 500 script/clocktransition.py  %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:96:install -m 500 script/ko.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:97:install -m 500 script/rm_duplicat_conf.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:98:install -m 500 script/process_clock_data.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:100:install -m 600 conf/io_monitor %{buildroot}/etc/sysmonitor.d/
+./sysmonitor-kmod.spec:101:install -m 600 conf/zombie %{buildroot}%{_sysconfdir}/sysmonitor/zombie
+./sysmonitor-kmod.spec:102:install -m 500 script/getzombieparent.py %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:103:install -m 500 script/clean_remain_process.sh %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:105:mkdir -p  $RPM_BUILD_ROOT/usr/lib/systemd/system/multi-user.target.wants
+./sysmonitor-kmod.spec:106:mkdir -p  $RPM_BUILD_ROOT/etc/systemd/
+./sysmonitor-kmod.spec:107:install -m 600 conf/logind_monitor %{buildroot}%{_sysconfdir}/sysmonitor.d/
+./sysmonitor-kmod.spec:108:install -m 500 script/logind_clear.sh  %{buildroot}/usr/libexec/sysmonitor/
+./sysmonitor-kmod.spec:110:install -m 0600 service/sysmonitor.service $RPM_BUILD_ROOT/usr/lib/systemd/system/sysmonitor.service
+./sysmonitor-kmod.spec:111:ln -s ../sysmonitor.service $RPM_BUILD_ROOT/usr/lib/systemd/system/multi-user.target.wants/sysmonitor.service
+./sysmonitor-kmod.spec:130:	if [ -L /lib/modules/"$line"/weak-updates/sysmonitor/sysmonitor.ko ];then
+./sysmonitor-kmod.spec:131:		rm -rf /lib/modules/"$line"/weak-updates/sysmonitor
+./sysmonitor-kmod.spec:141:%dir %{_sysconfdir}/sysmonitor
+./sysmonitor-kmod.spec:142:%dir %{_sysconfdir}/sysmonitor/process
+./sysmonitor-kmod.spec:143:%dir %{_sysconfdir}/sysmonitor.d/
+./sysmonitor-kmod.spec:145:%dir /usr/libexec/sysmonitor
+./sysmonitor-kmod.spec:147:%dir %{_sysconfdir}/sysconfig
+./sysmonitor-kmod.spec:148:%dir %attr(0550,root,root) /lib/modules/sysmonitor
+./sysmonitor-kmod.spec:149:%config(noreplace) %{_sysconfdir}/sysconfig/sysmonitor
+./sysmonitor-kmod.spec:150:%config(noreplace) %{_sysconfdir}/sysmonitor/*
+./sysmonitor-kmod.spec:151:%config(noreplace) %{_sysconfdir}/sysmonitor/process/*
+./sysmonitor-kmod.spec:152:%{_bindir}/sysmonitor
+./sysmonitor-kmod.spec:154:/usr/libexec/sysmonitor/*
+./sysmonitor-kmod.spec:155:%attr(0500,root,root) /usr/libexec/sysmonitor/sysmonitor_log_dump.sh
+./sysmonitor-kmod.spec:156:%config(noreplace) %attr(0600,root,root) /usr/libexec/sysmonitor/sysmonitor-logrotate
+./sysmonitor-kmod.spec:157:%exclude /usr/libexec/sysmonitor/*.pyc
+./sysmonitor-kmod.spec:158:%exclude /usr/libexec/sysmonitor/*.pyo
+./sysmonitor-kmod.spec:159:%dir %attr(0700,root,root) /usr/libexec/sysmonitor/data
+./sysmonitor-kmod.spec:160:%attr(0400,root,root) /lib/modules/sysmonitor/sysmonitor.ko
+./sysmonitor-kmod.spec:162:%config(noreplace) /etc/rsyslog.d/sysmonitor.conf
+./sysmonitor-kmod.spec:164:%attr(0600,root,root)  /etc/sysmonitor.d/io_monitor
+./sysmonitor-kmod.spec:166:%config(noreplace) %{_sysconfdir}/sysmonitor.d/*
+./sysmonitor-kmod.spec:167:/usr/lib/systemd/system/sysmonitor.service
+./sysmonitor-kmod.spec:168:/usr/lib/systemd/system/multi-user.target.wants/sysmonitor.service
+./sysmonitor-1.3.2/test/process/process_llt.c:41:    (void)exec_cmd_test("mv /etc/sysmonitor/process /etc/sysmonitor/process-bak");
+./sysmonitor-1.3.2/test/process/process_llt.c:55:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:56:    (void)exec_cmd_test("mv /etc/sysmonitor/process-bak /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:70:    ret = exec_cmd_test("cat /home/process.log | grep '/etc/sysmonitor/process not exist'");
+./sysmonitor-1.3.2/test/process/process_llt.c:72:    (void)exec_cmd_test("mkdir -p /etc/sysmonitor && mkdir /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:73:    (void)exec_cmd_test("chmod -R 777 /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:76:    ret = exec_cmd_test("cat /home/process.log | grep '/etc/sysmonitor/process: bad file mode'");
+./sysmonitor-1.3.2/test/process/process_llt.c:78:    (void)exec_cmd_test("chmod -R 700 /etc/sysmonitor/process");
+./sysmonitor-1.3.2/test/process/process_llt.c:79:    (void)exec_cmd_test("touch /etc/sysmonitor/process/test1 && chmod 777 /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:84:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:92:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' > /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:93:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:94:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:95:    (void)exec_cmd_test("echo 'MONITOR_MODE=serial' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:96:    (void)exec_cmd_test("echo 'CHECK_AS_PARAM   =off' >> /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:104:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test4");
+./sysmonitor-1.3.2/test/process/process_llt.c:106:    (void)exec_cmd_test("echo 'NAME=sshd666' > /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:107:    (void)exec_cmd_test("echo 'USER=root' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:108:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:109:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:110:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:111:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:112:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=0' >> /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:120:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test6");
+./sysmonitor-1.3.2/test/process/process_llt.c:130:                        "1234567890123456789012345678901234567890123456789' > /etc/sysmonitor/process/test10");
+./sysmonitor-1.3.2/test/process/process_llt.c:137:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test10");
+./sysmonitor-1.3.2/test/process/process_llt.c:139:    (void)exec_cmd_test("echo 'NAME=!@#$%^&*()' > /etc/sysmonitor/process/test11");
+./sysmonitor-1.3.2/test/process/process_llt.c:146:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test11");
+./sysmonitor-1.3.2/test/process/process_llt.c:154:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:155:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:156:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:157:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:158:    (void)exec_cmd_test("echo 'MONITOR_MODE=unknown' >> /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:165:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test7");
+./sysmonitor-1.3.2/test/process/process_llt.c:167:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:168:    (void)exec_cmd_test("echo 'NAME=sshd888' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:169:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:170:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:171:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:176:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test8");
+./sysmonitor-1.3.2/test/process/process_llt.c:178:    (void)exec_cmd_test("echo 'NAME=sshd999' > /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:179:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:180:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/test.sh' >> /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:181:    (void)exec_cmd_test("echo 'STOP_COMMAND=/home/stop.sh' >> /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:189:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test9");
+./sysmonitor-1.3.2/test/process/process_llt.c:197:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' > /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:198:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:199:    (void)exec_cmd_test("echo 'NAME=sshd-test' >> /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:205:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test111");
+./sysmonitor-1.3.2/test/process/process_llt.c:207:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd-test1' > /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:208:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=systemctl status sshd-test1' >> /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:209:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd-test1' >> /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:210:    (void)exec_cmd_test("echo 'NAME=sshd-test1' >> /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:216:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test222");
+./sysmonitor-1.3.2/test/process/process_llt.c:218:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=sleep 1' > /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:219:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=sleep 35' >> /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:220:    (void)exec_cmd_test("echo 'STOP_COMMAND=sleep 1' >> /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:221:    (void)exec_cmd_test("echo 'NAME=test333' >> /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:228:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test333");
+./sysmonitor-1.3.2/test/process/process_llt.c:239:    (void)exec_cmd_test("echo '#test process monitor' > /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:240:    (void)exec_cmd_test("echo '    NAME=sshd111' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:241:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:242:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:243:    (void)exec_cmd_test("echo 'STOP_COMMAND=   systemctl restart sshd' >> /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:248:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test1");
+./sysmonitor-1.3.2/test/process/process_llt.c:251:    (void)exec_cmd_test("echo 'NAME=sshd111' > /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:252:    (void)exec_cmd_test("echo 'USER=test' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:253:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:254:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:255:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:256:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:257:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=10' >> /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:263:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test2");
+./sysmonitor-1.3.2/test/process/process_llt.c:265:    (void)exec_cmd_test("echo 'NAME=sshd222' > /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:266:    (void)exec_cmd_test("echo 'USER=test' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:267:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:268:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=systemctl restart sshd' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:269:    (void)exec_cmd_test("echo 'STOP_COMMAND=systemctl stop sshd' >> /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:275:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test3");
+./sysmonitor-1.3.2/test/process/process_llt.c:305:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:306:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:307:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:308:    (void)exec_cmd_test("echo 'STOP_COMMAND=/home/stop.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:309:    (void)exec_cmd_test("echo 'CHECK_AS_PARAM=on' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:345:    (void)exec_cmd_test("rm -rf /home/recover.sh && rm -rf /home/stop.sh && rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:350:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:351:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:352:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:353:    (void)exec_cmd_test("echo 'USE_CMD_ALARM=on' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:375:    (void)exec_cmd_test("echo 'ALARM_RECOVER_COMMAND=/home/alarm_recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:417:    (void)exec_cmd_test("echo 'ALARM_COMMAND=/home/alarm.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:451:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:456:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:457:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:458:    (void)exec_cmd_test("echo 'RECOVER_COMMAND=/home/recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:459:    (void)exec_cmd_test("echo 'STOP_COMMAND=/home/stop.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:460:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:461:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=1' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:492:    (void)exec_cmd_test("rm -rf /home/stop.sh && rm -rf /home/monitor.log && rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:500:    (void)exec_cmd_test("echo 'USE_CMD_ALARM=on' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:501:    (void)exec_cmd_test("echo 'ALARM_COMMAND=/home/alarm.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:506:    (void)exec_cmd_test("echo 'ALARM_RECOVER_COMMAND=/home/alarm_recover.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:549:    (void)exec_cmd_test("echo 'NAME=/home/test.sh' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:550:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/monitor.sh' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:579:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:586:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/*");
+./sysmonitor-1.3.2/test/process/process_llt.c:587:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:588:    (void)exec_cmd_test("echo 'NAME=testdbus' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:589:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:590:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=3' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:591:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/test_dbus.sh' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:623:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:630:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/*");
+./sysmonitor-1.3.2/test/process/process_llt.c:631:    (void)exec_cmd_test("echo 'USER=root' > /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:632:    (void)exec_cmd_test("echo 'NAME=testdbus' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:633:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:634:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=3' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:635:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=/home/test_dbus.sh' >> /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:668:    (void)exec_cmd_test("rm -f /etc/sysmonitor/process/testdbus");
+./sysmonitor-1.3.2/test/process/process_llt.c:690:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/process/process_llt.c:697:    (void)exec_cmd_test("echo 'cat >/etc/sysmonitor/process/paral${i} <<EOF' >> /home/prepare.sh");
+./sysmonitor-1.3.2/test/process/process_llt.c:724:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/paral* /home/monitor*.sh /home/monitor*.log");
+./sysmonitor-1.3.2/test/common_interface/common_interface.h:23:#define SIGCATCHMAK "/sys/module/sysmonitor/parameters/sigcatchmask"
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:262:    (void)exec_cmd_test("mv /usr/bin/sysmonitor /usr/bin/sysmonitor.del");
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:263:    (void)exec_cmd_test("mv /usr/bin/sysmonitor.back /usr/bin/sysmonitor");
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:265:    (void)exec_cmd_test("rm /usr/bin/sysmonitor.del -rf");
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:271:    (void)exec_cmd_test("mv /usr/bin/sysmonitor /usr/bin/sysmonitor.back");
+./sysmonitor-1.3.2/test/common_interface/common_interface.c:272:    (void)exec_cmd_test("cp ./sysmonitor/sysmonitor_test /usr/bin/sysmonitor");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:40:    (void)exec_cmd_test("mv /etc/sysmonitor.d /etc/sysmonitor.d-bak");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:53:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:54:    (void)exec_cmd_test("mv /etc/sysmonitor.d-bak /etc/sysmonitor.d");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:73:    ret = monitor_cmd(DEFAULT_USER_ID, "cat /home/custom.log | grep \"/etc/sysmonitor.d/ not exist\"", 0, NULL, true);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:76:    (void)exec_cmd_test("mkdir /etc/sysmonitor.d");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:78:    (void)snprintf_s(str, TEST_MAX_TEMPSTR, TEST_MAX_TEMPSTR - 1, "touch /etc/sysmonitor.d/%s", temp);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:80:    (void)exec_cmd_test("touch /etc/sysmonitor.d/aaa && chmod 777 /etc/sysmonitor.d/aaa");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:87:        "cat /home/custom.log | grep \"/etc/sysmonitor.d/aaa: bad file mode\"", 0, NULL, true);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:89:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/aaa*");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:128:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:129:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:130:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 600\"' >> /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:135:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"off\"' > /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:138:    (void)snprintf_s(temp, TEST_MAX_TEMPSTR, TEST_MAX_TEMPSTR - 1, "echo test > /etc/sysmonitor.d/config-test%s", name);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:144:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:146:    ret = exec_cmd_test("cat /home/custom.log | grep 'reload_task: /etc/sysmonitor.d/ not exist'");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:148:    (void)exec_cmd_test("mkdir -p /etc/sysmonitor.d");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:158:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test1"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:159:                        " && echo \"   #12345\" > /etc/sysmonitor.d/config-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:160:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test2"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:161:                        " && echo '(MONITOR_SWITCH)=\"on\"' > /etc/sysmonitor.d/config-test2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:162:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test3"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:164:                        " > /etc/sysmonitor.d/config-test3");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:165:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test4");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:168:                     "echo 'EXECSTART=\"%s\"' > /etc/sysmonitor.d/config-test4", str);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:170:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test5"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:171:                        " && echo 'MONITOR_SWITCH=\"On\"' > /etc/sysmonitor.d/config-test5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:172:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test6"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:173:                        " && echo 'TYPE=\"unknown\"' > /etc/sysmonitor.d/config-test6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:174:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test7"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:175:                        " && echo 'PERIOD=\"abc\"' > /etc/sysmonitor.d/config-test7");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:176:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test8"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:177:                        " && echo 'ENVIROMENTFILE=\"\"' > /etc/sysmonitor.d/config-test8");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:178:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test9");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:182:                     "echo 'ENVIROMENTFILE=\"%s\"' > /etc/sysmonitor.d/config-test9", name);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:184:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test10"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:185:                        " && echo 'EXECSTART=\"\"' > /etc/sysmonitor.d/config-test10");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:186:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test11"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:187:                        " && echo 'UNKNOWN=\"ON\"' > /etc/sysmonitor.d/config-test11");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:188:    (void)exec_cmd_test("touch /etc/sysmonitor.d/config-test12"
+./sysmonitor-1.3.2/test/custom/custom_llt.c:189:                        " && echo 'EXECSTARTPRE=\"\"' > /etc/sysmonitor.d/config-test12");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:192:    ret = exec_cmd_test("rm -rf /etc/sysmonitor.d/config-test*");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:203:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:204:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:205:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 600\"' >> /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:206:    (void)exec_cmd_test("echo 'ENVIROMENTFILE=\"/home/envfile\"' >> /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:224:    (void)exec_cmd_test("rm -rf /home/envfile && rm -rf /etc/sysmonitor.d/daemon-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:240:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:241:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:242:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 10\"' >> /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:243:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"off\"' > /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:244:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:245:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 10\"' >> /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:246:    (void)exec_cmd_test("echo 'PERIOD=\"20\"' >> /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:247:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic-test2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:248:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic-test2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:249:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 10\"' >> /etc/sysmonitor.d/periodic-test2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:250:    (void)exec_cmd_test("echo 'PERIOD=\"20\"' >> /etc/sysmonitor.d/periodic-test2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:258:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/periodic-test*");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:267:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:268:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:269:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 1\"' >> /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:276:    (void)exec_cmd_test("echo 'ENVIROMENTFILE=\"/home/env.log\"' >> /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:280:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:281:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:282:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 1\"' >> /etc/sysmonitor.d/daemon6");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:284:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/daemon6 && rm -rf /home/env.log");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:292:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon3");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:293:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon3");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:294:    (void)exec_cmd_test("echo 'EXECSTART=\"     \"' >> /etc/sysmonitor.d/daemon3");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:299:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/daemon3");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:301:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon4");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:302:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon4");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:307:                        "8 9 0\"' >> /etc/sysmonitor.d/daemon4");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:312:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/daemon4");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:315:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:316:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:317:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:322:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"off\"' > /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:323:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:324:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:329:    (void)exec_cmd_test("rm -rf /home/process_exit_test && rm -rf /etc/sysmonitor.d/daemon5");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:337:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:338:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:339:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 2\"' >> /etc/sysmonitor.d/daemon1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:346:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/daemon1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:351:    ret = exec_cmd_test("cat /home/custom.log | grep 'open /etc/sysmonitor.d/daemon1 error'");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:354:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:355:    (void)exec_cmd_test("echo 'TYPE=\"daemon\"' >> /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:356:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 3\"' >> /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:363:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"off\"' > /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:364:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:365:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 3\"' >> /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:366:    (void)exec_cmd_test("echo 'PERIOD=\"20\"' >> /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:375:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/daemon2");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:386:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:387:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:389:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:390:    (void)exec_cmd_test("echo 'PERIOD=\"3\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:398:    (void)exec_cmd_test("rm -rf /home/process_exit_test && rm -rf /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:402:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:403:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:404:    (void)exec_cmd_test("echo 'EXECSTART=\"122   \"' >> /etc/sysmonitor.d/periodic1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:405:    (void)exec_cmd_test("echo 'PERIOD=\"3\"' >> /etc/sysmonitor.d/periodic1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:411:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/periodic1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:422:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:423:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:424:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 3\"' >> /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:425:    (void)exec_cmd_test("echo 'PERIOD=\"3\"' >> /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:427:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:428:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:429:    (void)exec_cmd_test("echo 'EXECSTART=\"sleep 15\"' >> /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:430:    (void)exec_cmd_test("echo 'PERIOD=\"3\"' >> /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:433:                         "cp /etc/sysmonitor.d/periodic-test /etc/sysmonitor.d/test%d", i);
+./sysmonitor-1.3.2/test/custom/custom_llt.c:436:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/periodic-test");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:459:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/test*");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:460:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/periodic-test1");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:472:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:473:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:474:    (void)exec_cmd_test("echo 'EXECSTART=\"/bin/bash /home/test.sh\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:475:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:482:    (void)exec_cmd_test("rm -rf /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:486:    (void)exec_cmd_test("echo 'MONITOR_SWITCH=\"on\"' > /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:487:    (void)exec_cmd_test("echo 'TYPE=\"periodic\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:489:    (void)exec_cmd_test("echo 'EXECSTART=\"/home/process_exit_test\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:490:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/custom/custom_llt.c:501:    (void)exec_cmd_test("rm -rf /home/process_exit_test && rm -rf /etc/sysmonitor.d/periodic");
+./sysmonitor-1.3.2/test/sysmonitor/CMakeLists.txt:16:add_executable(${EXE_TEST} ../../src/common.c ../../src/custom.c ../../src/disk.c ../../src/fsmonitor.c ../../src/filemonitor.c ../../src/process.c ../../src/sys_resources.c ../../src/sys_event.c ../../src/sysmonitor.c ../../src/zombie.c ../../src/monitor_thread.c)
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:50:    (void)exec_cmd_test("cat /dev/null > /var/log/sysmonitor.log");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:51:    ret = exec_cmd_test("./sysmonitor/sysmonitor_test --normal &> /dev/null");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:53:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'lock /var/run/sysmonitor.pid'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:62:    ret = exec_cmd_test("./sysmonitor/sysmonitor_test --test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:64:    ret = exec_cmd_test("./sysmonitor/sysmonitor_test &> /dev/null");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:72:    (void)exec_cmd_test("mv /etc/sysconfig/sysmonitor /etc/sysconfig/sysmonitor.bak");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:73:    (void)exec_cmd_test("echo 'PROCESS_MONITOR=\"test\"' > /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:74:    (void)exec_cmd_test("echo 'PROCESS_MONITOR_PERIOD=\"-1\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:75:    (void)exec_cmd_test("echo 'DISK_MONITOR_PERIOD=\"-1\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:76:    (void)exec_cmd_test("echo 'INODE_MONITOR_PERIOD=\"-1\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:78:                        ">> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:79:    (void)exec_cmd_test("echo 'CHECK_THREAD_MONITOR=\"test\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:80:    (void)exec_cmd_test("echo 'CHECK_THREAD_FAILURE_NUM=\"-1\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:81:    (void)exec_cmd_test("echo 'FILESYSTEM_ALARM=\"on\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:82:    (void)exec_cmd_test("echo 'CHECK_THREAD_MONITOR=\"off\"' >> /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:83:    (void)exec_cmd_test("cat /dev/null > /var/log/sysmonitor.log");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:86:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'PROCESS_MONITOR set error'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:88:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'PROCESS_MONITOR_PERIOD set error'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:90:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'DISK_MONITOR_PERIOD set error'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:92:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'INODE_MONITOR_PERIOD set error'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:94:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'sysmonitor parse_line: item length(51) too long(>50).'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:96:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'item:\\[CHECK_THREAD_MONITOR\\] set value error\'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:98:    ret = exec_cmd_test("cat /var/log/sysmonitor.log | grep 'set check_thread_failure_num error'");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:100:    (void)exec_cmd_test("mv /etc/sysconfig/sysmonitor.bak /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:107:    (void)exec_cmd_test("cp /etc/sysconfig/sysmonitor /etc/sysconfig/sysmonitor.bak");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:108:    (void)exec_cmd_test("mv /etc/sysmonitor/w_log_conf /etc/sysmonitor/w_log_conf.bak");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:109:    (void)exec_cmd_test("rm -rf /home/sysmonitor-normal.log");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:110:    (void)exec_cmd_test("echo ' WRITE_LOG_PATH=\"/home/sysmonitor-normal.log\"' > /etc/sysmonitor/w_log_conf");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:111:    (void)exec_cmd_test("echo 'UTC_TIME=\"on\"' >> /etc/sysmonitor/w_log_conf");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:112:    (void)exec_cmd_test("sed -i '/IO_DELAY_MONITOR/c\\ IO_DELAY_MONITOR=\"on\"' /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:113:    (void)exec_cmd_test("echo 'NAME=test' > /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:114:    (void)exec_cmd_test("echo 'MONITOR_COMMAND=echo 1' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:115:    (void)exec_cmd_test("echo 'MONITOR_MODE=parallel' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:116:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=1' >> /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:118:    (void)exec_cmd_test("./sysmonitor/sysmonitor_test --normal &> /dev/null &");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:122:    ret = exec_cmd_test("cat /home/sysmonitor-normal.log | grep 'sysmonitor starting up' ");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:124:    (void)exec_cmd_test("mv /etc/sysmonitor/w_log_conf.bak /etc/sysmonitor/w_log_conf");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:125:    (void)exec_cmd_test("mv /etc/sysconfig/sysmonitor.bak /etc/sysconfig/sysmonitor");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:126:    (void)exec_cmd_test("rm -rf /home/sysmonitor-normal.log");
+./sysmonitor-1.3.2/test/sysmonitor/sysmonitor_llt.c:127:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/process/test");
+./sysmonitor-1.3.2/test/sys_event/CMakeLists.txt:9:add_executable(sys_event_llt ../../src/common.c ../../src/sys_event.c sys_event_llt.c ../common_interface/common_interface.c ../../src/monitor_thread.c)
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:23:#define EVENT_TEST_LOG "/home/sys_event.log"
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:60:        exec_cmd_test("insmod /lib/modules/sysmonitor/sysmonitor.ko");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:80:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:120:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:122:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'netcard monitor starting up'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:127:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'netcard monitor starting up'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:137:    (void)exec_cmd_test("mv /etc/sysmonitor/network /etc/sysmonitor/network-bak");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:138:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:140:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'open /etc/sysmonitor/network error'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:143:    (void)snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "echo %s > /etc/sysmonitor/network", temp);
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:145:    (void)exec_cmd_test("echo 12345678901234567 >> /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:146:    (void)exec_cmd_test("echo ' enp1s0 UPDOWNUPDOWNUPDOWNUPDOWN' >> /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:147:    (void)exec_cmd_test("echo 'enp1s0 DOWNED' >> /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:150:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'The configuration line of netcard monitor is too long'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:152:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'netcard name too long (>16)'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:154:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'event too long'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:156:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'event DOWNED not supported'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:158:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'set net ratelimit 100'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:166:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:170:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2001::11' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:173:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2001::11' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:184:    (void)exec_cmd_test("echo > /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:186:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:189:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is down, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:192:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:195:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:199:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:204:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: device is down, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:207:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:210:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:214:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:225:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:226:    (void)exec_cmd_test("echo 'ipv1 NEWADDR' >> /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:227:    (void)exec_cmd_test("echo 'ipv1 DELADDR' >> /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:231:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is down, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:234:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:237:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:241:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:246:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: device is down, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:249:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:252:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:256:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:282:    (void)exec_cmd_test("echo 'ipv1 UP' > /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:283:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:286:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv2: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:290:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:293:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is down, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:295:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:296:    (void)exec_cmd_test("echo 'ipv1 DOWN' >> /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:300:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is down, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:303:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: device is up, comm'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:306:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:310:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'ipv1: ip' | grep '2.1.1.*' | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:325:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:333:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'Fib4 replace table=254 2.1.0.[0]/16, comm: ip'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:335:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'Fib4 deleting table=254 2.1.0.[0]/16, comm: ip'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:338:    (void)exec_cmd_test("mv /etc/sysmonitor/network-bak /etc/sysmonitor/network");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:367:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:369:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'process fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:374:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'process fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:388:    (void)exec_cmd_test("mv /etc/sysmonitor/process_fd_conf /etc/sysmonitor/process_fd_conf-bak");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:389:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:391:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'open /etc/sysmonitor/process_fd_conf error'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:393:    (void)exec_cmd_test("echo 'PR_FD_ALARM=\"80.0\"' > /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:395:    ret = exec_cmd_test("cat /home/sys_event.log | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:399:    (void)exec_cmd_test("echo 'PR_FD_ALARM=\"0\"' > /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:401:    ret = exec_cmd_test("cat /home/sys_event.log | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:405:    (void)exec_cmd_test("echo 'PR_FD_ALARM=\"100\"' > /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:407:    ret = exec_cmd_test("cat /home/sys_event.log | "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:411:    (void)exec_cmd_test("mv /etc/sysmonitor/process_fd_conf-bak /etc/sysmonitor/process_fd_conf");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:444:        "grep \"sys_event_fd\" /home/sys_event.log | awk -F ']' '{print $1}' | awk -F '-' '{print $3}' "
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:456:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:458:    (void)exec_cmd_test("./sys_event/sys_event_fd &");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:482:    (void)exec_cmd_test("rm -rf /home/sys_event.log");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:484:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'signal monitor starting up'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:489:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'signal monitor starting up'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:500:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'send SIGKILL to comm:sleep'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:502:    (void)exec_cmd_test("mv /etc/sysmonitor/signal /etc/sysmonitor/signal-bak");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:503:    (void)exec_cmd_test("echo ' SIGKILL=\"of\"' > /etc/sysmonitor/signal");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:504:    (void)exec_cmd_test("echo 'SIGXX=\"on\"' >> /etc/sysmonitor/signal");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:505:    (void)exec_cmd_test("echo 'SIGXX=\"on\"' >> /etc/sysmonitor/signal");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:507:						">> /etc/sysmonitor/signal");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:509:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'SIGKILL set error'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:511:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'SIGXX not supported'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:513:    ret = exec_cmd_test("cat /home/sys_event.log | grep 'parse_line: item length(51) too long(>50).'");
+./sysmonitor-1.3.2/test/sys_event/sys_event_llt.c:515:    (void)exec_cmd_test("mv /etc/sysmonitor/signal-bak /etc/sysmonitor/signal");
+./sysmonitor-1.3.2/test/sys_event/sys_event_fd.c:34:        g_openfd[i] = open("/etc/sysconfig/sysmonitor", O_RDONLY | O_NONBLOCK | O_CLOEXEC, 0);
+./sysmonitor-1.3.2/test/disk/disk_llt.c:42:    (void)exec_cmd_test("mv /etc/sysmonitor/disk /etc/sysmonitor/disk-bak");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:51:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:52:    (void)exec_cmd_test("mv /etc/sysmonitor/disk-bak /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:61:    ret = exec_cmd_test("cat /home/disk.log | grep 'open /etc/sysmonitor/disk error'");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:81:    (void)exec_cmd_test("echo ' DISK=\"/\" ALARM=\"80\" RESUME=\"70\"' > /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:82:    (void)exec_cmd_test("echo 'DISK=\"/var/log\"' >> /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:94:    (void)exec_cmd_test("echo ' DISK=\"/\" ALARM=\"90\" RESUME=\"70\"' > /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:95:    (void)exec_cmd_test("echo 'DISK=\"/var/log\"' >> /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:96:    (void)exec_cmd_test("echo 'DISK=\"/dev\"' >> /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:106:    (void)exec_cmd_test("echo 'DISK1=\"/var\"' > /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:116:    (void)exec_cmd_test("echo 'DISK=\"/var\" ALARM=\"70\" RESUME=\"80\"' > /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/disk/disk_llt.c:127:    (void)exec_cmd_test("echo 'DISK=\"/home/test\"' > /etc/sysmonitor/disk");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:39:    (void)exec_cmd_test("mv /etc/sysmonitor/file /etc/sysmonitor/file-bak");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:46:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:47:    (void)exec_cmd_test("mv /etc/sysmonitor/file-bak /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:63:    ret = exec_cmd_test("cat /home/file.log | grep '(/proc /sys /dev)file /proc no need to monitor'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:65:    ret = exec_cmd_test("cat /home/file.log | grep '(/proc /sys /dev)file /sys no need to monitor'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:67:    ret = exec_cmd_test("cat /home/file.log | grep '(/proc /sys /dev)file /dev no need to monitor'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:79:                        "grep '/run/dbus/system_bus_socket is not a directory or regular file, can not watch it.'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:83:    ret = exec_cmd_test("cat /home/file.log | grep '/etc/sysmonitor/file.d/test: bad file mode'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:100:    ret = exec_cmd_test("cat /home/file.log | grep '/etc/sysmonitor/file.d/ not exist'");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:106:    (void)snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "echo %s > /etc/sysmonitor/file", temp);
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:108:    (void)exec_cmd_test("cat /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:111:    (void)snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "echo %s >> /etc/sysmonitor/file", temp);
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:113:    (void)exec_cmd_test("echo '/home 0x500' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:114:    (void)exec_cmd_test("echo '/proc 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:115:    (void)exec_cmd_test("echo '/sys 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:116:    (void)exec_cmd_test("echo '/dev 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:117:    (void)exec_cmd_test("echo '/lib 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:118:    (void)exec_cmd_test("echo '/var/log 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:119:    (void)exec_cmd_test("echo '/home' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:120:    (void)exec_cmd_test("echo '/home/' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:122:    (void)exec_cmd_test("echo ' //home/11.log' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:123:    (void)exec_cmd_test("echo '/home/11.log' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:124:    (void)exec_cmd_test("echo '/run/dbus/system_bus_socket' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:125:    (void)exec_cmd_test("mkdir -p /etc/sysmonitor/file.d");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:128:    (void)snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "touch /etc/sysmonitor/file.d/%s", temp);
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:130:    (void)snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "chmod 700 /etc/sysmonitor/file.d/%s", temp);
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:132:    (void)exec_cmd_test("touch /etc/sysmonitor/file.d/test && chmod 777 /etc/sysmonitor/file.d/test");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:133:    (void)exec_cmd_test("touch /etc/sysmonitor/file.d/test1 && chmod 700 /etc/sysmonitor/file.d/test1");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:134:    (void)exec_cmd_test("touch /etc/sysmonitor/file.d/test2 && chmod 700 /etc/sysmonitor/file.d/test2");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:136:    (void)exec_cmd_test("echo '/home/22.log' > /etc/sysmonitor/file.d/test1");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:137:    (void)exec_cmd_test("echo '/home/22.log' > /etc/sysmonitor/file.d/test2");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:138:    (void)exec_cmd_test("echo '/home/33.log' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:143:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/file.d && rm -rf /home/11.log && rm -rf /home/22.log");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:144:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:152:    (void)exec_cmd_test("echo /home > /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:157:    (void)exec_cmd_test("echo > /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:165:    (void)exec_cmd_test("echo /home > /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:170:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:186:    (void)exec_cmd_test("echo '/home 0x300' > /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:187:    (void)exec_cmd_test("echo '/home/testfile 0x100' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:188:    (void)exec_cmd_test("echo '/home/testingore 0x300' >> /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/filemonitor/filemonitor_llt.c:217:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/file");
+./sysmonitor-1.3.2/test/fuzz/fuzz.sh:3:FUZZ_OPTION="corpus -dict=./dict/sysmonitor_fuzz.dict -runs=10000000 -max_total_time=3600 -rss_limit_mb=0"
+./sysmonitor-1.3.2/test/fuzz/fuzz.sh:9:./sysmonitor_fuzz $FUZZ_OPTION -artifact_prefix=sysmonitor_fuzz-
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:39:    (void)exec_cmd_test("mv /etc/sysmonitor/zombie /etc/sysmonitor/zombie.bak");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:49:    (void)exec_cmd_test("mv /etc/sysmonitor/zombie.bak /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:73:    (void)exec_cmd_test("echo 'ALARM=\"500\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:74:    (void)exec_cmd_test("echo 'RESUME=\"400\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:75:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:86:    (void)exec_cmd_test("echo 'ALARM=\"3\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:87:    (void)exec_cmd_test("echo 'RESUME=\"2\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:88:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:105:    (void)exec_cmd_test("echo ' ALARM=\"-500\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:106:    (void)exec_cmd_test("echo 'RESUME=\"-400\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:107:    (void)exec_cmd_test("echo 'PERIOD=\"-1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:124:    (void)exec_cmd_test("echo 'ALARM=\"400\"' > /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:125:    (void)exec_cmd_test("echo 'RESUME=\"500\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/zombie/zombie_llt.c:126:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/zombie");
+./sysmonitor-1.3.2/test/sys_resources/CMakeLists.txt:9:add_executable(sys_resources_llt ../../src/common.c ../../src/sys_resources.c sys_resources_llt.c ../common_interface/common_interface.c ../../src/monitor_thread.c)
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:89:    init_log_for_test("/home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:99:    clear_log_config("/home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:133:    (void)exec_cmd_test("mv /etc/sysmonitor/memory /etc/sysmonitor/memory-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:134:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:135:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:136:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:140:    ret = exec_cmd_test("cat /home/sys_res.log | grep \"show_memory_info end.\"");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:142:    ret = exec_cmd_test("cat /home/sys_res.log | grep \"sysrq show memory info in message.\"");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:145:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:146:    (void)exec_cmd_test("mv /etc/sysmonitor/memory-bak /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:153:    (void)exec_cmd_test("mv /etc/sysmonitor/memory /etc/sysmonitor/memory-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:154:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:155:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:156:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:160:    ret = exec_cmd_test("cat /home/sys_res.log | grep \"show_memory_info end.\"");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:162:    ret = exec_cmd_test("cat /home/sys_res.log | grep \"sysrq show memory info in message.\"");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:165:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:166:    (void)exec_cmd_test("mv /etc/sysmonitor/memory-bak /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:173:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:174:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:180:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:181:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:182:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:183:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:186:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:193:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:201:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:204:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open /etc/sysmonitor/cpu error'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:207:                        "> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:210:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse_line: item length(60) too long(>50)'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:212:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:214:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:215:    (void)exec_cmd_test("echo 'ALARM=\"80\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:216:    (void)exec_cmd_test("echo 'RESUME=\"90\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:217:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:218:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:221:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:223:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:224:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:225:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:226:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:229:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:231:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system resource monitor period: 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:239:    (void)exec_cmd_test("echo 'ALARM=\"0.05\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:240:    (void)exec_cmd_test("echo 'RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:241:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:242:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:251:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:255:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:256:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:257:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:258:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:259:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:262:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU usage resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:264:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:271:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:272:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:273:    (void)exec_cmd_test("echo 'DOMAIN=\"a,0,1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:276:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check a,0,1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:278:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:281:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:282:    (void)exec_cmd_test("echo 'DOMAIN=\"0,1,513\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:285:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU ID: 513'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:287:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:290:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:291:    (void)exec_cmd_test("echo 'DOMAIN=\"-1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:294:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check -1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:296:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:299:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:300:    (void)exec_cmd_test("echo 'DOMAIN=\"0-1,a\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:303:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 0-1,a'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:305:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:308:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:315:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:316:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:317:    (void)exec_cmd_test("echo 'DOMAIN=\"a-1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:320:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check a-1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:322:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:325:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:326:    (void)exec_cmd_test("echo 'DOMAIN=\"2-1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:329:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU range: 2-1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:331:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:334:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:335:    (void)exec_cmd_test("echo 'DOMAIN=\"0-513\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:338:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU ID: 513'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:340:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:343:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:350:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:351:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:352:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"1\" RESUME=\"2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:355:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU alarm/resume value:  1.0%, 2.0%'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:357:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:360:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:361:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"abc\" RESUME=\"2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:364:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU alarm value: abc'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:366:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:369:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:370:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"2\" RESUME=\"abc\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:373:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU resume value: abc'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:375:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:378:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:379:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"9.999999999\" RESUME=\"2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:382:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse ALARM failed, length exceeds'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:384:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:387:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:394:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:395:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:396:    (void)exec_cmd_test("echo 'DOMAIN=\"0,1,1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:399:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'repeated CPU ID 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:401:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:404:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:405:    (void)exec_cmd_test("echo 'DOMAIN=\"0,1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:406:    (void)exec_cmd_test("echo 'DOMAIN=\"1-2\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:409:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'repeated CPU ID 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:411:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:414:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:421:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:422:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:423:    (void)exec_cmd_test("echo 'DOMAIN=\"-\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:426:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check -'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:428:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:431:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:432:    (void)exec_cmd_test("echo 'DOMAIN=\",\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:435:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check ,'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:437:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:440:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:441:    (void)exec_cmd_test("echo 'DOMAIN=\"-,\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:444:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check -,'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:446:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:449:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:450:    (void)exec_cmd_test("echo 'DOMAIN=\",1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:453:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check ,1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:455:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:458:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:466:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:467:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:468:    (void)exec_cmd_test("echo 'DOMAIN=\"1,,2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:471:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1,,2'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:473:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:476:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:477:    (void)exec_cmd_test("echo 'DOMAIN=\"1--7\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:480:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1--7'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:482:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:485:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:486:    (void)exec_cmd_test("echo 'DOMAIN=\"1-2-7\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:489:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1-2-7'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:491:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:494:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:495:    (void)exec_cmd_test("echo 'DOMAIN=\"1-,2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:498:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1-,2'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:500:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:503:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:504:    (void)exec_cmd_test("echo 'DOMAIN=\"1,-2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:507:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1,-2'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:509:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:512:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:519:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:521:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:522:    (void)exec_cmd_test("echo 'DOMAIN=\"1,2,\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:525:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1,2,'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:527:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:530:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:531:    (void)exec_cmd_test("echo 'DOMAIN=\"1,2-\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:534:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'DOMAIN config illegal, check 1,2-'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:536:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:539:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:540:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"99999999\" RESUME=\"88888888\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:543:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse ALARM failed, length exceeds 7'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:545:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:548:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:549:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"90\" RESUME=\"-2\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:552:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU resume value'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:555:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:556:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"101\" RESUME=\"80\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:559:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'invalid CPU alarm/resume value'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:562:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:569:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:570:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:571:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:572:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:573:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"0.05\" RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:579:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU 0 usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:582:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:584:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:585:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:586:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"90\" RESUME=\"80\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:589:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU 0 usage resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:592:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:599:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:600:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:601:    (void)exec_cmd_test("echo 'ALARM=\"0.05\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:602:    (void)exec_cmd_test("echo 'RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:603:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:604:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:605:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"90\" RESUME=\"80\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:610:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:614:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:621:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:622:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:623:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:624:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:625:    (void)exec_cmd_test("echo 'DOMAIN=\"0\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:626:    (void)exec_cmd_test("echo 'DOMAIN=\"2\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:628:    (void)exec_cmd_test("echo 0 > /sys/devices/system/cpu/cpu2/online");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:630:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'failed to read CPU 2 stats, check cpu state'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:632:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'skip monitor on CPU 2'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:635:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:636:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:637:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:638:    (void)exec_cmd_test("echo 'DOMAIN=\"0\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:639:    (void)exec_cmd_test("echo 'DOMAIN=\"1\" ALARM=\"0.05\" RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:644:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'CPU 1 usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:648:    (void)exec_cmd_test("echo 1 > /sys/devices/system/cpu/cpu2/online");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:649:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:656:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:657:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:660:                        "0123456789\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:663:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse REPORT_COMMAND failed'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:666:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:667:    (void)exec_cmd_test("echo 'REPORT_COMMAND=\"!@#$%^&*()\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:670:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'include nonsecure character!' | grep '!@#' | grep '()'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:673:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:680:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:681:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:682:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:683:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:684:    (void)exec_cmd_test("echo 'DOMAIN=\"0-2,3\" ALARM=\"0.05\" RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:685:    (void)exec_cmd_test("echo 'REPORT_COMMAND=\"abc\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:690:    ret = exec_cmd_test("cat /home/sys_res.log | egrep 'monitor cmd: psz_cmd.* execl error'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:692:    ret = exec_cmd_test("cat /home/sys_res.log | egrep 'execute REPORT_COMMAND.* failed'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:696:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:697:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:698:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:699:    (void)exec_cmd_test("echo 'DOMAIN=\"1\" ALARM=\"0.05\" RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:700:    (void)exec_cmd_test("echo 'REPORT_COMMAND=\"sleep 90\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:705:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'execute \"sleep 90\" timeout'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:707:    ret = exec_cmd_test("cat /home/sys_res.log | egrep 'execute REPORT_COMMAND.* failed'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:711:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:718:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:719:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:720:    (void)exec_cmd_test("echo 'ALARM=\"0.05\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:721:    (void)exec_cmd_test("echo 'RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:722:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:723:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:724:    (void)exec_cmd_test("echo 'REPORT_COMMAND=\"/home/report_cmd.sh\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:732:    ret = exec_cmd_test("cat /home/sys_res.log | egrep 'execute REPORT_COMMAND.* successfully'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:739:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:746:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:747:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:748:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"1\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:749:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"1\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:750:    (void)exec_cmd_test("echo 'DOMAIN=\"0\" ALARM=\"0.05\" RESUME=\"0.01\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:751:    (void)exec_cmd_test("echo 'REPORT_COMMAND=\"/home/report_cmd.sh\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:759:    ret = exec_cmd_test("cat /home/sys_res.log | egrep 'execute REPORT_COMMAND.* successfully'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:766:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/cpu && mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:773:    (void)exec_cmd_test("mv /etc/sysmonitor/memory /etc/sysmonitor/memory-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:778:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:779:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:780:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:784:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:790:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:798:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:801:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open /etc/sysmonitor/memory error'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:804:                        "> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:807:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse_line: item length(60) too long(>50)'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:809:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:811:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:812:    (void)exec_cmd_test("echo 'ALARM=\"80\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:813:    (void)exec_cmd_test("echo 'RESUME=\"90\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:814:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:817:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:819:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:820:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:821:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:824:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:826:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system resource monitor period: 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:834:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:835:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:836:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:839:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory usage alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:841:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:842:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:843:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:844:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:847:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory usage resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:849:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/memory && mv /etc/sysmonitor/memory-bak /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:856:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:861:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:862:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:863:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:867:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:873:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:881:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:884:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open /etc/sysmonitor/pscnt error'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:887:                        "> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:890:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse_line: item length(60) too long(>50)'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:892:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:894:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:895:    (void)exec_cmd_test("echo 'ALARM=\"1500\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:896:    (void)exec_cmd_test("echo 'RESUME=\"1600\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:897:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:900:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:902:    (void)exec_cmd_test("echo 'ALARM=\"1600\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:903:    (void)exec_cmd_test("echo 'RESUME=\"1500\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:904:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:907:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:909:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system resource monitor period: 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:922:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:923:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:924:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:925:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"0.1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:926:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"0.01\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:929:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:931:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count alarm, show sys fd count'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:933:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count alarm, show mem info'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:936:    (void)exec_cmd_test("echo 'ALARM=\"1600\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:937:    (void)exec_cmd_test("echo 'RESUME=\"1500\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:938:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:939:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"90\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:940:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"80\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:943:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:945:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:952:    (void)exec_cmd_test("mv /etc/sysmonitor/sys_fd_conf /etc/sysmonitor/sys_fd_conf-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:953:    (void)exec_cmd_test("mv /etc/sysmonitor/memory /etc/sysmonitor/memory-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:954:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"90\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:955:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"80\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:956:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"1\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:961:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"2\"' > /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:962:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:963:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:967:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:973:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:981:    (void)exec_cmd_test("rm -rf /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:984:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open /etc/sysmonitor/sys_fd_conf error'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:987:                        "> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:990:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'parse_line: item length(60) too long(>50)'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:992:    ret = exec_cmd_test("cat /home/sys_res.log | "
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:995:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:996:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"80\"' > /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:997:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"90\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:998:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1001:    ret = exec_cmd_test("cat /home/sys_res.log | "
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1004:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1005:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"90\"' > /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1006:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"80\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1007:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1010:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1012:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system resource monitor period: 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1022:    (void)monitor_popen("cat /proc/sys/fs/file-max", temp, sizeof(temp) - 1, 0, NULL);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1028:        (void)exec_cmd_test("./sys_resources/generate_fd &");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1036:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1037:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"2\"' > /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1038:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1039:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1043:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'sys fd count alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1045:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open fd most three processes is:' | grep 'top1:pid'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1047:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open fd most three processes is:' | grep 'top2:pid'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1049:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open fd most three processes is:' | grep 'top3:pid'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1052:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1053:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"90\"' > /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1054:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"80\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1055:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"1\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1058:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'sys fd count resume:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1060:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/memory && mv /etc/sysmonitor/memory-bak /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1061:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/sys_fd_conf &&"
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1062:                        " mv /etc/sysmonitor/sys_fd_conf-bak /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1069:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1075:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu /etc/sysmonitor/cpu-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1076:    (void)exec_cmd_test("mv /etc/sysmonitor/memory /etc/sysmonitor/memory-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1077:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1078:    (void)exec_cmd_test("mv /etc/sysmonitor/sys_fd_conf /etc/sysmonitor/sys_fd_conf-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1079:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1080:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1081:    (void)exec_cmd_test("echo 'MONITOR_PERIOD=\"5\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1082:    (void)exec_cmd_test("echo 'STAT_PERIOD=\"5\"' >> /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1083:    (void)exec_cmd_test("echo 'ALARM=\"90\"' > /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1084:    (void)exec_cmd_test("echo 'RESUME=\"80\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1085:    (void)exec_cmd_test("echo 'PERIOD=\"60\"' >> /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1086:    (void)exec_cmd_test("echo 'ALARM=\"1600\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1087:    (void)exec_cmd_test("echo 'RESUME=\"1500\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1088:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1089:    (void)exec_cmd_test("echo 'SYS_FD_ALARM=\"80\"' > /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1090:    (void)exec_cmd_test("echo 'SYS_FD_RESUME=\"70\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1091:    (void)exec_cmd_test("echo 'SYS_FD_PERIOD=\"600\"' >> /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1094:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1096:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1098:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1100:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1102:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system resource monitor period: 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1104:    (void)exec_cmd_test("mv /etc/sysmonitor/cpu-bak /etc/sysmonitor/cpu");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1105:    (void)exec_cmd_test("mv /etc/sysmonitor/memory-bak /etc/sysmonitor/memory");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1106:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1107:    (void)exec_cmd_test("mv /etc/sysmonitor/sys_fd_conf-bak /etc/sysmonitor/sys_fd_conf");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1114:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1122:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'cpu monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1124:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'memory monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1126:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1128:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system fd num monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1130:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'system resource monitor period: 60'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1139:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'calculate for g_sys_res_period failed, use default 1'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1146:    (void)exec_cmd_test("echo 'ALARM=\"1600\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1147:    (void)exec_cmd_test("echo 'RESUME=\"1500\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1148:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1149:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"90\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1150:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"80\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1157:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1158:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1160:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"-1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1163:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1167:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1168:    (void)exec_cmd_test("sed -i 's/SHOW_TOP_PROC_NUM=\"0\"/SHOW_TOP_PROC_NUM=\"1025\"/g' /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1171:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor: configuration illegal'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1175:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1177:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1180:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1184:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1186:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"10\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1189:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1193:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1195:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"1024\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1198:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'process count monitor starting up'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1200:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1208:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"10\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1211:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'threads count resume'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1235:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1236:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1237:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1238:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1239:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1240:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"0.02\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1241:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"0.01\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1242:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1245:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open threads most 1 processes is'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1248:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1257:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1258:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1259:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1260:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1261:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1262:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"0.02\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1263:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"0.01\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1264:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"0\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1267:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open threads most 1 processes is'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1269:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1279:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1280:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1281:    (void)exec_cmd_test("echo 'ALARM=\"1000\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1282:    (void)exec_cmd_test("echo 'RESUME=\"900\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1283:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1284:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"0.02\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1285:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"0.01\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1286:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"1024\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1289:    (void)exec_cmd_test("cat /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1290:    (void)exec_cmd_test("cat /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1291:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open threads most 1024 processes is'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1294:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1301:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1302:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1303:    (void)exec_cmd_test("echo 'ALARM=\"200\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1304:    (void)exec_cmd_test("echo 'RESUME=\"100\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1305:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1306:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"0.02\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1307:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"0.01\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1308:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"900\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1311:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open threads most 900 processes is'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1313:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'print top threads: total set num'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1316:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1329:    (void)exec_cmd_test("mv /etc/sysmonitor/pscnt /etc/sysmonitor/pscnt-bak");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1330:    (void)exec_cmd_test("rm -rf /home/sys_res.log");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1331:    (void)exec_cmd_test("echo 'ALARM=\"2\"' > /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1332:    (void)exec_cmd_test("echo 'RESUME=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1333:    (void)exec_cmd_test("echo 'PERIOD=\"1\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1334:    (void)exec_cmd_test("echo 'ALARM_RATIO=\"0.02\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1335:    (void)exec_cmd_test("echo 'RESUME_RATIO=\"0.01\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1336:    (void)exec_cmd_test("echo 'SHOW_TOP_PROC_NUM=\"10\"' >> /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1339:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'threads count alarm:'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1341:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'open threads most 10 processes is'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1343:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'threads count alarm, show process count'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1345:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'threads count alarm, show sys fd count'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1347:    ret = exec_cmd_test("cat /home/sys_res.log | grep 'threads count alarm, show mem info'");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1351:    (void)exec_cmd_test("rm -rf /etv/sysmonitor/pscnt && mv /etc/sysmonitor/pscnt-bak /etc/sysmonitor/pscnt");
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1357:    ret = set_sys_resources_max("/proc/sys/kernel/pid_max", g_pid_max, PID_MAX);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1358:    ret += set_sys_resources_max("/proc/sys/kernel/threads-max", g_threads_max, THREADS_MAX);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1359:    ret += set_sys_resources_max("/proc/sys/fs/file-max", g_file_max, FILE_MAX);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1366:    ret = recover_sys_resources_max("/proc/sys/kernel/pid_max", g_pid_max);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1367:    ret += recover_sys_resources_max("/proc/sys/kernel/threads-max", g_threads_max);
+./sysmonitor-1.3.2/test/sys_resources/sys_resources_llt.c:1368:    ret += recover_sys_resources_max("/proc/sys/fs/file-max", g_file_max);
+./sysmonitor-1.3.2/test/sys_resources/generate_fd.c:46:        g_fd[i] = open("/etc/sysconfig/sysmonitor", O_RDONLY | O_NONBLOCK | O_CLOEXEC, 0);
+./sysmonitor-1.3.2/src/sys_resources.h:44: * call after parse /etc/sysconfig/sysmonitor
+./sysmonitor-1.3.2/src/process.c:29:#define PS_CONFIG_DIR "/etc/sysmonitor/process"
+./sysmonitor-1.3.2/src/process.c:635: * Repo alarm by alarm cmd (configure by /etc/sysmonitor/process/XXX) when process is recovered
+./sysmonitor-1.3.2/src/sys_resources.c:21:#include <sys/sysinfo.h>
+./sysmonitor-1.3.2/src/sys_resources.c:43:#define PROC_SYSRQ_TRIGGER "/proc/sysrq-trigger"
+./sysmonitor-1.3.2/src/sys_resources.c:744:    { "/etc/sysmonitor/cpu", parse_cpu_line, check_cpu_config },
+./sysmonitor-1.3.2/src/sys_resources.c:745:    { "/etc/sysmonitor/memory", parse_mem_line, check_mem_config },
+./sysmonitor-1.3.2/src/sys_resources.c:746:    { "/etc/sysmonitor/pscnt", parse_pscnt_line, check_pscnt_config },
+./sysmonitor-1.3.2/src/sys_resources.c:747:    { "/etc/sysmonitor/sys_fd_conf", parse_sysfd_line, check_sysfd_config }
+./sysmonitor-1.3.2/src/sys_resources.c:1641:    ret = get_item_from_proc_file("/proc/sys/kernel/threads-max", &cnt_threads_max);
+./sysmonitor-1.3.2/src/sys_resources.c:1669:    ret = get_item_from_proc_file("/proc/sys/kernel/pid_max", &cnt_max);
+./sysmonitor-1.3.2/src/sys_resources.c:1893:    char file[MAX_TEMPSTR] = "/proc/sys/fs/file-nr";
+./sysmonitor-1.3.2/src/filemonitor.h:26:#define FM_MONITOR_CONF "/etc/sysmonitor/file"
+./sysmonitor-1.3.2/src/filemonitor.h:27:#define FM_MONITOR_CONFIG_DIR "/etc/sysmonitor/file.d/"
+./sysmonitor-1.3.2/src/custom.h:21:#define CUSTOM_CONFIG_DIR "/etc/sysmonitor.d/"
+./sysmonitor-1.3.2/src/CMakeLists.txt:14:set(SYSTEMD_SERVICEDIR "/usr/lib/systemd/system/")
+./sysmonitor-1.3.2/src/CMakeLists.txt:28:install(DIRECTORY ../conf/ DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysmonitor PATTERN "rsyslog.d " EXCLUDE PATTERN "clock_transition" EXCLUDE PATTERN "io_monitor" EXCLUDE PATTERN "logind_monitor" EXCLUDE PATTERN "sysmonitor" EXCLUDE PATTERN "io_monitor" EXCLUDE)
+./sysmonitor-1.3.2/src/CMakeLists.txt:29:install(FILES ../conf/rsyslog.d/sysmonitor.conf DESTINATION ${CMAKE_INSTALL_SYSLOGDIR})
+./sysmonitor-1.3.2/src/CMakeLists.txt:30:install(FILES ../conf/logrotate.d/sysmonitor-logrotate DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/sysmonitor)
+./sysmonitor-1.3.2/src/CMakeLists.txt:31:install(FILES ../conf/clock_transition DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysmonitor.d)
+./sysmonitor-1.3.2/src/CMakeLists.txt:32:install(FILES ../conf/io_monitor DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysmonitor.d)
+./sysmonitor-1.3.2/src/CMakeLists.txt:33:install(FILES ../conf/logind_monitor DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysmonitor.d)
+./sysmonitor-1.3.2/src/CMakeLists.txt:34:install(FILES ../conf/sysmonitor DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysconfig)
+./sysmonitor-1.3.2/src/CMakeLists.txt:36:install(DIRECTORY ../script/ DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/sysmonitor PATTERN "iomonitor_daemon" EXCLUDE)
+./sysmonitor-1.3.2/src/CMakeLists.txt:38:install(FILES ../conf/io_monitor DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/sysmonitor.d)
+./sysmonitor-1.3.2/src/CMakeLists.txt:39:install(FILES ../service/sysmonitor.service DESTINATION ${SYSTEMD_SERVICEDIR})
+./sysmonitor-1.3.2/src/CMakeLists.txt:42:	COMMAND rm -rf /etc/sysmonitor ${CMAKE_INSTALL_SYSCONFDIR}/sysconfig/sysmonitor /usr/libexec/sysmonitor /etc/rsyslog.d/sysmonitor.conf /etc/sysmonitor.d/
+./sysmonitor-1.3.2/src/CMakeLists.txt:43:	COMMAND rm -rf /usr/lib/systemd/system/sysmonitor.service
+./sysmonitor-1.3.2/src/CMakeLists.txt:44:	COMMAND rm -rf /usr/sbin/iomonitor_daemon /usr/bin/sysmonitor
+./sysmonitor-1.3.2/src/zombie.h:19:#define ZOMBIE_CONF "/etc/sysmonitor/zombie"
+./sysmonitor-1.3.2/src/disk.h:18:#define IO_DELAY_CONF "/etc/sysmonitor/iodelay"
+./sysmonitor-1.3.2/src/zombie.c:115:    rc = snprintf_s(cmd, sizeof(cmd), sizeof(cmd) - 1, "/usr/libexec/sysmonitor/getzombieparent.py");
+./sysmonitor-1.3.2/src/filemonitor.c:221:    /* check /proc/ /sys/ /dev/ */
+./sysmonitor-1.3.2/src/filemonitor.c:223:        !memcmp(tmp_path, "/sys/", strlen("/sys/")) || !memcmp(tmp_path, "/dev/", strlen("/dev/"))) {
+./sysmonitor-1.3.2/src/filemonitor.c:224:        log_printf(LOG_INFO, "(/proc /sys /dev)file %s no need to monitor.", file_path);
+./sysmonitor-1.3.2/src/filemonitor.c:278:    /* add / to last to check /proc/ /sys/ /dev/ and /var/log/ */
+./sysmonitor-1.3.2/src/custom.c:158: * parse /etc/sysmonitor.d/ config files
+./sysmonitor-1.3.2/src/custom.c:603:    char cfg_full_name[MAX_CFG_NAME_LEN + 18] = {0};    /* 18 is length if "/etc/sysmonitor.d/" */
+./sysmonitor-1.3.2/src/custom.c:761:    char cfg_full_name[MAX_CFG_NAME_LEN + 18] = {0};    /* 18 is length of "/etc/sysmonitor.d/" */
+./sysmonitor-1.3.2/src/sysmonitor.c:55:#define PIDFILE "/var/run/sysmonitor.pid"
+./sysmonitor-1.3.2/src/sysmonitor.c:61:#define W_LOG_DEFAULT_PATH "/var/log/sysmonitor.log" /* normal mode, write path */
+./sysmonitor-1.3.2/src/sysmonitor.c:62:#define W_LOG_CONF_FILE "/etc/sysmonitor/w_log_conf" /* normal mode, write config */
+./sysmonitor-1.3.2/src/sysmonitor.c:970:    /* after parse /etc/sysconfig/sysmonitor, init system resources monitor item */
+./sysmonitor-1.3.2/src/sys_event.c:24:#define SYS_EVENT_FD_PATH "/proc/sysmonitor"
+./sysmonitor-1.3.2/src/sys_event.c:27:#define SIGCATCHMAK "/sys/module/sysmonitor/parameters/sigcatchmask"
+./sysmonitor-1.3.2/src/sys_event.c:28:#define NETRATELIMIT_BURST "/sys/module/sysmonitor/parameters/netratelimit_burst"
+./sysmonitor-1.3.2/src/sys_event.c:607:    { "/etc/sysmonitor/signal", parse_signal_line, check_signal_config },
+./sysmonitor-1.3.2/src/sys_event.c:608:    { "/etc/sysmonitor/process_fd_conf", parse_process_fd_line, check_process_fd_config },
+./sysmonitor-1.3.2/src/sys_event.c:609:    { "/etc/sysmonitor/network", parse_network_line, check_network_config }
+./sysmonitor-1.3.2/src/sysmonitor.h:19:#define CONF "/etc/sysconfig/sysmonitor"
+./sysmonitor-1.3.2/src/disk.c:23:#define DISK_CFG_PATH "/etc/sysmonitor/disk"
+./sysmonitor-1.3.2/src/disk.c:24:#define DISK_INODE_CFG_PATH "/etc/sysmonitor/inode"
+./sysmonitor-1.3.2/src/disk.c:932:    ret = strcpy_s(cmd, sizeof(cmd) - 1, "/usr/libexec/sysmonitor/get_local_disk.sh");
+./sysmonitor-1.3.2/module/sysmonitor_main.c:179:		pr_err("[sysmonitor]: create /proc/sysmonitor failed.\n");
+./sysmonitor-1.3.2/module/Makefile:22:	install -d -m 750 /lib/modules/sysmonitor
+./sysmonitor-1.3.2/module/Makefile:23:	install -m 640 sysmonitor.ko /lib/modules/sysmonitor
+./sysmonitor-1.3.2/module/Makefile:25:	if [ -e "/lib/modules/sysmonitor/sysmonitor.ko" ];then \
+./sysmonitor-1.3.2/module/Makefile:27:		insmod /lib/modules/sysmonitor/sysmonitor.ko 2>/dev/null 1>/dev/null;\
+./sysmonitor-1.3.2/module/Makefile:30:		echo "The /lib/modules/sysmonitor/sysmonitor.ko file does not exist in the sysmonitor rpm package";\
+./sysmonitor-1.3.2/module/Makefile:38:	rm -rf /lib/modules/sysmonitor
+./sysmonitor-1.3.2/conf/process/syslog:4:MONITOR_COMMAND=/usr/libexec/sysmonitor/check_syslog.sh
+./sysmonitor-1.3.2/conf/process/dbus:5:MONITOR_COMMAND=/usr/libexec/sysmonitor/check_dbus.sh
+./sysmonitor-1.3.2/conf/process/cron:6:MONITOR_COMMAND=/usr/libexec/sysmonitor/check_cron.sh
+./sysmonitor-1.3.2/conf/process/sshd:4:MONITOR_COMMAND=/usr/libexec/sysmonitor/check_sshd.sh
+./sysmonitor-1.3.2/conf/w_log_conf:2:WRITE_LOG_PATH="/var/log/sysmonitor.log"
+./sysmonitor-1.3.2/conf/clock_transition:3:EXECSTART="/usr/bin/python3 /usr/libexec/sysmonitor/clocktransition.py"
+./sysmonitor-1.3.2/conf/logrotate.d/sysmonitor-logrotate:1:/var/log/sysmonitor.log
+./sysmonitor-1.3.2/conf/logrotate.d/sysmonitor-logrotate:10:    olddir  /var/log/logdump/sysmonitor
+./sysmonitor-1.3.2/conf/logind_monitor:3:EXECSTART="/usr/libexec/sysmonitor/logind_clear.sh"
+./sysmonitor-1.3.2/conf/rsyslog.d/sysmonitor.conf:3:$outchannel sysmonitor, /var/log/sysmonitor.log, 2097152, /usr/libexec/sysmonitor/sysmonitor_log_dump.sh
+./sysmonitor-1.3.2/conf/collect_fd_list:8:CMD_LINE="/usr/bin/sysmonitor"
+./sysmonitor-1.3.2/service/sysmonitor.service:9:PIDFile=/var/run/sysmonitor.pid
+./sysmonitor-1.3.2/service/sysmonitor.service:10:ExecStartPre=-/bin/bash /usr/libexec/sysmonitor/ko.sh install
+./sysmonitor-1.3.2/service/sysmonitor.service:11:ExecStartPre=-/bin/bash /usr/libexec/sysmonitor/rm_duplicat_conf.sh
+./sysmonitor-1.3.2/service/sysmonitor.service:12:ExecStartPre=-/bin/bash /usr/libexec/sysmonitor/process_clock_data.sh init
+./sysmonitor-1.3.2/service/sysmonitor.service:13:ExecStart=/usr/bin/sysmonitor --daemon
+./sysmonitor-1.3.2/service/sysmonitor.service:15:ExecStopPost=-/bin/bash /usr/libexec/sysmonitor/ko.sh rm
+./sysmonitor-1.3.2/service/sysmonitor.service:16:ExecStopPost=-/bin/bash /usr/libexec/sysmonitor/process_clock_data.sh rm
+./sysmonitor-1.3.2/service/sysmonitor.service:17:ExecStopPost=-/bin/bash /usr/libexec/sysmonitor/clean_remain_process.sh
+./sysmonitor-1.3.2/script/get_local_disk.sh:11:	fc_local_disk=`ls -l /sys/block/ | grep -E 'pci|HISI0162' 2> /dev/null`
+./sysmonitor-1.3.2/script/get_local_disk.sh:13:	fc_local_disk=`ls -l /sys/block/ | grep -E 'pci|virtio' 2> /dev/null`
+./sysmonitor-1.3.2/script/get_local_disk.sh:15:	fc_local_disk=`ls -l /sys/block/ | grep pci 2> /dev/null`
+./sysmonitor-1.3.2/script/get_local_disk.sh:55:ls -l /sys/class/fc_host/ > ${fc_disk_file} 2> /dev/null
+./sysmonitor-1.3.2/script/process_clock_data.sh:8:CLOCK_TIME_FILE="/usr/libexec/sysmonitor/data/clocktime.data"
+./sysmonitor-1.3.2/script/rm_duplicat_conf.sh:10:	local process_path="/etc/sysmonitor/process"
+./sysmonitor-1.3.2/script/clocktransition.py:18:CLOCK_TIME_FILE = "/usr/libexec/sysmonitor/data/clocktime.data"
+./sysmonitor-1.3.2/script/clocktransition.py:25:    ret = os.system("/usr/bin/systemctl |grep NetworkManager.service")
+./sysmonitor-1.3.2/script/clocktransition.py:51:        os.system(("mkdir -p /sys/fs/cgroup/systemd/system.slice/"
+./sysmonitor-1.3.2/script/clocktransition.py:53:        res_cmd = ("echo {0} > /sys/fs/cgroup/systemd/system.slice/"
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:8:logdump_dir=/var/log/logdump/sysmonitor
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:9:logrotate_conf_file=/usr/libexec/sysmonitor/sysmonitor-logrotate
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:10:lock_file=$logdump_dir/sysmonitor-logrotate.lock
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:11:status_file=$logdump_dir/sysmonitor-logrotate.status
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:67:	sysmonitor_rootbak_dir=$rootbak_dir/logdump/sysmonitor
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:68:	rotate_cnt=$(ls $logdump_dir/sysmonitor.log.*.gz | wc -l)
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:77:	logdump_id=$(ls $sysmonitor_rootbak_dir/sysmonitor.log.*.gz | awk -F . '{print $3}' | sort -nr | head -n1)
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:81:	mv_result=$(mv $logdump_dir/sysmonitor.log.*.gz $sysmonitor_rootbak_dir/sysmonitor.log.$rotate_id.$rotate_date.gz 2>&1)
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:85:	logdump_file_count=$(ls $sysmonitor_rootbak_dir/sysmonitor.log.*.gz | wc -l)
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:91:	delet_file=$(ls $sysmonitor_rootbak_dir/sysmonitor.log.*.gz | sort -n -k 3 -t . | head -n $(($logdump_file_count-$max_save_cnt)))
+./sysmonitor-1.3.2/script/sysmonitor_log_dump.sh:118:if [ -z "$(ls $logdump_dir/sysmonitor.log.*.gz)" ];then
+./sysmonitor-1.3.2/script/ko.sh:20:	insmod /lib/modules/sysmonitor/sysmonitor.ko 2>/dev/null 1>/dev/null
+./sysmonitor-1.3.2/script/logind_clear.sh:8:session_path="/run/systemd/sessions"
+./sysmonitor-1.3.2/script/logind_clear.sh:9:scope_path="/run/systemd/system"
+./sysmonitor-1.3.2/script/clean_remain_process.sh:7:SYSMONITOR_DAEMON="/usr/bin/sysmonitor --daemon"
+./sysmonitor-1.3.2/script/iomonitor_daemon:26:	disk_name_all=`ls /sys/block`
+./sysmonitor-1.3.2/script/iomonitor_daemon:29:		iotop_logger "$disk_name inflight info:`cat /sys/block/$disk_name/inflight`"
+./docs/en/_toc.yaml:6:    href: ./sysmonitor_user_guide.md
+./docs/en/sysmonitor_user_guide.md:5:The system monitor (sysmonitor) daemon monitors exceptions that occur during OS running and records the exceptions in the system log file **/var/log/sysmonitor.log**. sysmonitor runs as a service. You can run the `systemctl start|stop|restart|reload sysmonitor` command to start, stop, restart, and reload the service. You are advised to deploy sysmonitor to locate system exceptions.
+./docs/en/sysmonitor_user_guide.md:7:![](./figures/sysmonitor_functions.png)
+./docs/en/sysmonitor_user_guide.md:17:Configuration file **/etc/sysconfig/sysmonitor** of sysmonitor defines the monitoring period of each monitoring item and specifies whether to enable monitoring. Spaces are not allowed between the configuration item, equal sign (=), and configuration value, for example, **PROCESS_MONITOR="on"**.
+./docs/en/sysmonitor_user_guide.md:45:| FD_MONITOR_LOG_PATH       | FD monitoring log file                                        | No      | /var/log/sysmonitor.log|
+./docs/en/sysmonitor_user_guide.md:50:- After modifying the **/etc/sysconfig/sysmonitor** configuration file, restart the sysmonitor service for the configurations to take effect. 
+./docs/en/sysmonitor_user_guide.md:84:The configuration file is **/etc/rsyslog.d/sysmonitor.conf**. Because this rsyslog configuration file is added, after sysmonitor is installed for the first time, you need to restart the rsyslog service to make the sysmonitor log configuration take effect.
+./docs/en/sysmonitor_user_guide.md:89:$outchannel sysmonitor, /var/log/sysmonitor.log, 2097152, /usr/libexec/sysmonitor/sysmonitor_log_dump.sh
+./docs/en/sysmonitor_user_guide.md:138:The configuration file directory is **/etc/sysmonitor/process**. Each process or module corresponds to a configuration file.
+./docs/en/sysmonitor_user_guide.md:183:  If a process or module exception is detected, the following exception information is recorded in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:189:  If the process or module recovers, the following information is recorded in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:197:  If a process or module exception is detected, the following exception information is recorded in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:203:  If the process or module recovers, the following information is recorded in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:217:The configuration file is **/etc/sysmonitor/file**. Each monitoring configuration item occupies a line. A monitoring configuration item contains the file (directory) and event to be monitored. The file (directory) to be monitored is an absolute path. The file (directory) to be monitored and the event to be monitored are separated by one or more spaces.
+./docs/en/sysmonitor_user_guide.md:219:The file monitoring configuration items can be added to the **/etc/sysmonitor/file.d** directory. The configuration method is the same as that of the **/etc/sysmonitor/file** directory.
+./docs/en/sysmonitor_user_guide.md:227:- Directories and regular files can be monitored. **/proc**, **/proc/\***, **/dev**, **/dev/\***, **/sys**, **/sys/\***, pipe files, or socket files cannot be monitored.
+./docs/en/sysmonitor_user_guide.md:278:If a configured event occurs to the monitored file, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:294:The configuration file is **/etc/sysmonitor/disk**.
+./docs/en/sysmonitor_user_guide.md:316:If a drive space alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:331:The configuration file is **/etc/sysmonitor/network**.
+./docs/en/sysmonitor_user_guide.md:350:- The events of route addition can be recorded five times per second. You can change the number of times by setting **NET_RATE_LIMIT_BURST** in **/etc/sysconfig/sysmonitor**.
+./docs/en/sysmonitor_user_guide.md:354:If a NIC event is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:361:If a route event is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:378:The configuration file is **/etc/sysmonitor/cpu**.
+./docs/en/sysmonitor_user_guide.md:436:If a global CPU usage alarm is detected or cleared and the log collection command is configured, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:444:If a domain average CPU usage alarm is detected or cleared and the log collection command is configured, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:460:The configuration file is **/etc/sysmonitor/memory**.
+./docs/en/sysmonitor_user_guide.md:487:If a memory alarm is detected, sysmonitor obtains the **/proc/meminfo** information and prints the information in the **/var/log/sysmonitor.log** file. The information is as follows:
+./docs/en/sysmonitor_user_guide.md:502:If the following information is printed, sysmonitor runs `echo m > /proc/sysrq-trigger` to export memory allocation information. You can view the information in **/var/log/messages**.
+./docs/en/sysmonitor_user_guide.md:522:The configuration file is **/etc/sysmonitor/pscnt**.
+./docs/en/sysmonitor_user_guide.md:556:- The process count alarm threshold is the larger between **ALARM** and **ALARM_RATIO** in **/proc/sys/kernel/pid_max**. The alarm recovery threshold is the larger of **RESUME** and **RESUME_RATIO** in **/proc/sys/kernel/pid_max**.
+./docs/en/sysmonitor_user_guide.md:557:- The thread count alarm threshold is the larger between **ALARM** and **ALARM_RATIO** in **/proc/sys/kernel/threads-max**. The alarm recovery threshold is the larger of **RESUME** and **RESUME_RATIO** in **/proc/sys/kernel/threads-max**.
+./docs/en/sysmonitor_user_guide.md:559:- The value of **PSCNT_MONITOR** in **/etc/sysconfig/sysmonitor** and the value of **SHOW_TOP_PROC_NUM** in **/etc/sysmonitor/pscnt** determine whether thread monitoring is enabled.
+./docs/en/sysmonitor_user_guide.md:569:If a process count alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:588:If a process count recovery alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:594:If a thread count alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:599:info|sysmonitor[127]:open threads most 10 processes is [top1:pid=1756900,openthreadsnum=13,cmd=/usr/bin/sysmonitor --daemon]
+./docs/en/sysmonitor_user_guide.md:613:The configuration file is **/etc/sysmonitor/sys_fd_conf**.
+./docs/en/sysmonitor_user_guide.md:637:An FD count alarm is recorded in the monitoring logs when detected. The following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:659:The configuration file is **/etc/sysmonitor/inode**.
+./docs/en/sysmonitor_user_guide.md:681:If a drive inode alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:696:The configuration file is **/etc/sysmonitor/iodelay**.
+./docs/en/sysmonitor_user_guide.md:708:If a drive I/O latency alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:715:If a drive I/O latency recovery alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:730:The configuration file is **/etc/sysmonitor/zombie**.
+./docs/en/sysmonitor_user_guide.md:751:If a zombie process count alarm is detected, the following information is displayed in the **/var/log/sysmonitor.log** file:
+./docs/en/sysmonitor_user_guide.md:766:The configuration files are stored in **/etc/sysmonitor.d/**. Each process or module corresponds to a configuration file.
+./docs/en/sysmonitor_user_guide.md:789:- You are advised to set the permission on the configuration files in the **/etc/sysmonitor.d/** directory to 600. If **EXECSTART** is only an executable file, you are advised to set the permission on the executable file to 550.
+./docs/en/sysmonitor_user_guide.md:794:If a monitoring item of the daemon type exits abnormally, the **/var/log/sysmonitor.log** file records the following information:
+./docs/zh/_toc.yaml:6:    href: ./sysmonitor_user_guide.md
+./docs/zh/sysmonitor_user_guide.md:7:sysmonitor 负责监控 OS 系统运行过程中的异常，将监控到的异常记录到系统日志（`/var/log/sysmonitor.log`）中。sysmonitor 以服务的形式提供，可以通过 `systemctl start|stop|restart|reload sysmonitor` 启动、关闭、重启、重载服务。建议产品部署 sysmonitor 调测软件，便于定位系统异常问题。
+./docs/zh/sysmonitor_user_guide.md:9:![](./figures/sysmonitor功能列表.png)
+./docs/zh/sysmonitor_user_guide.md:19:sysmonitor 有一个主配置文件(`/etc/sysconfig/sysmonitor`)，用于配置各监控项的监控周期、是否需要监控。配置项的=和"之间不能有空格,如`PROCESS_MONITOR="on"`。
+./docs/zh/sysmonitor_user_guide.md:47:| FD_MONITOR_LOG_PATH       | 文件句柄监控日志文件                                         | 否       | 默认配置路径为 /var/log/sysmonitor.log |
+./docs/zh/sysmonitor_user_guide.md:52:- 修改 `/etc/sysconfig/sysmonitor` 配置文件后，需要重启 sysmonitor 服务生效。
+./docs/zh/sysmonitor_user_guide.md:86:配置文件为 `/etc/rsyslog.d/sysmonitor.conf`，因为增加了 rsyslog 配置文件，第一次安装 sysmonitor 后，需要重启 rsyslog 服务生效 sysmonitor 日志配置。
+./docs/zh/sysmonitor_user_guide.md:91:$outchannel sysmonitor, /var/log/sysmonitor.log, 2097152, /usr/libexec/sysmonitor/sysmonitor_log_dump.sh
+./docs/zh/sysmonitor_user_guide.md:140:配置目录为`/etc/sysmonitor/process`, 每个进程或模块一个配置文件。
+./docs/zh/sysmonitor_user_guide.md:185:  如果监控到进程或模块异常，/var/log/sysmonitor.log 中打印异常信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:191:  如果监控到进程或模块恢复正常，/var/log/sysmonitor.log 中打印日志示例如下：
+./docs/zh/sysmonitor_user_guide.md:199:  如果监控到进程或模块异常，/var/log/sysmonitor.log 中打印异常信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:205:  如果监控到进程或模块恢复正常，/var/log/sysmonitor.log 中打印日志示例如下：
+./docs/zh/sysmonitor_user_guide.md:219:配置文件为 `/etc/sysmonitor/file`。每个监控配置项为一行，监控配置项包含两个内容：监控文件（目录）和监控事件。监控文件（目录）是绝对路径，监控文件（目录）和监控事件中间由一个或多个空格隔开。
+./docs/zh/sysmonitor_user_guide.md:221:配置文件支持在 `/etc/sysmonitor/file.d` 目录下增加文件监控项配置，配置方法与 `/etc/sysmonitor/file` 相同。
+./docs/zh/sysmonitor_user_guide.md:229:- 支持监控目录和常规文件，/proc 和 /proc/*、/dev和/dev/*、/sys和/sys/* 管道文件 socket 文件等均不支持监控。
+./docs/zh/sysmonitor_user_guide.md:280:如果监控文件有配置的事件发生，/var/log/sysmonitor.log 中打印日志示例如下：
+./docs/zh/sysmonitor_user_guide.md:296:配置文件为 `/etc/sysmonitor/disk`。
+./docs/zh/sysmonitor_user_guide.md:318:如果监控到磁盘空间告警，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:333:配置文件为 `/etc/sysmonitor/network`。
+./docs/zh/sysmonitor_user_guide.md:352:- 增加路由信息，默认一秒五条，可通过/etc/sysconfig/sysmonitor 的 NET_RATE_LIMIT_BURST 配置选项配置一秒钟打印路由信息数量。
+./docs/zh/sysmonitor_user_guide.md:356:如果监控到配置的网卡事件，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:363:如果监控到路由事件, `/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:380:配置文件为`/etc/sysmonitor/cpu`。
+./docs/zh/sysmonitor_user_guide.md:438:如果监控到全局 cpu 使用率告警或恢复且配置了日志收集命令，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:446:如果监控到某个域的 cpu 平均使用率告警或恢复且配置了日志收集命令，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:462:配置文件为 `/etc/sysmonitor/memory`。
+./docs/zh/sysmonitor_user_guide.md:489:如果监控到内存告警，sysmonitor 获取 `/proc/meminfo` 信息，打印到 `/var/log/sysmonitor.log` 中，信息如下：
+./docs/zh/sysmonitor_user_guide.md:504:sysmonitor 有如下打印信息时，表示 sysmonitor 会调用 "echo m > /proc/sysrq-trigger" 命令导出内存分配的信息（可以在 /var/log/messages 中进行查看)。
+./docs/zh/sysmonitor_user_guide.md:524:配置文件为 `/etc/sysmonitor/pscnt`。
+./docs/zh/sysmonitor_user_guide.md:558:- 进程数告警产生阈值取 ALARM 值与 `/proc/sys/kernel/pid_max` 的 ALARM_RATIO 中的最大值，告警恢复阈值取 RESUME 值与 `/proc/sys/kernel/pid_max` 的 RESUME_RATIO 中的最大值。
+./docs/zh/sysmonitor_user_guide.md:559:- 线程数告警产生阈值取 ALARM 值与 `/proc/sys/kernel/threads-max` 的 ALARM_RATIO 中的最大值，告警恢复阈值取 RESUME 值与 `/proc/sys/kernel/threads-max` 的 RESUME_RATIO 中的最大值。
+./docs/zh/sysmonitor_user_guide.md:561:- 线程监控启动时，由 `/etc/sysconfig/sysmonitor` 中 `PSCNT_MONITOR` 项和 `/etc/sysmonitor/pscnt` 中 `SHOW_TOP_PROC_NUM` 项设置。
+./docs/zh/sysmonitor_user_guide.md:571:如果监控到进程数告警，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:590:如果监控到进程数恢复告警，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:596:如果监控到线程数告警，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:601:info|sysmonitor[127]:open threads most 10 processes is [top1:pid=1756900,openthreadsnum=13,cmd=/usr/bin/sysmonitor --daemon]
+./docs/zh/sysmonitor_user_guide.md:615:配置文件为 `/etc/sysmonitor/sys_fd_conf`。
+./docs/zh/sysmonitor_user_guide.md:639:如果监控到 fd 总数告警，在监控日志中打印告警。`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:661:配置文件为 `/etc/sysmonitor/inode`。
+./docs/zh/sysmonitor_user_guide.md:683:如果监控到磁盘 inode 告警，`/var/log/sysmonitor.log`中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:698:配置文件为 `/etc/sysmonitor/iodelay`。
+./docs/zh/sysmonitor_user_guide.md:710:如果监控到本地磁盘 IO 延时过大告警，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:717:如果监控到本地磁盘 IO 延时告警恢复，`/var/log/sysmonitor.log` 中打印信息示例如下：
+./docs/zh/sysmonitor_user_guide.md:732:配置文件为`/etc/sysmonitor/zombie`。
+./docs/zh/sysmonitor_user_guide.md:753:如果监控到僵尸进程个数告警，`/var/log/sysmonitor.log`中打印信息如下:
+./docs/zh/sysmonitor_user_guide.md:768:配置文件位于`/etc/sysmonitor.d/`路径下,每个进程或模块对应一个配置文件。
+./docs/zh/sysmonitor_user_guide.md:791:- `/etc/sysmonitor.d/`目录下的配置文件权限建议为 600， EXECSTART 项中若只配置了执行文件，则执行文件的权限建议为 550。
+./docs/zh/sysmonitor_user_guide.md:796:如果 daemon 类型监控项异常退出，/var/log/sysmonitor.log 中会有如下记录：
+./.git/logs/HEAD:1:0000000000000000000000000000000000000000 3d4b2fbb9f39718b4bc1c7239ffe2dca88af89aa xfusion <xfusion@fusionxparkgb10-7b30.(none)> 1778998057 +0800	clone: from https://atomgit.com/openeuler/sysmonitor.git
+./.git/logs/refs/remotes/origin/HEAD:1:0000000000000000000000000000000000000000 3d4b2fbb9f39718b4bc1c7239ffe2dca88af89aa xfusion <xfusion@fusionxparkgb10-7b30.(none)> 1778998057 +0800	clone: from https://atomgit.com/openeuler/sysmonitor.git
+./.git/logs/refs/heads/master:1:0000000000000000000000000000000000000000 3d4b2fbb9f39718b4bc1c7239ffe2dca88af89aa xfusion <xfusion@fusionxparkgb10-7b30.(none)> 1778998057 +0800	clone: from https://atomgit.com/openeuler/sysmonitor.git
+./.git/config:7:	url = https://atomgit.com/openeuler/sysmonitor.git
