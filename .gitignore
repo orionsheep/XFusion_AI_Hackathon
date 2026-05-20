@@ -28,21 +28,20 @@ Cargo.lock
 *.swp
 *.swo
 
-# Videos (large files)
+# 原始视频文件（大文件，不提交）
 *.mov
-*.mp4
 *.mkv
 *.avi
 
-# Archives
+# 压缩包（构建产物）
 *.zip
 *.tar.gz
 *.tar
 *.rar
 
-# Logs
+# 日志
 *.log
 
-# Environment
+# 环境文件
 .env
 .env.local
