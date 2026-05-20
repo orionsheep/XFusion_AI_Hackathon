@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "method": "hybrid",
+  "url": "http://49.232.200.103:20001/",
+  "model": "Qwen3-VL-30B-A3B-Instruct",
+  "apiKey": "",
+  "timeoutSeconds": 120,
+  "maxRetries": 3,
+  "temperature": 0,
+  "llmWeight": 0.7,
+  "fallbackOnError": true
+}

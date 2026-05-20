@@ -1,0 +1,89 @@
+{
+  "benchmarkVersion": "3.2",
+  "corpusId": "ppt_structured_qa_sample_set_20260510",
+  "answerFields": [
+    "modelAnswer",
+    "evidence",
+    "confidence",
+    "status",
+    "latencyMs"
+  ],
+  "taskCount": 5,
+  "datasetSplit": "sample_public_question_set_filled_sample",
+  "description": "提交格式样例：已填写答案字段。",
+  "tasks": [
+    {
+      "id": 1,
+      "questionType": "short_answer",
+      "question": "FusionDirector的故障诊断准确率是多少？",
+      "options": "",
+      "tags": "",
+      "modelAnswer": "96%",
+      "evidence": [],
+      "confidence": 1.0,
+      "status": "success",
+      "latencyMs": 1200
+    },
+    {
+      "id": 2,
+      "questionType": "multiple_choice",
+      "question": "关于FusionDirector管理平台的功能特点，以下哪些描述是正确的？",
+      "options": "[\"FusionDirector是服务器全生命周期智能运维的算力基础设施集中管理平台\",\"智能维护功能可实现预诊愈一体化，故障诊断准确率高达96%\",\"智能发现功能可实现部件级可视化，盘点准确率达到100%\",\"智能升级采用一键自动化技术，升级效率提升20倍\",\"智能节能通过动态精细化调整，整机相比业界最高节能8%\",\"智能部署采用流水线式部署，部署效率提升10倍\"]",
+      "tags": "",
+      "modelAnswer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "evidence": [],
+      "confidence": 1.0,
+      "status": "success",
+      "latencyMs": 1200
+    },
+    {
+      "id": 3,
+      "questionType": "multiple_choice",
+      "question": "关于FusionXpark™ GB10的技术规格，以下哪些说法是正确的？",
+      "options": "[\"CPU采用20核Arm处理器，包含10个Cortex-X925和10个Cortex-A725核心\",\"系统内存为128 GB LPDDR5x，采用统一系统内存架构\",\"存储支持1TB、2TB、4TB三种容量的NVME.M2固态硬盘，均具有自加密功能\",\"显存带宽为256位，传输速率为273 GB/秒\",\"支持Wi-Fi 6E无线网络连接\",\"重量为1.2kg，尺寸为150mm × 150mm × 50.5mm\"]",
+      "tags": "",
+      "modelAnswer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "evidence": [],
+      "confidence": 1.0,
+      "status": "success",
+      "latencyMs": 1200
+    },
+    {
+      "id": 4,
+      "questionType": "single_choice",
+      "question": "FusionXpark™ GB10的Tensor Core支持以下哪种数据格式？",
+      "options": "[\"仅支持FP16和FP32\",\"TF32、FP16、BF16、INT8、FP8、FP6、FP4\",\"只支持整数格式\",\"仅支持FP4和FP8\"]",
+      "tags": "",
+      "modelAnswer": "B",
+      "evidence": [],
+      "confidence": 1.0,
+      "status": "success",
+      "latencyMs": 1200
+    },
+    {
+      "id": 5,
+      "questionType": "true_false",
+      "question": "FusionDirector智能维护的故障诊断准确率达到96%",
+      "options": "",
+      "tags": "",
+      "modelAnswer": "✅",
+      "evidence": [],
+      "confidence": 1.0,
+      "status": "success",
+      "latencyMs": 1200
+    }
+  ]
+}
